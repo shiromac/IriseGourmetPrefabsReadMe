@@ -27,13 +27,9 @@ Read Me and its resource files (videos, images) are not material. Please don't m
 ・成人向け表現（性的表現）の許可
 ・成人向け表現（暴力表現）の許可
 
-本データは以下の特記事項があります。
-
-Udonのプログラムを改変したものを販売しないでください。
-
 規約全文は下記URLを参照してください。
 
-[https://uv-license.com/ja/license?utf8=%E2%9C%93&pcu=true&ccu=true&ddw=true&dmd=true&seu=true&veu=true&remarks=true](https://uv-license.com/ja/license?utf8=%E2%9C%93&pcu=true&ccu=true&ddw=true&dmd=true&seu=true&veu=true&remarks=true)
+[https://uv-license.com/ja/license?utf8=%E2%9C%93&pcu=true&ccu=true&ddw=true&dmd=true&seu=true&veu=true](https://uv-license.com/ja/license?utf8=%E2%9C%93&pcu=true&ccu=true&ddw=true&dmd=true&seu=true&veu=true)
 
 【Terms of Use】
 
@@ -47,13 +43,9 @@ This model allows the following actions based on Individual terms in addition to
 ・For Adults, Sexual Expressions Use
 ・For Adults, Violence Expressions Use
 
-This data has the following special notes.
-
-Do not sell modified versions of the Udon programs.
-
 For the full text of the rules, please refer to the following URL.
 
-[https://uv-license.com/en/license?utf8=%E2%9C%93&pcu=true&ccu=true&ddw=true&dmd=true&seu=true&veu=true&remarks=true](https://uv-license.com/en/license?utf8=%E2%9C%93&pcu=true&ccu=true&ddw=true&dmd=true&seu=true&veu=true&remarks=true)
+[https://uv-license.com/en/license?utf8=%E2%9C%93&pcu=true&ccu=true&ddw=true&dmd=true&seu=true&veu=true](https://uv-license.com/en/license?utf8=%E2%9C%93&pcu=true&ccu=true&ddw=true&dmd=true&seu=true&veu=true)
 
 ## 特別許諾事項 (Special license terms)
 ### 用語の定義 (Definition of terms)
