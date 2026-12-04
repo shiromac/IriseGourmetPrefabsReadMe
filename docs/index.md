@@ -10,6 +10,15 @@ __Irise Gourmet Prefabs (アイリゼグルメプレハブ)__ はVRChatのワー
 
 このアセットはあなたのワールドで乾杯するひとときの手助けとなるでしょう。
 
+## 最初の一杯を試す / Pour your first drink
+
+瓶とグラスを置いて、デスクトップやVRで注いで飲むまでの手順です。
+[日本語・English ガイド（テキスト版） / Bilingual quick start (plain text)](ReadMe.txt)
+
+α版からβ1へ更新する方は、先に[移行手順](gettingstart.md)をご確認ください。
+If you are upgrading from alpha, back up your project and follow the [migration steps](gettingstart.md) before importing β1.
+カクテルデータの利用には別途条件があります。[カクテルデータの利用条件 / Cocktail data terms](CocktailRecipeTerms.md)
+
 ## やりたいことから探す
 
 - はじめての方、α版から更新する方 -> [始め方](gettingstart.md)
