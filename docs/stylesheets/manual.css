@@ -4,3 +4,18 @@
 .md-typeset img[src*="photos/"] {max-width:100%;height:auto}
 .md-typeset .photo-index + ul li img {height:8rem}
 .md-typeset code {overflow-wrap:anywhere}
+
+.md-typeset .photo-index + ul li:has(.tool-half) {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-content: start;
+  gap: .3rem;
+}
+.md-typeset .photo-index + ul .tool-half img {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 8 / 9;
+  object-fit: cover;
+}
+.md-typeset .photo-index + ul .left img {object-position: left center}
+.md-typeset .photo-index + ul .right img {object-position: right center}

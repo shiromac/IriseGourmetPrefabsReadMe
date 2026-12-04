@@ -4,7 +4,7 @@
 
 Start with the counter where visitors will put their glasses. The checks below take you from a bare tabletop to a working recipe station and a can that returns to its shelf ready for the next visitor.
 
-## 準備 / Before placing anything
+## 準備 / Before placing anything { #install }
 
 VRChat Creator Companion（VCC）で Worlds プロジェクトを開きます。新規なら Worlds テンプレートで作成し、VRC Scene Descriptor とスポーン地点があるワールドシーンを開きます。VCC 指定の Unity を使ってください。β1の制作環境は Unity 2022.3.22f1。Worlds SDK に UdonSharp が含まれます。Unity の **Assets > Import Package > Custom Package…** で zip 内の IriseGourmetPrefabs.unitypackage を全項目インポートします。Console に赤いエラーがあれば、最初のエラーを解消してから進みます。[VRChat のワールド作成手順](https://creators.vrchat.com/worlds/creating-your-first-world/)
 
@@ -13,6 +13,8 @@ Open a Worlds project in VCC using the Unity version it offers. For a new world,
 **α版からの移行 / Upgrading from alpha.** プロジェクトをバックアップし、そのコピーでα版のシーン配置と Assets/IriseGourmetPrefabs を取り除いてからβ1を読み込みます。α版の Variant はβ1で作り直してください。Back up the project. In the copy, remove the old scene instances and alpha Assets/IriseGourmetPrefabs folder before importing beta 1. Rebuild alpha prefab variants against beta 1.
 
 ## 1　机にグラスを置けるようにする / Give the tabletop a collider { #table }
+
+Unity に **Irise** メニューがまだない方は、[初めての導入・α版からの移行](#install)でパッケージを読み込んでから机を選んでください。 / If Unity has no **Irise** menu yet, [import the package or migrate from alpha](#install) before selecting the table.
 
 1. Unity の Play を止め、Prefab モードを閉じます。Hierarchy でシーン上の有効な机本体を選択します。カウンターが複数あればまとめて選べます。引き出し式の天板は、一緒に動く天板の子オブジェクトを選びます。
 2. **Irise > ワールド配置 > テーブルコライダー自動設定** を開き、**選択した机を設定（N 台）** を押します。棚板など高さが複数出たら、Scene ビューで配膳面を確認し、ワールド座標の高さ（m）と面積（m²）が合う行を押します。別の高さにも物を置く場合は、その面にも繰り返します。

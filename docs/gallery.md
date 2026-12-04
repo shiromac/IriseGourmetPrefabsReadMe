@@ -16,10 +16,8 @@
     缶を手放す位置は箱の開口部。 The opening is where the can can be released.
 - [![ジガー / Jigger](photos/jigger.webp) **ジガー / Jigger**](contents.md#jigger)  
     目盛りと液面で量を読む。 Read the level against the graduations.
-- [![シェーカー / Shakers](photos/shakers.webp) **シェーカー / Shakers**](contents.md#shaker)  
-    左が2ピース、右が3ピース。 Two-piece on the left, three-piece on the right.
-- [![ストレーナーと茶こし / Strainers](photos/strainers.webp) **ストレーナーと茶こし / Strainers**](contents.md#strainer)  
-    左は注ぐ器、右は受ける器に載せる。 The left tool sits on the source, the right on the receiving glass.
+- [![大小2個のカップ / Two open tins](photos/shakers.webp) **左の2ピースシェーカー / Two-piece shaker**](contents.md#shaker){ .tool-half .left } [![上にキャップが付いた本体 / Body with strainer and cap](photos/shakers.webp) **右の3ピースシェーカー / Three-piece shaker**](contents.md#cobbler){ .tool-half .right }
+- [![注ぐ側に載せた穴あき板 / Perforated plate on the pouring vessel](photos/strainers.webp) **左のカクテルストレーナー / Cocktail strainer**](contents.md#strainer){ .tool-half .left } [![受ける側に載せた網 / Mesh on the receiving glass](photos/strainers.webp) **右の茶こし / Tea strainer**](contents.md#sieve){ .tool-half .right }
 - [![氷とトング / Ice and tongs](photos/ice.webp) **氷とトング / Ice and tongs**](contents.md#tongs)  
     先端で氷を1個ずつ扱う。 The tips hold one piece at a time.
 - [![果物用トレー / Garnish tray](photos/garnish.webp) **果物用トレー / Garnish tray**](contents.md#trays)  
