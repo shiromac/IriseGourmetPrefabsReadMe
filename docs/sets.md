@@ -1,100 +1,89 @@
-# セットプレハブ
+# セットを選ぶ / Choose a set
 
-Assets/IriseGourmetPrefabs/Prefab/Setsフォルダにはワールドの用途ごとのセットプレハブが入っています
-セットプレハブはグラス、飲み物、道具をまとめて並べたプレハブです。一つ設置するだけでそのワールドで飲み物を出すことができます
+まずワールドの机に Collider を設定し、その天板にセットの底を合わせてください。各品の最初の位置が戻り先です。壁掛けディスペンサーのあるセットは背を壁に合わせます。足りない本・マット・缶・箱は単品で追加できます。 / Set up the table collider first. Align the base of the set with the tabletop and the rear of wall-mounted dispensers with the wall. Each item's initial position is its return point. Add books, mats, cans or bins individually as needed. [標準の設置手順 / Standard setup](gettingstart.md)
 
-## セットプレハブの選び方
+下の内訳の `FruitTray…` はトレーの名前です。果物を並べたトレーを追加する操作は[果物のトレー](contents.md#trays)を参照してください。 / A `FruitTray…` entry identifies the tray. See [Garnish trays](contents.md#trays) to place a stocked one.
 
-セットプレハブは飲み物の出し方によって2種類に分かれます
+| セット / Set | 用途 / Service | 自動返却 / Delay | 本 / Book | マット / Mat | ゴミ箱 / Bin |
+|---|---|---:|---|---|---|
+| SetBar | バー / Staffed cocktail bar | 1800 s | 1 | 1 | — |
+| SetCafe | カフェ / Staffed café | 1800 s | — | — | — |
+| SetParty | パーティー / Staffed party | 1800 s | — | — | — |
+| SetIzakaya | 居酒屋 / Self-service pub | 60 s | — | — | Plastic |
+| SetHome | 自宅 / Self-service home bar | 60 s | 1 | — | Wood |
+| SetGathering | 集会 / Self-service gathering | 60 s | — | — | Steel |
 
-- スタッフが出すタイプ（バー、カフェ、パーティー会場）は自動リスポーンまで1800秒
-- お客さんが自分で注ぐセルフサービスのタイプ（居酒屋・ビアガーデン、自宅、集会会場）は60秒
+以下は配布済みβ1の各セットに組み込まれたプレハブです。個数はセット1つ分です。 / Each list gives the prefabs and quantities in one packaged beta 1 set.
 
-自動リスポーンまでの時間は、手を離して置いたままのものが元の場所に戻るまでの時間です
-セルフサービスでは使い終わったコップが早く戻るように時間を短くしています
-スタッフが出すセットプレハブにはゴミ箱は入っていません。セルフサービスのセットプレハブにはゴミ箱が入っています
+## SetBar — バー / Staffed cocktail bar
 
-## バー (SetBar)
+炭酸水のタップ、シェーカー2種、材料棚を使う本格的な調製台。 / Full mixing station with a soda tap, two shaker styles and ingredient stock.
 
-バーテンダー役のプレイヤー1人とお客さん3人のためのセットプレハブです
+- **BarTools**　`BarMat` · `BarSpoon` · `CocktailPestle` · `CocktailStrainer` · `CocktailTweezers` · `FireBurner` · `Jigger` · `Jigger30_45` · `SaltDispenser` · `SugarDispenser` · `Shaker` · `StrawCharcoal` · `StrawJade` · `StrawPink` · `StrawWhite` · `TeaStrainer` · `ThreePieceShaker`
+- **Bottles**　`BottleAbsinthe` · `BottleAmaro` · `BottleAppleCider` · `BottleAppleJuice` · `BottleAromaticBitters` · `BottleBerryLiqueur` · `BottleBitterAperitif` · `BottleBrandy` · `BottleCoffeeLiqueur` · `BottleCranberryJuice` · `BottleCreamLiqueur` · `BottleDryFortifiedWhiteWine` · `BottleDryVermouth` · `BottleFalernum` · `BottleGin` · `BottleGingerAle` · `BottleGrapefruitPeelEssence` · `BottleGrenadine` · `BottleHerbalLiqueur` · `BottleHoneySyrup` · `BottleLemonPeelEssence` · `BottleLimeJuice` · `BottleLimePeelEssence` · `BottleLovePotion` · `BottleLycheeLiqueur` · `BottleMaraschinoLiqueur` · `BottleOrangeBitters` · `BottleOrangeBlossomEssence` · `BottleOrangeLiqueur` · `BottleOrangePeelEssence` · `BottleOrgeat` · `BottlePassionFruitSyrup` · `BottlePeachLiqueur` · `BottlePineappleJuice` · `BottleRaspberrySyrup` · `BottleRedWine` · `BottleRoseEssence` · `BottleSimpleSyrup` · `BottleSloeLiqueur` · `BottleSparklingWine` · `BottleSpiceEssence` · `BottleSweetFortifiedRedWine` · `BottleSweetVermouth` · `BottleTequila` · `BottleVodka` · `BottleWhiskey` · `BottleWhiteRum`
+- **Dispensers**　`BeerTap`
+- **Extras**　`CocktailNamePlate` · `DrinkCard` × 3 · `RecipeBook` · `TableColliderRect` × 7
+- **Fruits**　`FruitTrayCherry` · `FruitTrayLemonSlice` · `FruitTrayLimeSlice` · `FruitTrayMintSprig` · `FruitTrayOrangeSlice`
+- **Glasses**　`GlassCocktail` · `GlassCoupe` · `GlassFlute` · `GlassRocks` × 3 · `GlassShot` × 2 · `GlassTumbler` · `GlassWine`
+- **Ice**　`CrushedIceBucket` · `IceBucketRound` · `IceCubeBucket` · `IcePick` · `IceTongs`
+- **Pitchers**　`PitcherBlackTea` · `PitcherCoconutMilk` · `PitcherCoffee` · `PitcherCream` · `PitcherEggWhite` · `PitcherEggYolk` · `PitcherGingerJuice` · `PitcherGreenTea` · `PitcherWholeEgg`
 
-- グラス（カクテル、クープ、フルート、ロック、タンブラー、ワイン各1個、ロックグラス2個、ショットグラス2個）
-- 瓶とピッチャー（カクテルの材料56本）
-- 炭酸水のビアタップ1台（中身は無限です）
-- 道具（シェーカー2種、メジャーカップ2種、バースプーン、ストレーナー、茶こし、ペストル、ピンセット、バーナー、バーマット）
-- 氷（丸い氷・角氷・クラッシュアイスのバケツ、アイストング、アイスピック）
-- 果物のバット（レモン、ライム、オレンジの輪切り、チェリー、ミント）
-- その他（塩と砂糖の振り出し容器、ストロー4色、レシピブック、カクテルの名前の札、ドリンクカード3枚）
+## SetCafe — カフェ / Staffed café
 
-## カフェ (SetCafe)
+コーヒーなどのピッチャー、果物、アイス、温冷台を使うデザート向け。 / Pitchers, garnish, ice cream and hot/cold plates for café service.
 
-スタッフ1人とお客さん3人のためのセットプレハブです
+- **BarTools**　`CinnamonDispenser` · `CocoaDispenser` · `NutmegDispenser` · `SaltDispenser` · `SugarDispenser` · `StrawCharcoal` · `StrawCoralSpiral` · `StrawGrapeSpiral` · `StrawIvory` · `StrawJade` · `StrawLightBlue` · `StrawMintPinstripe` · `StrawPink` · `StrawRaspberrySpiral` · `StrawSodaSpiral` · `StrawWhite` · `StrawYellow`
+- **Bottles**　`BottleAppleJuice` · `BottleCoffeeLiqueur` · `BottleCranberryJuice` · `BottleCreamLiqueur` · `BottleHoneySyrup` · `BottlePassionFruitSyrup` · `BottlePeachLiqueur` · `BottlePineappleJuice` · `BottleRaspberrySyrup` · `BottleRedWine` · `BottleSimpleSyrup` · `BottleWhiskey` · `WhiteWineBottle`
+- **Extras**　`DrinkCard` × 3 · `TableColliderRect` × 8 · `CoolPlate` · `HeatPlate`
+- **Fruits**　`SoftServe` × 3 · `VanillaIceCream` × 3 · `FruitTrayMintSprig` · `FruitTrayOrangeSlice` · `FruitTrayStrawberry`
+- **Glasses**　`GlassCup` × 3 · `GlassTumbler` × 3 · `GlassWine` × 2
+- **Ice**　`IceCubeBucket` · `IceTongs`
+- **Pitchers**　`PitcherBlackTea` · `PitcherCoffee` · `PitcherCream` · `PitcherGreenTea` · `PitcherMilk` · `PitcherOrangeJuice` · `PitcherSparklingWater`
 
-- コップ3個、タンブラー3個、ワイングラス2個
-- お酒（コーヒーリキュール、クリームリキュール、ピーチリキュール、ウイスキー、赤ワイン、白ワイン）
-- ピッチャー（牛乳、オレンジジュース、炭酸水、紅茶、緑茶、コーヒー、クリーム）
-- 瓶（りんご・クランベリー・パイナップルのジュース、シロップ4種）
-- ストロー12色、粉の振り出し容器5種（塩、砂糖、ココア、シナモン、ナツメグ）
-- 角氷のバケツ、アイストング
-- 果物のバット（いちご、オレンジの輪切り、ミント）
-- ソフトクリーム3個、バニラアイス3個
-- 温める台、冷やす台、ドリンクカード3枚
+## SetParty — パーティー / Staffed party
 
-## パーティー会場 (SetParty)
+タワーの頂上へ注げる高さと、周囲にグラスを受け渡す空間を確保。 / Leave headroom to pour into the tower and clearance for passing glasses.
 
-スタッフ2人とお客さん10人のためのセットプレハブです
+- **Bottles**　`BottleAppleJuice` · `BottleGingerAle` · `BottleRedWine` × 2 · `BottleSparklingWine` × 2 · `WhiteWineBottle` × 2
+- **Dispensers**　`BeerBarrelTap`
+- **Extras**　`DrinkCard` × 3 · `TableColliderRect` × 6
+- **Fruits**　`FruitTrayCherry` · `FruitTrayOrangeSlice` · `FruitTrayPineappleSlice` · `FruitTrayStrawberry`
+- **Glasses**　`ChampagneTower` · `GlassBeerMug` × 6 · `GlassTumbler` × 6 · `GlassWine` × 6
+- **Ice**　`IceCubeBucket` · `IceTongs`
+- **Pitchers**　`PitcherOrangeJuice` · `PitcherSparklingWater`
 
-- シャンパンタワー（5段）、スパークリングワイン2本
-- 赤ワイン2本、白ワイン2本、樽のビアタップ1台
-- ソフトドリンク（オレンジジュースのピッチャー、りんごジュース、ジンジャーエール、炭酸水のピッチャー）
-- ワイングラス、ビールジョッキ、タンブラー各6個
-- 角氷のバケツ、アイストング
-- 果物のバット（いちご、パイナップル、オレンジの輪切り、チェリー）
-- ドリンクカード3枚
+## SetIzakaya — 居酒屋 / Self-service pub
 
-## 居酒屋・ビアガーデン (SetIzakaya)
+1卓4人分。ビールやハイボールを自分で注ぎ、缶は樹脂の箱へ。 / Four-person beer and highball station with a bin for used cans.
 
-お客さん4人のテーブル1つ分のセットプレハブです。テーブルを増やすときはこのセットプレハブを並べてください
+- **Bottles**　`BottleBeerDry` · `BottleBeerIPA` · `BottleBeerKuro` · `BottleBeerNama` · `BottleWhiskey`
+- **Cans**　`CanCola` × 2 · `CanGingerAle` × 2 · `CanSparklingWater` × 2
+- **Dispensers**　`BeerTap`
+- **Extras**　`DrinkCard` × 3 · `TableColliderRect` × 6 · `TrashBoxPlastic`
+- **Fruits**　`FruitTrayLemonSlice`
+- **Glasses**　`GlassBeerMug` × 4 · `GlassTumbler` × 4
+- **Ice**　`IceCubeBucket` · `IceTongs`
+- **Pitchers**　`PitcherGreenTea` · `PitcherOrangeJuice`
 
-- ビール（ビアタップ1台、瓶ビール4種）
-- ハイボール（ウイスキー、炭酸水の缶2本、レモンの輪切りのバット）
-- ソフトドリンク（緑茶、オレンジジュースのピッチャー、コーラの缶2本、ジンジャーエールの缶2本）
-- ビールジョッキ4個、タンブラー4個
-- 角氷のバケツ、アイストング、ゴミ箱（プラスティック）、ドリンクカード3枚
+## SetHome — 自宅 / Self-service home bar
 
-## 自宅 (SetHome)
+缶9種、レシピ本、木のゴミ箱があります。材料を並べるならマットを追加。 / Nine canned drinks, book and wood bin. Add a mat for recipe calls.
 
-4人で飲むためのセットプレハブです。家の冷蔵庫と棚に何でもあるように品ぞろえを多くしています
+- **BarTools**　`BarSpoon` · `Jigger` · `SaltDispenser` · `SugarDispenser` · `Shaker` · `StrawCharcoal` · `StrawJade` · `StrawPink` · `StrawWhite`
+- **Bottles**　`BottleAppleJuice` · `BottleBeerDry` · `BottleBeerIPA` · `BottleBeerKuro` · `BottleBeerNama` · `BottleCranberryJuice` · `BottleGin` · `BottleLemonJuice` · `BottleLiqueurBlue` · `BottleLiqueurGreen` · `BottleLiqueurRed` · `BottlePineappleJuice` · `BottleRedWine` · `BottleSimpleSyrup` · `BottleSparklingWine` · `BottleTequila` · `BottleVodka` · `BottleWhiskey` · `BottleWhiteRum` · `WhiteWineBottle`
+- **Cans**　`CanAppleCider` · `CanBeerDry` · `CanBeerIPA` · `CanBeerKuro` · `CanBeerNama` × 2 · `CanCola` × 2 · `CanEnergyDrink` · `CanGingerAle` · `CanSparklingWater`
+- **Extras**　`DrinkCard` × 3 · `RecipeBook` · `TableColliderRect` × 8 · `CoolPlate` · `HeatPlate` · `TrashBoxWood`
+- **Fruits**　`FruitTrayLemonSlice` · `FruitTrayStrawberry`
+- **Glasses**　`GlassBeerMug` × 4 · `GlassCup` × 4 · `GlassRocks` × 2 · `GlassTumbler` × 4 · `GlassWine` × 4
+- **Ice**　`IceCubeBucket` · `IceTongs`
+- **Pitchers**　`PitcherBlackTea` · `PitcherCoffee` · `PitcherGreenTea` · `PitcherMilk` · `PitcherOrangeJuice` · `PitcherSparklingWater`
 
-- 缶9種（ビール4種、コーラ、ジンジャーエール、炭酸水、エナジードリンク、アップルサイダー）
-- 瓶ビール4種、赤ワイン、白ワイン、スパークリングワイン
-- お酒（ウイスキー、ジン、ウォッカ、ホワイトラム、テキーラ、色のリキュール3本）
-- 割り物（ジュース3種、ピッチャー6つ（牛乳、オレンジジュース、炭酸水、緑茶、紅茶、コーヒー）、シロップ、レモン汁）
-- 道具（シェーカー、メジャーカップ、バースプーン）
-- コップ、タンブラー、ワイングラス、ビールジョッキ各4個、ロックグラス2個
-- 角氷のバケツ、アイストング、果物のバット（レモンの輪切り、いちご）
-- ストロー4色、塩と砂糖の振り出し容器、温める台、冷やす台、レシピブック、ゴミ箱（木）、ドリンクカード3枚
+## SetGathering — 集会 / Self-service gathering
 
-## 集会会場 (SetGathering)
+8台の壁掛けがソフトドリンクを満杯まで、ウイスキーを45 mL、赤白ワインを120 mLずつ提供。 / Eight wall dispensers fill soft drinks to capacity and measure 45 mL of whisky or 120 mL of red or white wine.
 
-運営のいる集会の会場で10人が自分で注ぐためのセットプレハブです
-
-- 壁付けのディスペンサー8台（コーラ、オレンジジュース、ジンジャーエール、緑茶、炭酸水、ウイスキー、赤ワイン、白ワイン）
-- ビアタップ1台
-- タンブラー10個、ワイングラス4個、ビールジョッキ4個
-- 角氷のバケツ、アイストング、ストロー4色、ゴミ箱（スチール）、ドリンクカード3枚
-
-ディスペンサーはコップを重ねるとソフトドリンクなら満杯まで、ウイスキーは45ml、ワインは120mlを1杯分として注ぎます
-
-!!! note
-    ディスペンサーはセットプレハブの奥の端に掛けてあります。奥の端を壁に合わせて設置してください
-
-## セットプレハブを改変する
-
-セットプレハブも普通のプレハブと同じです。要らないものはシーンで削除して、足りないものはPrefabフォルダから追加してください
-自動リスポーンまでの時間はメニューの「Irise > シーン配置物の管理 > リスポーン設定」で変更できます
-
-!!! note
-    セットプレハブの中のものはグループごとに透明な台の上に載っています。透明な台は手を離したものが載るための当たり判定で、見た目はありません
-    セットプレハブをワールドのカウンターの上に設置する場合はHierarchyでグループごとの「透明な台」を選択して、そのPositionのYをカウンターの天板の高さに合わせるか、透明な台を削除してください
-    透明な台を削除したときはメニューの「Irise > ワールド配置 > テーブルコライダー自動設定」でカウンターに当たり判定を付けてください
+- **BarTools**　`StrawCharcoal` · `StrawJade` · `StrawPink` · `StrawWhite`
+- **Dispensers**　`BeerTap` · `LiquorDispenser` × 8
+- **Extras**　`DrinkCard` × 3 · `TableColliderRect` × 5 · `TrashBoxSteel`
+- **Glasses**　`GlassBeerMug` × 4 · `GlassTumbler` × 10 · `GlassWine` × 4
+- **Ice**　`IceCubeBucket` · `IceTongs`

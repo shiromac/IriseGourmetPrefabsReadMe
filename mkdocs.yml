@@ -2,21 +2,23 @@
 site_name: 'Irise Gourmet Prefabs Read Me'
 site_description: 'アイリゼグルメプレハブのリードミー'
 site_author: 'Kagerou'
-site_url: 'https://irise.booth.pm/items/4077082'
+site_url: 'https://shiromac.github.io/IriseGourmetPrefabsReadMe/'
 
 # Copyright
 copyright: 'Copyright (c) 2026 Irise, Kagerou'
 
 nav:
   - ホーム (Home): index.md
-  - 始め方 (Getting Started): gettingstart.md
+  - 標準の設置手順 (Standard Setup): gettingstart.md
   - セットプレハブ (Set Prefabs): sets.md
-  - 遊び方 (How to Play): howtoplay.md
-  - 内容物 (Contents): contents.md
-  - エディタ拡張 (Extend Editor): editor.md
+  - 写真で探す (Photo Index): gallery.md
+  - できること・遊び方: howtoplay.md
+  - What you can do (English): play-en.md
+  - プレハブ仕様 (Prefab Reference): contents.md
+  - 設定ツール (Editor Tools): editor.md
   - 制限 (Limitations): limitations.md
   - ライセンス (License): license.md
-  - よくある質問 (FAQ): faq.md
+  - 困ったとき (FAQ): faq.md
   - クレジット (Credit):
     - クレジット (Credit): credit.md
     - カクテル DB の出典 (Cocktail Database Sources): CocktailRecipeSources.md
@@ -44,3 +46,6 @@ markdown_extensions:
   - tables
   - toc:
       permalink: '#'
+
+extra_css:
+  - stylesheets/manual.css

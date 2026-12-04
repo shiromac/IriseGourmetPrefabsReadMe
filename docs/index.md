@@ -1,45 +1,33 @@
 # Irise Gourmet Prefabs β1
 
-__Irise Gourmet Prefabs (アイリゼグルメプレハブ)__ はVRChatのワールドに設置して使用する飲み物のアセットです。
-グラスや瓶、缶、バーの道具を設置するとワールドに来た人が飲み物を注いだり、混ぜたり、飲んだりできます。
+グラスを立てて瓶から注ぐと液がたまり、別の飲み物を重ねると層ができます。混ぜれば色と味が変わり、氷を入れれば冷えていきます。VRChat のワールドに置ける、飲み物とバーの道具のプレハブ集です。
 
-- 液体は色、味、香り、温度、炭酸、アルコールを持っています。混ぜると色と味も混ざります
-- 氷、果物、ストロー、シェーカーなどバーの道具がそろっています
-- カクテルを作るとそのカクテルの名前が表示されます。収録しているカクテルは __1124__ 種類です
-- ワールドの用途に合わせた「セットプレハブ」を設置するだけですぐに使用できます
+Pour into a glass, layer a second drink on top or stir them together to change the colour and flavour. Ice melts and cools the drink. These prefabs bring those interactions to VRChat worlds on PC and standalone Quest.
 
-このアセットはあなたのワールドで乾杯するひとときの手助けとなるでしょう。
+## ワールドに設置する / Set up your world
 
-## ビール瓶とグラスの使い方 / Using the beer bottle and glass
+**最初に机の天板にコライダーを設定します。** グラスを手放しても天板に立つことを確かめてから、レシピ本とマットを置きます。缶を開けてゴミ箱へ戻せれば、棚から片付けまでを確認できます。
 
-ワールドに瓶とグラスを置く方法と、VR・デスクトップでのビールの注ぎ方、飲み方を紹介します。
-[操作ガイド（日本語・英語） / Instructions in Japanese and English](ReadMe.txt)
+Start with the tabletop collider. Release a glass on the counter to check the surface, then place the recipe book and mat. An opened can and a nearby bin let you check the return to its shelf.
 
-α版からβ1へ更新する方は、先に[移行手順](gettingstart.md)をご確認ください。
-If you are upgrading from alpha, back up your project and follow the [migration steps](gettingstart.md) before importing β1.
+1. [机にコライダーを設定する / Support the tabletop](gettingstart.md#table)
+2. [レシピ本とマットを置く / Set up the book and mat](gettingstart.md#recipe-station)
+3. [缶とゴミ箱を置く / Stock cans and bins](gettingstart.md#cans)
+4. [リスポーンの時間と戻り先を確認する / Check timed returns](gettingstart.md#returns)
 
-## やりたいことから探す
+[新規導入・α版からの移行 / Install or migrate from alpha](gettingstart.md) · [6セットの内容 / Compare the six sets](sets.md)
 
-- はじめての方、α版から更新する方 -> [始め方](gettingstart.md)
-- ワールドに合うものをまとめて置きたい -> [セットプレハブ](sets.md)
-- 全種類を一度に見てみたい -> [内容物](contents.md#allinone)
-- 置いたものがリスポーンするまでの時間を変えたいとき -> [エディタ拡張](editor.md#respawn)
-- ワールドが重い -> [制限](limitations.md)
-- オリジナルのカクテルの名前を出したい -> [エディタ拡張](editor.md#original-cocktail)
-- 改変や販売、アップロードについて -> [よくある質問](faq.md)
+## ワールドでできること / Explore the drinks and tools
 
-## このバージョンについて
+- [操作と、起こることを調べる（日本語）](howtoplay.md) · [Explore by action (English)](play-en.md)
+- [写真から道具を探す / Find a tool by sight](gallery.md)
+- [プレハブ名で仕様を引く / Look up a prefab by name](contents.md)
+- [ビール瓶とグラスで注ぐ・飲む](howtoplay.md#pour) · [Pouring and drinking with a bottle and glass](play-en.md#pour)
 
-この Irise Gourmet Prefabs は __β1__ です。
-予告なく仕様変更などが入る可能性があることをご了承ください
+[![注ぐ側に載せたストレーナーと受ける側に載せた茶こし / Strainers on the pouring and receiving glasses](photos/strainers.webp)](gallery.md)
 
-今後アップデートのたびに要素を追加し、価格を上乗せする予定です
+β1のレシピ本には1,124件の処方があります。呼び出せる材料や道具はワールドの在庫で決まります。 / The beta 1 book contains 1,124 recipes. The ingredients and tools it can bring depend on what the world stocks.
 
-!!! warning
-    β1はα版と互換性がありません。
-    α版を使用しているプロジェクトではAssets/IriseGourmetPrefabsフォルダを削除してからβ1をインポートしてください
-    詳しくは[始め方](gettingstart.md)をご覧ください
+[設定ツール / Editor tools](editor.md) · [困ったとき / FAQ](faq.md) · [テキスト版 / Plain text manual](ReadMe.txt) · [利用条件 / License](license.md)
 
-## 販売ページ
-
-[https://irise.booth.pm/items/4077082](https://irise.booth.pm/items/4077082)
+β版ではアップデートにより内容・仕様・価格が変わることがあります。 / Features and pricing may change during early access. [商品ページ / Product page](https://irise.booth.pm/items/4077082)
