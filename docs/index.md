@@ -10,10 +10,10 @@ __Irise Gourmet Prefabs (アイリゼグルメプレハブ)__ はVRChatのワー
 
 このアセットはあなたのワールドで乾杯するひとときの手助けとなるでしょう。
 
-## 最初の一杯を試す / Pour your first drink
+## ビール瓶とグラスの使い方 / Using the beer bottle and glass
 
-瓶とグラスを置いて、デスクトップやVRで注いで飲むまでの手順です。
-[日本語・English ガイド（テキスト版） / Bilingual quick start (plain text)](ReadMe.txt)
+ワールドに瓶とグラスを置く方法と、VR・デスクトップでのビールの注ぎ方、飲み方を紹介します。
+[操作ガイド（日本語・英語） / Instructions in Japanese and English](ReadMe.txt)
 
 α版からβ1へ更新する方は、先に[移行手順](gettingstart.md)をご確認ください。
 If you are upgrading from alpha, back up your project and follow the [migration steps](gettingstart.md) before importing β1.
