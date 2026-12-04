@@ -1,0 +1,45 @@
+# Project information
+site_name: 'Irise Gourmet Prefabs Read Me'
+site_description: 'アイリゼグルメプレハブのリードミー'
+site_author: 'Kagerou'
+site_url: 'https://irise.booth.pm/items/4077082'
+
+# Copyright
+copyright: 'Copyright (c) 2026 Irise, Kagerou'
+
+nav:
+  - ホーム (Home): index.md
+  - 始め方 (Getting Started): gettingstart.md
+  - ワールドに合う一式 (Sets for Your World): sets.md
+  - 遊び方 (How to Play): howtoplay.md
+  - 内容物 (Contents): contents.md
+  - エディタ拡張 (Editor Tools): editor.md
+  - 制限 (Limitations): limitations.md
+  - ライセンス (License): license.md
+  - よくある質問 (FAQ): faq.md
+  - クレジット (Credits):
+    - クレジット (Credits): credit.md
+    - カクテルデータの利用条件 (Cocktail Data Terms): CocktailRecipeTerms.md
+    - カクテル DB の出典 (Cocktail Database Sources): CocktailRecipeSources.md
+  - 用語 (Glossary): glossary.md
+  - 更新履歴 (Change Log): changelog.md
+
+plugins:
+  - search
+use_directory_urls: false
+
+docs_dir: 'docs'
+theme:
+  name: 'material'
+  language: 'ja'
+  palette:
+    primary: 'deep orange'
+    accent: 'amber'
+  features:
+    - navigation.top
+
+markdown_extensions:
+  - admonition
+  - tables
+  - toc:
+      permalink: '#'
