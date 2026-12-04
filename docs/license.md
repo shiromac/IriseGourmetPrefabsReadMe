@@ -11,7 +11,7 @@ When using this model, the user can select and use the license.
 
 Read Me and its resource files (videos, images) are not material. Please don't modify or distribute it.
 
-カクテルのデータには別の利用条件があります。[カクテルデータの利用条件](CocktailRecipeTerms.md)をご覧ください。
+[カクテルデータの利用について / Using the cocktail data](#cocktail-data)
 
 ## UVLライセンス (UVL License)
 
@@ -80,3 +80,21 @@ Translated with www.DeepL.com/Translator (free version)
 - The purchaser of this model may sell and distribute the digital data containing the assets of this model only under the conditions described in (2) below.
     - (2) Not to provide a means for non-purchasers of this model to obtain a portion of the asset in an editable state, and to prohibit the output of the asset in an editable state by agreement.
 - If the purchaser of this model violates the special license agreement, any license will be automatically terminated, and the copyright holder may have the use of the model and derivative works suspended or deleted at any time.
+
+## カクテルデータ / Cocktail data {#cocktail-data}
+
+パッケージを正規に入手した方は、カクテルデータをコピー・改変して、Unity製品やVRChatワールドに組み込めます。完成した製品やワールドは、有償・無償で配布できます。
+
+対象は `CocktailRecipes.json` と、名前札など、このファイルから生成したデータです。利用できる地域に制限はなく、追加の使用料もかかりません。この許諾は非独占です。
+
+ワールドをVRChatに投稿する際は、組み込んだ対象データについて、投稿者がVRChatに同社の利用規約第8.2節に定める利用権と再許諾権を付与できます。この利用について、VRChatが本データの権利者から追加の許諾を得ること、対価を支払うこと、帰属を表示することは条件になりません。 [VRChat利用規約](https://hello.vrchat.com/legal)
+
+この許諾は配布用データの選択、配列、分類、日英表記などについて、カクテルデータの権利者が保有する権利に適用します。DB単体や本パッケージ自体の再配布には別途許諾が必要です。第三者の資料や商標等には各権利者の条件が適用されます。処方の出典は同梱のクレジットで確認できます。 [出典クレジット](CocktailRecipeSources.md)
+
+### English
+
+The rights holder of the Irise Gourmet Prefabs cocktail data grants lawful recipients of the package worldwide, non-exclusive, royalty-free permission to reproduce, adapt and incorporate `CocktailRecipes.json` and cocktail data generated from it, including baked name plate data, into their Unity products and VRChat worlds. Recipients may distribute the resulting products and worlds commercially or non-commercially.
+
+When recipients post a world to VRChat, they may grant VRChat the rights and right to sublicense specified in Section 8.2 of the VRChat Terms of Service for the covered data incorporated in that world. The rights holder requires no additional permission, payment or attribution from VRChat for those uses. [VRChat Terms of Service](https://hello.vrchat.com/legal)
+
+This permission applies to rights the cocktail data rights holder holds in the distributed data, including its selection, arrangement, classification and bilingual labels. Standalone redistribution of the database or redistribution of the package itself requires separate permission. Third-party source materials and trademarks remain subject to their respective rights holders’ terms. Recipe sources are listed in the accompanying credits. [Source credits](CocktailRecipeSources.md)
