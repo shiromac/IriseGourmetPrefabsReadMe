@@ -1,0 +1,6 @@
+.md-typeset .photo-index + ul {display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,14rem),1fr));gap:1.15rem;margin:1.2rem 0 2rem;padding:0}
+.md-typeset .photo-index + ul li {list-style:none;margin:0;padding:0}
+.md-typeset .photo-index + ul img {width:100%;height:8rem;object-fit:contain;background:#edeae4;border-radius:.25rem;display:block;margin-bottom:.4rem}
+.md-typeset img[src*="photos/"] {max-width:100%;height:auto}
+.md-typeset .photo-index + ul li img {height:8rem}
+.md-typeset code {overflow-wrap:anywhere}

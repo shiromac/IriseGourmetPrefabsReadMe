@@ -12,9 +12,11 @@
 - カクテルの名前の判定（1124種類）、レシピブック、ドリンクカードを追加
 - ALLInOneを全種類1つずつの見本に変更
 - 果物のバットの果物を1枚10個に変更
-- 机の当たり判定プレハブを削除（テーブルコライダー自動設定に置き換え）
+- テーブルコライダー自動設定を追加。配布時期により従来の長方形・円形の当たり判定も同梱
 - 味と香り、温度、炭酸、アルコール、炎、粉、模様などの飲み物の表現を追加
 - Read MeをWebページに変更
+
+Beta 1 adds six service stations, the sample collection, a reorganised prefab library, the recipe book, drink cards, cocktail matching, tabletop setup and an offline HTML manual. Back up alpha projects before migrating.
 
 ## alpha v7
 
