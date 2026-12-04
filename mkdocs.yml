@@ -49,3 +49,11 @@ markdown_extensions:
 
 extra_css:
   - stylesheets/manual.css
+
+# Bundle iframe-worker 1.0.4 for search when the download is opened offline.
+extra:
+  polyfills:
+    - vendor/iframe-worker/shim.js
+
+extra_javascript:
+  - javascripts/search-input.js
