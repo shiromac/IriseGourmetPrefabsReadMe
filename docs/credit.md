@@ -6,7 +6,7 @@ Kagerou (Irise)
 
 ## カクテルのデータ (Cocktail Data)
 
-カクテルの処方は、パブリックドメインの歴史資料などをもとにしています。
+カクテルの処方はパブリックドメインの歴史資料などをもとにしています。
 資料の一覧は [カクテル DB の出典](CocktailRecipeSources.md) をご覧ください。
 データの利用条件は [カクテルデータの利用条件](CocktailRecipeTerms.md) をご覧ください。
 

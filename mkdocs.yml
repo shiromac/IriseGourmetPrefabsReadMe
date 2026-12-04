@@ -26,6 +26,7 @@ nav:
 
 plugins:
   - search
+  - offline
 use_directory_urls: false
 
 docs_dir: 'docs'
@@ -40,6 +41,7 @@ theme:
 
 markdown_extensions:
   - admonition
+  - attr_list
   - tables
   - toc:
       permalink: '#'

@@ -1,7 +1,7 @@
 # ライセンス (License)
 
-本アセットは、UVL ライセンスと特別許諾事項の 2 つのライセンスで公開しています。
-利用者は、どちらかのライセンスを選んで使えます。
+本アセットは UVL ライセンスと特別許諾事項の 2 つのライセンスで公開しています。
+利用者はどちらかのライセンスを選んで使えます。
 
 Read Me とそのリソースファイル(動画、画像)は素材ではありません。改変や配布をしないでください。
 
@@ -26,11 +26,11 @@ Read Me and its resource files (videos, images) are not material. Please don't m
 - 成人向け表現(性的表現)の許可
 - 成人向け表現(暴力表現)の許可
 
-本データには、以下の特記事項があります。
+本データには以下の特記事項があります。
 
 - Udon のプログラムを改変したものを販売しないでください。
 
-規約の全文は、下記の URL をご覧ください。
+規約の全文は下記の URL をご覧ください。
 
 [https://uv-license.com/ja/license?utf8=%E2%9C%93&pcu=true&ccu=true&ddw=true&dmd=true&seu=true&veu=true&remarks=true](https://uv-license.com/ja/license?utf8=%E2%9C%93&pcu=true&ccu=true&ddw=true&dmd=true&seu=true&veu=true&remarks=true)
 

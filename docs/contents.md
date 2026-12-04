@@ -1,7 +1,11 @@
 # 内容物 (Contents)
 
 `IriseGourmetPrefabs.unitypackage` をインポートすると、`Assets/IriseGourmetPrefabs` フォルダができます。
-シーンに置く物は、すべて `Prefab` フォルダの中にあります。
+シーンに置くプレハブは `Prefab` フォルダの中にあります。
+
+## 全種類の見本 (ALLInOne) { #allinone }
+
+`Assets/IriseGourmetPrefabs/ALLInOne.prefab` は、全種類を 1 つずつ並べた見本です。シーンに置いて Play を押すと、すべての物を試せます。
 
 ## Prefab フォルダ (Prefab Folder)
 
