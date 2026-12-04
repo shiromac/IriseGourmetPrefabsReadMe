@@ -8,7 +8,7 @@ Find the sources by recipe name or public ID from `CocktailRecipes.json`. In-gam
 
 **CocktailRecipes.json SHA-256** `88f8df76c91efeb074e003f44e1a2660ccda471ba2d40498273ad4919e31257c`
 
-[カクテルデータの利用条件 / Cocktail data terms](CocktailRecipeTerms.md)
+[ライセンス / Cocktail data license](license.md#cocktail-data)
 
 ## 歴史資料の版 / Historical editions
 

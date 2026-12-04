@@ -17,7 +17,6 @@ __Irise Gourmet Prefabs (アイリゼグルメプレハブ)__ はVRChatのワー
 
 α版からβ1へ更新する方は、先に[移行手順](gettingstart.md)をご確認ください。
 If you are upgrading from alpha, back up your project and follow the [migration steps](gettingstart.md) before importing β1.
-カクテルデータの利用には別途条件があります。[カクテルデータの利用条件 / Cocktail data terms](CocktailRecipeTerms.md)
 
 ## やりたいことから探す
 
