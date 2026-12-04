@@ -278,6 +278,9 @@ the top for the price and contents of the version you are purchasing.
 
 ◆ライセンス / License
 
+カクテルのレシピデータ（CocktailRecipes.json）と、それを使って作成した名前札などのデータにも、本体と同じライセンスが適用されます。
+The same license you choose for Irise Gourmet Prefabs also applies to the cocktail recipe database (CocktailRecipes.json) and data generated from it, such as cocktail name plates.
+
 本モデルはUVLライセンスおよび特別許諾事項の2つのライセンスで公開されています。 このモデルを使用する際には利用者がライセンスを選択して使用できます。
 
 Read Me およびそのリソースファイル（動画、画像）は素材ではありません。改変、配布などしないでください。
