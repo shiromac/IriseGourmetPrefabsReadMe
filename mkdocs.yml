@@ -10,15 +10,15 @@ copyright: 'Copyright (c) 2026 Irise, Kagerou'
 nav:
   - ホーム (Home): index.md
   - 始め方 (Getting Started): gettingstart.md
-  - ワールドに合う一式 (Sets for Your World): sets.md
+  - ワールドに合う一式 (Sets): sets.md
   - 遊び方 (How to Play): howtoplay.md
   - 内容物 (Contents): contents.md
-  - エディタ拡張 (Editor Tools): editor.md
+  - エディタ拡張 (Extend Editor): editor.md
   - 制限 (Limitations): limitations.md
   - ライセンス (License): license.md
   - よくある質問 (FAQ): faq.md
-  - クレジット (Credits):
-    - クレジット (Credits): credit.md
+  - クレジット (Credit):
+    - クレジット (Credit): credit.md
     - カクテルデータの利用条件 (Cocktail Data Terms): CocktailRecipeTerms.md
     - カクテル DB の出典 (Cocktail Database Sources): CocktailRecipeSources.md
   - 用語 (Glossary): glossary.md

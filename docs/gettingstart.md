@@ -1,46 +1,42 @@
-# 始め方 (Getting Started)
+# すぐに使い始めましょう
+ここではVRChatのワールドでIrise Gourmet Prefabsを使用する方法について説明します
+一般的なワールド制作と変わらない所については説明を省略しますので詳しい方法については適宜[googleなどの検索サイトで検索](https://www.google.com/search?q=vrchat+%E3%83%AF%E3%83%BC%E3%83%AB%E3%83%89+%E3%82%A2%E3%83%83%E3%83%97%E3%83%AD%E3%83%BC%E3%83%89)してください
 
-ここでは、ワールドのプロジェクトに Irise Gourmet Prefabs を入れて、シーンに置くまでを説明します。
-
-## 1. ワールドのプロジェクトを用意する (Prepare a World Project)
-
-VRChat Creator Companion (VCC) で、ワールド用のプロジェクトを作ります。
-VCC のワールド用プロジェクトには、VRChat SDK (Worlds) と UdonSharp が入っています。
-
-!!! warning
-    VRChat が対応している Unity のバージョンは、時期によって変わります。VCC が指定するバージョンを使ってください。
-    Irise Gourmet Prefabs β1 は Unity 2022.3.22f1 で作っています。
-
-## 2. α 版を削除する (Remove the Alpha Version)
-
-α 版を入れたことがあるプロジェクトでは、先に α 版を削除します。
-β1 は α 版と互換性がないため、β1 を α 版に上書きすると正しく動きません。
-
-1. Unity の Project ウィンドウで `Assets/IriseGourmetPrefabs` フォルダを選びます。
-2. 右クリックして「Delete」を選び、フォルダを削除します。
-3. α 版のプレハブをシーンに置いていた場合は、シーンからも削除します。α 版のプレハブをもとに作ったプレハブ(Prefab Variant など)も動かなくなります。
-
-!!! note
-    削除する前に、プロジェクトのバックアップを取ってください。
-
-## 3. パッケージをインポートする (Import the Package)
-
-zip の中の `IriseGourmetPrefabs.unitypackage` をプロジェクトにインポートします。
-Unity のメニューで「Assets > Import Package > Custom Package...」を選び、ファイルを開きます。
+## プロジェクトを作成する
+まず、VRChat Creator Companion（VCC）を起動してワールド用の新しいProjectを作成します
+VCCのワールド用プロジェクトにはVRChat SDK（Worlds）とUdonSharpが入っています
 
 !!! warning
-    パッケージをインポートする前に、必ず VRChat SDK (Worlds) と UdonSharp を入れてください。
+    VRChatが対応しているUnityのバージョンはその時々によって変わりますので、VCCが指定するバージョンを使用してください
+    Irise Gourmet Prefabs β1はUnity 2022.3.22f1で作成しています
 
-## 4. 一式を置く (Place a Set)
+## α版を削除する
+α版をインポートしたことがあるプロジェクトでは先にα版を削除します
+β1はα版と互換性がありませんので、α版に上書きすると正しく動作しません
 
-`Assets/IriseGourmetPrefabs/Prefab/Sets` フォルダから、ワールドに合う一式を選んでシーンに置きます。
-一式の奥の端をカウンターの奥か壁に合わせて置いてください。
-どの一式を選ぶかは [ワールドに合う一式](sets.md) をご覧ください。
+1. UnityのProjectウィンドウでAssets/IriseGourmetPrefabsフォルダを選択
+2. 右クリックして「Delete」を選択し、フォルダを削除
+3. α版のプレハブをシーンに設置していた場合はシーンからも削除。α版のプレハブを基に作成したプレハブ（Prefab Variantなど）も動作しなくなります
 
-プレハブを一つずつ置きたい場合は、`Prefab` フォルダの中から選んで置きます。
-フォルダの分け方は [内容物](contents.md) をご覧ください。
+!!! warning
+    削除する前にプロジェクトのバックアップを忘れずにしてください
 
-## 5. 試す (Try It)
+## UnityPackageをインポート
+zipの中のIriseGourmetPrefabs.unitypackageをインポートします
+Unityのメニューから「Assets > Import Package > Custom Package...」を選択してファイルを開きます
 
-Unity の Play ボタンを押すと、ClientSim でワールドを試せます。
-グラスや瓶を持って傾けると、中身を注げます。
+!!! warning
+    インポートする前に必ずVRChat SDK（Worlds）とUdonSharpを入れておいてください
+
+## 一式をシーンに追加する
+Assets/IriseGourmetPrefabs/Prefab/Setsフォルダに入っている一式の中からワールドに合うものをシーンに追加します
+一式の奥の端をカウンターの奥か壁に合わせて設置してください
+どの一式を選ぶかは[ワールドに合う一式](sets.md)をご覧ください
+
+プレハブを一つずつ設置したい場合はPrefabフォルダの中から好きなものを選んでください
+フォルダの内容は[内容物](contents.md)をご覧ください
+
+## Playボタンで試す
+ここまでくれば何も設定せずにワールドを試すことができます。
+UnityのPlayボタンを押すとClientSimでワールドが動きます。グラスや瓶を持って傾けると中身を注ぐことができます。
+飲み物をお楽しみください。
