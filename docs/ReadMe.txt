@@ -38,7 +38,10 @@ Open a Worlds project in VCC using the Unity version it offers. For a new world,
 
 α版からの移行 / Upgrading from alpha. プロジェクトをバックアップし、そのコピーでα版のシーン配置と Assets/IriseGourmetPrefabs を取り除いてからβ1を読み込みます。α版の Variant はβ1で作り直してください。Back up the project. In the copy, remove the old scene instances and alpha Assets/IriseGourmetPrefabs folder before importing beta 1. Rebuild alpha prefab variants against beta 1.
 
-■ 1　机にグラスを置けるようにする / Give the tabletop a collider 
+■ 1　机にグラスを置けるようにする / Give the tabletop a collider
+
+Unity に Irise メニューがまだない方は、直前の「準備 / Before placing anything」でパッケージを読み込んでから机を選んでください。
+If Unity has no Irise menu yet, follow “Before placing anything” immediately above to import the package before selecting the table.
 
 1. Unity の Play を止め、Prefab モードを閉じます。Hierarchy でシーン上の有効な机本体を選択します。カウンターが複数あればまとめて選べます。引き出し式の天板は、一緒に動く天板の子オブジェクトを選びます。
 2. Irise > ワールド配置 > テーブルコライダー自動設定 を開き、選択した机を設定（N 台） を押します。棚板など高さが複数出たら、Scene ビューで配膳面を確認し、ワールド座標の高さ（m）と面積（m²）が合う行を押します。別の高さにも物を置く場合は、その面にも繰り返します。
