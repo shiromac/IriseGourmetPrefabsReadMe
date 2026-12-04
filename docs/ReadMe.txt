@@ -1,15 +1,15 @@
 Irise Gourmet Prefabs（アイリゼグルメプレハブ）
 VRChat ワールドで、飲み物を注ぐ・混ぜる・飲むためのプレハブ集
 
-日本語ガイドはこの下にあります。For instructions in English, search for “Pour your first drink”.
+日本語ガイドはこの下にあります。For instructions in English, search for “Using the beer bottle and glass”.
 利用条件は末尾にあります。License terms follow the English guide.
 商品ページ / Product page　https://irise.booth.pm/items/4077082
 
 [JA] 日本語ガイド
 
-■ はじめての一杯
+■ ビール瓶とグラスの使い方
 
-ビール瓶と空のグラスをひとつずつ置いて試せます。使うプレハブを配置すれば準備完了です。
+ビール瓶と空のグラスをワールドに置いて、ビールを注いでみましょう。
 
 1. ワールドを開く
    VRChat Creator Companion（VCC）で Worlds プロジェクトを開きます。
@@ -144,7 +144,7 @@ Editor ツールを英語に切り替えるには「Irise > ワールド配置 >
 
 Irise Gourmet Prefabs lets visitors pour, mix and drink in a VRChat world.
 
-■ Pour your first drink
+■ Using the beer bottle and glass
 
 Start with a beer bottle and an empty glass. Place one of each within reach of the player.
 
