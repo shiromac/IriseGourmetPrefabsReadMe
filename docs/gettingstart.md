@@ -28,10 +28,10 @@ Unityのメニューから「Assets > Import Package > Custom Package...」を�
 !!! warning
     インポートする前に必ずVRChat SDK（Worlds）とUdonSharpを入れておいてください
 
-## 一式をシーンに追加する
-Assets/IriseGourmetPrefabs/Prefab/Setsフォルダに入っている一式の中からワールドに合うものをシーンに追加します
-一式の奥の端をカウンターの奥か壁に合わせて設置してください
-どの一式を選ぶかは[ワールドに合う一式](sets.md)をご覧ください
+## セットプレハブをシーンに追加する
+Assets/IriseGourmetPrefabs/Prefab/Setsフォルダに入っているセットプレハブの中からワールドに合うものをシーンに追加します
+セットプレハブの奥の端をカウンターの奥か壁に合わせて設置してください
+どのセットプレハブを選ぶかは[セットプレハブ](sets.md)をご覧ください
 
 プレハブを一つずつ設置したい場合はPrefabフォルダの中から好きなものを選んでください
 フォルダの内容は[内容物](contents.md)をご覧ください

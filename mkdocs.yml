@@ -10,7 +10,7 @@ copyright: 'Copyright (c) 2026 Irise, Kagerou'
 nav:
   - ホーム (Home): index.md
   - 始め方 (Getting Started): gettingstart.md
-  - ワールドに合う一式 (Sets): sets.md
+  - セットプレハブ (Set Prefabs): sets.md
   - 遊び方 (How to Play): howtoplay.md
   - 内容物 (Contents): contents.md
   - エディタ拡張 (Extend Editor): editor.md
