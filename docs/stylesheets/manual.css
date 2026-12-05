@@ -19,3 +19,19 @@
 }
 .md-typeset .photo-index + ul .left img {object-position: left center}
 .md-typeset .photo-index + ul .right img {object-position: right center}
+
+/* Operation tables */
+.md-typeset:has(#basic-vr) .md-typeset__table,
+.md-typeset:has(#book) .md-typeset__table,
+.md-typeset:has(#recipe-station) .md-typeset__table {display:block}
+.md-typeset:has(#basic-vr) table:not([class]),
+.md-typeset:has(#book) table:not([class]),
+.md-typeset:has(#recipe-station) table:not([class]) {width:100%;table-layout:fixed}
+.md-typeset:has(#basic-vr) :is(td,th),
+.md-typeset:has(#book) :is(td,th),
+.md-typeset:has(#recipe-station) :is(td,th) {min-width:0;overflow-wrap:anywhere}
+@media (max-width:600px) {
+  .md-typeset:has(#basic-vr) table:not([class]) :is(td,th),
+  .md-typeset:has(#book) table:not([class]) :is(td,th),
+  .md-typeset:has(#recipe-station) table:not([class]) :is(td,th) {padding:.45rem .33rem}
+}
