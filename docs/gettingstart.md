@@ -31,8 +31,8 @@ Unity に **Irise** メニューがまだない方は、[初めての導入・α
 
 ## 2　レシピ本とバーマットを置く { #recipe-station }
 
-1. Project の **Assets/IriseGourmetPrefabs/Prefab/** を開きます。**Extras/RecipeBook** はページが見える位置へ、**BarTools/BarMat** は客の手が届く天板に水平に置きます。マットの標準サイズは60 × 30 cm。手前と上を空け、瓶を並べる場所を確保します。**Sets/SetBar** を使う場合は本とマットが入っています。**Sets/SetHome** は本入りで、マットを足せます。
-2. 作りたいレシピの瓶、ピッチャー、飾り、道具をシーンに置き、空の提供グラスを添えます。設置テストには「スクリュードライバー」を使えます。Bottles/BottleVodka、Pitchers/PitcherOrangeJuice、BarTools/BarSpoon を棚へ、Glasses/GlassTumbler を作業台へ置きます。配置した位置が返却先です。本・マット・材料の参照は Play またはビルド時に設定されます。
+1. Project の **Assets/IriseGourmetPrefabs/Prefab/** を開きます。**Extras/RecipeBook** はページが見える位置へ、**CocktailTools/BarMat** は客の手が届く天板に水平に置きます。マットの標準サイズは60 × 30 cm。手前と上を空け、瓶を並べる場所を確保します。**Sets/SetBar** を使う場合は本とマットが入っています。**Sets/SetHome** は本入りで、マットを足せます。
+2. 作りたいレシピの瓶、ピッチャー、飾り、道具をシーンに置き、空の提供グラスを添えます。設置テストには「スクリュードライバー」を使えます。DrinkSupply/SpiritBottle/BottleVodka、DrinkSupply/Pitcher/PitcherOrangeJuice、CocktailTools/BarSpoon を棚へ、Glasses/GlassTumbler を作業台へ置きます。配置した位置が返却先です。本・マット・材料の参照は Play またはビルド時に設定されます。
 3. Play を開始してカウンターの前に立ちます。本の左ページで名前または材料からレシピを選び、右ページで分量と手順を読みます。スクリュードライバーなら、ウォッカ45 mLとオレンジジュース105 mLをステアする処方です。**材料を呼ぶ** を押すと、棚の瓶・ピッチャー・バースプーンがマットに並びます。材料がシーンにない場合はメッセージが出ます。誰かが使っている品は点線で位置が分かります。
 4. 本の **片付ける** を押すと、その本から呼んだ品が棚に戻ります。マットの片付けボタンを押すと、誰が呼んだかにかかわらず、マットに載っている回収対象の品が初期状態に戻ります。シェーカーの中身も元に戻るので、残したい飲み物は先にグラスへ注ぎます。使用中の道具は手放してから試します。標準のマットは固定されています。運べる配膳マットにするには、BarMatGrip の **プレイヤーが移動できる** をオンにして端の取っ手を持ちます。
 
@@ -45,11 +45,11 @@ Unity に **Irise** メニューがまだない方は、[初めての導入・α
 
 *マットの平らな面が材料の着地点です。*
 
-**マットを置かない場合** 最寄りのマットがプレイヤーの身長の0.8倍以内（水平距離）にないと、本は前方約半身長の位置で、ほぼ水平な Default または Environment の非Trigger面を探します。手順1の自動生成面だけではこの机検索の対象外です。「近くに置く所がありません」と出たら、マットに近づくか、Default の天板を向いて押し直します。
+**マットを置かない場合** 最寄りのマットがプレイヤーの身長の0.8倍以内（水平距離）にないと、本は目の前の机（足元より0.2 m以上高い、ほぼ水平な非Trigger面。手順1の面も含みます）を探し、材料をその上に並べます。床には置きません。「近くに置く所がありません」と出たら、マットに近づくか、机の前に立って押し直します。 / Without a mat within reach, the book places the ingredients on the table in front of you (a level, non-trigger surface at least 0.2 m above your feet, including the step 1 surface), never on the floor. If it says there is nowhere to put them, move closer to a mat or stand at a table and press again.
 
 ## 3　缶とゴミ箱を置き、戻り先を試す { #cans }
 
-1. **Cans/CanBeerNama** を未使用の缶が並ぶ場所に立てます。客の手が届く所に **Extras/TrashBoxPlastic**、**TrashBoxSteel**、**TrashBoxWood** のいずれかを置き、投入口の上を空けます。個別の缶とゴミ箱を Inspector で結び付ける作業はありません。
+1. **Cans/CanBeerNama** を未使用の缶が並ぶ場所に立てます。客の手が届く所に **Cans/TrashBoxPlastic**、**TrashBoxSteel**、**TrashBoxWood** のいずれかを置き、投入口の上を空けます。個別の缶とゴミ箱を Inspector で結び付ける作業はありません。
 2. 缶を棚から取り、次の表で注ぐ操作と回収を確認します。ここで使う缶は容量350 mL、初期量320 mLです。
 
 | 確認項目 | VRでの操作 | デスクトップでの操作 | 缶とグラスの状態 |

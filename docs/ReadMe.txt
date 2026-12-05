@@ -5,7 +5,7 @@ VRChat ワールド用の飲み物とバーの道具
 写真付きの説明書は同梱の ReadMe/index.html で開けます。
 https://shiromac.github.io/IriseGourmetPrefabsReadMe/
 
-まず机の天板にコライダーを設定します。グラスが置けたら、レシピ本とマット、缶とゴミ箱、リスポーンの順に確認できます。
+まず机の天板にコライダーを設定し、セットの底を天板に合わせます。配置した位置がそれぞれの品の戻り先です。壁掛けディスペンサーは背面を壁に合わせます。レシピ本、マット、缶、ゴミ箱は単品でも追加できます。 標準の設置手順
 
 目次
 章番号を隅付き括弧で囲んで検索すると本文に移動できます。
@@ -45,8 +45,8 @@ Unity に Irise メニューがまだない方は、初めての導入・α v1�
 
 ■ 2　レシピ本とバーマットを置く
 
-1. Project の Assets/IriseGourmetPrefabs/Prefab/ を開きます。Extras/RecipeBook はページが見える位置へ、BarTools/BarMat は客の手が届く天板に水平に置きます。マットの標準サイズは60 × 30 cm。手前と上を空け、瓶を並べる場所を確保します。Sets/SetBar を使う場合は本とマットが入っています。Sets/SetHome は本入りで、マットを足せます。
-2. 作りたいレシピの瓶、ピッチャー、飾り、道具をシーンに置き、空の提供グラスを添えます。設置テストには「スクリュードライバー」を使えます。Bottles/BottleVodka、Pitchers/PitcherOrangeJuice、BarTools/BarSpoon を棚へ、Glasses/GlassTumbler を作業台へ置きます。配置した位置が返却先です。本・マット・材料の参照は Play またはビルド時に設定されます。
+1. Project の Assets/IriseGourmetPrefabs/Prefab/ を開きます。Extras/RecipeBook はページが見える位置へ、CocktailTools/BarMat は客の手が届く天板に水平に置きます。マットの標準サイズは60 × 30 cm。手前と上を空け、瓶を並べる場所を確保します。Sets/SetBar を使う場合は本とマットが入っています。Sets/SetHome は本入りで、マットを足せます。
+2. 作りたいレシピの瓶、ピッチャー、飾り、道具をシーンに置き、空の提供グラスを添えます。設置テストには「スクリュードライバー」を使えます。DrinkSupply/SpiritBottle/BottleVodka、DrinkSupply/Pitcher/PitcherOrangeJuice、CocktailTools/BarSpoon を棚へ、Glasses/GlassTumbler を作業台へ置きます。配置した位置が返却先です。本・マット・材料の参照は Play またはビルド時に設定されます。
 3. Play を開始してカウンターの前に立ちます。本の左ページで名前または材料からレシピを選び、右ページで分量と手順を読みます。スクリュードライバーなら、ウォッカ45 mLとオレンジジュース105 mLをステアする処方です。材料を呼ぶ を押すと、棚の瓶・ピッチャー・バースプーンがマットに並びます。材料がシーンにない場合はメッセージが出ます。誰かが使っている品は点線で位置が分かります。
 4. 本の 片付ける を押すと、その本から呼んだ品が棚に戻ります。マットの片付けボタンを押すと、誰が呼んだかにかかわらず、マットに載っている回収対象の品が初期状態に戻ります。シェーカーの中身も元に戻るので、残したい飲み物は先にグラスへ注ぎます。使用中の道具は手放してから試します。標準のマットは固定されています。運べる配膳マットにするには、BarMatGrip の プレイヤーが移動できる をオンにして端の取っ手を持ちます。
 
@@ -57,7 +57,7 @@ Unity に Irise メニューがまだない方は、初めての導入・α v1�
 
 ■ 3　缶とゴミ箱を置き、戻り先を試す
 
-1. Cans/CanBeerNama を未使用の缶が並ぶ場所に立てます。客の手が届く所に Extras/TrashBoxPlastic、TrashBoxSteel、TrashBoxWood のいずれかを置き、投入口の上を空けます。個別の缶とゴミ箱を Inspector で結び付ける作業はありません。
+1. Cans/CanBeerNama を未使用の缶が並ぶ場所に立てます。客の手が届く所に Cans/TrashBoxPlastic、TrashBoxSteel、TrashBoxWood のいずれかを置き、投入口の上を空けます。個別の缶とゴミ箱を Inspector で結び付ける作業はありません。
 2. 缶を棚から取り、次の表で注ぐ操作と回収を確認します。ここで使う缶は容量350 mL、初期量320 mLです。
 
 確認項目＝缶を開ける　VRでの操作＝缶を持って Use　デスクトップでの操作＝左クリックで持ち、ボタンを離して E　缶とグラスの状態＝タブが開き、回収されるまで開いたままになる。
@@ -732,13 +732,11 @@ The world sets the delay. When the near-owner extension is enabled, remaining cl
 
 ■ 天板の接地面
 
-Extras/　TableColliderRect · TableColliderRound
-
 机の見た目を作るメッシュとは別に、缶やグラスの底を支える当たり判定が必要です。まず Hierarchy で机を選び、Irise > ワールド配置 > テーブルコライダー自動設定を開きます。配膳面の高さを選んで設定し、シーンを保存します。Play で空のグラスを天板の中央・端・継ぎ目で手放し、底が天板と同じ高さで止まることを確認します。
 
-β1には長方形・円形の接地面も同梱しています。手動で置くときは、天板と一緒に動く子にし、上面の高さと外周を合わせます。四角い机なら Box Collider の Is Trigger をオフにした接地面も使えます。器の接地判定は Default または PickupNoEnvironment レイヤーが対象です。
+手動で置くときは、天板と一緒に動く子にし、上面の高さと外周を合わせます。四角い机なら Box Collider の Is Trigger をオフにした接地面も使えます。器の接地判定は Default または PickupNoEnvironment レイヤーが対象です。
 
-TableColliderRect と TableColliderRound のガイドは編集時に接地範囲を見分ける目印です。Play を開始するとガイドが消え、当たり判定が残ります。器を正立させて面の近くで放すと底が面にそろい、飲み口側の接地判定もある器は逆さに置けます。デスクトップで反転したジガーは Environment の天板にも置けます。
+器を正立させて面の近くで放すと底が面にそろい、飲み口側の接地判定もある器は逆さに置けます。デスクトップで反転したジガーは Environment の天板にも置けます。
 
 ■ レシピ本
 
@@ -771,7 +769,7 @@ VR
 
 ■ バーマット
 
-BarTools/　BarMat
+CocktailTools/　BarMat
 
 標準サイズは幅60 cm、奥行き30 cmです。コライダーを設定した机に水平に置き、マット上を空けます。レシピ本はプレイヤーからの水平距離が身長の0.8倍以内にある最寄りのマットへ、材料・道具の実物を運びます。マットが複数あっても本との手動の関連付けは不要です。
 
@@ -798,7 +796,7 @@ VR
 
 ■ ゴミ箱
 
-Extras/　TrashBoxPlastic · TrashBoxSteel · TrashBoxWood
+Cans/　TrashBoxPlastic · TrashBoxSteel · TrashBoxWood
 
 樹脂、金属、木の箱は外観違いです。投入口を手の届く高さに置き、上を空けます。缶やカードとは自動で関連付けられるため、棚と箱の組を手で指定する必要はありません。
 
@@ -937,7 +935,7 @@ VR
 
 ■ ビール・ワイン
 
-フォルダーは Bottles/ です。
+フォルダーは DrinkSupply/BeerBottle/ と DrinkSupply/WineBottle/ です。
 
 ビール4種と赤ワイン、スパークリングワインの供給瓶です。瓶を持ち、閉じた栓を開けてから、瓶口をグラスの開口部の上へ運びます。傾けて注いでも供給は尽きません。泡の出る飲み物は注ぎ方によって泡立ちが変わります。
 
@@ -950,7 +948,7 @@ VR
 
 ■ 蒸留酒
 
-フォルダーは Bottles/ です。
+フォルダーは DrinkSupply/SpiritBottle/ です。
 
 アブサン、ブランデー、ジン、テキーラ、ウォッカ、ウイスキー、ホワイトラムの供給瓶です。注ぎ口は初めから開いており、傾けてジガーやグラスに注げます。ジガーに量ってから移せば、受ける器へ加えた分量が分かります。
 
@@ -964,7 +962,7 @@ VR
 
 ■ リキュール
 
-フォルダーは Bottles/ です。
+フォルダーは DrinkSupply/LiqueurBottle/ です。
 
 材料に色と香味を加える供給瓶です。瓶名の Blue はブルーキュラソー、Green はメロン、Red はビター系の赤いリキュールを表します。棚に置いた実物を本から呼び出し、ジガーやグラスで受けられます。
 
@@ -986,7 +984,7 @@ VR
 
 ■ 酒精強化ワイン・ベルモット
 
-フォルダーは Bottles/ です。
+フォルダーは DrinkSupply/LiqueurBottle/ です。
 
 酒精強化ワインの白・赤とベルモットの辛口・甘口は、それぞれ別の材料としてレシピ本から呼び出せます。中身は尽きず、注ぐごとに受ける器へその材料の色・香味が加わります。
 
@@ -997,7 +995,7 @@ VR
 
 ■ 割り材・果汁
 
-フォルダーは Bottles/ です。
+フォルダーは DrinkSupply/JuiceBottle/・DrinkSupply/LiqueurBottle/・DrinkSupply/SmallBottle/ です。
 
 サイダーとジンジャーエールは炭酸、果汁は各果実の香味を加える供給瓶です。レモン・ライム果汁は酸味のある液体です。ピールのエッセンスは果皮の香りを少しずつ加える別の道具です。
 
@@ -1011,7 +1009,7 @@ VR
 
 ■ ビターズ・シロップ
 
-フォルダーは Bottles/ です。
+フォルダーは DrinkSupply/SmallBottle/ です。
 
 香り・苦味を加えるビターズと、甘味を加えるシロップです。グレナデンはザクロ、オルジャーはアーモンドの材料として収録しています。エッセンスの振り出し容器とは操作が異なり、瓶を傾けてジガーやグラスへ注げます。
 
@@ -1026,7 +1024,7 @@ VR
 
 ■ 香りを加える瓶
 
-フォルダーは Bottles/ です。
+フォルダーは DrinkSupply/EssenceBottle/ です。
 
 果皮・花・スパイスの香りやラブポーションの効果を少量ずつ加える振り出し瓶です。液体のエッセンスはクリックするたびに振り出せます。
 
@@ -1049,7 +1047,7 @@ VR
 
 ■ ワインの瓶モデル
 
-フォルダーは Bottles/Generated/ です。
+フォルダーは _Parts/GeneratedBottles/ です。
 
 白ワインと赤ワインを繰り返し供給できる完成品です。閉じた栓を開け、ワイングラスなどの開口部で受けます。外観だけを配置する果汁瓶・エッセンス瓶のモデルとは異なり、棚から手に取って使用できます。
 
@@ -1058,13 +1056,13 @@ VR
 
 ■ エッセンス・果汁の瓶モデル
 
-Bottles/Generated/　EssenceBottle · FruitsJuiceBottle
+_Parts/GeneratedBottles/　EssenceBottle · FruitsJuiceBottle
 
 外観を作るためのモデルです。成分や操作を含む供給瓶をシーンに置くには、材料名の付いた完成品（例：BottleLemonJuice、BottleRoseEssence）を選びます。
 
 ■ ピッチャー
 
-フォルダーは Pitchers/ です。
+フォルダーは DrinkSupply/Pitcher/ です。
 
 口が初めから開いた供給用ピッチャーです。注ぎ口のある側に傾けてグラスやジガーへ注ぎ、起こすと止まります。液体の供給は尽きません。全卵・卵黄・卵白は個別の材料で、レシピ本からも区別して呼び出せます。
 
@@ -1127,7 +1125,7 @@ VR
 
 ■ 丸氷のバケツ
 
-Ice/　IceBucketRound
+CocktailTools/Ice/　IceBucketRound
 
 丸氷の直径は5.8 cmで、バケツには丸氷が13個入っています。広口のグラスなら氷をそのまま入れられます。氷が通らないときは口の広い器を選ぶか、アイスピックで削って小さくできます。グラスの中では液に浮き、飲み物が4 °Cより温かいと徐々に溶け、溶けた水が飲み物に加わります。
 
@@ -1135,7 +1133,7 @@ Ice/　IceBucketRound
 
 ■ 角氷・クラッシュアイス・空のバケツ
 
-Ice/　IceCubeBucket · CrushedIceBucket · IceBucketEmpty
+CocktailTools/Ice/　IceBucketCube · IceBucketCrushed · IceBucketEmpty
 
 角氷のバケツには氷が13個、クラッシュアイスのバケツにはトングで取れる氷が16すくい分入っています。氷を手やアイストングで移すと、受けたグラスでは液面が上がり、氷が占めた分だけ飲み物の入る空間が減ります。クラッシュアイスが多いと、飲み物を揺らしたときの動きも鈍くなります。空のバケツには氷が入っていないため、別のバケツから移した氷をまとめるのに使えます。
 
@@ -1143,7 +1141,7 @@ Ice/　IceCubeBucket · CrushedIceBucket · IceBucketEmpty
 
 ■ アイストング
 
-Ice/　IceTongs
+CocktailTools/Ice/　IceTongs
 
 丸氷、角氷、クラッシュアイスをバケツからグラスへ移せます。つかんだ氷はトングの先に付いてきます。
 
@@ -1161,7 +1159,7 @@ VR
 
 ■ アイスピック
 
-Ice/　IcePick
+CocktailTools/Ice/　IcePick
 
 氷の直径を少しずつ削る道具です。ひと突きごとにその時点の直径が1%減り、最小サイズに達すると削れなくなります。
 
@@ -1177,7 +1175,7 @@ VR
 
 ■ 果物のトレー
 
-Fruits/Trays/　FruitTrayCherry · FruitTrayLemonHalfSlice · FruitTrayLemonSlice · FruitTrayLimeHalfSlice · FruitTrayLimeSlice · FruitTrayMintSprig · FruitTrayOrangeHalfSlice · FruitTrayOrangeSlice · FruitTrayPineappleSlice · FruitTrayPinkGrapefruitHalfSlice · FruitTrayPinkGrapefruitSlice · FruitTrayStrawberry · FruitTrayStrawberryHalf
+Garnish/Trays/　FruitTrayCherry · FruitTrayLemonHalfSlice · FruitTrayLemonSlice · FruitTrayLimeHalfSlice · FruitTrayLimeSlice · FruitTrayMintSprig · FruitTrayOrangeHalfSlice · FruitTrayOrangeSlice · FruitTrayPineappleSlice · FruitTrayPinkGrapefruitHalfSlice · FruitTrayPinkGrapefruitSlice · FruitTrayStrawberry · FruitTrayStrawberryHalf
 
 単体で置くと空のトレーです。作成ツールでトレーに並べる果物の初期個数は10個で、1〜200個の範囲で選べます。最初から果物を並べておくには Irise > ワールド配置 > 果物のバット で果物の種類・個数・大きさ・並べ方を選び、バットを作って配置を押します。果物の山、リング、らせんなどを選ぶとトレー上の配置が変わります。来場者は果物を個別に取り出し、手やピンセットでグラスへ移せます。
 
@@ -1185,7 +1183,7 @@ Fruits/Trays/　FruitTrayCherry · FruitTrayLemonHalfSlice · FruitTrayLemonSlic
 
 ■ 果物とミント
 
-Fruits/Garnish/　Cherry · LemonHalfSlice · LemonSlice · LimeHalfSlice · LimeSlice · MintSprig · OrangeHalfSlice · OrangeSlice · PineappleSlice · PinkGrapefruitHalfSlice · PinkGrapefruitSlice · Strawberry · StrawberryHalf
+Garnish/　Cherry · LemonHalfSlice · LemonSlice · LimeHalfSlice · LimeSlice · MintSprig · OrangeHalfSlice · OrangeSlice · PineappleSlice · PinkGrapefruitHalfSlice · PinkGrapefruitSlice · Strawberry · StrawberryHalf
 
 Slice は輪切り、HalfSlice は半月形、StrawberryHalf は半分のいちごです。手やピンセットでグラスの中へ放すか、縁の目印に合わせると飾りとして付き、グラスと一緒に移動します。器の中でペストルを押し付けると、対応する果物は果汁、ミントはミント液に変わります。食用の飾りを持って口に運ぶと姿が消えて味が口に残り、設定時間が経つと戻ります。
 
@@ -1215,7 +1213,7 @@ VR
 
 ■ ソフトクリームとアイス
 
-Fruits/Garnish/　SoftServe · VanillaIceCream
+Garnish/　SoftServe · VanillaIceCream
 
 ソフトクリームとバニラアイスは手に取れる食用の飾りです。グラスに載せると液面に浮き、皿にも飾れます。自分で持って口に運ぶと食べられ、甘味が残ります。デスクトップでは置き先の目印が出ていない所で左クリックを長押しします。
 
@@ -1231,7 +1229,7 @@ VR
 
 ■ 飾りの表示モデル
 
-Fruits/Garnish/　Cherry_Visual · LemonHalfSlice_Visual · LemonSlice_Visual · MintSprig_Visual · OrangeHalfSlice_Visual · OrangeSlice_Visual · PineappleSlice_Visual · PinkGrapefruitHalfSlice_Visual · PinkGrapefruitSlice_Visual · SoftServe_Visual · StrawberryHalf_Visual · Strawberry_Visual · VanillaIceCream_Visual
+_Parts/Garnish/　Cherry_Visual · LemonHalfSlice_Visual · LemonSlice_Visual · MintSprig_Visual · OrangeHalfSlice_Visual · OrangeSlice_Visual · PineappleSlice_Visual · PinkGrapefruitHalfSlice_Visual · PinkGrapefruitSlice_Visual · SoftServe_Visual · StrawberryHalf_Visual · Strawberry_Visual · VanillaIceCream_Visual
 
 名前の末尾が _Visual のファイルは、形と色だけを表示する部品です。手に取る、食べる、グラスに取り付ける動作を使う場合は、同じ素材名で _Visual の付かないプレハブを配置します。
 
@@ -1239,9 +1237,9 @@ Fruits/Garnish/　Cherry_Visual · LemonHalfSlice_Visual · LemonSlice_Visual ·
 
 ■ ジガー
 
-BarTools/　Jigger · Jigger30_45
+CocktailTools/　Jigger30_60 · Jigger30_45
 
-上下が独立した計量カップです。標準の Jigger は30 mL側と60 mL側、Jigger30_45 は30 mL側と45 mL側を備えます。内側の目盛りは、30 mL側が10・20 mL、45 mL側が15・30 mL、60 mL側が15・30・45 mLです。縁まで入れるとその側の容量になります。使う側が上を向くように置き、液面が目盛りに達したら注ぐのを止め、ジガーを傾けてグラスやシェーカーへ移します。デスクトップではジガーを持って E を押すと上下を反転できます。
+上下が独立した計量カップです。標準の Jigger30_60 は30 mL側と60 mL側、Jigger30_45 は30 mL側と45 mL側を備えます。内側の目盛りは、30 mL側が10・20 mL、45 mL側が15・30 mL、60 mL側が15・30・45 mLです。縁まで入れるとその側の容量になります。使う側が上を向くように置き、液面が目盛りに達したら注ぐのを止め、ジガーを傾けてグラスやシェーカーへ移します。デスクトップではジガーを持って E を押すと上下を反転できます。
 
 VR
 
@@ -1257,7 +1255,7 @@ VR
 
 ■ 2ピースシェーカー
 
-BarTools/　Shaker
+CocktailTools/　Shaker
 
 本体と小さいふたを対にしたプレハブです。本体へ材料を入れ、ふたを逆さにして口どうしを合わせて放すと接合し、振ると中の層が混ざります。VRでは左右の手で部品を持って引き離すと開きます。デスクトップではふたが近くにあるとき本体を持って E で開閉し、密閉中は Q 長押しで振れます。開けてから本体を傾けると混ぜた飲み物をグラスへ移せます。
 
@@ -1279,13 +1277,13 @@ VR
 
 ■ 2ピースの本体とふた
 
-BarTools/　ShakerTin · ShakerLid
+CocktailTools/　ShakerTin · ShakerLid
 
-ShakerTin は容量728 mLの本体、ShakerLid は容量424 mLの小さい器です。両方とも初期状態は空で、開いた器として液を受けられます。本体とふたを接合して振る動作を使う標準配置には、部品の組み合わせが設定された BarTools/Shaker を選びます。
+ShakerTin は容量728 mLの本体、ShakerLid は容量424 mLの小さい器です。両方とも初期状態は空で、開いた器として液を受けられます。本体とふたを接合して振る動作を使う標準配置には、部品の組み合わせが設定された CocktailTools/Shaker を選びます。
 
 ■ 3ピースシェーカー
 
-BarTools/ThreePieceShaker/　ThreePieceShaker
+CocktailTools/　ShakerCobbler
 
 本体、穴あきのストレーナー、キャップの組です。初めは組み上がっており、飲み物は容量500 mLの本体に入ります。ストレーナーを外すと本体の広い口から材料や氷を入れられます。ストレーナーとキャップを戻して密閉すると振って混ぜられます。キャップだけを外すと、ストレーナーが氷を止め、細い注ぎ口から液を移せます。
 
@@ -1309,13 +1307,13 @@ VR
 
 ■ 3ピースの本体
 
-BarTools/ThreePieceShaker/　Body
+_Parts/ShakerCobbler/　Body
 
-容量500 mL、初期状態は空の本体です。組としてのふたの接合・ストレーナー越しの注ぎ・密閉中のシェイクは、3部品とその接合が設定された ThreePieceShaker で使えます。
+容量500 mL、初期状態は空の本体です。組としてのふたの接合・ストレーナー越しの注ぎ・密閉中のシェイクは、3部品とその接合が設定された ShakerCobbler で使えます。
 
 ■ バースプーン
 
-BarTools/　BarSpoon
+CocktailTools/　BarSpoon
 
 液に入れてグラスの内壁に沿って回すと、層が混ざります。立てたスプーンに沿わせて別の液を注ぐと、混ざり方や泡立ちを抑えられます。VRでは液面をすくって空いた手の甲に滴を移し、その手を口元へ運ぶと味見できます。デスクトップでは開いたグラスを狙って左クリックを長押しするとステア、Q でスプーンをグラスに残し、味見の表示で E を押すと液面付近の味と香りが分かります。味見では器の液量は減りません。
 
@@ -1338,7 +1336,7 @@ VR
 
 ■ カクテルストレーナー
 
-BarTools/　CocktailStrainer
+CocktailTools/　CocktailStrainer
 
 注ぐ側のシェーカーやグラスの口に穴あき板を掛けてから傾けます。液は通り、氷や果物は注ぐ側に残ります。果肉を含む液はこされ、果肉に由来する粘りも減ります。
 
@@ -1354,7 +1352,7 @@ VR
 
 ■ 茶こし
 
-BarTools/　TeaStrainer
+CocktailTools/　TeaStrainer
 
 受ける側のグラスの開口部に網を載せるか、その少し上に持って注ぎます。果肉の入った果汁が網を通ると、受けた液の果肉とそれに由来するとろみが減ります。グラスも網も立てて、網をグラスの口付近で放すと上に載り、グラスと一緒に動かせます。
 
@@ -1372,7 +1370,7 @@ VR
 
 ■ ペストル
 
-BarTools/　CocktailPestle
+CocktailTools/　CocktailPestle
 
 適した果物やミントを先に開いた器の中に入れます。ペストルの平らな先端で器の底や内壁に押し付けると、押された素材が果汁またはミント液に変わり、器に加わります。先端を持ち上げて次の素材を押すと、順に加工できます。
 
@@ -1389,7 +1387,7 @@ VR
 
 ■ ピンセット
 
-BarTools/　CocktailTweezers
+CocktailTools/　CocktailTweezers
 
 手の代わりに先端で果物やミントをつかみ、飾りの向きと位置を決められます。
 
@@ -1407,7 +1405,7 @@ VR
 
 ■ ストロー
 
-BarTools/Straw · BarTools/Straws/StrawCharcoal · BarTools/Straws/StrawCoralSpiral · BarTools/Straws/StrawGrapeSpiral · BarTools/Straws/StrawIvory · BarTools/Straws/StrawJade · BarTools/Straws/StrawLightBlue · BarTools/Straws/StrawMintPinstripe · BarTools/Straws/StrawPink · BarTools/Straws/StrawRaspberrySpiral · BarTools/Straws/StrawSodaSpiral · BarTools/Straws/StrawWhite · BarTools/Straws/StrawYellow
+CocktailTools/Straw · CocktailTools/Straws/StrawCharcoal · CocktailTools/Straws/StrawCoralSpiral · CocktailTools/Straws/StrawGrapeSpiral · CocktailTools/Straws/StrawIvory · CocktailTools/Straws/StrawJade · CocktailTools/Straws/StrawLightBlue · CocktailTools/Straws/StrawMintPinstripe · CocktailTools/Straws/StrawPink · CocktailTools/Straws/StrawRaspberrySpiral · CocktailTools/Straws/StrawSodaSpiral · CocktailTools/Straws/StrawWhite · CocktailTools/Straws/StrawYellow
 
 色やしま模様が違うストローは、飲み方が共通です。下端が液に浸かる深さでグラスに挿し、上端へ口を近づけると、グラスを傾けずに飲めます。下端が液面から出ると吸えなくなります。粉を付けたグラスでも口が縁に触れないため、ストローを使った分だけ液量が減り、縁取りは残ります。
 
@@ -1425,7 +1423,7 @@ VR
 
 ■ バーナー
 
-BarTools/　FireBurner
+CocktailTools/　FireBurner
 
 手に持って Use を押している間だけ先端に炎が出ます。開いた器の表面に近づけると、上層のアルコール度数が20%以上の飲み物に着火できます。ボタンを離すとバーナーの火は消えます。着火した飲み物は表面のアルコールを消費し、度数が10%まで下がるか、対応するふたを閉じると消えます。
 
@@ -1450,7 +1448,7 @@ VR
 
 ■ 粉の振り出し容器
 
-BarTools/PowderShakers/　CinnamonDispenser · CocoaDispenser · NutmegDispenser · SaltDispenser · SugarDispenser
+CocktailTools/PowderShakers/　PowderShakerCinnamon · PowderShakerCocoa · PowderShakerNutmeg · PowderShakerSalt · PowderShakerSugar
 
 穴から塩・砂糖・ココア・シナモン・ナツメグを少しずつ振り出す道具です。飲み物へ加えると中身の味・香りが変わります。塩や砂糖でグラスの縁を飾るときは、粉の入った皿を使います。
 
@@ -1468,7 +1466,7 @@ VR
 
 ■ 塩皿・砂糖皿
 
-BarTools/　SaltDish · SugarDish
+CocktailTools/　DishSalt · DishSugar
 
 塩皿・砂糖皿には約14.7 mLの粉が入っています。机に水平に置き、上を空け、隣に空の対応グラスを置きます。VRではグラスを逆さにし、縁を粉に当てます。少し傾けて片側だけ触れさせると、その側だけに粒が付きます。接触した状態でグラスを回すと、粉が付く範囲が広がります。
 
@@ -1550,7 +1548,7 @@ VR
 
 ■ 記入済みカード
 
-Extras/DrinkCard/DrinkCardAuthor · Extras/DrinkCard/Authored/DrinkCard_Mojito · Extras/DrinkCard/Authored/DrinkCard_Shandy · Extras/DrinkCard/Authored/DrinkCard_Vodka_Collins
+Extras/DrinkCard/DrinkCardAuthor · Extras/DrinkCard/Authored/DrinkCardMojito · Extras/DrinkCard/Authored/DrinkCardShandy · Extras/DrinkCard/Authored/DrinkCardVodkaCollins
 
 DrinkCardAuthor はワールド作者が内容を設定する読取専用カードの元です。Authored のモヒート、シャンディ、ウォッカコリンズには飲み物があらかじめ記録されています。口の開いた空のグラスと一緒に置くと、すぐに作成または再現できます。回収後も作者が設定した内容で元の位置に戻り、来場者が書き換えることはできません。
 
@@ -1570,9 +1568,9 @@ VR
 
 ■ 温冷プレート
 
-Extras/TemperaturePlate/　HeatPlate · CoolPlate
+Extras/TemperaturePlate/　PlateHeat · PlateCool
 
-HeatPlate は60 °C、CoolPlate は4 °Cに向けて、プレートに置いた器の飲み物の温度を徐々に変えます。器を載せたまま味センサーで測ると経過を読めます。途中で温冷台から器を移すこともできます。
+PlateHeat は60 °C、PlateCool は4 °Cに向けて、プレートに置いた器の飲み物の温度を徐々に変えます。器を載せたまま味センサーで測ると経過を読めます。途中で温冷台から器を移すこともできます。
 
 温度が変化する設定の飲み物は、台から降ろすと室温の25 °Cに徐々に近づきます。中身が50 °Cを超えると湯気、20 °C未満では冷気が見えます。温度は感じる味にも影響します。
 
@@ -1778,7 +1776,7 @@ _Parts/PowderSystem/　PowderEmitEffecter
 
 振り出し容器から粉が落ちるときに粒を表示する部品です。何の粉がどの量だけ入るかは、振り出した容器と受ける器で決まります。
 
-BarTools/PowderShakers/　PowderDispenserBase
+_Parts/　PowderShakerBase
 
 粉穴の向きと振る動きを判定する共通の容器です。ワールドに塩・砂糖・香辛料を置くときは、同じフォルダーにある素材名の付いた完成品を選びます。
 
@@ -1820,23 +1818,23 @@ _Parts/BasicPrefab/　GourmetSticker · GourmetSticker Mono
 
 Assets/IriseGourmetPrefabs/Model/　IGP_IceTongsTemp
 
-アイストングの外観を作るモデルです。氷をつかむ判定と操作を備えた完成品は Ice/IceTongs です。
+アイストングの外観を作るモデルです。氷をつかむ判定と操作を備えた完成品は CocktailTools/Ice/IceTongs です。
 
 ■ ファイル名が違う場合
 
 左は配布済みβ1、右は同じアセットの整理後の名前です。使用中の Project にある方を選びます。
 
-β1＝BarTools/Jigger　整理後＝BarTools/Jigger30_60
-β1＝BarTools/PowderShakers/CinnamonDispenser　整理後＝BarTools/PowderShakers/PowderShakerCinnamon
-β1＝BarTools/PowderShakers/CocoaDispenser　整理後＝BarTools/PowderShakers/PowderShakerCocoa
-β1＝BarTools/PowderShakers/NutmegDispenser　整理後＝BarTools/PowderShakers/PowderShakerNutmeg
+β1＝BarTools/Jigger　整理後＝CocktailTools/Jigger30_60
+β1＝BarTools/PowderShakers/CinnamonDispenser　整理後＝CocktailTools/PowderShakers/PowderShakerCinnamon
+β1＝BarTools/PowderShakers/CocoaDispenser　整理後＝CocktailTools/PowderShakers/PowderShakerCocoa
+β1＝BarTools/PowderShakers/NutmegDispenser　整理後＝CocktailTools/PowderShakers/PowderShakerNutmeg
 β1＝BarTools/PowderShakers/PowderDispenserBase　整理後＝_Parts/PowderShakerBase
-β1＝BarTools/PowderShakers/SaltDispenser　整理後＝BarTools/PowderShakers/PowderShakerSalt
-β1＝BarTools/PowderShakers/SugarDispenser　整理後＝BarTools/PowderShakers/PowderShakerSugar
-β1＝BarTools/SaltDish　整理後＝BarTools/DishSalt
-β1＝BarTools/SugarDish　整理後＝BarTools/DishSugar
+β1＝BarTools/PowderShakers/SaltDispenser　整理後＝CocktailTools/PowderShakers/PowderShakerSalt
+β1＝BarTools/PowderShakers/SugarDispenser　整理後＝CocktailTools/PowderShakers/PowderShakerSugar
+β1＝BarTools/SaltDish　整理後＝CocktailTools/DishSalt
+β1＝BarTools/SugarDish　整理後＝CocktailTools/DishSugar
 β1＝BarTools/ThreePieceShaker/Body　整理後＝_Parts/ShakerCobbler/Body
-β1＝BarTools/ThreePieceShaker/ThreePieceShaker　整理後＝BarTools/ShakerCobbler
+β1＝BarTools/ThreePieceShaker/ThreePieceShaker　整理後＝CocktailTools/ShakerCobbler
 β1＝Extras/DrinkCard/Authored/DrinkCard_Mojito　整理後＝Extras/DrinkCard/Authored/DrinkCardMojito
 β1＝Extras/DrinkCard/Authored/DrinkCard_Shandy　整理後＝Extras/DrinkCard/Authored/DrinkCardShandy
 β1＝Extras/DrinkCard/Authored/DrinkCard_Vodka_Collins　整理後＝Extras/DrinkCard/Authored/DrinkCardVodkaCollins
@@ -1855,14 +1853,14 @@ Assets/IriseGourmetPrefabs/Model/　IGP_IceTongsTemp
 β1＝Fruits/Garnish/StrawberryHalf_Visual　整理後＝_Parts/Garnish/StrawberryHalf_Visual
 β1＝Fruits/Garnish/Strawberry_Visual　整理後＝_Parts/Garnish/Strawberry_Visual
 β1＝Fruits/Garnish/VanillaIceCream_Visual　整理後＝_Parts/Garnish/VanillaIceCream_Visual
-β1＝Ice/CrushedIceBucket　整理後＝Ice/IceBucketCrushed
-β1＝Ice/IceCubeBucket　整理後＝Ice/IceBucketCube
+β1＝Ice/CrushedIceBucket　整理後＝CocktailTools/Ice/IceBucketCrushed
+β1＝Ice/IceCubeBucket　整理後＝CocktailTools/Ice/IceBucketCube
 
 【05】 セットの内訳
 
 まず机の天板にコライダーを設定し、セットの底を天板に合わせます。配置した位置がそれぞれの品の戻り先です。壁掛けディスペンサーは背面を壁に合わせます。レシピ本、マット、缶、ゴミ箱は単品でも追加できます。 標準の設置手順
 
-内訳にある FruitTray… は空のトレーです。置くだけで果物が補充されることはありません。果物を並べておく方法は果物のトレーを参照してください。SetCafe にはトレーとは別にソフトクリームとバニラアイスが配置されており、そのまま使えます。
+内訳にある FruitTray… には果物が10個ずつ盛ってあります(トレーの隣の「… Items」がその果物です。トレーと一緒に動かしてください)。トレーを単品で置いたときに果物を盛る方法は果物のトレーを参照してください。SetCafe にはトレーとは別にソフトクリームとバニラアイスが配置されており、そのまま使えます。
 
 セット＝SetBar　用途＝バー　自動返却＝1800秒　本＝1　マット＝1　ゴミ箱＝—
 セット＝SetCafe　用途＝カフェ　自動返却＝1800秒　本＝—　マット＝—　ゴミ箱＝—
@@ -1877,64 +1875,56 @@ Assets/IriseGourmetPrefabs/Model/　IGP_IceTongsTemp
 
 炭酸水のタップ、シェーカー2種、材料棚を使う本格的な調製台。
 
-- BarTools　BarMat · BarSpoon · CocktailPestle · CocktailStrainer · CocktailTweezers · FireBurner · Jigger · Jigger30_45 · SaltDispenser · SugarDispenser · Shaker · StrawCharcoal · StrawJade · StrawPink · StrawWhite · TeaStrainer · ThreePieceShaker
-- Bottles　BottleAbsinthe · BottleAmaro · BottleAppleCider · BottleAppleJuice · BottleAromaticBitters · BottleBerryLiqueur · BottleBitterAperitif · BottleBrandy · BottleCoffeeLiqueur · BottleCranberryJuice · BottleCreamLiqueur · BottleDryFortifiedWhiteWine · BottleDryVermouth · BottleFalernum · BottleGin · BottleGingerAle · BottleGrapefruitPeelEssence · BottleGrenadine · BottleHerbalLiqueur · BottleHoneySyrup · BottleLemonPeelEssence · BottleLimeJuice · BottleLimePeelEssence · BottleLovePotion · BottleLycheeLiqueur · BottleMaraschinoLiqueur · BottleOrangeBitters · BottleOrangeBlossomEssence · BottleOrangeLiqueur · BottleOrangePeelEssence · BottleOrgeat · BottlePassionFruitSyrup · BottlePeachLiqueur · BottlePineappleJuice · BottleRaspberrySyrup · BottleRedWine · BottleRoseEssence · BottleSimpleSyrup · BottleSloeLiqueur · BottleSparklingWine · BottleSpiceEssence · BottleSweetFortifiedRedWine · BottleSweetVermouth · BottleTequila · BottleVodka · BottleWhiskey · BottleWhiteRum
-- Dispensers　BeerTap
-- Extras　CocktailNamePlate · DrinkCard × 3 · RecipeBook · TableColliderRect × 7
-- Fruits　FruitTrayCherry · FruitTrayLemonSlice · FruitTrayLimeSlice · FruitTrayMintSprig · FruitTrayOrangeSlice
+- CocktailTools　BarMat · BarSpoon · CocktailPestle · CocktailStrainer · CocktailTweezers · FireBurner · IceBucketCrushed · IceBucketCube · IceBucketRound · IcePick · IceTongs · Jigger30_45 · Jigger30_60 · PowderShakerSalt · PowderShakerSugar · Shaker · ShakerCobbler · StrawCharcoal · StrawJade · StrawPink · StrawWhite · TeaStrainer
+- Dispensers　TapSparklingWater
+- DrinkSupply　BottleAbsinthe · BottleAmaro · BottleAppleCider · BottleAppleJuice · BottleAromaticBitters · BottleBerryLiqueur · BottleBitterAperitif · BottleBrandy · BottleCoffeeLiqueur · BottleCranberryJuice · BottleCreamLiqueur · BottleDryFortifiedWhiteWine · BottleDryVermouth · BottleFalernum · BottleGin · BottleGingerAle · BottleGrapefruitPeelEssence · BottleGrenadine · BottleHerbalLiqueur · BottleHoneySyrup · BottleLemonPeelEssence · BottleLimeJuice · BottleLimePeelEssence · BottleLovePotion · BottleLycheeLiqueur · BottleMaraschinoLiqueur · BottleOrangeBitters · BottleOrangeBlossomEssence · BottleOrangeLiqueur · BottleOrangePeelEssence · BottleOrgeat · BottlePassionFruitSyrup · BottlePeachLiqueur · BottlePineappleJuice · BottleRaspberrySyrup · BottleRedWine · BottleRoseEssence · BottleSimpleSyrup · BottleSloeLiqueur · BottleSparklingWine · BottleSpiceEssence · BottleSweetFortifiedRedWine · BottleSweetVermouth · BottleTequila · BottleVodka · BottleWhiskey · BottleWhiteRum · PitcherBlackTea · PitcherCoconutMilk · PitcherCoffee · PitcherCream · PitcherEggWhite · PitcherEggYolk · PitcherGingerJuice · PitcherGreenTea · PitcherMilk · PitcherWholeEgg
+- Extras　CocktailNamePlate · DrinkCard × 3 · RecipeBook
+- Garnish　FruitTrayCherry · FruitTrayLemonSlice · FruitTrayLimeSlice · FruitTrayMintSprig · FruitTrayOrangeSlice
 - Glasses　GlassCocktail · GlassCoupe · GlassFlute · GlassRocks × 3 · GlassShot × 2 · GlassTumbler · GlassWine
-- Ice　CrushedIceBucket · IceBucketRound · IceCubeBucket · IcePick · IceTongs
-- Pitchers　PitcherBlackTea · PitcherCoconutMilk · PitcherCoffee · PitcherCream · PitcherEggWhite · PitcherEggYolk · PitcherGingerJuice · PitcherGreenTea · PitcherWholeEgg
 
 ■ SetCafe — カフェ
 
 コーヒーなどのピッチャー、果物、アイス、温冷台を使うデザート向け。
 
-- BarTools　CinnamonDispenser · CocoaDispenser · NutmegDispenser · SaltDispenser · SugarDispenser · StrawCharcoal · StrawCoralSpiral · StrawGrapeSpiral · StrawIvory · StrawJade · StrawLightBlue · StrawMintPinstripe · StrawPink · StrawRaspberrySpiral · StrawSodaSpiral · StrawWhite · StrawYellow
-- Bottles　BottleAppleJuice · BottleCoffeeLiqueur · BottleCranberryJuice · BottleCreamLiqueur · BottleHoneySyrup · BottlePassionFruitSyrup · BottlePeachLiqueur · BottlePineappleJuice · BottleRaspberrySyrup · BottleRedWine · BottleSimpleSyrup · BottleWhiskey · WhiteWineBottle
-- Extras　DrinkCard × 3 · TableColliderRect × 8 · CoolPlate · HeatPlate
-- Fruits　SoftServe × 3 · VanillaIceCream × 3 · FruitTrayMintSprig · FruitTrayOrangeSlice · FruitTrayStrawberry
+- CocktailTools　IceBucketCube · IceTongs · PowderShakerCinnamon · PowderShakerCocoa · PowderShakerNutmeg · PowderShakerSalt · PowderShakerSugar · StrawCharcoal · StrawCoralSpiral · StrawGrapeSpiral · StrawIvory · StrawJade · StrawLightBlue · StrawMintPinstripe · StrawPink · StrawRaspberrySpiral · StrawSodaSpiral · StrawWhite · StrawYellow
+- DrinkSupply　BottleAppleJuice · BottleCoffeeLiqueur · BottleCranberryJuice · BottleCreamLiqueur · BottleHoneySyrup · BottlePassionFruitSyrup · BottlePeachLiqueur · BottlePineappleJuice · BottleRaspberrySyrup · BottleRedWine · BottleSimpleSyrup · BottleWhiskey · BottleWhiteWine · PitcherBlackTea · PitcherCoffee · PitcherCream · PitcherGreenTea · PitcherMilk · PitcherOrangeJuice · PitcherSparklingWater
+- Extras　DrinkCard × 3 · PlateCool · PlateHeat
+- Garnish　FruitTrayMintSprig · FruitTrayOrangeSlice · FruitTrayStrawberry · SoftServe × 3 · VanillaIceCream × 3
 - Glasses　GlassCup × 3 · GlassTumbler × 3 · GlassWine × 2
-- Ice　IceCubeBucket · IceTongs
-- Pitchers　PitcherBlackTea · PitcherCoffee · PitcherCream · PitcherGreenTea · PitcherMilk · PitcherOrangeJuice · PitcherSparklingWater
 
 ■ SetParty — パーティー
 
 タワーの頂上へ注げる高さと、周囲にグラスを受け渡す空間を確保。
 
-- Bottles　BottleAppleJuice · BottleGingerAle · BottleRedWine × 2 · BottleSparklingWine × 2 · WhiteWineBottle × 2
+- CocktailTools　IceBucketCube · IceTongs
 - Dispensers　BeerBarrelTap
-- Extras　DrinkCard × 3 · TableColliderRect × 6
-- Fruits　FruitTrayCherry · FruitTrayOrangeSlice · FruitTrayPineappleSlice · FruitTrayStrawberry
+- DrinkSupply　BottleAppleJuice · BottleGingerAle · BottleRedWine × 2 · BottleSparklingWine × 2 · BottleWhiteWine × 2 · PitcherOrangeJuice · PitcherSparklingWater
+- Extras　DrinkCard × 3
+- Garnish　FruitTrayCherry · FruitTrayOrangeSlice · FruitTrayPineappleSlice · FruitTrayStrawberry
 - Glasses　ChampagneTower · GlassBeerMug × 6 · GlassTumbler × 6 · GlassWine × 6
-- Ice　IceCubeBucket · IceTongs
-- Pitchers　PitcherOrangeJuice · PitcherSparklingWater
 
 ■ SetIzakaya — 居酒屋
 
 1卓4人分。ビールやハイボールを自分で注ぎ、缶は樹脂の箱へ。
 
-- Bottles　BottleBeerDry · BottleBeerIPA · BottleBeerKuro · BottleBeerNama · BottleWhiskey
-- Cans　CanCola × 2 · CanGingerAle × 2 · CanSparklingWater × 2
+- Cans　CanCola × 2 · CanGingerAle × 2 · CanSparklingWater × 2 · TrashBoxPlastic
+- CocktailTools　IceBucketCube · IceTongs
 - Dispensers　BeerTap
-- Extras　DrinkCard × 3 · TableColliderRect × 6 · TrashBoxPlastic
-- Fruits　FruitTrayLemonSlice
+- DrinkSupply　BottleBeerDry · BottleBeerIPA · BottleBeerKuro · BottleBeerNama · BottleWhiskey · PitcherGreenTea · PitcherOrangeJuice
+- Extras　DrinkCard × 3
+- Garnish　FruitTrayLemonSlice
 - Glasses　GlassBeerMug × 4 · GlassTumbler × 4
-- Ice　IceCubeBucket · IceTongs
-- Pitchers　PitcherGreenTea · PitcherOrangeJuice
 
 ■ SetHome — 自宅
 
 缶9種、レシピ本、木のゴミ箱があります。材料を並べるならマットを追加。
 
-- BarTools　BarSpoon · Jigger · SaltDispenser · SugarDispenser · Shaker · StrawCharcoal · StrawJade · StrawPink · StrawWhite
-- Bottles　BottleAppleJuice · BottleBeerDry · BottleBeerIPA · BottleBeerKuro · BottleBeerNama · BottleCranberryJuice · BottleGin · BottleLemonJuice · BottleLiqueurBlue · BottleLiqueurGreen · BottleLiqueurRed · BottlePineappleJuice · BottleRedWine · BottleSimpleSyrup · BottleSparklingWine · BottleTequila · BottleVodka · BottleWhiskey · BottleWhiteRum · WhiteWineBottle
-- Cans　CanAppleCider · CanBeerDry · CanBeerIPA · CanBeerKuro · CanBeerNama × 2 · CanCola × 2 · CanEnergyDrink · CanGingerAle · CanSparklingWater
-- Extras　DrinkCard × 3 · RecipeBook · TableColliderRect × 8 · CoolPlate · HeatPlate · TrashBoxWood
-- Fruits　FruitTrayLemonSlice · FruitTrayStrawberry
+- Cans　CanAppleCider · CanBeerDry · CanBeerIPA · CanBeerKuro · CanBeerNama × 2 · CanCola × 2 · CanEnergyDrink · CanGingerAle · CanSparklingWater · TrashBoxWood
+- CocktailTools　BarSpoon · IceBucketCube · IceTongs · Jigger30_60 · PowderShakerSalt · PowderShakerSugar · Shaker · StrawCharcoal · StrawJade · StrawPink · StrawWhite
+- DrinkSupply　BottleAppleJuice · BottleBeerDry · BottleBeerIPA · BottleBeerKuro · BottleBeerNama · BottleCranberryJuice · BottleGin · BottleLemonJuice · BottleLiqueurBlue · BottleLiqueurGreen · BottleLiqueurRed · BottlePineappleJuice · BottleRedWine · BottleSimpleSyrup · BottleSparklingWine · BottleTequila · BottleVodka · BottleWhiskey · BottleWhiteRum · BottleWhiteWine · PitcherBlackTea · PitcherCoffee · PitcherGreenTea · PitcherMilk · PitcherOrangeJuice · PitcherSparklingWater
+- Extras　DrinkCard × 3 · PlateCool · PlateHeat · RecipeBook
+- Garnish　FruitTrayLemonSlice · FruitTrayStrawberry
 - Glasses　GlassBeerMug × 4 · GlassCup × 4 · GlassRocks × 2 · GlassTumbler × 4 · GlassWine × 4
-- Ice　IceCubeBucket · IceTongs
-- Pitchers　PitcherBlackTea · PitcherCoffee · PitcherGreenTea · PitcherMilk · PitcherOrangeJuice · PitcherSparklingWater
 
 ■ SetGathering — 集会
 
@@ -1944,11 +1934,11 @@ Assets/IriseGourmetPrefabs/Model/　IGP_IceTongsTemp
 中身＝ウイスキー　手に持ったグラスで受ける量＝45 mL　グラスを置き、手ぶらでレバーを操作したときの吐出量＝45 mL
 中身＝赤ワイン・白ワイン　手に持ったグラスで受ける量＝各120 mL　グラスを置き、手ぶらでレバーを操作したときの吐出量＝各120 mL
 
-- BarTools　StrawCharcoal · StrawJade · StrawPink · StrawWhite
+- Cans　TrashBoxSteel
+- CocktailTools　IceBucketCube · IceTongs · StrawCharcoal · StrawJade · StrawPink · StrawWhite
 - Dispensers　BeerTap · LiquorDispenser × 8
-- Extras　DrinkCard × 3 · TableColliderRect × 5 · TrashBoxSteel
+- Extras　DrinkCard × 3
 - Glasses　GlassBeerMug × 4 · GlassTumbler × 10 · GlassWine × 4
-- Ice　IceCubeBucket · IceTongs
 
 【06】 Unity の設定ツール
 
@@ -2131,9 +2121,11 @@ https://uv-license.com/ja/license?utf8=%E2%9C%93&pcu=true&ccu=true&ddw=true&dmd=
 - カクテルの名前の判定（1124種類）、レシピブック、ドリンクカードを追加
 - ALLInOneに各種プレハブの見本を配置
 - 果物のバットの果物をトレーあたり10個に変更
-- テーブルコライダー自動設定を追加。配布時期により従来の長方形・円形の当たり判定も同梱
+- テーブルコライダー自動設定を追加
+- 机の当たり判定のプレハブ（長方形・円形）を削除。テーブルコライダー自動設定を使ってください
 - 味と香り、温度、炭酸、アルコール、炎、粉、模様などの飲み物の表現を追加
 - Read MeをWebページに変更
+- セットとALLInOneの果物のバットに果物を盛った状態で配置
 
 ■ α v7
 
