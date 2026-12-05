@@ -471,7 +471,7 @@ Prefab reference　[Spirits](contents.md#spirits) · [Two-piece shaker](contents
 | A pickup with timed return enabled | Move it and release it on the table | A warning begins roughly 12 seconds before return. Eligible items travel via the nearest bin, or directly home if there is no bin. |
 | A pickup showing its return warning | Grab | Cancels the warning so you can keep using the pickup. |
 | A vessel configured for upside-down return | Move it from home, invert it and release | Starts the return warning. |
-| The tower or whole-display return button on ALLInOne | Interact with the button | Starts return warnings for that group. Pick up an item during its warning to keep using it. |
+| The tower or whole-display return button on IGP_ALLInOne | Interact with the button | Starts return warnings for that group. Pick up an item during its warning to keep using it. |
 | Top glass of the supplied champagne tower | Hold it for more than half a second, turn it upside down and release it clear of any supporting surface. | Eligible tower glasses show a return warning and go back to their places in the tower. |
 | A can flying towards a bin | Grab it along its flight path before it reaches the bin. | Catching it cancels the return and preserves the tab and contents. The final part of the flight cannot be caught. |
 
@@ -485,7 +485,7 @@ Prefab reference　[Spirits](contents.md#spirits) · [Two-piece shaker](contents
 | A pickup with timed return enabled | Move it, then right-click to set it down | A warning begins roughly 12 seconds before return. Eligible items travel via the nearest bin, or directly home if there is no bin. |
 | A pickup showing its return warning | Aim at the item and left-click | Cancels the warning so you can keep using the pickup. |
 | A vessel configured for upside-down return | Move it away from home, turn it upside down and right-click to drop | Starts the return warning. |
-| The tower or whole-display return button on ALLInOne | Left-click the button | Starts return warnings for that group. Pick up an item during its warning to keep using it. |
+| The tower or whole-display return button on IGP_ALLInOne | Left-click the button | Starts return warnings for that group. Pick up an item during its warning to keep using it. |
 | A can in flight towards a bin | Aim at the can within reach and left-click before it reaches the opening. | Catching it cancels the return. The can cannot be picked up just before it lands. |
 
 The world sets the delay. When the near-owner extension is enabled, remaining close to the item and facing it can postpone the warning.
