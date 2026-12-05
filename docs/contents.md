@@ -8,13 +8,11 @@
 
 ### 天板の接地面 { #surfaces }
 
-**Extras/**　`TableColliderRect` · `TableColliderRound`
-
 机の見た目を作るメッシュとは別に、缶やグラスの底を支える当たり判定が必要です。まず Hierarchy で机を選び、**Irise > ワールド配置 > テーブルコライダー自動設定**を開きます。配膳面の高さを選んで設定し、シーンを保存します。Play で空のグラスを天板の中央・端・継ぎ目で手放し、底が天板と同じ高さで止まることを確認します。
 
-β1には長方形・円形の接地面も同梱しています。手動で置くときは、天板と一緒に動く子にし、上面の高さと外周を合わせます。四角い机なら **Box Collider** の **Is Trigger** をオフにした接地面も使えます。器の接地判定は Default または PickupNoEnvironment レイヤーが対象です。
+手動で置くときは、天板と一緒に動く子にし、上面の高さと外周を合わせます。四角い机なら **Box Collider** の **Is Trigger** をオフにした接地面も使えます。器の接地判定は Default または PickupNoEnvironment レイヤーが対象です。
 
-`TableColliderRect` と `TableColliderRound` のガイドは編集時に接地範囲を見分ける目印です。Play を開始するとガイドが消え、当たり判定が残ります。器を正立させて面の近くで放すと底が面にそろい、飲み口側の接地判定もある器は逆さに置けます。デスクトップで反転したジガーは Environment の天板にも置けます。
+器を正立させて面の近くで放すと底が面にそろい、飲み口側の接地判定もある器は逆さに置けます。デスクトップで反転したジガーは Environment の天板にも置けます。
 
 ### レシピ本 { #book }
 
@@ -57,7 +55,7 @@
 
 ### バーマット { #mat }
 
-**BarTools/**　`BarMat`
+**CocktailTools/**　`BarMat`
 
 標準サイズは幅60 cm、奥行き30 cmです。コライダーを設定した机に水平に置き、マット上を空けます。レシピ本はプレイヤーからの水平距離が身長の0.8倍以内にある最寄りのマットへ、材料・道具の実物を運びます。マットが複数あっても本との手動の関連付けは不要です。
 
@@ -96,7 +94,7 @@
 
 ### ゴミ箱 { #bins }
 
-**Extras/**　`TrashBoxPlastic` · `TrashBoxSteel` · `TrashBoxWood`
+**Cans/**　`TrashBoxPlastic` · `TrashBoxSteel` · `TrashBoxWood`
 
 樹脂、金属、木の箱は外観違いです。投入口を手の届く高さに置き、上を空けます。缶やカードとは自動で関連付けられるため、棚と箱の組を手で指定する必要はありません。
 
@@ -273,7 +271,7 @@
 
 ### ビール・ワイン { #beer }
 
-フォルダーは `Bottles/` です。
+フォルダーは `DrinkSupply/BeerBottle/` と `DrinkSupply/WineBottle/` です。
 
 ビール4種と赤ワイン、スパークリングワインの供給瓶です。瓶を持ち、閉じた栓を開けてから、瓶口をグラスの開口部の上へ運びます。傾けて注いでも供給は尽きません。泡の出る飲み物は注ぎ方によって泡立ちが変わります。
 
@@ -290,7 +288,7 @@
 
 ### 蒸留酒 { #spirits }
 
-フォルダーは `Bottles/` です。
+フォルダーは `DrinkSupply/SpiritBottle/` です。
 
 アブサン、ブランデー、ジン、テキーラ、ウォッカ、ウイスキー、ホワイトラムの供給瓶です。注ぎ口は初めから開いており、傾けてジガーやグラスに注げます。ジガーに量ってから移せば、受ける器へ加えた分量が分かります。
 
@@ -308,7 +306,7 @@
 
 ### リキュール { #liqueurs }
 
-フォルダーは `Bottles/` です。
+フォルダーは `DrinkSupply/LiqueurBottle/` です。
 
 材料に色と香味を加える供給瓶です。瓶名の Blue はブルーキュラソー、Green はメロン、Red はビター系の赤いリキュールを表します。棚に置いた実物を本から呼び出し、ジガーやグラスで受けられます。
 
@@ -334,7 +332,7 @@
 
 ### 酒精強化ワイン・ベルモット { #fortified }
 
-フォルダーは `Bottles/` です。
+フォルダーは `DrinkSupply/LiqueurBottle/` です。
 
 酒精強化ワインの白・赤とベルモットの辛口・甘口は、それぞれ別の材料としてレシピ本から呼び出せます。中身は尽きず、注ぐごとに受ける器へその材料の色・香味が加わります。
 
@@ -349,7 +347,7 @@
 
 ### 割り材・果汁 { #juices }
 
-フォルダーは `Bottles/` です。
+フォルダーは `DrinkSupply/JuiceBottle/`・`DrinkSupply/LiqueurBottle/`・`DrinkSupply/SmallBottle/` です。
 
 サイダーとジンジャーエールは炭酸、果汁は各果実の香味を加える供給瓶です。レモン・ライム果汁は酸味のある液体です。ピールのエッセンスは果皮の香りを少しずつ加える別の道具です。
 
@@ -367,7 +365,7 @@
 
 ### ビターズ・シロップ { #syrups }
 
-フォルダーは `Bottles/` です。
+フォルダーは `DrinkSupply/SmallBottle/` です。
 
 香り・苦味を加えるビターズと、甘味を加えるシロップです。グレナデンはザクロ、オルジャーはアーモンドの材料として収録しています。エッセンスの振り出し容器とは操作が異なり、瓶を傾けてジガーやグラスへ注げます。
 
@@ -386,7 +384,7 @@
 
 ### 香りを加える瓶 { #essences }
 
-フォルダーは `Bottles/` です。
+フォルダーは `DrinkSupply/EssenceBottle/` です。
 
 果皮・花・スパイスの香りやラブポーションの効果を少量ずつ加える振り出し瓶です。液体のエッセンスはクリックするたびに振り出せます。
 
@@ -417,7 +415,7 @@
 
 ### ワインの瓶モデル { #generated-wine }
 
-フォルダーは `Bottles/Generated/` です。
+フォルダーは `_Parts/GeneratedBottles/` です。
 
 白ワインと赤ワインを繰り返し供給できる完成品です。閉じた栓を開け、ワイングラスなどの開口部で受けます。外観だけを配置する果汁瓶・エッセンス瓶のモデルとは異なり、棚から手に取って使用できます。
 
@@ -430,7 +428,7 @@
 
 ### エッセンス・果汁の瓶モデル { #generated-juice }
 
-**Bottles/Generated/**　`EssenceBottle` · `FruitsJuiceBottle`
+**_Parts/GeneratedBottles/**　`EssenceBottle` · `FruitsJuiceBottle`
 
 外観を作るためのモデルです。成分や操作を含む供給瓶をシーンに置くには、材料名の付いた完成品（例：BottleLemonJuice、BottleRoseEssence）を選びます。
 
@@ -438,7 +436,7 @@
 
 ### ピッチャー { #pitchers }
 
-フォルダーは `Pitchers/` です。
+フォルダーは `DrinkSupply/Pitcher/` です。
 
 口が初めから開いた供給用ピッチャーです。注ぎ口のある側に傾けてグラスやジガーへ注ぎ、起こすと止まります。液体の供給は尽きません。全卵・卵黄・卵白は個別の材料で、レシピ本からも区別して呼び出せます。
 
@@ -521,7 +519,7 @@
 
 ### 丸氷のバケツ { #round-ice }
 
-**Ice/**　`IceBucketRound`
+**CocktailTools/Ice/**　`IceBucketRound`
 
 丸氷の直径は5.8 cmで、バケツには丸氷が13個入っています。広口のグラスなら氷をそのまま入れられます。氷が通らないときは口の広い器を選ぶか、アイスピックで削って小さくできます。グラスの中では液に浮き、飲み物が4 °Cより温かいと徐々に溶け、溶けた水が飲み物に加わります。
 
@@ -531,7 +529,7 @@
 
 ### 角氷・クラッシュアイス・空のバケツ { #ice-buckets }
 
-**Ice/**　`IceCubeBucket` · `CrushedIceBucket` · `IceBucketEmpty`
+**CocktailTools/Ice/**　`IceBucketCube` · `IceBucketCrushed` · `IceBucketEmpty`
 
 角氷のバケツには氷が13個、クラッシュアイスのバケツにはトングで取れる氷が16すくい分入っています。氷を手やアイストングで移すと、受けたグラスでは液面が上がり、氷が占めた分だけ飲み物の入る空間が減ります。クラッシュアイスが多いと、飲み物を揺らしたときの動きも鈍くなります。空のバケツには氷が入っていないため、別のバケツから移した氷をまとめるのに使えます。
 
@@ -541,7 +539,7 @@
 
 ### アイストング { #tongs }
 
-**Ice/**　`IceTongs`
+**CocktailTools/Ice/**　`IceTongs`
 
 丸氷、角氷、クラッシュアイスをバケツからグラスへ移せます。つかんだ氷はトングの先に付いてきます。
 
@@ -565,7 +563,7 @@
 
 ### アイスピック { #pick }
 
-**Ice/**　`IcePick`
+**CocktailTools/Ice/**　`IcePick`
 
 氷の直径を少しずつ削る道具です。ひと突きごとにその時点の直径が1%減り、最小サイズに達すると削れなくなります。
 
@@ -587,7 +585,7 @@
 
 ### 果物のトレー { #trays }
 
-**Fruits/Trays/**　`FruitTrayCherry` · `FruitTrayLemonHalfSlice` · `FruitTrayLemonSlice` · `FruitTrayLimeHalfSlice` · `FruitTrayLimeSlice` · `FruitTrayMintSprig` · `FruitTrayOrangeHalfSlice` · `FruitTrayOrangeSlice` · `FruitTrayPineappleSlice` · `FruitTrayPinkGrapefruitHalfSlice` · `FruitTrayPinkGrapefruitSlice` · `FruitTrayStrawberry` · `FruitTrayStrawberryHalf`
+**Garnish/Trays/**　`FruitTrayCherry` · `FruitTrayLemonHalfSlice` · `FruitTrayLemonSlice` · `FruitTrayLimeHalfSlice` · `FruitTrayLimeSlice` · `FruitTrayMintSprig` · `FruitTrayOrangeHalfSlice` · `FruitTrayOrangeSlice` · `FruitTrayPineappleSlice` · `FruitTrayPinkGrapefruitHalfSlice` · `FruitTrayPinkGrapefruitSlice` · `FruitTrayStrawberry` · `FruitTrayStrawberryHalf`
 
 単体で置くと空のトレーです。作成ツールでトレーに並べる果物の初期個数は10個で、1〜200個の範囲で選べます。最初から果物を並べておくには **Irise > ワールド配置 > 果物のバット** で果物の種類・個数・大きさ・並べ方を選び、**バットを作って配置**を押します。果物の山、リング、らせんなどを選ぶとトレー上の配置が変わります。来場者は果物を個別に取り出し、手やピンセットでグラスへ移せます。
 
@@ -597,7 +595,7 @@
 
 ### 果物とミント { #garnishes }
 
-**Fruits/Garnish/**　`Cherry` · `LemonHalfSlice` · `LemonSlice` · `LimeHalfSlice` · `LimeSlice` · `MintSprig` · `OrangeHalfSlice` · `OrangeSlice` · `PineappleSlice` · `PinkGrapefruitHalfSlice` · `PinkGrapefruitSlice` · `Strawberry` · `StrawberryHalf`
+**Garnish/**　`Cherry` · `LemonHalfSlice` · `LemonSlice` · `LimeHalfSlice` · `LimeSlice` · `MintSprig` · `OrangeHalfSlice` · `OrangeSlice` · `PineappleSlice` · `PinkGrapefruitHalfSlice` · `PinkGrapefruitSlice` · `Strawberry` · `StrawberryHalf`
 
 Slice は輪切り、HalfSlice は半月形、StrawberryHalf は半分のいちごです。手やピンセットでグラスの中へ放すか、縁の目印に合わせると飾りとして付き、グラスと一緒に移動します。器の中でペストルを押し付けると、対応する果物は果汁、ミントはミント液に変わります。食用の飾りを持って口に運ぶと姿が消えて味が口に残り、設定時間が経つと戻ります。
 
@@ -635,7 +633,7 @@ Slice は輪切り、HalfSlice は半月形、StrawberryHalf は半分のいち�
 
 ### ソフトクリームとアイス { #ice-cream }
 
-**Fruits/Garnish/**　`SoftServe` · `VanillaIceCream`
+**Garnish/**　`SoftServe` · `VanillaIceCream`
 
 ソフトクリームとバニラアイスは手に取れる食用の飾りです。グラスに載せると液面に浮き、皿にも飾れます。自分で持って口に運ぶと食べられ、甘味が残ります。デスクトップでは置き先の目印が出ていない所で左クリックを長押しします。
 
@@ -657,7 +655,7 @@ Slice は輪切り、HalfSlice は半月形、StrawberryHalf は半分のいち�
 
 ### 飾りの表示モデル { #fruit-models }
 
-**Fruits/Garnish/**　`Cherry_Visual` · `LemonHalfSlice_Visual` · `LemonSlice_Visual` · `MintSprig_Visual` · `OrangeHalfSlice_Visual` · `OrangeSlice_Visual` · `PineappleSlice_Visual` · `PinkGrapefruitHalfSlice_Visual` · `PinkGrapefruitSlice_Visual` · `SoftServe_Visual` · `StrawberryHalf_Visual` · `Strawberry_Visual` · `VanillaIceCream_Visual`
+**_Parts/Garnish/**　`Cherry_Visual` · `LemonHalfSlice_Visual` · `LemonSlice_Visual` · `MintSprig_Visual` · `OrangeHalfSlice_Visual` · `OrangeSlice_Visual` · `PineappleSlice_Visual` · `PinkGrapefruitHalfSlice_Visual` · `PinkGrapefruitSlice_Visual` · `SoftServe_Visual` · `StrawberryHalf_Visual` · `Strawberry_Visual` · `VanillaIceCream_Visual`
 
 名前の末尾が **_Visual** のファイルは、形と色だけを表示する部品です。手に取る、食べる、グラスに取り付ける動作を使う場合は、同じ素材名で **_Visual** の付かないプレハブを配置します。
 
@@ -665,9 +663,9 @@ Slice は輪切り、HalfSlice は半月形、StrawberryHalf は半分のいち�
 
 ### ジガー { #jigger }
 
-**BarTools/**　`Jigger` · `Jigger30_45`
+**CocktailTools/**　`Jigger30_60` · `Jigger30_45`
 
-上下が独立した計量カップです。標準の Jigger は30 mL側と60 mL側、Jigger30_45 は30 mL側と45 mL側を備えます。内側の目盛りは、30 mL側が10・20 mL、45 mL側が15・30 mL、60 mL側が15・30・45 mLです。縁まで入れるとその側の容量になります。使う側が上を向くように置き、液面が目盛りに達したら注ぐのを止め、ジガーを傾けてグラスやシェーカーへ移します。デスクトップではジガーを持って E を押すと上下を反転できます。
+上下が独立した計量カップです。標準の Jigger30_60 は30 mL側と60 mL側、Jigger30_45 は30 mL側と45 mL側を備えます。内側の目盛りは、30 mL側が10・20 mL、45 mL側が15・30 mL、60 mL側が15・30・45 mLです。縁まで入れるとその側の容量になります。使う側が上を向くように置き、液面が目盛りに達したら注ぐのを止め、ジガーを傾けてグラスやシェーカーへ移します。デスクトップではジガーを持って E を押すと上下を反転できます。
 
 **VR**
 
@@ -689,7 +687,7 @@ Slice は輪切り、HalfSlice は半月形、StrawberryHalf は半分のいち�
 
 ### 2ピースシェーカー { #shaker }
 
-**BarTools/**　`Shaker`
+**CocktailTools/**　`Shaker`
 
 本体と小さいふたを対にしたプレハブです。本体へ材料を入れ、ふたを逆さにして口どうしを合わせて放すと接合し、振ると中の層が混ざります。VRでは左右の手で部品を持って引き離すと開きます。デスクトップではふたが近くにあるとき本体を持って E で開閉し、密閉中は Q 長押しで振れます。開けてから本体を傾けると混ぜた飲み物をグラスへ移せます。
 
@@ -717,15 +715,15 @@ Slice は輪切り、HalfSlice は半月形、StrawberryHalf は半分のいち�
 
 ### 2ピースの本体とふた { #shaker-parts }
 
-**BarTools/**　`ShakerTin` · `ShakerLid`
+**CocktailTools/**　`ShakerTin` · `ShakerLid`
 
-ShakerTin は容量728 mLの本体、ShakerLid は容量424 mLの小さい器です。両方とも初期状態は空で、開いた器として液を受けられます。本体とふたを接合して振る動作を使う標準配置には、部品の組み合わせが設定された **BarTools/Shaker** を選びます。
+ShakerTin は容量728 mLの本体、ShakerLid は容量424 mLの小さい器です。両方とも初期状態は空で、開いた器として液を受けられます。本体とふたを接合して振る動作を使う標準配置には、部品の組み合わせが設定された **CocktailTools/Shaker** を選びます。
 
 [ワールドでの操作](howtoplay.md#mix)
 
 ### 3ピースシェーカー { #cobbler }
 
-**BarTools/ThreePieceShaker/**　`ThreePieceShaker`
+**CocktailTools/**　`ShakerCobbler`
 
 本体、穴あきのストレーナー、キャップの組です。初めは組み上がっており、飲み物は容量500 mLの本体に入ります。ストレーナーを外すと本体の広い口から材料や氷を入れられます。ストレーナーとキャップを戻して密閉すると振って混ぜられます。キャップだけを外すと、ストレーナーが氷を止め、細い注ぎ口から液を移せます。
 
@@ -755,15 +753,15 @@ VRではキャップを持って Use を押すと細い注ぎ口が開きます�
 
 ### 3ピースの本体 { #cobbler-body }
 
-**BarTools/ThreePieceShaker/**　`Body`
+**_Parts/ShakerCobbler/**　`Body`
 
-容量500 mL、初期状態は空の本体です。組としてのふたの接合・ストレーナー越しの注ぎ・密閉中のシェイクは、3部品とその接合が設定された **ThreePieceShaker** で使えます。
+容量500 mL、初期状態は空の本体です。組としてのふたの接合・ストレーナー越しの注ぎ・密閉中のシェイクは、3部品とその接合が設定された **ShakerCobbler** で使えます。
 
 [ワールドでの操作](howtoplay.md#mix)
 
 ### バースプーン { #spoon }
 
-**BarTools/**　`BarSpoon`
+**CocktailTools/**　`BarSpoon`
 
 液に入れてグラスの内壁に沿って回すと、層が混ざります。立てたスプーンに沿わせて別の液を注ぐと、混ざり方や泡立ちを抑えられます。VRでは液面をすくって空いた手の甲に滴を移し、その手を口元へ運ぶと味見できます。デスクトップでは開いたグラスを狙って左クリックを長押しするとステア、Q でスプーンをグラスに残し、味見の表示で E を押すと液面付近の味と香りが分かります。味見では器の液量は減りません。
 
@@ -794,7 +792,7 @@ VRではキャップを持って Use を押すと細い注ぎ口が開きます�
 
 ### カクテルストレーナー { #strainer }
 
-**BarTools/**　`CocktailStrainer`
+**CocktailTools/**　`CocktailStrainer`
 
 **注ぐ側**のシェーカーやグラスの口に穴あき板を掛けてから傾けます。液は通り、氷や果物は注ぐ側に残ります。果肉を含む液はこされ、果肉に由来する粘りも減ります。
 
@@ -816,7 +814,7 @@ VRではキャップを持って Use を押すと細い注ぎ口が開きます�
 
 ### 茶こし { #sieve }
 
-**BarTools/**　`TeaStrainer`
+**CocktailTools/**　`TeaStrainer`
 
 **受ける側**のグラスの開口部に網を載せるか、その少し上に持って注ぎます。果肉の入った果汁が網を通ると、受けた液の果肉とそれに由来するとろみが減ります。グラスも網も立てて、網をグラスの口付近で放すと上に載り、グラスと一緒に動かせます。
 
@@ -840,7 +838,7 @@ VRではキャップを持って Use を押すと細い注ぎ口が開きます�
 
 ### ペストル { #pestle }
 
-**BarTools/**　`CocktailPestle`
+**CocktailTools/**　`CocktailPestle`
 
 適した果物やミントを先に開いた器の中に入れます。ペストルの平らな先端で器の底や内壁に押し付けると、押された素材が果汁またはミント液に変わり、器に加わります。先端を持ち上げて次の素材を押すと、順に加工できます。
 
@@ -863,7 +861,7 @@ VRでは、先端が素材に触れたところで Use を押してもつぶせ�
 
 ### ピンセット { #tweezers }
 
-**BarTools/**　`CocktailTweezers`
+**CocktailTools/**　`CocktailTweezers`
 
 手の代わりに先端で果物やミントをつかみ、飾りの向きと位置を決められます。
 
@@ -887,7 +885,7 @@ VRでは、先端が素材に触れたところで Use を押してもつぶせ�
 
 ### ストロー { #straws }
 
-`BarTools/Straw` · `BarTools/Straws/StrawCharcoal` · `BarTools/Straws/StrawCoralSpiral` · `BarTools/Straws/StrawGrapeSpiral` · `BarTools/Straws/StrawIvory` · `BarTools/Straws/StrawJade` · `BarTools/Straws/StrawLightBlue` · `BarTools/Straws/StrawMintPinstripe` · `BarTools/Straws/StrawPink` · `BarTools/Straws/StrawRaspberrySpiral` · `BarTools/Straws/StrawSodaSpiral` · `BarTools/Straws/StrawWhite` · `BarTools/Straws/StrawYellow`
+`CocktailTools/Straw` · `CocktailTools/Straws/StrawCharcoal` · `CocktailTools/Straws/StrawCoralSpiral` · `CocktailTools/Straws/StrawGrapeSpiral` · `CocktailTools/Straws/StrawIvory` · `CocktailTools/Straws/StrawJade` · `CocktailTools/Straws/StrawLightBlue` · `CocktailTools/Straws/StrawMintPinstripe` · `CocktailTools/Straws/StrawPink` · `CocktailTools/Straws/StrawRaspberrySpiral` · `CocktailTools/Straws/StrawSodaSpiral` · `CocktailTools/Straws/StrawWhite` · `CocktailTools/Straws/StrawYellow`
 
 色やしま模様が違うストローは、飲み方が共通です。下端が液に浸かる深さでグラスに挿し、上端へ口を近づけると、グラスを傾けずに飲めます。下端が液面から出ると吸えなくなります。粉を付けたグラスでも口が縁に触れないため、ストローを使った分だけ液量が減り、縁取りは残ります。
 
@@ -911,7 +909,7 @@ VRでは手に持ったままストローの下端を液中に保っても飲め
 
 ### バーナー { #burner }
 
-**BarTools/**　`FireBurner`
+**CocktailTools/**　`FireBurner`
 
 手に持って Use を押している間だけ先端に炎が出ます。開いた器の表面に近づけると、上層のアルコール度数が20%以上の飲み物に着火できます。ボタンを離すとバーナーの火は消えます。着火した飲み物は表面のアルコールを消費し、度数が10%まで下がるか、対応するふたを閉じると消えます。
 
@@ -942,7 +940,7 @@ VRでは手に持ったままストローの下端を液中に保っても飲め
 
 ### 粉の振り出し容器 { #powders }
 
-**BarTools/PowderShakers/**　`CinnamonDispenser` · `CocoaDispenser` · `NutmegDispenser` · `SaltDispenser` · `SugarDispenser`
+**CocktailTools/PowderShakers/**　`PowderShakerCinnamon` · `PowderShakerCocoa` · `PowderShakerNutmeg` · `PowderShakerSalt` · `PowderShakerSugar`
 
 穴から塩・砂糖・ココア・シナモン・ナツメグを少しずつ振り出す道具です。飲み物へ加えると中身の味・香りが変わります。塩や砂糖でグラスの縁を飾るときは、粉の入った皿を使います。
 
@@ -966,7 +964,7 @@ VRでは手に持ったままストローの下端を液中に保っても飲め
 
 ### 塩皿・砂糖皿 { #dishes }
 
-**BarTools/**　`SaltDish` · `SugarDish`
+**CocktailTools/**　`DishSalt` · `DishSugar`
 
 塩皿・砂糖皿には約14.7 mLの粉が入っています。机に水平に置き、上を空け、隣に空の対応グラスを置きます。VRではグラスを逆さにし、縁を粉に当てます。少し傾けて片側だけ触れさせると、その側だけに粒が付きます。接触した状態でグラスを回すと、粉が付く範囲が広がります。
 
@@ -1078,7 +1076,7 @@ VRではカードが本や器に触れていない場所で Use を押しても�
 
 ### 記入済みカード { #author-cards }
 
-`Extras/DrinkCard/DrinkCardAuthor` · `Extras/DrinkCard/Authored/DrinkCard_Mojito` · `Extras/DrinkCard/Authored/DrinkCard_Shandy` · `Extras/DrinkCard/Authored/DrinkCard_Vodka_Collins`
+`Extras/DrinkCard/DrinkCardAuthor` · `Extras/DrinkCard/Authored/DrinkCardMojito` · `Extras/DrinkCard/Authored/DrinkCardShandy` · `Extras/DrinkCard/Authored/DrinkCardVodkaCollins`
 
 DrinkCardAuthor はワールド作者が内容を設定する読取専用カードの元です。Authored のモヒート、シャンディ、ウォッカコリンズには飲み物があらかじめ記録されています。口の開いた空のグラスと一緒に置くと、すぐに作成または再現できます。回収後も作者が設定した内容で元の位置に戻り、来場者が書き換えることはできません。
 
@@ -1104,9 +1102,9 @@ DrinkCardAuthor はワールド作者が内容を設定する読取専用カー�
 
 ### 温冷プレート { #plates }
 
-**Extras/TemperaturePlate/**　`HeatPlate` · `CoolPlate`
+**Extras/TemperaturePlate/**　`PlateHeat` · `PlateCool`
 
-HeatPlate は60 °C、CoolPlate は4 °Cに向けて、プレートに置いた器の飲み物の温度を徐々に変えます。器を載せたまま味センサーで測ると経過を読めます。途中で温冷台から器を移すこともできます。
+PlateHeat は60 °C、PlateCool は4 °Cに向けて、プレートに置いた器の飲み物の温度を徐々に変えます。器を載せたまま味センサーで測ると経過を読めます。途中で温冷台から器を移すこともできます。
 
 温度が変化する設定の飲み物は、台から降ろすと室温の25 °Cに徐々に近づきます。中身が50 °Cを超えると湯気、20 °C未満では冷気が見えます。温度は感じる味にも影響します。
 
@@ -1334,7 +1332,7 @@ Unity の **Irise > 器と小物 > 模様のスプレー** で柄を選び、プ
 
 振り出し容器から粉が落ちるときに粒を表示する部品です。何の粉がどの量だけ入るかは、振り出した容器と受ける器で決まります。
 
-**BarTools/PowderShakers/**　`PowderDispenserBase`
+**_Parts/**　`PowderShakerBase`
 
 粉穴の向きと振る動きを判定する共通の容器です。ワールドに塩・砂糖・香辛料を置くときは、同じフォルダーにある素材名の付いた完成品を選びます。
 
@@ -1376,25 +1374,27 @@ RespawnButton は対象の返却予告の開始、RespawnFeature は返却の待
 
 **Assets/IriseGourmetPrefabs/Model/**　`IGP_IceTongsTemp`
 
-アイストングの外観を作るモデルです。氷をつかむ判定と操作を備えた完成品は Ice/IceTongs です。
+アイストングの外観を作るモデルです。氷をつかむ判定と操作を備えた完成品は CocktailTools/Ice/IceTongs です。
 
 ## ファイル名が違う場合
 
 左は配布済みβ1、右は同じアセットの整理後の名前です。使用中の Project にある方を選びます。
 
+名前が同じでフォルダーだけ変わったものは表に載せていません。`Bottles/` は `DrinkSupply/` の下の瓶の形ごとのフォルダー、`Pitchers/` は `DrinkSupply/Pitcher/`、`BarTools/` は `CocktailTools/`、`Ice/` は `CocktailTools/Ice/`、`Fruits/Garnish/` は `Garnish/`、`Fruits/Trays/` は `Garnish/Trays/`、ゴミ箱は `Cans/` です。
+
 | β1 | 整理後 |
 | --- | --- |
-| `BarTools/Jigger` | `BarTools/Jigger30_60` |
-| `BarTools/PowderShakers/CinnamonDispenser` | `BarTools/PowderShakers/PowderShakerCinnamon` |
-| `BarTools/PowderShakers/CocoaDispenser` | `BarTools/PowderShakers/PowderShakerCocoa` |
-| `BarTools/PowderShakers/NutmegDispenser` | `BarTools/PowderShakers/PowderShakerNutmeg` |
+| `BarTools/Jigger` | `CocktailTools/Jigger30_60` |
+| `BarTools/PowderShakers/CinnamonDispenser` | `CocktailTools/PowderShakers/PowderShakerCinnamon` |
+| `BarTools/PowderShakers/CocoaDispenser` | `CocktailTools/PowderShakers/PowderShakerCocoa` |
+| `BarTools/PowderShakers/NutmegDispenser` | `CocktailTools/PowderShakers/PowderShakerNutmeg` |
 | `BarTools/PowderShakers/PowderDispenserBase` | `_Parts/PowderShakerBase` |
-| `BarTools/PowderShakers/SaltDispenser` | `BarTools/PowderShakers/PowderShakerSalt` |
-| `BarTools/PowderShakers/SugarDispenser` | `BarTools/PowderShakers/PowderShakerSugar` |
-| `BarTools/SaltDish` | `BarTools/DishSalt` |
-| `BarTools/SugarDish` | `BarTools/DishSugar` |
+| `BarTools/PowderShakers/SaltDispenser` | `CocktailTools/PowderShakers/PowderShakerSalt` |
+| `BarTools/PowderShakers/SugarDispenser` | `CocktailTools/PowderShakers/PowderShakerSugar` |
+| `BarTools/SaltDish` | `CocktailTools/DishSalt` |
+| `BarTools/SugarDish` | `CocktailTools/DishSugar` |
 | `BarTools/ThreePieceShaker/Body` | `_Parts/ShakerCobbler/Body` |
-| `BarTools/ThreePieceShaker/ThreePieceShaker` | `BarTools/ShakerCobbler` |
+| `BarTools/ThreePieceShaker/ThreePieceShaker` | `CocktailTools/ShakerCobbler` |
 | `Extras/DrinkCard/Authored/DrinkCard_Mojito` | `Extras/DrinkCard/Authored/DrinkCardMojito` |
 | `Extras/DrinkCard/Authored/DrinkCard_Shandy` | `Extras/DrinkCard/Authored/DrinkCardShandy` |
 | `Extras/DrinkCard/Authored/DrinkCard_Vodka_Collins` | `Extras/DrinkCard/Authored/DrinkCardVodkaCollins` |
@@ -1413,5 +1413,5 @@ RespawnButton は対象の返却予告の開始、RespawnFeature は返却の待
 | `Fruits/Garnish/StrawberryHalf_Visual` | `_Parts/Garnish/StrawberryHalf_Visual` |
 | `Fruits/Garnish/Strawberry_Visual` | `_Parts/Garnish/Strawberry_Visual` |
 | `Fruits/Garnish/VanillaIceCream_Visual` | `_Parts/Garnish/VanillaIceCream_Visual` |
-| `Ice/CrushedIceBucket` | `Ice/IceBucketCrushed` |
-| `Ice/IceCubeBucket` | `Ice/IceBucketCube` |
+| `Ice/CrushedIceBucket` | `CocktailTools/Ice/IceBucketCrushed` |
+| `Ice/IceCubeBucket` | `CocktailTools/Ice/IceBucketCube` |
