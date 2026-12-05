@@ -8,6 +8,8 @@ template: howto-en.html
 
 Choose a topic and use its VR or desktop table. In VR, **Grab** picks up a tool, **Use** operates it and **Interact** activates a world control such as a lever.
 
+In-world text follows your VRChat language setting. It uses Japanese when Japanese is selected and English for other languages.
+
 [Pick up, use and put down a tool](#basic) · [Pour, spill and sip](#pour) ・ [Use a tap, dispenser or champagne tower](#dispense) ・ [Measure a pour](#measure) ・ [Stir layers or shake](#mix) ・ [Strain pulp and retain ice or fruit](#strain) ・ [Add, shave and melt ice](#ice) ・ [Garnish, muddle and eat](#fruit) ・ [Sprinkle powder or coat a rim](#powder) ・ [Taste a sample or inspect a flavour](#taste) ・ [Warm, cool or ignite a drink](#temp) ・ [Look up recipes and bring ingredients](#recipes) ・ [Identify, record or reproduce a drink](#cards) ・ [Toss and catch](#flair) ・ [Clear the mat, use a bin or return an item](#return)
 
 ## Pick up, use and put down a tool { #basic }
@@ -48,7 +50,7 @@ Choose a topic and use its VR or desktop table. In VR, **Grab** picks up a tool,
 | Hold a closed bottle or sealed can | Press Use | Opens the cap or tab. Repeat to close a resealable bottle. A can stays open until returned. |
 | Hold a bottle, pitcher or open can above a glass | Tilt the outlet towards the opening | Liquid enters the glass and the level rises. Missing the opening spills the stream. |
 | A pouring vessel | Turn it upright | The stream stops. |
-| Hold a glass or can containing a drink | Bring the open rim to your mouth and tilt it towards you | You take a sip. A finite vessel loses volume. |
+| Hold a filled glass, beer can or unlimited can | Bring the open rim to your mouth and tilt it towards you | You take a sip. A finite vessel loses volume. |
 | A sealed carbonated can | Shake, then press Use | Built-up foam can spray out as the tab opens. |
 | A straw and a filled glass | Lower the tip into the drink and release | The straw stays in the vessel. Lower it if the tip sits above the liquid. |
 | A straw with its lower tip submerged | Keep your mouth near its upper end | You sip gradually with the glass upright. |
@@ -66,7 +68,7 @@ Choose a topic and use its VR or desktop table. In VR, **Grab** picks up a tool,
 | Aim a bottle or pitcher at the opening until “pour” appears | Hold left-click | Fills the glass. At the “spill” prompt the stream misses it. |
 | Aim a glass or can at another opening until the Q pour prompt appears | Hold Q | Pours from a drink-first vessel into the targeted vessel. |
 | Finish pouring or correct a spill | Release the left button or Q | Stops the flow so you can aim again. |
-| Hold a glass or can containing a drink | Left-click at “drink” | You take a sip. A finite vessel loses volume. |
+| Hold a filled glass, beer can or unlimited can | Left-click at “drink” | You take a sip. A finite vessel loses volume. |
 | A pour-first pickup showing “Press Q to drink” | Press Q | Takes a sip from that pickup. |
 | A straw and a filled glass | Aim at the opening and left-click at the placement prompt | The straw stays in the vessel. Lower it if the tip sits above the liquid. |
 | A straw with its lower tip submerged | Move your avatar’s head near the upper end | You sip gradually with the glass upright. |
@@ -74,7 +76,7 @@ Choose a topic and use its VR or desktop table. In VR, **Grab** picks up a tool,
 | Vessels with a clink sound | Move the held vessel into contact with another | The vessels clink. The pitch depends on the amount of liquid in the vessel. |
 | A spoon or straw standing in the receiving glass | Position the stick in the stream, aim the bottle at the opening and hold left-click | A stream that runs along the stick mixes more gently and produces less foam. |
 
-Stock beer bottles and pitchers supply repeat pours. Cans come in finite and unlimited versions.
+Stock beer bottles and pitchers supply repeat pours. Beer cans lose liquid when you sip or pour. Cola and energy drink cans lose liquid when poured. To taste them, pour into a glass and drink from it. Apple cider, ginger ale and sparkling water cans have unlimited contents.
 
 ![Beer can viewed from above. Left, sealed. Right, tab opened.](photos/can-tabs.webp)
 
@@ -156,6 +158,8 @@ Prefab reference　[Measuring jiggers](contents.md#jigger)
 | A sealed shaker | Shake by hand | Mixes the ingredients. |
 | Open a two-piece shaker | Hold a piece in each hand and pull apart | Opens the wide mouth for pouring. |
 | The body, strainer and cap of a three-piece shaker | Fill the open body, then fit the strainer and cap | Seals the assembly for shaking. Remove just the cap to open the narrow outlet. |
+| A three-piece shaker that needs more ingredients | Grab the strainer, press Use and move it away from the body. | The wide opening accepts liquid and ice. A cap still attached to the strainer comes off with it. |
+| The cap or strainer of a three-piece shaker | Grab the part and press Use. Release it at its seat to reattach it. | Removing the cap opens the narrow outlet. Removing the strainer opens the body for ingredients and ice. |
 
 ### Desktop { #mix-desktop }
 
@@ -168,6 +172,7 @@ Prefab reference　[Measuring jiggers](contents.md#jigger)
 | Open a two-piece shaker | Hold the body and press E at the lid prompt | Opens the wide mouth for pouring. |
 | A three-piece body with its strainer fitted | Hold the body near the matching cap and press E at the lid prompt | Toggles the cap. With the cap open, pour through the strainer’s neck. |
 | Rotate the shaker body manually | Hold the middle mouse button and move the mouse | Manual rotation suspends assisted pouring and shaking. |
+| A closed three-piece shaker that needs more ingredients | Hold the body, press E to open the cap, then put the body down. Left-click to pick up the strainer, release the button, then click again and move the strainer away. | The wide opening is exposed so you can add liquid and ice. |
 
 ![The two tins at left form the two-piece shaker. At right is the assembled three-piece shaker with its cap on.](photos/shakers.webp)
 
@@ -185,6 +190,7 @@ Prefab reference　[Two-piece shaker](contents.md#shaker) · [Three-piece shaker
 |---|---|---|
 | Cocktail strainer and **pouring vessel** | Seat the perforated plate in the opening and release | When you pour, ice and fruit stay behind and pulp is filtered out. |
 | Tea strainer and **receiving glass** | Release the basket at the rim or hold it above the opening while pouring | Liquid passing through the mesh loses pulp and some of its thickness. |
+| A tea or cocktail strainer seated on a vessel | Pick up the handle and lift it away. | The strainer detaches and can be moved to another vessel. |
 
 ### Desktop { #strain-desktop }
 
@@ -192,6 +198,7 @@ Prefab reference　[Two-piece shaker](contents.md#shaker) · [Three-piece shaker
 |---|---|---|
 | Cocktail strainer and **pouring vessel** | Aim the strainer at the opening and left-click at the attachment prompt | When you pour, ice and fruit stay behind and pulp is filtered out. |
 | Tea strainer and **receiving glass** | Aim the tea strainer at the open glass and left-click to attach | Liquid passing through the mesh loses pulp and some of its thickness. |
+| A tea or cocktail strainer seated on a vessel | Aim at the handle and left-click to pick it up. | The strainer detaches and can be moved to another vessel. |
 
 ![Left, perforated plate on the source vessel. Right, mesh basket on the receiving glass. Both are shown in position.](photos/strainers.webp)
 
@@ -211,6 +218,7 @@ Prefab reference　[Cocktail strainer](contents.md#strainer) · [Tea strainer](c
 | Loaded tongs and a glass | Move the tips into the glass and press Use again | Places the ice in the vessel. It floats in liquid and travels with the glass. |
 | A piece of ice held directly | Release inside the vessel | Places the ice directly into the vessel. |
 | An ice pick and a piece of ice | Strike with the prongs or touch and press Use | Each hit reduces the diameter by 1%, down to the minimum size. |
+| A glass with floating ice or fruit and a receiving vessel | Remove any strainer and tilt the glass over the receiving opening | Ice or fruit that fits through both openings can travel with the liquid. |
 
 ### Desktop { #ice-desktop }
 
@@ -220,6 +228,7 @@ Prefab reference　[Cocktail strainer](contents.md#strainer) · [Tea strainer](c
 | Loaded tongs and a glass | Aim at the opening and left-click at “add ice” | Places the ice in the vessel. It floats in liquid and travels with the glass. |
 | A piece of ice held directly | Aim the placement marker inside the vessel and left-click | Places the ice directly into the vessel. |
 | An ice pick and a piece of ice | Aim the diamond at the ice and left-click | Each hit reduces the diameter by 1%, down to the minimum size. |
+| A glass with floating ice or fruit and a receiving vessel | Remove any strainer, aim at the opening and hold Q at the pour prompt | Ice or fruit that fits through both openings can travel with the liquid. |
 
 Ice melts in drinks warmer than 4 °C. The meltwater joins the drink and cools it.
 
@@ -242,6 +251,8 @@ Prefab reference　[Round ice](contents.md#round-ice) · [Ice buckets](contents.
 | A garnish held directly | Release at the desired placement | Places the garnish at the selected position. |
 | Fruit or mint in a vessel and a muddler | Press the ingredient against the bottom or inner wall | The targeted ingredient turns into juice or mint liquid. |
 | An edible garnish in your hand | Bring it to your mouth | Leaves the garnish’s taste in your mouth. The eaten item returns after its configured delay. |
+| Fruit on the rim of a held glass | Bring the garnish to your mouth or another player’s mouth. | The fruit disappears from the rim. The person who ate it tastes it. |
+| Fruit or mint inside a vessel and a muddler | Touch the ingredient with the flat end and press Use. | The ingredient disappears and its juice or mint liquid is added to the vessel. |
 
 ### Desktop { #fruit-desktop }
 
@@ -252,6 +263,7 @@ Prefab reference　[Round ice](contents.md#round-ice) · [Ice buckets](contents.
 | A garnish held directly | Aim at the inside or rim marker and left-click | Places the garnish at the selected position. |
 | Fruit or mint in a vessel and a muddler | Aim the diamond at the ingredient and left-click at “crush” | The targeted ingredient turns into juice or mint liquid. |
 | An edible garnish in your hand | Aim away from placement targets and hold left-click | Leaves the garnish’s taste in your mouth. The eaten item returns after its configured delay. |
+| Fruit another player is holding or serving on the rim of a held glass | Move your avatar’s mouth to the fruit. | You can eat the fruit directly and taste it. |
 
 Prefab reference　[Fruit and mint](contents.md#garnishes) · [Garnish tweezers](contents.md#tweezers) · [Muddler](contents.md#pestle) · [Garnish trays](contents.md#trays)
 
@@ -268,6 +280,8 @@ Powder on the rim is visible as grains where the glass touched the dish. Sprinkl
 ![The glass upright after dipping. White crystals remain only on the near edge that touched the salt.](photos/rim-result.webp)
 
 *The glass upright after dipping. White crystals remain only on the near edge that touched the salt.*
+
+[Spray patterns and flavours (Japanese reference)](contents.md#surface-patterns)
 
 ### VR { #powder-vr }
 
@@ -305,6 +319,8 @@ Prefab reference　[Powder shakers](contents.md#powders) · [Rimming dishes](con
 | The hand carrying the sample | Bring the back of that hand to your mouth | Displays the sample’s taste and aroma. |
 | The probe on the taste sensor | Move the probe towards a liquid layer, the rim or your own mouth | Reads the layer’s flavour, aroma and temperature, the coating on the rim, or the taste left in your mouth. A dash means no reading. |
 | A live sensor reading | Press Use | Switches to HOLD to freeze the reading. Repeat to return to LIVE. |
+| Powder in a container | Hold the sensor and point its tip at the powder. | The display reads POWDER and shows its taste and aroma. |
+| An open vessel containing a drink | Bring the opening to your mouth and keep it at a non-pouring angle for a moment | An aroma effect appears without consuming liquid. |
 
 ### Desktop { #taste-desktop }
 
@@ -313,6 +329,7 @@ Prefab reference　[Powder shakers](contents.md#powders) · [Rimming dishes](con
 | Aim a bar spoon at a drink with its lid or strainer removed | Press E at the taste prompt | Displays surface taste and aroma without reducing the drink volume. |
 | The probe on the taste sensor | Position the held probe at the sample point | Reads the layer’s flavour, aroma and temperature, the coating on the rim, or the taste left in your mouth. A dash means no reading. |
 | A live sensor reading | Left-click | Switches to HOLD to freeze the reading. Repeat to return to LIVE. |
+| Powder in a container | Hold the sensor and aim its tip at the powder. | The display reads POWDER and shows its taste and aroma. |
 
 ![Taste sensor display. Check the sampled location and whether the reading is live or held.](photos/sensor.webp)
 
@@ -332,6 +349,8 @@ Prefab reference　[Bar spoon](contents.md#spoon) · [Taste sensor](contents.md#
 | A burner and an exposed drink surface | Hold Use and bring the tip to the surface | Produces a flame at the tip. A surface layer of at least 20% alcohol can ignite. |
 | A lit burner | Release Use | Extinguishes the burner. A lit drink consumes surface alcohol and goes out at 10%. |
 | A lit drink with a closable lid | Close the lid | Extinguishes the drink. |
+| A filled glass or a closed finite can | Hold Use and direct the burner flame at the side of the container. | The drink warms up. Check its temperature with the taste sensor. |
+| A virtual flame on a drink | Touch the surface flame with an empty avatar hand or fingertip | The flame goes out and the drink stops burning. |
 
 ### Desktop { #temp-desktop }
 
@@ -341,6 +360,7 @@ Prefab reference　[Bar spoon](contents.md#spoon) · [Taste sensor](contents.md#
 | A burner and an exposed drink surface | Hold left-click and bring the tip to the surface | Produces a flame at the tip. A surface layer of at least 20% alcohol can ignite. |
 | A lit burner | Release the left button | Extinguishes the burner. A lit drink consumes surface alcohol and goes out at 10%. |
 | A lit drink with a closable lid | Press E to open separately, or start drinking or pouring to open automatically | Extinguishes the drink. |
+| A filled glass or a closed finite can | Hold the left mouse button with the burner aimed at the side of the container. | The drink warms up. Check its temperature with the taste sensor. |
 
 Prefab reference　[Heating and cooling plates](contents.md#plates) · [Burner](contents.md#burner)
 
@@ -356,6 +376,7 @@ Prefab reference　[Heating and cooling plates](contents.md#plates) · [Burner](
 | The book’s search field, ingredient filters and page controls | Enter text or press a page control | Changes the results. Clear filters, page through matches or select an alternative recipe. |
 | Bring Ingredients on the selected recipe | Press the book button | Free stock and tools move to the nearby mat. A dotted line marks items in use. A message identifies missing stock. |
 | The edge grip of a movable mat | Grab and lift the grip | Carries eligible items resting on the mat. The stock mat is fixed. |
+| Open recipe book and a blank drink card | Hold the book and the card in separate hands. Press Use with the hand holding the book. | The recipe on the open page is copied to the card in your other hand. |
 
 ### Desktop { #recipes-desktop }
 
@@ -387,11 +408,11 @@ Prefab reference　[Recipe book](contents.md#book) · [Bar mat](contents.md#mat)
 | A blank card and the recipe book | Touch the card to the open book and press Use | Copies the displayed recipe to the card. |
 | A recorded card’s mode switch | Press the card’s mode button | Switches between Make and Reproduce. Authored read-only cards also support these modes. |
 | A card in Make mode and an eligible empty glass | Touch the card to the glass and press Use | Makes the saved drink. The result reports limitations such as capacity or stock. Use an open glass free of liquid and rim coating. |
-| A card in Reproduce mode and a glass | Touch the target glass and press Use | Starts or ends reproduction. As you add ingredients yourself, the hints panel tracks progress. |
-| The Reproduce hints panel | Press Bring Ingredients | Brings the required stock. Put Away returns the items moved by that call. |
+| A card in Reproduce mode and a glass | Touch the target glass and press Use | Starts or ends reproduction. As you add ingredients yourself, the display below the hints shows how far you are from the target and which flavours are missing. |
 | The card’s drink password | Press the button on the back | Shows a recorded drink as text. A writable blank card can import this text. |
 | The password text field | Use Copy or Paste on the VRChat keyboard. Press the import button to load | A valid string loads the drink onto the blank card for making or reproducing. An incomplete string shows an error. |
 | Your own avatar with the drink Contact Sender and a blank card | Choose the drink in the avatar menu and bring the held card to the sender | The card shows reception progress and stores the selected drink. Read-only and recorded cards keep their contents. |
+| A glass in Reproduce mode and a card with the same drink | Touch the card to the glass and press Use. | Reproduction ends. The ingredients already added stay in the glass. |
 
 ### Desktop { #cards-desktop }
 
@@ -402,11 +423,11 @@ Prefab reference　[Recipe book](contents.md#book) · [Bar mat](contents.md#mat)
 | A blank card and the recipe book | Aim the card at the book and left-click | Copies the displayed recipe to the card. |
 | A recorded card’s mode switch | Hold the card and press Q | Switches between Make and Reproduce. Authored read-only cards also support these modes. |
 | A card in Make mode and an eligible empty glass | Aim at the empty glass and left-click | Makes the saved drink. The result reports limitations such as capacity or stock. Use an open glass free of liquid and rim coating. |
-| A card in Reproduce mode and a glass | Aim at the glass and left-click | Starts or ends reproduction. As you add ingredients yourself, the hints panel tracks progress. |
-| The Reproduce hints panel | Left-click Bring Ingredients | Brings the required stock. Put Away returns the items moved by that call. |
+| A card in Reproduce mode and a glass | Aim at the glass and left-click | Starts or ends reproduction. As you add ingredients yourself, the display below the hints shows how far you are from the target and which flavours are missing. |
 | The card’s drink password | Hold the card and press E | Shows a recorded drink as text. A writable blank card can import this text. |
 | The password text field | Copy with Ctrl+C or paste with Ctrl+V. Click the import button to load | A valid string loads the drink onto the blank card for making or reproducing. An incomplete string shows an error. |
 | Your own avatar with the drink Contact Sender and a blank card | Select the drink in the avatar menu and bring the sender and held card into contact | The card shows reception progress and stores the selected drink. Read-only and recorded cards keep their contents. |
+| A glass in Reproduce mode and a card with the same drink | Hold the card, aim at the glass and left-click. If the highlight moves to another glass, check the highlight and click again. | Reproduction ends in the selected glass. Its contents stay in place. |
 
 ![A recorded card shows the drink's name and liquid bands.](photos/cards.webp)
 
@@ -422,9 +443,10 @@ Prefab reference　[Drink card](contents.md#card) · [Authored cards](contents.m
 
 | Target or condition | Button or motion | Result |
 |---|---|---|
-| A flair-enabled bottle or shaker | Toss upwards and twist the wrist as you release | The pickup spins. A higher or cross-body toss can be caught with the other hand. |
+| A flair-enabled vessel, such as a glass, bottle, can or shaker | Toss upwards and twist the wrist as you release | The pickup spins. A higher or cross-body toss can be caught with the other hand. |
 | The returning pickup | Grab it on its path and pour towards a nearby glass | The pour can receive up to 30 degrees of aim assistance after a flair catch. Setting the pickup down ends the sequence. |
 | A compatible vessel on a supported countertop | Keep the vessel upright and release it with a sideways motion along the surface | The vessel slides across the counter and can be caught. |
+| A flair-enabled vessel | Release with a quick wrist spin for a low flip, or toss upwards more strongly for a cross throw | A low spin stays near the releasing hand. A high toss arcs to the other side of your body. |
 
 ### Desktop { #flair-desktop }
 
@@ -443,25 +465,28 @@ Prefab reference　[Spirits](contents.md#spirits) · [Two-piece shaker](contents
 
 | Target or condition | Button or motion | Result |
 |---|---|---|
-| Put Away on the book or card | Press the button | Returns items from that call to their original shelves. Held items stay in their player’s hand. |
+| Put Away on the recipe book | Press the button | Returns items from that call to their original shelves. Held items stay in their player’s hand. |
 | Stock and tools resting on the mat | Press the mat’s return button | Returns eligible items whoever called them and displays the count. A returned shaker’s contents reset too. |
 | A used can or card at a bin opening | Release at the opening or throw it in | The item returns home after the effect. Even a partly used can returns sealed. A writable card clears. An authored card restores its original drink. |
 | A pickup with timed return enabled | Move it and release it on the table | A warning begins roughly 12 seconds before return. Eligible items travel via the nearest bin, or directly home if there is no bin. |
 | A pickup showing its return warning | Grab | Cancels the warning so you can keep using the pickup. |
 | A vessel configured for upside-down return | Move it from home, invert it and release | Starts the return warning. |
-| An installation with a return button | Interact with the button | Starts the warning. Press the same button again during the warning to cancel. |
+| The tower or whole-display return button on ALLInOne | Interact with the button | Starts return warnings for that group. Pick up an item during its warning to keep using it. |
+| Top glass of the supplied champagne tower | Hold it for more than half a second, turn it upside down and release it clear of any supporting surface. | Eligible tower glasses show a return warning and go back to their places in the tower. |
+| A can flying towards a bin | Grab it along its flight path before it reaches the bin. | Catching it cancels the return and preserves the tab and contents. The final part of the flight cannot be caught. |
 
 ### Desktop { #return-desktop }
 
 | Target or condition | Button or motion | Result |
 |---|---|---|
-| Put Away on the book or card | Left-click the button | Returns items from that call to their original shelves. Held items stay in their player’s hand. |
+| Put Away on the recipe book | Left-click the button | Returns items from that call to their original shelves. Held items stay in their player’s hand. |
 | Stock and tools resting on the mat | Left-click the mat’s return button | Returns eligible items whoever called them and displays the count. A returned shaker’s contents reset too. |
 | A used can or card at a bin opening | Carry it to the opening and right-click to drop | The item returns home after the effect. Even a partly used can returns sealed. A writable card clears. An authored card restores its original drink. |
 | A pickup with timed return enabled | Move it, then right-click to set it down | A warning begins roughly 12 seconds before return. Eligible items travel via the nearest bin, or directly home if there is no bin. |
 | A pickup showing its return warning | Aim at the item and left-click | Cancels the warning so you can keep using the pickup. |
 | A vessel configured for upside-down return | Move it away from home, turn it upside down and right-click to drop | Starts the return warning. |
-| An installation with a return button | Left-click the button | Starts the warning. Press the same button again during the warning to cancel. |
+| The tower or whole-display return button on ALLInOne | Left-click the button | Starts return warnings for that group. Pick up an item during its warning to keep using it. |
+| A can in flight towards a bin | Aim at the can within reach and left-click before it reaches the opening. | Catching it cancels the return. The can cannot be picked up just before it lands. |
 
 The world sets the delay. When the near-owner extension is enabled, remaining close to the item and facing it can postpone the warning.
 

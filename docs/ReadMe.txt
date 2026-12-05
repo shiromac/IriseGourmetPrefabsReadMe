@@ -57,7 +57,7 @@ Unity に Irise メニューがまだない方は、初めての導入・α v1�
 
 ■ 3　缶とゴミ箱を置き、戻り先を試す
 
-1. Cans/CanBeerNama または Cans/CanCola を未使用の缶が並ぶ場所に立てます。客の手が届く所に Extras/TrashBoxPlastic、TrashBoxSteel、TrashBoxWood のいずれかを置き、投入口の上を空けます。個別の缶とゴミ箱を Inspector で結び付ける作業はありません。
+1. Cans/CanBeerNama を未使用の缶が並ぶ場所に立てます。客の手が届く所に Extras/TrashBoxPlastic、TrashBoxSteel、TrashBoxWood のいずれかを置き、投入口の上を空けます。個別の缶とゴミ箱を Inspector で結び付ける作業はありません。
 2. 缶を棚から取り、次の表で注ぐ操作と回収を確認します。ここで使う缶は容量350 mL、初期量320 mLです。
 
 確認すること＝缶を開ける　VR のボタン・動作＝缶を持って Use　デスクトップのボタン・動作＝左クリックで持ち、ボタンを離して E　確認できる結果＝タブが開き、回収されるまで開いたままになる。
@@ -69,7 +69,7 @@ Unity に Irise メニューがまだない方は、初めての導入・α v1�
 
 Irise > シーン配置物の管理 > リスポーン設定 を開き、Hierarchy の名前や場所で絞ります。個別の行で リスポーン、持ち主が近い間は延長、待ち時間（秒） を確認します。複数に適用する場合は表示件数を確認してから一括適用し、シーンを保存します。標準の単品缶は60秒。スタッフ用セットは1800秒、セルフサービス用セットは60秒が対象の器に設定されています。
 
-試し方 缶を棚から移し、ゴミ箱から離れた机に置いてその場を離れます。自動リスポーンが有効なら、待ち時間の終盤に約12秒の予告が出て返却されます。予告中につかむと中断します。「持ち主が近い間は延長」がオンの場合、持ち主の近くで視線の前にある物は延長されます。ゴミ箱経由を有効にした物は最寄りの箱へ向かい、箱のないワールドでは直接戻ります。逆さでの返却に対応する器は、初期位置から動かし、逆さで手放すと予告が始まります。返却ボタン付きの配置では、ボタンを Interact すると予告開始、予告中にもう一度押すと取り消しです。
+試し方 缶を棚から移し、ゴミ箱から離れた机に置いてその場を離れます。自動リスポーンが有効なら、待ち時間の終盤に約12秒の予告が出て返却されます。予告中につかむと中断します。「持ち主が近い間は延長」がオンの場合、持ち主の近くで視線の前にある物は延長されます。ゴミ箱経由を有効にした物は最寄りの箱へ向かい、箱のないワールドでは直接戻ります。逆さでの返却に対応する器は、初期位置から動かし、逆さで手放すと予告が始まります。ALLInOne の一括返却ボタンは、対象の品の返却予告を開始します。使い続けたい品は予告中につかみます。
 
 ワールドの場外落下は別設定です。VRC Scene Descriptor の Respawn Height – Y と Object Behaviour At Respawn を確認し、落ちた Pickup を初期位置へ戻したい場合は Respawn を選びます。 VRC Scene Descriptor（https://creators.vrchat.com/worlds/components/vrc_scenedescriptor/）
 
@@ -83,6 +83,8 @@ Irise > シーン配置物の管理 > リスポーン設定 を開き、Hierarch
 【02】 ワールドでの操作ガイド
 
 操作したい項目を選ぶと、VR・デスクトップそれぞれの操作表を開けます。VRの Grab はつかむ操作、Use は持った道具を使う操作、Interact はレバーなどを動かす操作です。
+
+手元の操作表示やレシピ本、カードは、各プレイヤーの VRChat の言語設定に合わせて表示されます。日本語を選ぶと日本語、それ以外では英語です。
 
 ■ 道具を持つ・使う・置く
 
@@ -112,7 +114,7 @@ VRChat 公式のキーボード・マウス操作（https://docs.vrchat.com/docs
 対象・条件＝閉じた瓶・未開封の缶を持つ　操作ボタン・動作＝Use を押す　起こること＝栓やタブが開く。閉められる瓶は再操作で閉じる。缶のタブは回収まで開いたまま。
 対象・条件＝瓶・ピッチャー・開いた缶をグラスの上に持つ　操作ボタン・動作＝注ぎ口をグラスの口へ向けて傾ける　起こること＝液がグラスに入り、液面が上がる。口を外すと液がこぼれる。
 対象・条件＝注いでいる器　操作ボタン・動作＝手で起こす　起こること＝液の流れが止まる。
-対象・条件＝飲み物の入ったグラス・缶を持つ　操作ボタン・動作＝開いた飲み口を自分の口元で手前へ傾ける　起こること＝飲み物を飲む。有限の器では残量が減る。
+対象・条件＝グラス・ビール缶・中身が尽きない缶を持つ　操作ボタン・動作＝開いた飲み口を自分の口元で手前へ傾ける　起こること＝飲み物を飲む。有限の器では残量が減る。
 対象・条件＝未開封の炭酸缶　操作ボタン・動作＝振ってから Use で開ける　起こること＝泡が十分にたまっていると開封時に噴き出す。
 対象・条件＝ストローを飲み物入りのグラスへ入れる　操作ボタン・動作＝下端を液に浸して手放す　起こること＝ストローが器に残る。下端が液面より上なら深く入れ直す。
 対象・条件＝液に浸かったストロー　操作ボタン・動作＝上端に口を近づけて保つ　起こること＝グラスを立てたまま少しずつ飲める。
@@ -128,7 +130,7 @@ VRChat 公式のキーボード・マウス操作（https://docs.vrchat.com/docs
 対象・条件＝瓶・ピッチャーでグラスの口を狙い「注ぐ」を表示　操作ボタン・動作＝左クリック長押し　起こること＝グラスに注ぐ。「こぼす」の表示で押すと液はグラスを外れる。
 対象・条件＝グラス・缶で別の器の口を狙い「Q 長押しで注ぐ」を表示　操作ボタン・動作＝Q 長押し　起こること＝飲用が主操作の器から、狙った器へ注ぐ。
 対象・条件＝注ぎ終える、または「こぼす」が出たとき　操作ボタン・動作＝押している左ボタンまたは Q を離す　起こること＝注ぐ動作が止まり、別の開口部を狙い直せる。
-対象・条件＝飲み物の入ったグラス・缶を持つ　操作ボタン・動作＝「飲む」の表示で左クリック　起こること＝飲み物を飲む。有限の器では残量が減る。
+対象・条件＝グラス・ビール缶・中身が尽きない缶を持つ　操作ボタン・動作＝「飲む」の表示で左クリック　起こること＝飲み物を飲む。有限の器では残量が減る。
 対象・条件＝「Q で飲む」が表示された注ぐ道具　操作ボタン・動作＝Q を押す　起こること＝道具の中の飲み物を飲む。
 対象・条件＝ストローを飲み物入りのグラスへ入れる　操作ボタン・動作＝器の口を狙い、置き先の表示で左クリック　起こること＝ストローが器に残る。下端が液面より上なら深く入れ直す。
 対象・条件＝液に浸かったストロー　操作ボタン・動作＝上端までアバターの頭を近づける　起こること＝グラスを立てたまま少しずつ飲める。
@@ -136,7 +138,7 @@ VRChat 公式のキーボード・マウス操作（https://docs.vrchat.com/docs
 対象・条件＝乾杯の音が設定された器　操作ボタン・動作＝持った器を別の器に近づけて触れ合わせる　起こること＝器が触れた音が鳴る。中の液量で音の高さが変わる。
 対象・条件＝グラスの中に立てたバースプーンやストロー　操作ボタン・動作＝棒に沿って液が入るように配置し、瓶で開口部を狙って左クリック長押し　起こること＝液が棒に沿って流れると、注いだときの混ざり方や泡立ちが穏やかになる。
 
-ビール瓶・ピッチャーは繰り返し注げます。缶には有限・無限の両方があります。
+ビール瓶・ピッチャーは繰り返し注げます。ビール缶は飲んだ分・注いだ分だけ減ります。コーラ缶・エナジードリンク缶は注ぐと減り、グラスに移して飲めます。アップルサイダー・ジンジャーエール・炭酸水の缶は中身が尽きません。
 
 ■ サーバーから注ぐ・タワーに注ぐ
 
@@ -184,6 +186,8 @@ VRChat 公式のキーボード・マウス操作（https://docs.vrchat.com/docs
 対象・条件＝密閉したシェーカー　操作ボタン・動作＝手に持って振る　起こること＝中の材料が混ざる。
 対象・条件＝2ピース式を開く　操作ボタン・動作＝左右の手で部品を持ち、引き離す　起こること＝本体の広い口から注げる。
 対象・条件＝3ピース式の本体・ストレーナー・キャップ　操作ボタン・動作＝本体の広い口で材料を受け、ストレーナー、キャップの順に合わせる　起こること＝密閉して振れる。キャップだけを外すと細い注ぎ口が開く。
+対象・条件＝材料を追加したい3ピースシェーカー　操作ボタン・動作＝ストレーナーを握って Use を押し、本体から離す　起こること＝本体の広い口から液や氷を入れられる。キャップがストレーナーに付いていれば一緒に外れる。
+対象・条件＝3ピースシェーカーのキャップまたはストレーナー　操作ボタン・動作＝外す部品を持って Use。戻すときは合わせ目に近づけて手放す　起こること＝キャップだけ外すと細い口から注げる。ストレーナーを外すと本体に氷や材料を入れられる。
 
 ■ デスクトップ
 
@@ -194,6 +198,7 @@ VRChat 公式のキーボード・マウス操作（https://docs.vrchat.com/docs
 対象・条件＝2ピース式を開く　操作ボタン・動作＝本体を持ち、開閉表示で E　起こること＝本体の広い口から注げる。
 対象・条件＝ストレーナー装着済みの3ピース本体　操作ボタン・動作＝本体を持ち、キャップが近くにある状態で E　起こること＝キャップが開閉する。外すとストレーナーの細い口から注げる。
 対象・条件＝本体を手動で回す　操作ボタン・動作＝マウス中央ボタンを押しながら動かす　起こること＝手動回転中は自動の注ぎ・シェイクが止まる。
+対象・条件＝密閉した3ピースシェーカーに材料を足す　操作ボタン・動作＝本体を持って E でキャップを開け、本体を置く。ストレーナーを左クリックで持ち、ボタンを離してからもう一度左クリックして離す　起こること＝本体の広い口が開き、液や氷を追加できる。
 
 ■ 果肉を濾す・氷や果物を残す
 
@@ -201,11 +206,13 @@ VRChat 公式のキーボード・マウス操作（https://docs.vrchat.com/docs
 
 対象・条件＝カクテルストレーナーと注ぐ側の器　操作ボタン・動作＝穴あき板を器の口に載せて放す　起こること＝注いでも氷や果物は元の器に残り、果肉が濾される。
 対象・条件＝茶こしと受ける側のグラス　操作ボタン・動作＝網を縁で放すか、注ぐ間は開口部の上に保持する　起こること＝網を通った液の果肉が減り、果肉によるとろみも下がる。
+対象・条件＝グラスに載せた茶こし・カクテルストレーナー　操作ボタン・動作＝道具の柄をつかんで持ち上げる　起こること＝道具がグラスから外れ、別の器へ移せる。
 
 ■ デスクトップ
 
 対象・条件＝カクテルストレーナーと注ぐ側の器　操作ボタン・動作＝ストレーナーで器の口を狙い、取り付け表示で左クリック　起こること＝注いでも氷や果物は元の器に残り、果肉が濾される。
 対象・条件＝茶こしと受ける側のグラス　操作ボタン・動作＝茶こしで開いたグラスの口を狙い、取り付け表示で左クリック　起こること＝網を通った液の果肉が減り、果肉によるとろみも下がる。
+対象・条件＝グラスに載せた茶こし・カクテルストレーナー　操作ボタン・動作＝道具の柄を狙い、左クリックで持つ　起こること＝道具がグラスから外れ、別の器へ移せる。
 
 ■ 氷を入れる・削る・冷やす
 
@@ -215,6 +222,7 @@ VRChat 公式のキーボード・マウス操作（https://docs.vrchat.com/docs
 対象・条件＝氷をつかんだトングとグラス　操作ボタン・動作＝先端を器の中に入れ、もう一度 Use　起こること＝氷が器に入る。液に浮き、器を運ぶと一緒に動く。
 対象・条件＝手に持った氷　操作ボタン・動作＝器の中で手放す　起こること＝トングを使わずに氷を入れられる。
 対象・条件＝アイスピックと氷　操作ボタン・動作＝爪で突く、または先端を当てて Use　起こること＝突くたびに直径が1%ずつ小さくなる。最小サイズに達すると止まる。
+対象・条件＝氷や果物の浮いたグラスと空いた器　操作ボタン・動作＝こし器を外し、受ける器の口に向けてグラスを傾ける　起こること＝両方の口を通る氷や果物が液と一緒に移る。
 
 ■ デスクトップ
 
@@ -222,6 +230,7 @@ VRChat 公式のキーボード・マウス操作（https://docs.vrchat.com/docs
 対象・条件＝氷をつかんだトングとグラス　操作ボタン・動作＝グラスの口を狙い「氷を入れる」で左クリック　起こること＝氷が器に入る。液に浮き、器を運ぶと一緒に動く。
 対象・条件＝手に持った氷　操作ボタン・動作＝置き先の目印を器内に合わせ、左クリック　起こること＝トングを使わずに氷を入れられる。
 対象・条件＝アイスピックと氷　操作ボタン・動作＝氷にひし形を合わせて左クリック　起こること＝突くたびに直径が1%ずつ小さくなる。最小サイズに達すると止まる。
+対象・条件＝氷や果物の浮いたグラスと空いた器　操作ボタン・動作＝こし器を外し、受ける器を狙って「Q 長押しで注ぐ」で Q を長押し　起こること＝両方の口を通る氷や果物が液と一緒に移る。
 
 4 °Cより温かい飲み物では氷が溶けます。溶けた水が飲み物に加わり、温度が下がります。
 
@@ -234,6 +243,8 @@ VRChat 公式のキーボード・マウス操作（https://docs.vrchat.com/docs
 対象・条件＝手で持った飾り　操作ボタン・動作＝取り付けたい位置で放す　起こること＝狙った位置に飾りが付く。
 対象・条件＝器内の果物・ミントとペストル　操作ボタン・動作＝ペストルで素材を底や内壁に押し付ける　起こること＝押した素材が果汁またはミント液に変わる。
 対象・条件＝手で持った食用の果物　操作ボタン・動作＝果物を自分の口に運ぶ　起こること＝食べた素材の味が口に残る。素材は設定時間後に戻る。
+対象・条件＝持ち上げたグラスの縁に付けた果物　操作ボタン・動作＝グラスを動かし、飾りを自分または相手の口元に当てる　起こること＝縁から果物が消え、食べた人の口に味が残る。
+対象・条件＝器の中の果物・ミントとペストル　操作ボタン・動作＝先端の平らな面を素材に当てたまま Use　起こること＝先端に触れた素材が消え、その素材の果汁またはミント液が器に加わる。
 
 ■ デスクトップ
 
@@ -242,6 +253,7 @@ VRChat 公式のキーボード・マウス操作（https://docs.vrchat.com/docs
 対象・条件＝手で持った飾り　操作ボタン・動作＝器内または縁の目印に合わせて左クリック　起こること＝狙った位置に飾りが付く。
 対象・条件＝器内の果物・ミントとペストル　操作ボタン・動作＝器内の素材にひし形を合わせ、「つぶす」で左クリック　起こること＝押した素材が果汁またはミント液に変わる。
 対象・条件＝手で持った食用の果物　操作ボタン・動作＝置き先の目印がない所で左クリック長押し　起こること＝食べた素材の味が口に残る。素材は設定時間後に戻る。
+対象・条件＝ほかの人が手に持つ果物、またはその人が持つグラスの縁の果物　操作ボタン・動作＝アバターの口を果物に近づける　起こること＝果物を受け取る操作をせずに食べられ、口に味が残る。
 
 ■ 粉を振る・グラスの縁に粉を付ける
 
@@ -273,12 +285,15 @@ VRChat 公式のキーボード・マウス操作（https://docs.vrchat.com/docs
 対象・条件＝滴が付いた手　操作ボタン・動作＝手の甲を自分の口元に運ぶ　起こること＝試料の味と香りが表示される。
 対象・条件＝味センサーの先端　操作ボタン・動作＝液の層・グラスの縁・自分の口元へ近づける　起こること＝液では味・香り・温度など、縁では粉、口元では飲食後に残った味を読める。「—」は測れない項目。
 対象・条件＝センサーが LIVE のとき　操作ボタン・動作＝Use　起こること＝HOLD で表示を固定する。もう一度押すと LIVE に戻る。
+対象・条件＝容器に入った粉　操作ボタン・動作＝センサーを持ち、先端を粉に向ける　起こること＝表示が「粉」に切り替わり、香味を確認できる。
+対象・条件＝開いた器と自分の口元　操作ボタン・動作＝飲み口を口元に運び、液がこぼれない角度でしばらく保つ　起こること＝香りの演出が出る。液が流れ出さなければ飲み物は減らない。
 
 ■ デスクトップ
 
 対象・条件＝バースプーンで、ふたや茶こしが液面を覆っていない器を狙う　操作ボタン・動作＝「E で味見」で E　起こること＝液面付近の味と香りが表示される。器内の液量は保たれる。
 対象・条件＝味センサーの先端　操作ボタン・動作＝持ったセンサーの先を測りたい位置に合わせる　起こること＝液では味・香り・温度など、縁では粉、口元では飲食後に残った味を読める。「—」は測れない項目。
 対象・条件＝センサーが LIVE のとき　操作ボタン・動作＝左クリック　起こること＝HOLD で表示を固定する。もう一度押すと LIVE に戻る。
+対象・条件＝容器に入った粉　操作ボタン・動作＝持ったセンサーの先を粉に向ける　起こること＝表示が「粉」に切り替わり、香味を確認できる。
 
 ■ 温める・冷やす・火を付ける
 
@@ -288,6 +303,8 @@ VRChat 公式のキーボード・マウス操作（https://docs.vrchat.com/docs
 対象・条件＝バーナーと開いた器の液面　操作ボタン・動作＝Use 長押しで先端を液面へ近づける　起こること＝先端に炎が出る。表面層のアルコール度数が20%以上なら飲み物に火が付く。
 対象・条件＝点火中のバーナー　操作ボタン・動作＝Use を離す　起こること＝バーナーの火が消える。点火済みの飲み物は表面のアルコールを消費し、度数が10%まで下がると消火する。
 対象・条件＝燃えている飲み物と閉められるふた　操作ボタン・動作＝ふたを閉じる　起こること＝飲み物の火が消える。
+対象・条件＝中身を温めたいグラス・閉じた有限の缶　操作ボタン・動作＝バーナーを持って Use を押し続け、炎を容器の側面に当てる　起こること＝中身の温度が上がる。味センサーで温度を確認できる。
+対象・条件＝液面の炎を消す　操作ボタン・動作＝VR内の空いた手か指先を液面の炎に触れさせる　起こること＝液面の炎が消え、燃焼が止まる。
 
 ■ デスクトップ
 
@@ -295,6 +312,7 @@ VRChat 公式のキーボード・マウス操作（https://docs.vrchat.com/docs
 対象・条件＝バーナーと開いた器の液面　操作ボタン・動作＝左クリック長押しで先端を液面へ近づける　起こること＝先端に炎が出る。表面層のアルコール度数が20%以上なら飲み物に火が付く。
 対象・条件＝点火中のバーナー　操作ボタン・動作＝左ボタンを離す　起こること＝バーナーの火が消える。点火済みの飲み物は表面のアルコールを消費し、度数が10%まで下がると消火する。
 対象・条件＝燃えている飲み物と閉められるふた　操作ボタン・動作＝開閉表示で E　起こること＝飲み物の火が消える。
+対象・条件＝中身を温めたいグラス・閉じた有限の缶　操作ボタン・動作＝バーナーを持って左クリックを長押しし、炎を容器の側面に当てる　起こること＝中身の温度が上がる。味センサーで温度を確認できる。
 
 ■ レシピを調べる・材料を呼ぶ
 
@@ -304,6 +322,7 @@ VRChat 公式のキーボード・マウス操作（https://docs.vrchat.com/docs
 対象・条件＝本の検索欄・材料フィルター・ページ送り　操作ボタン・動作＝検索語を入力、または画面の項目を押す　起こること＝検索条件が変わる。解除で絞り込みを戻し、前後のページや別処方を選べる。
 対象・条件＝選んだレシピの「材料を呼ぶ」　操作ボタン・動作＝本のボタンを押す　起こること＝空いている実物の材料と道具が近くのマットに届く。使用中の品は点線、未配置の品はメッセージで分かる。
 対象・条件＝移動が許可されたマットの端の取っ手　操作ボタン・動作＝取っ手を Grab して持ち上げる　起こること＝対応する器や小物がマットに載ったまま移動する。標準のマットは固定。
+対象・条件＝開いたレシピ本と白紙のドリンクカード　操作ボタン・動作＝本とカードを別々の手で持ち、本を持つ手で Use　起こること＝表示中の処方がもう片方の手のカードに写る。
 
 ■ デスクトップ
 
@@ -323,11 +342,11 @@ VRChat 公式のキーボード・マウス操作（https://docs.vrchat.com/docs
 対象・条件＝白紙のカードとレシピ本　操作ボタン・動作＝表示中の本にカードを当てて Use　起こること＝表示中の処方をカードに写す。
 対象・条件＝記録済みカードのモード切り替え　操作ボタン・動作＝カードのモード切替ボタンを押す　起こること＝作成と再現を切り替える。作者が用意した読取専用カードでも利用できる。
 対象・条件＝作成モードのカードと対応する空のグラス　操作ボタン・動作＝カードをグラスに当てて Use　起こること＝記録した飲み物を作成する。容量や在庫が足りない場合は結果表示で確認できる。ふたを開け、液や縁の粉が残っていないグラスを使う。
-対象・条件＝再現モードのカードとグラス　操作ボタン・動作＝対象のグラスに当てて Use　起こること＝再現の開始・終了を切り替える。材料を自分で加えるとヒント欄の進捗が変わる。
-対象・条件＝再現のヒント欄　操作ボタン・動作＝材料を呼ぶボタンを押す　起こること＝必要な在庫を呼べる。片付けの対象はその呼び出しで移動した品。
+対象・条件＝再現モードのカードとグラス　操作ボタン・動作＝対象のグラスに当てて Use　起こること＝再現の開始・終了を切り替える。材料を自分で加えると、ヒントの下に完成までの割合や不足する香味が表示される。
 対象・条件＝カードの「ドリンクのパスワード」　操作ボタン・動作＝背面のボタンを押す　起こること＝記録済みなら飲み物を表す文字列を表示する。書き込み可能な白紙カードでは文字列を読み込める。
 対象・条件＝パスワード画面の入力欄　操作ボタン・動作＝VRChat キーボードでコピー・貼り付け。読み込み時は「カードに入れる」を押す　起こること＝有効な文字列を白紙カードに読み込むと、その飲み物を作成・再現できる。不完全な文字列にはエラーが出る。
 対象・条件＝専用の送信機能を持つ自分のアバターと白紙カード　操作ボタン・動作＝アバターメニューでドリンクを選び、持ったカードを送信部にかざす　起こること＝受信表示の後、選んだ飲み物が書き込まれる。読取専用カードと記録済みカードには上書きできない。
+対象・条件＝再現中のグラスと同じ飲み物を記録したカード　操作ボタン・動作＝カードをグラスに当てて Use　起こること＝再現が終了し、それまでに入れた材料はグラスに残る。
 
 ■ デスクトップ
 
@@ -336,19 +355,20 @@ VRChat 公式のキーボード・マウス操作（https://docs.vrchat.com/docs
 対象・条件＝白紙のカードとレシピ本　操作ボタン・動作＝カードで本を狙って左クリック　起こること＝表示中の処方をカードに写す。
 対象・条件＝記録済みカードのモード切り替え　操作ボタン・動作＝カードを持って Q　起こること＝作成と再現を切り替える。作者が用意した読取専用カードでも利用できる。
 対象・条件＝作成モードのカードと対応する空のグラス　操作ボタン・動作＝空のグラスを狙い左クリック　起こること＝記録した飲み物を作成する。容量や在庫が足りない場合は結果表示で確認できる。ふたを開け、液や縁の粉が残っていないグラスを使う。
-対象・条件＝再現モードのカードとグラス　操作ボタン・動作＝グラスを狙って左クリック　起こること＝再現の開始・終了を切り替える。材料を自分で加えるとヒント欄の進捗が変わる。
-対象・条件＝再現のヒント欄　操作ボタン・動作＝材料を呼ぶボタンを左クリック　起こること＝必要な在庫を呼べる。片付けの対象はその呼び出しで移動した品。
+対象・条件＝再現モードのカードとグラス　操作ボタン・動作＝グラスを狙って左クリック　起こること＝再現の開始・終了を切り替える。材料を自分で加えると、ヒントの下に完成までの割合や不足する香味が表示される。
 対象・条件＝カードの「ドリンクのパスワード」　操作ボタン・動作＝カードを持って E　起こること＝記録済みなら飲み物を表す文字列を表示する。書き込み可能な白紙カードでは文字列を読み込める。
 対象・条件＝パスワード画面の入力欄　操作ボタン・動作＝Ctrl+C でコピー、Ctrl+V で貼り付け。読み込み時は「カードに入れる」を左クリック　起こること＝有効な文字列を白紙カードに読み込むと、その飲み物を作成・再現できる。不完全な文字列にはエラーが出る。
 対象・条件＝専用の送信機能を持つ自分のアバターと白紙カード　操作ボタン・動作＝アバターメニューでドリンクを選び、手に持ったカードと送信部を接触させる　起こること＝受信表示の後、選んだ飲み物が書き込まれる。読取専用カードと記録済みカードには上書きできない。
+対象・条件＝再現中のグラスと同じ飲み物を記録したカード　操作ボタン・動作＝カードを持ち、グラスを狙って左クリック。別の器に選択枠が移った場合は、枠を確かめてもう一度クリック　起こること＝選んだグラスの再現が終了し、中身は残る。
 
 ■ 投げてキャッチする
 
 ■ VR
 
-対象・条件＝フレア対応の瓶・シェーカー　操作ボタン・動作＝上に放り、離す瞬間に手首をひねる　起こること＝道具が回転する。高く放ると反対の手でも受けられる。
+対象・条件＝フレア対応の器（グラス・瓶・缶・シェーカーなど）　操作ボタン・動作＝上に放り、離す瞬間に手首をひねる　起こること＝道具が回転する。高く放ると反対の手でも受けられる。
 対象・条件＝戻ってきた道具　操作ボタン・動作＝軌道上で Grab し、近くのグラスに注ぐ　起こること＝キャッチ後は注ぐ向きが最大30度補正される。道具を置くと連続技が終わる。
 対象・条件＝コライダーのある天板と対応する器　操作ボタン・動作＝器を立て、底を天板につけた位置から横へ滑らせるように手放す　起こること＝器が天板に沿って滑る。手に取るとその場で受け取れる。
+対象・条件＝フレア対応の器　操作ボタン・動作＝その場で手首を素早く回して放す。反対の手へ渡すには上向きに高く放る　起こること＝低い回転と体の反対側への投げ渡しを使い分けられる。
 
 ■ デスクトップ
 
@@ -359,29 +379,34 @@ VRChat 公式のキーボード・マウス操作（https://docs.vrchat.com/docs
 
 ■ VR
 
-対象・条件＝本・カードの「片付ける」　操作ボタン・動作＝ボタンを押す　起こること＝その呼び出しで移動した品が元の棚に戻る。他の人が持っている品は手元に残る。
+対象・条件＝レシピ本の「片付ける」　操作ボタン・動作＝ボタンを押す　起こること＝その呼び出しで移動した品が元の棚に戻る。他の人が持っている品は手元に残る。
 対象・条件＝マット上の材料や道具　操作ボタン・動作＝マットの片付けボタンを押す　起こること＝誰が呼んだ品でも、対象物を返して個数を表示する。シェーカーの中身も初期状態に戻る。
 対象・条件＝ゴミ箱の投入口と使用済みの缶・カード　操作ボタン・動作＝投入口で手放すか投げ入れる　起こること＝演出後に元の位置へ戻る。飲み残した缶も未開封に戻る。書き込み用カードは白紙、作者カードは設定済みの内容に戻る。
 対象・条件＝自動返却が有効な道具　操作ボタン・動作＝移動した道具を机で手放す　起こること＝設定時間の終盤に約12秒の予告が出る。対応する品は最寄りの箱を経由し、箱がなければ直接戻る。
 対象・条件＝返却予告中の道具　操作ボタン・動作＝Grab　起こること＝予告が中断し、道具を使い続けられる。
 対象・条件＝逆さ返却に対応する器　操作ボタン・動作＝初期位置から移し、逆さにして手放す　起こること＝返却予告が始まる。
-対象・条件＝返却ボタンがある配置　操作ボタン・動作＝ボタンを Interact　起こること＝予告を開始する。予告中に同じボタンをもう一度押すと取り消せる。
+対象・条件＝ALLInOne のタワー用・全体用返却ボタン　操作ボタン・動作＝ボタンを Interact　起こること＝ボタンの対象範囲で返却予告が始まる。使い続けたい品は予告中につかむ。
+対象・条件＝配布タワーの頂上のグラス　操作ボタン・動作＝持ち上げて0.5秒を超えてから、机やほかの面に載せず、逆さにして空中で手放す　起こること＝タワーの返却可能なグラスに予告が出て、元の段に戻る。
+対象・条件＝ゴミ箱へ飛んでいる缶　操作ボタン・動作＝投入口に着く前に、軌道上で Grab　起こること＝回収を中断し、開封状態と残量を保った缶を受け取る。投入口の直前ではつかめない。
 
 ■ デスクトップ
 
-対象・条件＝本・カードの「片付ける」　操作ボタン・動作＝ボタンを左クリック　起こること＝その呼び出しで移動した品が元の棚に戻る。他の人が持っている品は手元に残る。
+対象・条件＝レシピ本の「片付ける」　操作ボタン・動作＝ボタンを左クリック　起こること＝その呼び出しで移動した品が元の棚に戻る。他の人が持っている品は手元に残る。
 対象・条件＝マット上の材料や道具　操作ボタン・動作＝マットの片付けボタンを左クリック　起こること＝誰が呼んだ品でも、対象物を返して個数を表示する。シェーカーの中身も初期状態に戻る。
 対象・条件＝ゴミ箱の投入口と使用済みの缶・カード　操作ボタン・動作＝缶やカードを口まで運び、右クリックで放す　起こること＝演出後に元の位置へ戻る。飲み残した缶も未開封に戻る。書き込み用カードは白紙、作者カードは設定済みの内容に戻る。
 対象・条件＝自動返却が有効な道具　操作ボタン・動作＝移動した道具を右クリックで置く　起こること＝設定時間の終盤に約12秒の予告が出る。対応する品は最寄りの箱を経由し、箱がなければ直接戻る。
 対象・条件＝返却予告中の道具　操作ボタン・動作＝道具を狙って左クリック　起こること＝予告が中断し、道具を使い続けられる。
 対象・条件＝逆さ返却に対応する器　操作ボタン・動作＝器を初期位置から移し、逆さで右クリックして放す　起こること＝返却予告が始まる。
-対象・条件＝返却ボタンがある配置　操作ボタン・動作＝ボタンを左クリック　起こること＝予告を開始する。予告中に同じボタンをもう一度押すと取り消せる。
+対象・条件＝ALLInOne のタワー用・全体用返却ボタン　操作ボタン・動作＝ボタンを左クリック　起こること＝ボタンの対象範囲で返却予告が始まる。使い続けたい品は予告中につかむ。
+対象・条件＝ゴミ箱へ飛んでいる缶　操作ボタン・動作＝手の届く位置に来た缶を狙い、投入口に着く前に左クリック　起こること＝回収を中断して受け取る。投入口の直前ではつかめない。
 
 自動返却の待ち時間はワールドの設定によります。「持ち主が近い間は延長」が有効だと、置いた品を近くで見ている間は予告が遅れることがあります。
 
 【03】 How to use the drinks and tools (English)
 
 Choose a topic and use its VR or desktop table. In VR, Grab picks up a tool, Use operates it and Interact activates a world control such as a lever.
+
+In-world text follows your VRChat language setting. It uses Japanese when Japanese is selected and English for other languages.
 
 ■ Pick up, use and put down a tool
 
@@ -411,7 +436,7 @@ Target or condition＝Bottle on the shelf　Button or motion＝Grab the bottle�
 Target or condition＝Hold a closed bottle or sealed can　Button or motion＝Press Use　Result＝Opens the cap or tab. Repeat to close a resealable bottle. A can stays open until returned.
 Target or condition＝Hold a bottle, pitcher or open can above a glass　Button or motion＝Tilt the outlet towards the opening　Result＝Liquid enters the glass and the level rises. Missing the opening spills the stream.
 Target or condition＝A pouring vessel　Button or motion＝Turn it upright　Result＝The stream stops.
-Target or condition＝Hold a glass or can containing a drink　Button or motion＝Bring the open rim to your mouth and tilt it towards you　Result＝You take a sip. A finite vessel loses volume.
+Target or condition＝Hold a filled glass, beer can or unlimited can　Button or motion＝Bring the open rim to your mouth and tilt it towards you　Result＝You take a sip. A finite vessel loses volume.
 Target or condition＝A sealed carbonated can　Button or motion＝Shake, then press Use　Result＝Built-up foam can spray out as the tab opens.
 Target or condition＝A straw and a filled glass　Button or motion＝Lower the tip into the drink and release　Result＝The straw stays in the vessel. Lower it if the tip sits above the liquid.
 Target or condition＝A straw with its lower tip submerged　Button or motion＝Keep your mouth near its upper end　Result＝You sip gradually with the glass upright.
@@ -427,7 +452,7 @@ Target or condition＝Hold a closed bottle or sealed can　Button or motion＝Pr
 Target or condition＝Aim a bottle or pitcher at the opening until “pour” appears　Button or motion＝Hold left-click　Result＝Fills the glass. At the “spill” prompt the stream misses it.
 Target or condition＝Aim a glass or can at another opening until the Q pour prompt appears　Button or motion＝Hold Q　Result＝Pours from a drink-first vessel into the targeted vessel.
 Target or condition＝Finish pouring or correct a spill　Button or motion＝Release the left button or Q　Result＝Stops the flow so you can aim again.
-Target or condition＝Hold a glass or can containing a drink　Button or motion＝Left-click at “drink”　Result＝You take a sip. A finite vessel loses volume.
+Target or condition＝Hold a filled glass, beer can or unlimited can　Button or motion＝Left-click at “drink”　Result＝You take a sip. A finite vessel loses volume.
 Target or condition＝A pour-first pickup showing “Press Q to drink”　Button or motion＝Press Q　Result＝Takes a sip from that pickup.
 Target or condition＝A straw and a filled glass　Button or motion＝Aim at the opening and left-click at the placement prompt　Result＝The straw stays in the vessel. Lower it if the tip sits above the liquid.
 Target or condition＝A straw with its lower tip submerged　Button or motion＝Move your avatar’s head near the upper end　Result＝You sip gradually with the glass upright.
@@ -435,7 +460,7 @@ Target or condition＝An essence bottle or Love Potion over an open vessel　But
 Target or condition＝Vessels with a clink sound　Button or motion＝Move the held vessel into contact with another　Result＝The vessels clink. The pitch depends on the amount of liquid in the vessel.
 Target or condition＝A spoon or straw standing in the receiving glass　Button or motion＝Position the stick in the stream, aim the bottle at the opening and hold left-click　Result＝A stream that runs along the stick mixes more gently and produces less foam.
 
-Stock beer bottles and pitchers supply repeat pours. Cans come in finite and unlimited versions.
+Stock beer bottles and pitchers supply repeat pours. Beer cans lose liquid when you sip or pour. Cola and energy drink cans lose liquid when poured. To taste them, pour into a glass and drink from it. Apple cider, ginger ale and sparkling water cans have unlimited contents.
 
 ■ Use a tap, dispenser or champagne tower
 
@@ -483,6 +508,8 @@ Target or condition＝The body and lid of a two-piece shaker　Button or motion�
 Target or condition＝A sealed shaker　Button or motion＝Shake by hand　Result＝Mixes the ingredients.
 Target or condition＝Open a two-piece shaker　Button or motion＝Hold a piece in each hand and pull apart　Result＝Opens the wide mouth for pouring.
 Target or condition＝The body, strainer and cap of a three-piece shaker　Button or motion＝Fill the open body, then fit the strainer and cap　Result＝Seals the assembly for shaking. Remove just the cap to open the narrow outlet.
+Target or condition＝A three-piece shaker that needs more ingredients　Button or motion＝Grab the strainer, press Use and move it away from the body.　Result＝The wide opening accepts liquid and ice. A cap still attached to the strainer comes off with it.
+Target or condition＝The cap or strainer of a three-piece shaker　Button or motion＝Grab the part and press Use. Release it at its seat to reattach it.　Result＝Removing the cap opens the narrow outlet. Removing the strainer opens the body for ingredients and ice.
 
 ■ Desktop
 
@@ -493,6 +520,7 @@ Target or condition＝A sealed shaker　Button or motion＝Hold Q at the shake p
 Target or condition＝Open a two-piece shaker　Button or motion＝Hold the body and press E at the lid prompt　Result＝Opens the wide mouth for pouring.
 Target or condition＝A three-piece body with its strainer fitted　Button or motion＝Hold the body near the matching cap and press E at the lid prompt　Result＝Toggles the cap. With the cap open, pour through the strainer’s neck.
 Target or condition＝Rotate the shaker body manually　Button or motion＝Hold the middle mouse button and move the mouse　Result＝Manual rotation suspends assisted pouring and shaking.
+Target or condition＝A closed three-piece shaker that needs more ingredients　Button or motion＝Hold the body, press E to open the cap, then put the body down. Left-click to pick up the strainer, release the button, then click again and move the strainer away.　Result＝The wide opening is exposed so you can add liquid and ice.
 
 ■ Strain pulp and retain ice or fruit
 
@@ -500,11 +528,13 @@ Target or condition＝Rotate the shaker body manually　Button or motion＝Hold 
 
 Target or condition＝Cocktail strainer and pouring vessel　Button or motion＝Seat the perforated plate in the opening and release　Result＝When you pour, ice and fruit stay behind and pulp is filtered out.
 Target or condition＝Tea strainer and receiving glass　Button or motion＝Release the basket at the rim or hold it above the opening while pouring　Result＝Liquid passing through the mesh loses pulp and some of its thickness.
+Target or condition＝A tea or cocktail strainer seated on a vessel　Button or motion＝Pick up the handle and lift it away.　Result＝The strainer detaches and can be moved to another vessel.
 
 ■ Desktop
 
 Target or condition＝Cocktail strainer and pouring vessel　Button or motion＝Aim the strainer at the opening and left-click at the attachment prompt　Result＝When you pour, ice and fruit stay behind and pulp is filtered out.
 Target or condition＝Tea strainer and receiving glass　Button or motion＝Aim the tea strainer at the open glass and left-click to attach　Result＝Liquid passing through the mesh loses pulp and some of its thickness.
+Target or condition＝A tea or cocktail strainer seated on a vessel　Button or motion＝Aim at the handle and left-click to pick it up.　Result＝The strainer detaches and can be moved to another vessel.
 
 ■ Add, shave and melt ice
 
@@ -514,6 +544,7 @@ Target or condition＝Point the ice tongs at round ice, a cube or crushed ice　
 Target or condition＝Loaded tongs and a glass　Button or motion＝Move the tips into the glass and press Use again　Result＝Places the ice in the vessel. It floats in liquid and travels with the glass.
 Target or condition＝A piece of ice held directly　Button or motion＝Release inside the vessel　Result＝Places the ice directly into the vessel.
 Target or condition＝An ice pick and a piece of ice　Button or motion＝Strike with the prongs or touch and press Use　Result＝Each hit reduces the diameter by 1%, down to the minimum size.
+Target or condition＝A glass with floating ice or fruit and a receiving vessel　Button or motion＝Remove any strainer and tilt the glass over the receiving opening　Result＝Ice or fruit that fits through both openings can travel with the liquid.
 
 ■ Desktop
 
@@ -521,6 +552,7 @@ Target or condition＝Point the ice tongs at round ice, a cube or crushed ice　
 Target or condition＝Loaded tongs and a glass　Button or motion＝Aim at the opening and left-click at “add ice”　Result＝Places the ice in the vessel. It floats in liquid and travels with the glass.
 Target or condition＝A piece of ice held directly　Button or motion＝Aim the placement marker inside the vessel and left-click　Result＝Places the ice directly into the vessel.
 Target or condition＝An ice pick and a piece of ice　Button or motion＝Aim the diamond at the ice and left-click　Result＝Each hit reduces the diameter by 1%, down to the minimum size.
+Target or condition＝A glass with floating ice or fruit and a receiving vessel　Button or motion＝Remove any strainer, aim at the opening and hold Q at the pour prompt　Result＝Ice or fruit that fits through both openings can travel with the liquid.
 
 Ice melts in drinks warmer than 4 °C. The meltwater joins the drink and cools it.
 
@@ -533,6 +565,8 @@ Target or condition＝Garnish held in the tweezers and a glass　Button or motio
 Target or condition＝A garnish held directly　Button or motion＝Release at the desired placement　Result＝Places the garnish at the selected position.
 Target or condition＝Fruit or mint in a vessel and a muddler　Button or motion＝Press the ingredient against the bottom or inner wall　Result＝The targeted ingredient turns into juice or mint liquid.
 Target or condition＝An edible garnish in your hand　Button or motion＝Bring it to your mouth　Result＝Leaves the garnish’s taste in your mouth. The eaten item returns after its configured delay.
+Target or condition＝Fruit on the rim of a held glass　Button or motion＝Bring the garnish to your mouth or another player’s mouth.　Result＝The fruit disappears from the rim. The person who ate it tastes it.
+Target or condition＝Fruit or mint inside a vessel and a muddler　Button or motion＝Touch the ingredient with the flat end and press Use.　Result＝The ingredient disappears and its juice or mint liquid is added to the vessel.
 
 ■ Desktop
 
@@ -541,6 +575,7 @@ Target or condition＝Garnish held in the tweezers and a glass　Button or motio
 Target or condition＝A garnish held directly　Button or motion＝Aim at the inside or rim marker and left-click　Result＝Places the garnish at the selected position.
 Target or condition＝Fruit or mint in a vessel and a muddler　Button or motion＝Aim the diamond at the ingredient and left-click at “crush”　Result＝The targeted ingredient turns into juice or mint liquid.
 Target or condition＝An edible garnish in your hand　Button or motion＝Aim away from placement targets and hold left-click　Result＝Leaves the garnish’s taste in your mouth. The eaten item returns after its configured delay.
+Target or condition＝Fruit another player is holding or serving on the rim of a held glass　Button or motion＝Move your avatar’s mouth to the fruit.　Result＝You can eat the fruit directly and taste it.
 
 ■ Sprinkle powder or coat a rim
 
@@ -572,12 +607,15 @@ Target or condition＝A bar spoon and an exposed liquid surface　Button or moti
 Target or condition＝The hand carrying the sample　Button or motion＝Bring the back of that hand to your mouth　Result＝Displays the sample’s taste and aroma.
 Target or condition＝The probe on the taste sensor　Button or motion＝Move the probe towards a liquid layer, the rim or your own mouth　Result＝Reads the layer’s flavour, aroma and temperature, the coating on the rim, or the taste left in your mouth. A dash means no reading.
 Target or condition＝A live sensor reading　Button or motion＝Press Use　Result＝Switches to HOLD to freeze the reading. Repeat to return to LIVE.
+Target or condition＝Powder in a container　Button or motion＝Hold the sensor and point its tip at the powder.　Result＝The display reads POWDER and shows its taste and aroma.
+Target or condition＝An open vessel containing a drink　Button or motion＝Bring the opening to your mouth and keep it at a non-pouring angle for a moment　Result＝An aroma effect appears without consuming liquid.
 
 ■ Desktop
 
 Target or condition＝Aim a bar spoon at a drink with its lid or strainer removed　Button or motion＝Press E at the taste prompt　Result＝Displays surface taste and aroma without reducing the drink volume.
 Target or condition＝The probe on the taste sensor　Button or motion＝Position the held probe at the sample point　Result＝Reads the layer’s flavour, aroma and temperature, the coating on the rim, or the taste left in your mouth. A dash means no reading.
 Target or condition＝A live sensor reading　Button or motion＝Left-click　Result＝Switches to HOLD to freeze the reading. Repeat to return to LIVE.
+Target or condition＝Powder in a container　Button or motion＝Hold the sensor and aim its tip at the powder.　Result＝The display reads POWDER and shows its taste and aroma.
 
 ■ Warm, cool or ignite a drink
 
@@ -587,6 +625,8 @@ Target or condition＝A compatible filled vessel and a temperature plate　Butto
 Target or condition＝A burner and an exposed drink surface　Button or motion＝Hold Use and bring the tip to the surface　Result＝Produces a flame at the tip. A surface layer of at least 20% alcohol can ignite.
 Target or condition＝A lit burner　Button or motion＝Release Use　Result＝Extinguishes the burner. A lit drink consumes surface alcohol and goes out at 10%.
 Target or condition＝A lit drink with a closable lid　Button or motion＝Close the lid　Result＝Extinguishes the drink.
+Target or condition＝A filled glass or a closed finite can　Button or motion＝Hold Use and direct the burner flame at the side of the container.　Result＝The drink warms up. Check its temperature with the taste sensor.
+Target or condition＝A virtual flame on a drink　Button or motion＝Touch the surface flame with an empty avatar hand or fingertip　Result＝The flame goes out and the drink stops burning.
 
 ■ Desktop
 
@@ -594,6 +634,7 @@ Target or condition＝A compatible filled vessel and a temperature plate　Butto
 Target or condition＝A burner and an exposed drink surface　Button or motion＝Hold left-click and bring the tip to the surface　Result＝Produces a flame at the tip. A surface layer of at least 20% alcohol can ignite.
 Target or condition＝A lit burner　Button or motion＝Release the left button　Result＝Extinguishes the burner. A lit drink consumes surface alcohol and goes out at 10%.
 Target or condition＝A lit drink with a closable lid　Button or motion＝Press E to open separately, or start drinking or pouring to open automatically　Result＝Extinguishes the drink.
+Target or condition＝A filled glass or a closed finite can　Button or motion＝Hold the left mouse button with the burner aimed at the side of the container.　Result＝The drink warms up. Check its temperature with the taste sensor.
 
 ■ Look up recipes and bring ingredients
 
@@ -603,6 +644,7 @@ Target or condition＝The left page of the recipe book　Button or motion＝Poin
 Target or condition＝The book’s search field, ingredient filters and page controls　Button or motion＝Enter text or press a page control　Result＝Changes the results. Clear filters, page through matches or select an alternative recipe.
 Target or condition＝Bring Ingredients on the selected recipe　Button or motion＝Press the book button　Result＝Free stock and tools move to the nearby mat. A dotted line marks items in use. A message identifies missing stock.
 Target or condition＝The edge grip of a movable mat　Button or motion＝Grab and lift the grip　Result＝Carries eligible items resting on the mat. The stock mat is fixed.
+Target or condition＝Open recipe book and a blank drink card　Button or motion＝Hold the book and the card in separate hands. Press Use with the hand holding the book.　Result＝The recipe on the open page is copied to the card in your other hand.
 
 ■ Desktop
 
@@ -622,11 +664,11 @@ Target or condition＝A blank card and a filled vessel　Button or motion＝Touc
 Target or condition＝A blank card and the recipe book　Button or motion＝Touch the card to the open book and press Use　Result＝Copies the displayed recipe to the card.
 Target or condition＝A recorded card’s mode switch　Button or motion＝Press the card’s mode button　Result＝Switches between Make and Reproduce. Authored read-only cards also support these modes.
 Target or condition＝A card in Make mode and an eligible empty glass　Button or motion＝Touch the card to the glass and press Use　Result＝Makes the saved drink. The result reports limitations such as capacity or stock. Use an open glass free of liquid and rim coating.
-Target or condition＝A card in Reproduce mode and a glass　Button or motion＝Touch the target glass and press Use　Result＝Starts or ends reproduction. As you add ingredients yourself, the hints panel tracks progress.
-Target or condition＝The Reproduce hints panel　Button or motion＝Press Bring Ingredients　Result＝Brings the required stock. Put Away returns the items moved by that call.
+Target or condition＝A card in Reproduce mode and a glass　Button or motion＝Touch the target glass and press Use　Result＝Starts or ends reproduction. As you add ingredients yourself, the display below the hints shows how far you are from the target and which flavours are missing.
 Target or condition＝The card’s drink password　Button or motion＝Press the button on the back　Result＝Shows a recorded drink as text. A writable blank card can import this text.
 Target or condition＝The password text field　Button or motion＝Use Copy or Paste on the VRChat keyboard. Press the import button to load　Result＝A valid string loads the drink onto the blank card for making or reproducing. An incomplete string shows an error.
 Target or condition＝Your own avatar with the drink Contact Sender and a blank card　Button or motion＝Choose the drink in the avatar menu and bring the held card to the sender　Result＝The card shows reception progress and stores the selected drink. Read-only and recorded cards keep their contents.
+Target or condition＝A glass in Reproduce mode and a card with the same drink　Button or motion＝Touch the card to the glass and press Use.　Result＝Reproduction ends. The ingredients already added stay in the glass.
 
 ■ Desktop
 
@@ -635,19 +677,20 @@ Target or condition＝A blank card and a filled vessel　Button or motion＝Hold
 Target or condition＝A blank card and the recipe book　Button or motion＝Aim the card at the book and left-click　Result＝Copies the displayed recipe to the card.
 Target or condition＝A recorded card’s mode switch　Button or motion＝Hold the card and press Q　Result＝Switches between Make and Reproduce. Authored read-only cards also support these modes.
 Target or condition＝A card in Make mode and an eligible empty glass　Button or motion＝Aim at the empty glass and left-click　Result＝Makes the saved drink. The result reports limitations such as capacity or stock. Use an open glass free of liquid and rim coating.
-Target or condition＝A card in Reproduce mode and a glass　Button or motion＝Aim at the glass and left-click　Result＝Starts or ends reproduction. As you add ingredients yourself, the hints panel tracks progress.
-Target or condition＝The Reproduce hints panel　Button or motion＝Left-click Bring Ingredients　Result＝Brings the required stock. Put Away returns the items moved by that call.
+Target or condition＝A card in Reproduce mode and a glass　Button or motion＝Aim at the glass and left-click　Result＝Starts or ends reproduction. As you add ingredients yourself, the display below the hints shows how far you are from the target and which flavours are missing.
 Target or condition＝The card’s drink password　Button or motion＝Hold the card and press E　Result＝Shows a recorded drink as text. A writable blank card can import this text.
 Target or condition＝The password text field　Button or motion＝Copy with Ctrl+C or paste with Ctrl+V. Click the import button to load　Result＝A valid string loads the drink onto the blank card for making or reproducing. An incomplete string shows an error.
 Target or condition＝Your own avatar with the drink Contact Sender and a blank card　Button or motion＝Select the drink in the avatar menu and bring the sender and held card into contact　Result＝The card shows reception progress and stores the selected drink. Read-only and recorded cards keep their contents.
+Target or condition＝A glass in Reproduce mode and a card with the same drink　Button or motion＝Hold the card, aim at the glass and left-click. If the highlight moves to another glass, check the highlight and click again.　Result＝Reproduction ends in the selected glass. Its contents stay in place.
 
 ■ Toss and catch
 
 ■ VR
 
-Target or condition＝A flair-enabled bottle or shaker　Button or motion＝Toss upwards and twist the wrist as you release　Result＝The pickup spins. A higher or cross-body toss can be caught with the other hand.
+Target or condition＝A flair-enabled vessel, such as a glass, bottle, can or shaker　Button or motion＝Toss upwards and twist the wrist as you release　Result＝The pickup spins. A higher or cross-body toss can be caught with the other hand.
 Target or condition＝The returning pickup　Button or motion＝Grab it on its path and pour towards a nearby glass　Result＝The pour can receive up to 30 degrees of aim assistance after a flair catch. Setting the pickup down ends the sequence.
 Target or condition＝A compatible vessel on a supported countertop　Button or motion＝Keep the vessel upright and release it with a sideways motion along the surface　Result＝The vessel slides across the counter and can be caught.
+Target or condition＝A flair-enabled vessel　Button or motion＝Release with a quick wrist spin for a low flip, or toss upwards more strongly for a cross throw　Result＝A low spin stays near the releasing hand. A high toss arcs to the other side of your body.
 
 ■ Desktop
 
@@ -658,23 +701,26 @@ Target or condition＝A pickup within reach　Button or motion＝Aim at the pick
 
 ■ VR
 
-Target or condition＝Put Away on the book or card　Button or motion＝Press the button　Result＝Returns items from that call to their original shelves. Held items stay in their player’s hand.
+Target or condition＝Put Away on the recipe book　Button or motion＝Press the button　Result＝Returns items from that call to their original shelves. Held items stay in their player’s hand.
 Target or condition＝Stock and tools resting on the mat　Button or motion＝Press the mat’s return button　Result＝Returns eligible items whoever called them and displays the count. A returned shaker’s contents reset too.
 Target or condition＝A used can or card at a bin opening　Button or motion＝Release at the opening or throw it in　Result＝The item returns home after the effect. Even a partly used can returns sealed. A writable card clears. An authored card restores its original drink.
 Target or condition＝A pickup with timed return enabled　Button or motion＝Move it and release it on the table　Result＝A warning begins roughly 12 seconds before return. Eligible items travel via the nearest bin, or directly home if there is no bin.
 Target or condition＝A pickup showing its return warning　Button or motion＝Grab　Result＝Cancels the warning so you can keep using the pickup.
 Target or condition＝A vessel configured for upside-down return　Button or motion＝Move it from home, invert it and release　Result＝Starts the return warning.
-Target or condition＝An installation with a return button　Button or motion＝Interact with the button　Result＝Starts the warning. Press the same button again during the warning to cancel.
+Target or condition＝The tower or whole-display return button on ALLInOne　Button or motion＝Interact with the button　Result＝Starts return warnings for that group. Pick up an item during its warning to keep using it.
+Target or condition＝Top glass of the supplied champagne tower　Button or motion＝Hold it for more than half a second, turn it upside down and release it clear of any supporting surface.　Result＝Eligible tower glasses show a return warning and go back to their places in the tower.
+Target or condition＝A can flying towards a bin　Button or motion＝Grab it along its flight path before it reaches the bin.　Result＝Catching it cancels the return and preserves the tab and contents. The final part of the flight cannot be caught.
 
 ■ Desktop
 
-Target or condition＝Put Away on the book or card　Button or motion＝Left-click the button　Result＝Returns items from that call to their original shelves. Held items stay in their player’s hand.
+Target or condition＝Put Away on the recipe book　Button or motion＝Left-click the button　Result＝Returns items from that call to their original shelves. Held items stay in their player’s hand.
 Target or condition＝Stock and tools resting on the mat　Button or motion＝Left-click the mat’s return button　Result＝Returns eligible items whoever called them and displays the count. A returned shaker’s contents reset too.
 Target or condition＝A used can or card at a bin opening　Button or motion＝Carry it to the opening and right-click to drop　Result＝The item returns home after the effect. Even a partly used can returns sealed. A writable card clears. An authored card restores its original drink.
 Target or condition＝A pickup with timed return enabled　Button or motion＝Move it, then right-click to set it down　Result＝A warning begins roughly 12 seconds before return. Eligible items travel via the nearest bin, or directly home if there is no bin.
 Target or condition＝A pickup showing its return warning　Button or motion＝Aim at the item and left-click　Result＝Cancels the warning so you can keep using the pickup.
 Target or condition＝A vessel configured for upside-down return　Button or motion＝Move it away from home, turn it upside down and right-click to drop　Result＝Starts the return warning.
-Target or condition＝An installation with a return button　Button or motion＝Left-click the button　Result＝Starts the warning. Press the same button again during the warning to cancel.
+Target or condition＝The tower or whole-display return button on ALLInOne　Button or motion＝Left-click the button　Result＝Starts return warnings for that group. Pick up an item during its warning to keep using it.
+Target or condition＝A can in flight towards a bin　Button or motion＝Aim at the can within reach and left-click before it reaches the opening.　Result＝Catching it cancels the return. The can cannot be picked up just before it lands.
 
 The world sets the delay. When the near-owner extension is enabled, remaining close to the item and facing it can postpone the warning.
 
@@ -692,23 +738,30 @@ Extras/　TableColliderRect · TableColliderRound
 
 β1には長方形・円形の接地面も同梱しています。手動で置くときは、天板と一緒に動く子にし、上面の高さと外周を合わせます。四角い机なら Box Collider の Is Trigger をオフにした接地面も使えます。器の接地判定は Default または PickupNoEnvironment レイヤーが対象です。
 
+TableColliderRect と TableColliderRound のガイドは編集時に接地範囲を見分ける目印です。Play を開始するとガイドが消え、当たり判定が残ります。器を正立させて面の近くで放すと底が面にそろい、飲み口側の接地判定もある器は逆さに置けます。デスクトップで反転したジガーは Environment の天板にも置けます。
+
 ■ レシピ本
 
 Extras/　RecipeBook
 
 本を開いた状態でページが読める高さに置き、呼び出したい瓶・ピッチャー・飾り・道具を元の棚に置きます。呼び出し先には手の届く天板にバーマットを置きます。本、材料、マットの参照は Play またはビルド時に設定されます。閲覧だけなら本単体で使えます。
 
-左ページで名前を入力するか、索引や材料から候補を選びます。右ページには材料名、分量、調製方法、飾り、収録されている別処方や出典が表示されます。誰かが別のレシピを開いても、自分の閲覧ページは切り替わりません。
+左ページで名前を入力するか、索引や材料から候補を選びます。右ページには材料名、分量、調製方法、飾り、収録されている別処方などが表示されます。出典は紙面に収まる場合に読めます。誰かが別のレシピを開いても、自分の閲覧ページは切り替わりません。
 
-材料を呼ぶを押すと、棚にある実物がマットに並びます。シェイクではシェーカーとジガー、ステアや層を重ねる処方ではバースプーンも対象です。呼び出せる材料・道具は一度に最大12点です。棚に同じ材料が複数あれば近くの空いている品を選びます。使用中の品には位置を示す目印と点線が出て、未配置の材料名はメッセージで分かります。片付けるで、この本から呼んだ品を棚へ戻せます。
+材料を呼ぶを押すと、棚にある実物がマットに並びます。シェイクではシェーカーとジガー、ステアや層を重ねる処方ではバースプーンも対象です。呼び出せる材料・道具は一度に最大12点です。棚に同じ材料が複数あれば近くの空いている品を選びます。使用中の品には位置を示す目印と点線が出ます。片付けるで、この本から呼んだ品を棚へ戻せます。
 
 たとえば スクリュードライバー の設置確認には、棚にウォッカ瓶・オレンジジュースのピッチャー・バースプーンを置きます。ページにウォッカ45 mL、オレンジジュース105 mLと表示され、呼んだ材料と道具がマットに届けば設置完了です。表示中の処方は、白紙のドリンクカードにも写せます。
+
+「材料」で材料名を選ぶと、その組み合わせをすべて含む処方に絞れます。左ページの「名前」に候補数が出るので、そこを選ぶと該当するカクテル名が並びます。材料をもう一度選ぶと、その条件だけを外せます。「条件をクリア」で一覧に戻れます。名前の検索欄は日本語名・英語名のどちらも受け付けます。
+
+材料や道具はワールドに置いた実物なので、呼ぶとほかの人にも移動が見えます。同じ本から別の処方を呼ぶと、引き続き使う品は残り、今回使わない品は棚へ戻ります。手に持っている品はその人の手元に残ります。使用中の品を示す点線は呼んだ本人に最長20秒間見えます。使用中・未配置の通知は、それぞれ該当する品が1種類なら名前、複数なら件数を表示します。
 
 VR
 
 対象・条件＝レシピ本の左ページ　操作ボタン・動作＝名前・材料のタブや候補を指して選ぶ　起こること＝名前・材料で候補を探せる。選んだレシピの分量と作り方が右ページに出る。
 対象・条件＝本の検索欄・材料フィルター・ページ送り　操作ボタン・動作＝検索語を入力、または画面の項目を押す　起こること＝検索条件が変わる。解除で絞り込みを戻し、前後のページや別処方を選べる。
 対象・条件＝選んだレシピの「材料を呼ぶ」　操作ボタン・動作＝本のボタンを押す　起こること＝空いている実物の材料と道具が近くのマットに届く。使用中の品は点線、未配置の品はメッセージで分かる。
+対象・条件＝開いたレシピ本と白紙のドリンクカード　操作ボタン・動作＝本とカードを別々の手で持ち、本を持つ手で Use　起こること＝表示中の処方がもう片方の手のカードに写る。
 
 デスクトップ
 
@@ -720,13 +773,15 @@ VR
 
 BarTools/　BarMat
 
-標準サイズは幅60 cm、奥行き30 cmです。コライダーを設定した机に水平に置き、マット上を空けます。レシピ本とドリンクカードはプレイヤーからの水平距離が身長の0.8倍以内にある最寄りのマットへ、材料・道具の実物を運びます。マットが複数あっても本との手動の関連付けは不要です。
+標準サイズは幅60 cm、奥行き30 cmです。コライダーを設定した机に水平に置き、マット上を空けます。レシピ本はプレイヤーからの水平距離が身長の0.8倍以内にある最寄りのマットへ、材料・道具の実物を運びます。マットが複数あっても本との手動の関連付けは不要です。
 
 範囲内にマットがない場合は、プレイヤーの正面、身長のおよそ半分先にある Default または Environment のほぼ水平な非 Trigger 面を探します。机の自動設定で作られる PickupNoEnvironment の面だけがある机では、この呼び出し用の面を検出できません。「近くに置く所がありません」と表示されたら、マットに近づくか Default の机に向き直して呼びます。
 
 片付けボタンは誰が呼んだ品でも、マット上の対象物を元の場所・初期状態へ戻し、片付けた個数を表示します。シェーカーの中身も戻るので、調製中の飲み物を残したいときはシェーカーをマットから移します。
 
 マットは標準で固定です。BarMatGrip > プレイヤーが移動できるをオンにすると、端の取っ手が有効になります。取っ手で持ち上げると、載っていた対応の器・飾りも一緒に運べます。人が手に持っている品は各人の手元に残ります。SetBar は本とマット入り、SetHome は本入りです。
+
+移動できるマットは、取っ手を放すと水平に戻ります。すぐ下に対応する平らな面があればそこに着地します。運んでいる途中でも、ほかの人がマット上の器や飾りを取れます。マットを空にして「片付け」を押すと「マットの上に片付ける物はありません」と表示します。
 
 VR
 
@@ -751,23 +806,27 @@ Extras/　TrashBoxPlastic · TrashBoxSteel · TrashBoxWood
 
 自動返却で箱を経由する設定の品は最寄りの箱へ向かいます。箱がない場合は直接戻ります。Irise > シーン配置物の管理 > リスポーン設定で品ごとに有効・無効、待ち時間、持ち主が近い間の延長を設定できます。標準の単品缶は60秒です。返却予告は待ち時間の最後の約12秒で、予告中につかむと中断できます。
 
+飛んでくる缶は、投入口に届く少し前まで途中でつかめます。つかむと回収が中断され、缶の開封状態と飲み残しが保たれます。箱の中心に近い位置で手放した缶は、その場で回収演出に移ります。
+
 VR
 
 対象・条件＝ゴミ箱の投入口と使用済みの缶・カード　操作ボタン・動作＝投入口で手放すか投げ入れる　起こること＝演出後に元の位置へ戻る。飲み残した缶も未開封に戻る。書き込み用カードは白紙、作者カードは設定済みの内容に戻る。
 対象・条件＝自動返却が有効な道具　操作ボタン・動作＝移動した道具を机で手放す　起こること＝設定時間の終盤に約12秒の予告が出る。対応する品は最寄りの箱を経由し、箱がなければ直接戻る。
 対象・条件＝返却予告中の道具　操作ボタン・動作＝Grab　起こること＝予告が中断し、道具を使い続けられる。
+対象・条件＝ゴミ箱へ飛んでいる缶　操作ボタン・動作＝投入口に着く前に、軌道上で Grab　起こること＝回収を中断し、開封状態と残量を保った缶を受け取る。投入口の直前ではつかめない。
 
 デスクトップ
 
 対象・条件＝ゴミ箱の投入口と使用済みの缶・カード　操作ボタン・動作＝缶やカードを口まで運び、右クリックで放す　起こること＝演出後に元の位置へ戻る。飲み残した缶も未開封に戻る。書き込み用カードは白紙、作者カードは設定済みの内容に戻る。
 対象・条件＝自動返却が有効な道具　操作ボタン・動作＝移動した道具を右クリックで置く　起こること＝設定時間の終盤に約12秒の予告が出る。対応する品は最寄りの箱を経由し、箱がなければ直接戻る。
 対象・条件＝返却予告中の道具　操作ボタン・動作＝道具を狙って左クリック　起こること＝予告が中断し、道具を使い続けられる。
+対象・条件＝ゴミ箱へ飛んでいる缶　操作ボタン・動作＝手の届く位置に来た缶を狙い、投入口に着く前に左クリック　起こること＝回収を中断して受け取る。投入口の直前ではつかめない。
 
-■ 飲むと減る缶
+■ 注ぐと減る缶
 
 フォルダーは Cans/ です。
 
-未開封で配置され、容量350 mLの缶に飲み物が320 mL入っています。開封後は飲んだ量・注いだ量に合わせて中身が減ります。ビール缶は空いた分に別の飲み物を注いで味を変えられます。コーラ缶とエナジードリンク缶は中身の味が固定で、注ぎ足しには使えません。
+未開封で配置され、容量350 mLの缶に飲み物が320 mL入っています。開封して注ぐと中身が減ります。ビール缶4種は缶から直接飲めて、空いた分に別の飲み物を注ぎ足せます。コーラ缶とエナジードリンク缶は中身の味が固定で、別の飲み物を注ぎ足せません。直接「飲む」を操作しても缶の液量と口に残る味は変わりません。グラスに移せばそのグラスから飲めます。
 
 使い終えた缶が戻る場所に未開封の缶を配置します。開けたプルタブはその場では閉じ直せません。ゴミ箱に入れるか自動返却を待つと、元の棚に初期量の未開封缶が戻ります。
 
@@ -775,14 +834,14 @@ VR
 
 対象・条件＝閉じた瓶・未開封の缶を持つ　操作ボタン・動作＝Use を押す　起こること＝栓やタブが開く。閉められる瓶は再操作で閉じる。缶のタブは回収まで開いたまま。
 対象・条件＝瓶・ピッチャー・開いた缶をグラスの上に持つ　操作ボタン・動作＝注ぎ口をグラスの口へ向けて傾ける　起こること＝液がグラスに入り、液面が上がる。口を外すと液がこぼれる。
-対象・条件＝飲み物の入ったグラス・缶を持つ　操作ボタン・動作＝開いた飲み口を自分の口元で手前へ傾ける　起こること＝飲み物を飲む。有限の器では残量が減る。
+対象・条件＝グラス・ビール缶・中身が尽きない缶を持つ　操作ボタン・動作＝開いた飲み口を自分の口元で手前へ傾ける　起こること＝飲み物を飲む。有限の器では残量が減る。
 対象・条件＝未開封の炭酸缶　操作ボタン・動作＝振ってから Use で開ける　起こること＝泡が十分にたまっていると開封時に噴き出す。
 
 デスクトップ
 
 対象・条件＝閉じた瓶・未開封の缶を持つ　操作ボタン・動作＝開封だけなら E。飲む・注ぐ操作でも自動で開く　起こること＝栓やタブが開く。閉められる瓶は再操作で閉じる。缶のタブは回収まで開いたまま。
 対象・条件＝グラス・缶で別の器の口を狙い「Q 長押しで注ぐ」を表示　操作ボタン・動作＝Q 長押し　起こること＝飲用が主操作の器から、狙った器へ注ぐ。
-対象・条件＝飲み物の入ったグラス・缶を持つ　操作ボタン・動作＝「飲む」の表示で左クリック　起こること＝飲み物を飲む。有限の器では残量が減る。
+対象・条件＝グラス・ビール缶・中身が尽きない缶を持つ　操作ボタン・動作＝「飲む」の表示で左クリック　起こること＝飲み物を飲む。有限の器では残量が減る。
 
 中身とプレハブ名＝ドライビール　CanBeerDry　初期温度＝0 °C　アルコール度数＝5.5%　香味・成分の特徴＝炭酸、ホップ、麦芽。ビール4種で炭酸が最も強く、苦味は最も弱い
 中身とプレハブ名＝IPA　CanBeerIPA　初期温度＝0 °C　アルコール度数＝6.5%　香味・成分の特徴＝炭酸、ホップ、麦芽。ビール4種でホップの香りと苦味が最も強い
@@ -801,13 +860,13 @@ VR
 
 対象・条件＝閉じた瓶・未開封の缶を持つ　操作ボタン・動作＝Use を押す　起こること＝栓やタブが開く。閉められる瓶は再操作で閉じる。缶のタブは回収まで開いたまま。
 対象・条件＝瓶・ピッチャー・開いた缶をグラスの上に持つ　操作ボタン・動作＝注ぎ口をグラスの口へ向けて傾ける　起こること＝液がグラスに入り、液面が上がる。口を外すと液がこぼれる。
-対象・条件＝飲み物の入ったグラス・缶を持つ　操作ボタン・動作＝開いた飲み口を自分の口元で手前へ傾ける　起こること＝飲み物を飲む。有限の器では残量が減る。
+対象・条件＝グラス・ビール缶・中身が尽きない缶を持つ　操作ボタン・動作＝開いた飲み口を自分の口元で手前へ傾ける　起こること＝飲み物を飲む。有限の器では残量が減る。
 
 デスクトップ
 
 対象・条件＝閉じた瓶・未開封の缶を持つ　操作ボタン・動作＝開封だけなら E。飲む・注ぐ操作でも自動で開く　起こること＝栓やタブが開く。閉められる瓶は再操作で閉じる。缶のタブは回収まで開いたまま。
 対象・条件＝グラス・缶で別の器の口を狙い「Q 長押しで注ぐ」を表示　操作ボタン・動作＝Q 長押し　起こること＝飲用が主操作の器から、狙った器へ注ぐ。
-対象・条件＝飲み物の入ったグラス・缶を持つ　操作ボタン・動作＝「飲む」の表示で左クリック　起こること＝飲み物を飲む。有限の器では残量が減る。
+対象・条件＝グラス・ビール缶・中身が尽きない缶を持つ　操作ボタン・動作＝「飲む」の表示で左クリック　起こること＝飲み物を飲む。有限の器では残量が減る。
 
 中身とプレハブ名＝シードル　CanAppleCider　初期温度＝20 °C　アルコール度数＝5.5%　香味・成分の特徴＝りんご、炭酸
 中身とプレハブ名＝ジンジャーエール　CanGingerAle　初期温度＝8 °C　アルコール度数＝0%　香味・成分の特徴＝しょうが、炭酸
@@ -821,6 +880,8 @@ VR
 初期設定の対象＝SetBar・SetCafe・SetParty の自動返却対象　棚へ戻るまで＝1800秒（30分）
 
 缶を別の机に置き、持ち主がその場を離れると、待ち時間の最後の約12秒に予告が出ます。予告中につかむと返却を中断できます。ゴミ箱に直接入れたときはこの待ち時間を待たずに回収されます。逆さでの返却・返却ボタンの操作
+
+逆さ返却が有効な器をすぐに取り落としても、予告は始まりません。初期位置から動かし、0.5秒を超えて持った後、最初の姿勢から上下をほぼ反転させて空中で放すと予告が始まります。机に載せた場合は通常の待ち時間が適用されます。「持ち主が近い間は延長」は、持ち主の頭からの距離がアバターの目の高さのおよそ1.1倍以内で、かつ顔の前方にその品がある場合に働きます。
 
 ■ グラスと器
 
@@ -839,15 +900,40 @@ VR
 
 表の容量は満杯までの液量です。平らな天板に底を合わせ、飲み口の上に瓶を傾けられる空間を空けます。飲み物を注ぐと液面が上がり、別の器に注ぐか口に運ぶと減ります。異なる材料を重ねると上層・中層・下層に色の違いが見え、スプーンでかき混ぜると境目がなじみます。対応する器では氷や果物を中に入れ、飾りを縁に掛けられます。浅皿も液体を受けられます。
 
+注いだ液体は密度の小さい順に上から並びます。色の異なる材料を加えても、性質が近いと同じ層に入ります。すでに上・中・下の層があるときは、密度が最も近い層と混ざります。静かに置いても境目は時間とともになじみ、注ぐときは上の層から順に出ます。
+
+炭酸のある液体は、注いだり振ったりした後も少し遅れて泡が盛り上がります。縁を超えた泡はこぼれ、時間がたつとしぼみます。グラスを動かすと液面が揺れ、器同士を当てると波紋が出ます。乾杯の音は、中身が多いほど低くなります。
+
+表のグラス11種と白い浅皿は、縁への粉付け、液面の模様、飲み物のカードによる再現に対応します。氷や果物を別の器に注ぎ移すときは、注ぐ側・受ける側の両方の口を通る大きさのものから移せます。注ぐ側にストレーナーを付けるか、受ける側で茶こしを通すと、氷や果物は元の器に残ります。
+
+表面の模様は開いた器に重ねられます。模様を4個重ねた後にさらに付けると、最初の模様が消えます。飲むと、そのときに付いていた模様は消え、味が設定された模様は飲み物と一緒に口に入ります。
+
+開いた器の飲み口を口元に近づけ、液が流れてこない向きで待つと、飲み物を減らさずに香りの演出を見られます。香る範囲は温度によって変わります。
+
+フレアに対応する器は、軽く放ると手元で回転し、高く放ると体の反対側へ弧を描きます。キャッチできずに落ちた器は接地面で起き上がり、着地面が見つからなければ初期位置へ戻ります。
+
+VR
+
+対象・条件＝氷や果物の浮いたグラスと空いた器　操作ボタン・動作＝こし器を外し、受ける器の口に向けてグラスを傾ける　起こること＝両方の口を通る氷や果物が液と一緒に移る。
+対象・条件＝開いた器と自分の口元　操作ボタン・動作＝飲み口を口元に運び、液がこぼれない角度でしばらく保つ　起こること＝香りの演出が出る。液が流れ出さなければ飲み物は減らない。
+対象・条件＝フレア対応の器　操作ボタン・動作＝その場で手首を素早く回して放す。反対の手へ渡すには上向きに高く放る　起こること＝低い回転と体の反対側への投げ渡しを使い分けられる。
+
+デスクトップ
+
+対象・条件＝氷や果物の浮いたグラスと空いた器　操作ボタン・動作＝こし器を外し、受ける器を狙って「Q 長押しで注ぐ」で Q を長押し　起こること＝両方の口を通る氷や果物が液と一緒に移る。
+
 ■ シャンパンタワー
 
 Glasses/　ChampagneTower
 
 五段のタワーでは上から順に、各段にグラスが1個、4個、9個、16個、25個あります。水平な台に底を合わせ、最上段より上に瓶の口を運べる高さを確保します。頂上に注いだ飲み物が満杯になると下の器に流れ、順に液面が上がります。別の大きさで組むときは Irise > ワールド配置 > シャンパンタワー で元のグラスと段数を選びます。
 
+タワーに並んだグラスも手に取れます。β1に同梱のタワーでは、頂上のグラスで逆さ返却の予告が始まると、ほかの返却可能なグラスにも予告が伝わります。タワーのグラスはゴミ箱を経由せず元の段に戻ります。別のタワーを作る場合は「シャンパンタワー」で段数を1〜10段から選びます。横幅と段の高さはグラスから自動測定でき、それぞれ個別に手入力もできます。シーン上のグラスをコピー元にすると、そのグラスが頂上に残ります。
+
 VR
 
 対象・条件＝シャンパンタワー最上段の杯　操作ボタン・動作＝瓶の口を合わせて傾ける　起こること＝頂上の杯が満ちると、あふれた液が下の段へ流れる。
+対象・条件＝配布タワーの頂上のグラス　操作ボタン・動作＝持ち上げて0.5秒を超えてから、机やほかの面に載せず、逆さにして空中で手放す　起こること＝タワーの返却可能なグラスに予告が出て、元の段に戻る。
 
 デスクトップ
 
@@ -1023,6 +1109,8 @@ Dispensers/　BeerTap · BeerBarrelTap
 
 卓上のサーバーと樽型のサーバーはどちらも、単品の初期設定では生ビールを出します。注ぎ口の下にグラスが入る高さで固定します。何も持たずにレバーを操作すると約5秒流れ、流れている間にもう一度操作すると止まります。標準設定では、手持ちのグラスの開口部を注ぎ口の真下に入れると空き容量分を注いで自動停止します。セット内で供給する飲み物は、単品と異なる場合があります。
 
+空き容量に合わせて出す場合、VR では注ぎ終わるまで器を流れの真下に保ちます。デスクトップでは受ける器を持ってレバーをクリックすると、持った器に直接注がれます。ジガーを持つ場合は上向きのカップが対象です。SetBar の卓上タップは炭酸水、SetParty の樽付きタップと SetIzakaya・SetGathering の卓上タップは生ビールです。
+
 VR
 
 対象・条件＝固定タップの注ぎ口の下にグラスを置く　操作ボタン・動作＝レバーを Interact　起こること＝標準で5秒間流れる。途中で同じレバーを操作すると止まる。
@@ -1040,6 +1128,10 @@ Dispensers/　LiquorDispenser
 ジンを毎回30 mLずつ量って注げます。 定量が出ると自動で止まり、注ぎ終えるまで次の操作を重ねても量は増えません。
 
 グラスを置いたまま受ける場合は注ぎ口の直下に置いてレバーを操作します。グラスを手に持っている場合も、標準の単品は30 mLで止まります。Irise > ワールド配置 > ディスペンサーで中身・定量を選べます。満杯までに設定すると、手持ちの対応グラスの空き容量に合わせて吐出量が変わります。設置時は壁または天井に固定し、使うグラスを注ぎ口の下へ差し込める高さにします。
+
+定量を選ぶと、器の空き容量にかかわらず指定量を吐出します。標準の流量は毎秒12 mLです。満杯設定では手持ちの器の空きが1 mL未満なら注ぎ口の接触では作動しません。器を手に持たずレバーを押したときは、満杯設定の装置も登録された定量を出します。SetGathering のソフトドリンク用はこの場合30 mLです。
+
+配置ツールでは壁付けと天井吊りを選び、各台の中身、吐出量、列の順を設定できます。シーンビューで単独の装置は設置面をクリックし、複数の装置は列の両端をドラッグします。天井吊りでは床から注ぎ口までの高さも指定できます。配置済みの装置を選ぶと、中身・吐出量の変更、左右の入れ替え、列への追加ができます。
 
 VR
 
@@ -1059,17 +1151,23 @@ Ice/　IceBucketRound
 
 丸氷の直径は5.8 cmで、バケツには丸氷が13個入っています。広口のグラスなら氷をそのまま入れられます。氷が通らないときは口の広い器を選ぶか、アイスピックで削って小さくできます。グラスの中では液に浮き、飲み物が4 °Cより温かいと徐々に溶け、溶けた水が飲み物に加わります。
 
+氷を削ると破片が飛びます。削る前に比べた直径はひと突きごとに1%ずつ小さくなり、元の氷の体積の10%まで削れます。これより小さくするには温かい飲み物の中で溶かします。
+
 ■ 角氷・クラッシュアイス・空のバケツ
 
 Ice/　IceCubeBucket · CrushedIceBucket · IceBucketEmpty
 
 角氷のバケツには氷が13個、クラッシュアイスのバケツにはトングで取れる氷が16すくい分入っています。氷を手やアイストングで移すと、受けたグラスでは液面が上がり、氷が占めた分だけ飲み物の入る空間が減ります。クラッシュアイスが多いと、飲み物を揺らしたときの動きも鈍くなります。空のバケツには氷が入っていないため、別のバケツから移した氷をまとめるのに使えます。
 
+クラッシュアイスは細かい氷のひとまとまりとして移せます。口の狭いグラスにも入れられ、中では器の内側に合わせた形に広がります。液に対してクラッシュアイスが多いほど、揺れが収まりやすくなります。
+
 ■ アイストング
 
 Ice/　IceTongs
 
 丸氷、角氷、クラッシュアイスをバケツからグラスへ移せます。つかんだ氷はトングの先に付いてきます。
+
+トングで運べるのは、ひとつかみのクラッシュアイスか、丸氷・角氷のいずれか1個です。対象から離れたところで空のトングを使うと、先端だけが閉じて開きます。VRでは、氷を挟んだままグラスから離れた場所で Use を押すと、そこで氷を放します。
 
 VR
 
@@ -1087,6 +1185,8 @@ Ice/　IcePick
 
 氷の直径を少しずつ削る道具です。ひと突きごとにその時点の直径が1%減り、最小サイズに達すると削れなくなります。
 
+削るたびに氷のかけらが飛んで、手元の氷が小さくなります。ピックで削れる下限は元の体積の10%です。飲み物の中ではさらに溶けます。氷が元の位置にリスポーンすると、配置時の大きさに戻ります。
+
 VR
 
 対象・条件＝アイスピックと氷　操作ボタン・動作＝爪で突く、または先端を当てて Use　起こること＝突くたびに直径が1%ずつ小さくなる。最小サイズに達すると止まる。
@@ -1099,7 +1199,9 @@ VR
 
 Fruits/Trays/　FruitTrayCherry · FruitTrayLemonHalfSlice · FruitTrayLemonSlice · FruitTrayLimeHalfSlice · FruitTrayLimeSlice · FruitTrayMintSprig · FruitTrayOrangeHalfSlice · FruitTrayOrangeSlice · FruitTrayPineappleSlice · FruitTrayPinkGrapefruitHalfSlice · FruitTrayPinkGrapefruitSlice · FruitTrayStrawberry · FruitTrayStrawberryHalf
 
-単体で置くと空のトレーです。最初から果物を並べておくには Irise > ワールド配置 > 果物のバット で果物の種類・個数・大きさ・並べ方を選び、バットを作って配置を押します。果物の山、リング、らせんなどを選ぶとトレー上の配置が変わります。来場者は果物を個別に取り出し、手やピンセットでグラスへ移せます。
+単体で置くと空のトレーです。作成ツールでトレーに並べる果物の初期個数は10個で、1〜200個の範囲で選べます。最初から果物を並べておくには Irise > ワールド配置 > 果物のバット で果物の種類・個数・大きさ・並べ方を選び、バットを作って配置を押します。果物の山、リング、らせんなどを選ぶとトレー上の配置が変わります。来場者は果物を個別に取り出し、手やピンセットでグラスへ移せます。
+
+トレーを水平に置いて果物を手放すと、その場所と傾きが保たれます。輪切りを立て掛けたままトレーを持ち運べます。果汁を受けたりペストルでつぶしたりするには、素材をグラスやシェーカー本体に移します。果物入りトレーがリスポーンすると、机に置いた果物や別のトレーに移した果物は元の並びに戻ります。手やピンセットで持っている果物、グラスの中や縁にある果物はそのまま使えます。
 
 ■ 果物とミント
 
@@ -1107,15 +1209,19 @@ Fruits/Garnish/　Cherry · LemonHalfSlice · LemonSlice · LimeHalfSlice · Lim
 
 Slice は輪切り、HalfSlice は半月形、StrawberryHalf は半分のいちごです。手やピンセットでグラスの中へ放すか、縁の目印に合わせると飾りとして付き、グラスと一緒に移動します。器の中でペストルを押し付けると、対応する果物は果汁、ミントはミント液に変わります。食用の飾りを持って口に運ぶと姿が消えて味が口に残り、設定時間が経つと戻ります。
 
+手に持った果物や、持ち上げたグラスの縁に付けた果物を、ほかの人の口元に運ぶこともできます。食べた人の口に素材の味が残り、素材は標準で5秒後に元の位置に戻ります。デスクトップで自分が持つグラスの飾りを食べるには、果物を縁から取って手に持ちます。
+
 VR
 
 対象・条件＝手で持った飾り　操作ボタン・動作＝取り付けたい位置で放す　起こること＝狙った位置に飾りが付く。
 対象・条件＝手で持った食用の果物　操作ボタン・動作＝果物を自分の口に運ぶ　起こること＝食べた素材の味が口に残る。素材は設定時間後に戻る。
+対象・条件＝持ち上げたグラスの縁に付けた果物　操作ボタン・動作＝グラスを動かし、飾りを自分または相手の口元に当てる　起こること＝縁から果物が消え、食べた人の口に味が残る。
 
 デスクトップ
 
 対象・条件＝手で持った飾り　操作ボタン・動作＝器内または縁の目印に合わせて左クリック　起こること＝狙った位置に飾りが付く。
 対象・条件＝手で持った食用の果物　操作ボタン・動作＝置き先の目印がない所で左クリック長押し　起こること＝食べた素材の味が口に残る。素材は設定時間後に戻る。
+対象・条件＝ほかの人が手に持つ果物、またはその人が持つグラスの縁の果物　操作ボタン・動作＝アバターの口を果物に近づける　起こること＝果物を受け取る操作をせずに食べられ、口に味が残る。
 
 標準サイズの素材をペストルでつぶしたときに加わる液量
 
@@ -1132,6 +1238,8 @@ VR
 Fruits/Garnish/　SoftServe · VanillaIceCream
 
 ソフトクリームとバニラアイスは手に取れる食用の飾りです。グラスに載せると液面に浮き、皿にも飾れます。自分で持って口に運ぶと食べられ、甘味が残ります。デスクトップでは置き先の目印が出ていない所で左クリックを長押しします。
+
+グラスに入れるとソフトクリームもバニラアイスも液面に浮きます。ペストルで押しても形を保ちます。食べると姿が消え、標準で5秒後に元の位置へ戻ります。
 
 VR
 
@@ -1173,6 +1281,10 @@ BarTools/　Shaker
 
 本体と小さいふたを対にしたプレハブです。本体へ材料を入れ、ふたを逆さにして口どうしを合わせて放すと接合し、振ると中の層が混ざります。VRでは左右の手で部品を持って引き離すと開きます。デスクトップではふたが近くにあるとき本体を持って E で開閉し、密閉中は Q 長押しで振れます。開けてから本体を傾けると混ぜた飲み物をグラスへ移せます。
 
+密閉したシェーカーは、本体とふたのどちらを握っても両方が一緒に動きます。閉じたまま傾けても液は出ず、口元に運んでも飲めません。デスクトップで E を押して開くと、ふたは本体の脇に移り、本体を持ったまま閉め直せます。
+
+密閉したシェーカーは、材料が内側の端に当たる勢いで混ざり方が変わります。強く振ると泡立ち、氷入りなら氷が早く溶けて液量が増え、味が薄まって冷えます。氷を入れずに振ると温度は手の温度に近づきます。振り方に応じて「まろやかさ」の風味も加わります。
+
 VR
 
 対象・条件＝2ピース式の本体とふた　操作ボタン・動作＝逆さにしたふたの口を本体の口に合わせて放す　起こること＝部品がつながり、密閉して振れる。
@@ -1197,16 +1309,23 @@ BarTools/ThreePieceShaker/　ThreePieceShaker
 
 本体、穴あきのストレーナー、キャップの組です。初めは組み上がっており、飲み物は容量500 mLの本体に入ります。ストレーナーを外すと本体の広い口から材料や氷を入れられます。ストレーナーとキャップを戻して密閉すると振って混ぜられます。キャップだけを外すと、ストレーナーが氷を止め、細い注ぎ口から液を移せます。
 
+キャップだけを外した状態は注ぎ出し用です。ストレーナーが本体に付いている間は、新しい液や氷を入れられません。材料を追加したいときはストレーナーを外し、本体の広い口を出します。
+
+VRではキャップを持って Use を押すと細い注ぎ口が開きます。ストレーナーを持って Use を押すと本体から外れ、氷の入る広い口が開きます。外した部品は合わせ目で手を離すと接合します。
+
 VR
 
 対象・条件＝3ピース式の本体・ストレーナー・キャップ　操作ボタン・動作＝本体の広い口で材料を受け、ストレーナー、キャップの順に合わせる　起こること＝密閉して振れる。キャップだけを外すと細い注ぎ口が開く。
 対象・条件＝密閉したシェーカー　操作ボタン・動作＝手に持って振る　起こること＝中の材料が混ざる。
+対象・条件＝材料を追加したい3ピースシェーカー　操作ボタン・動作＝ストレーナーを握って Use を押し、本体から離す　起こること＝本体の広い口から液や氷を入れられる。キャップがストレーナーに付いていれば一緒に外れる。
+対象・条件＝3ピースシェーカーのキャップまたはストレーナー　操作ボタン・動作＝外す部品を持って Use。戻すときは合わせ目に近づけて手放す　起こること＝キャップだけ外すと細い口から注げる。ストレーナーを外すと本体に氷や材料を入れられる。
 
 デスクトップ
 
 対象・条件＝ストレーナー装着済みの3ピース本体　操作ボタン・動作＝本体を持ち、キャップが近くにある状態で E　起こること＝キャップが開閉する。外すとストレーナーの細い口から注げる。
 対象・条件＝密閉したシェーカー　操作ボタン・動作＝「Q 長押しで振る」で Q 長押し。離すと停止　起こること＝中の材料が混ざる。
 対象・条件＝本体を手動で回す　操作ボタン・動作＝マウス中央ボタンを押しながら動かす　起こること＝手動回転中は自動の注ぎ・シェイクが止まる。
+対象・条件＝密閉した3ピースシェーカーに材料を足す　操作ボタン・動作＝本体を持って E でキャップを開け、本体を置く。ストレーナーを左クリックで持ち、ボタンを離してからもう一度左クリックして離す　起こること＝本体の広い口が開き、液や氷を追加できる。
 
 ■ 3ピースの本体
 
@@ -1219,6 +1338,8 @@ BarTools/ThreePieceShaker/　Body
 BarTools/　BarSpoon
 
 液に入れてグラスの内壁に沿って回すと、層が混ざります。立てたスプーンに沿わせて別の液を注ぐと、混ざり方や泡立ちを抑えられます。VRでは液面をすくって空いた手の甲に滴を移し、その手を口元へ運ぶと味見できます。デスクトップでは開いたグラスを狙って左クリックを長押しするとステア、Q でスプーンをグラスに残し、味見の表示で E を押すと液面付近の味と香りが分かります。味見では器の液量は減りません。
+
+味見の結果は約8秒間表示されます。VRでは滴を移した手の甲を見ると味と香りを確認でき、デスクトップでは視界の右側に結果が出ます。
 
 VR
 
@@ -1241,6 +1362,8 @@ BarTools/　CocktailStrainer
 
 注ぐ側のシェーカーやグラスの口に穴あき板を掛けてから傾けます。液は通り、氷や果物は注ぐ側に残ります。果肉を含む液はこされ、果肉に由来する粘りも減ります。
 
+穴あき板は受ける側のグラスにも載せられます。板を上に向け、その上から液を注ぐと果肉が減り、氷や果物は注ぐ器に残ります。器の口に載せた道具は器と一緒に動き、柄を持ち上げると外れます。
+
 VR
 
 対象・条件＝カクテルストレーナーと注ぐ側の器　操作ボタン・動作＝穴あき板を器の口に載せて放す　起こること＝注いでも氷や果物は元の器に残り、果肉が濾される。
@@ -1255,13 +1378,17 @@ BarTools/　TeaStrainer
 
 受ける側のグラスの開口部に網を載せるか、その少し上に持って注ぎます。果肉の入った果汁が網を通ると、受けた液の果肉とそれに由来するとろみが減ります。グラスも網も立てて、網をグラスの口付近で放すと上に載り、グラスと一緒に動かせます。
 
+受けるグラスで網を使った場合も、注ぐ器に入っていた氷や果物は元の器に残ります。網を持ったまま使うときは、くぼみを上に向け、注ぎ口・網・グラスの口が上から順に並ぶ位置に保ちます。茶こしを注ぐ側の口に載せても濾せます。載せた茶こしは持ち上げると外れます。
+
 VR
 
 対象・条件＝茶こしと受ける側のグラス　操作ボタン・動作＝網を縁で放すか、注ぐ間は開口部の上に保持する　起こること＝網を通った液の果肉が減り、果肉によるとろみも下がる。
+対象・条件＝グラスに載せた茶こし・カクテルストレーナー　操作ボタン・動作＝道具の柄をつかんで持ち上げる　起こること＝道具がグラスから外れ、別の器へ移せる。
 
 デスクトップ
 
 対象・条件＝茶こしと受ける側のグラス　操作ボタン・動作＝茶こしで開いたグラスの口を狙い、取り付け表示で左クリック　起こること＝網を通った液の果肉が減り、果肉によるとろみも下がる。
+対象・条件＝グラスに載せた茶こし・カクテルストレーナー　操作ボタン・動作＝道具の柄を狙い、左クリックで持つ　起こること＝道具がグラスから外れ、別の器へ移せる。
 
 ■ ペストル
 
@@ -1269,9 +1396,12 @@ BarTools/　CocktailPestle
 
 適した果物やミントを先に開いた器の中に入れます。ペストルの平らな先端で器の底や内壁に押し付けると、押された素材が果汁またはミント液に変わり、器に加わります。先端を持ち上げて次の素材を押すと、順に加工できます。
 
+VRでは、先端が素材に触れたところで Use を押してもつぶせます。トレーにある素材やグラスの縁に掛けた飾りは、器の中に移すと対象になります。ソフトクリームとバニラアイスは押しても果汁に変わりません。
+
 VR
 
 対象・条件＝器内の果物・ミントとペストル　操作ボタン・動作＝ペストルで素材を底や内壁に押し付ける　起こること＝押した素材が果汁またはミント液に変わる。
+対象・条件＝器の中の果物・ミントとペストル　操作ボタン・動作＝先端の平らな面を素材に当てたまま Use　起こること＝先端に触れた素材が消え、その素材の果汁またはミント液が器に加わる。
 
 デスクトップ
 
@@ -1282,6 +1412,8 @@ VR
 BarTools/　CocktailTweezers
 
 手の代わりに先端で果物やミントをつかみ、飾りの向きと位置を決められます。
+
+先端で挟んだ位置と素材の向きが保たれます。輪切りの端を挟んで手首を回すと、断面を見せる向きで縁に掛けられます。VRでは器の外で再び Use を押せば、その場に素材を放します。
 
 VR
 
@@ -1299,6 +1431,8 @@ BarTools/Straw · BarTools/Straws/StrawCharcoal · BarTools/Straws/StrawCoralSpi
 
 色やしま模様が違うストローは、飲み方が共通です。下端が液に浸かる深さでグラスに挿し、上端へ口を近づけると、グラスを傾けずに飲めます。下端が液面から出ると吸えなくなります。粉を付けたグラスでも口が縁に触れないため、ストローを使った分だけ液量が減り、縁取りは残ります。
 
+VRでは手に持ったままストローの下端を液中に保っても飲めます。グラスに挿した場合も手に持った場合も、上端に口を当て続けると約1.2秒ごとに飲み物が減ります。口を離すか、下端を液から上げると止まります。
+
 VR
 
 対象・条件＝ストローを飲み物入りのグラスへ入れる　操作ボタン・動作＝下端を液に浸して手放す　起こること＝ストローが器に残る。下端が液面より上なら深く入れ直す。
@@ -1315,23 +1449,32 @@ BarTools/　FireBurner
 
 手に持って Use を押している間だけ先端に炎が出ます。開いた器の表面に近づけると、上層のアルコール度数が20%以上の飲み物に着火できます。ボタンを離すとバーナーの火は消えます。着火した飲み物は表面のアルコールを消費し、度数が10%まで下がるか、対応するふたを閉じると消えます。
 
+バーナーの炎は、有限の飲み物が入った対応容器の側面や閉じた缶に当てても中身を温めます。ゲーム内の標準の加熱上限は80 °Cです。表面が燃えている間はアルコールが減って飲み物が温まり、表面の層に香ばしさが加わります。
+
+ゲーム内で火の付いた液を注ぐと、流れる液と飛沫にも炎が見えます。受ける器の液面が着火条件を満たしていると火が移ります。机や床に落ちた飛沫の炎は時間がたつと消えます。液面の炎は、VRでアバターの空いている手を触れさせるか、当たり判定のある物で覆うと消えます。その飲み物を飲んだときも液面の火が消えます。
+
 VR
 
 対象・条件＝バーナーと開いた器の液面　操作ボタン・動作＝Use 長押しで先端を液面へ近づける　起こること＝先端に炎が出る。表面層のアルコール度数が20%以上なら飲み物に火が付く。
 対象・条件＝点火中のバーナー　操作ボタン・動作＝Use を離す　起こること＝バーナーの火が消える。点火済みの飲み物は表面のアルコールを消費し、度数が10%まで下がると消火する。
 対象・条件＝燃えている飲み物と閉められるふた　操作ボタン・動作＝ふたを閉じる　起こること＝飲み物の火が消える。
+対象・条件＝中身を温めたいグラス・閉じた有限の缶　操作ボタン・動作＝バーナーを持って Use を押し続け、炎を容器の側面に当てる　起こること＝中身の温度が上がる。味センサーで温度を確認できる。
+対象・条件＝液面の炎を消す　操作ボタン・動作＝VR内の空いた手か指先を液面の炎に触れさせる　起こること＝液面の炎が消え、燃焼が止まる。
 
 デスクトップ
 
 対象・条件＝バーナーと開いた器の液面　操作ボタン・動作＝左クリック長押しで先端を液面へ近づける　起こること＝先端に炎が出る。表面層のアルコール度数が20%以上なら飲み物に火が付く。
 対象・条件＝点火中のバーナー　操作ボタン・動作＝左ボタンを離す　起こること＝バーナーの火が消える。点火済みの飲み物は表面のアルコールを消費し、度数が10%まで下がると消火する。
 対象・条件＝燃えている飲み物と閉められるふた　操作ボタン・動作＝開閉表示で E　起こること＝飲み物の火が消える。
+対象・条件＝中身を温めたいグラス・閉じた有限の缶　操作ボタン・動作＝バーナーを持って左クリックを長押しし、炎を容器の側面に当てる　起こること＝中身の温度が上がる。味センサーで温度を確認できる。
 
 ■ 粉の振り出し容器
 
 BarTools/PowderShakers/　CinnamonDispenser · CocoaDispenser · NutmegDispenser · SaltDispenser · SugarDispenser
 
 穴から塩・砂糖・ココア・シナモン・ナツメグを少しずつ振り出す道具です。飲み物へ加えると中身の味・香りが変わります。塩や砂糖でグラスの縁を飾るときは、粉の入った皿を使います。
+
+空の器に粉だけを振ると粉が積もります。別の粉を重ねても粉のままで、液を注ぐと粉の味や香りが飲み物に移ります。粉皿の中身が減ったときも、振り出し容器から補充できます。
 
 VR
 
@@ -1350,6 +1493,8 @@ BarTools/　SaltDish · SugarDish
 塩皿・砂糖皿には約14.7 mLの粉が入っています。机に水平に置き、上を空け、隣に空の対応グラスを置きます。VRではグラスを逆さにし、縁を粉に当てます。少し傾けて片側だけ触れさせると、その側だけに粒が付きます。接触した状態でグラスを回すと、粉が付く範囲が広がります。
 
 起こしたグラスには粉が付いた箇所に粒が残ります。その側を口に当てると、触れたところの粉が減り、塩なら塩味、砂糖なら甘味が口に残ります。口に付けなかった側の粉は残り、味センサーを近づけると位置ごとの違いを読めます。ストローで飲むと縁取りは残ります。粉の付いた縁を別の器の液に浸すと、粉が溶けて液に味が移ります。
+
+粉が縁に付くと、その分だけ皿の粉が減ります。グラスの縁をあらかじめ水で濡らす手順は不要です。デスクトップでは空のグラスで、手に持っていない粉皿を狙います。粉が縁全体に届くほど広がっていれば、一度の操作で全周に付きます。粉の山が小さい場合は片側から付き、長押しでグラスが回ると粉の付く範囲が広がります。縁に付いた粉は別の器の液だけでなく、そのグラスの飲み物が縁まで達したときにも溶けます。
 
 VR
 
@@ -1371,6 +1516,8 @@ Extras/　CocktailNamePlate
 
 対応するグラスには名前札が組み込まれています。飲み物を入れ、グラスを立てて手放すと、材料の比率や飾りに合うカクテル名と星が底の周囲に現れ、約10秒で消えます。候補を区別できない飲み物では複数の名前が表示され、どの処方にも合わないときは文字が出ません。標準ではグラスから4 m以内で読めます。
 
+別の器に組み込むときは、中身と液量が変わる対応グラスの子に名前札を置きます。単体で机に並べても、隣のグラスは判定の対象になりません。置いたまま材料や飾りを変えても名前は再判定されます。星は処方への近さを表し、最大は星5個です。表示中にグラスを持ち上げたり横へ動かしたりすると、名前はその下の机や床に沿って移動します。
+
 VR
 
 対象・条件＝飲み物の入った対応グラス　操作ボタン・動作＝グラスを立てて手放す　起こること＝材料の比率と飾りが処方に合うと、足元にカクテル名と星が出る。合う候補がなければ表示は空欄。
@@ -1385,9 +1532,17 @@ Extras/DrinkCard/　DrinkCard
 
 白紙のカードを飲み物の入ったグラスに使うと、その飲み物の層や飾りを記録できます。レシピ本に使うと、表示中の処方を写せます。記録済みカードは上書きされません。ゴミ箱で回収すると、白紙のカードが元の位置に戻ります。
 
-作成では、液や縁の粉が残っていない、口の開いたグラスにカードを使います。容量を超える量、ワールドにない香味・飾り、器にない模様などは可能な範囲で作成し、制限を表示します。再現ではカードを器に使って開始し、自分で材料を加えるとヒント欄の進捗が変わります。ヒント欄から材料を呼び、使い終わったらその呼び出しで移動した品を返せます。
+作成では、液や縁の粉が残っていない、口の開いたグラスにカードを使います。容量を超える量、ワールドにない香味・飾り、器にない模様などは可能な範囲で作成し、制限を表示します。再現ではカードを器に使って開始し、自分で材料を加えると、ヒントの下に完成までの割合や不足する香味が表示されます。カードで材料と分量の目安を読み、必要な実物は棚から取るか、レシピ本の「材料を呼ぶ」で作業台に並べます。
 
 カードの背面から「ドリンクのパスワード」を開くと、記録した飲み物を文字列としてコピーできます。白紙カードには文字列を貼り付けて読み込めます。デスクトップでは持ったまま Q で作成・再現の切り替え、E でパスワード画面を開きます。対応する送信機能を組み込んだ自分のアバターからは、手に持った白紙カードへ飲み物を受け取れます。
+
+四角いカードは「作成」用です。色帯が液の層を、mL表示が総液量を表します。◇は氷、●は果物などの個数、◎は縁の粉、✿は模様、≋は泡です。「再現」に切り替えると丸くなり、色帯の代わりに材料と分量の目安が出ます。材料を推定できない場合は、液量や主な香味などが手掛かりになります。記録した飲み物と選んだモードは同じインスタンスの参加者に共有されます。
+
+「作成」は記録元の器に対する液の割合を、作成先の容量に合わせます。たとえば半分まで入った器を記録すると、氷を入れる前の目安は作成先でも半分です。氷が占める分だけ空き容量が減ります。氷や果物は器の中にある同種の品を数え、不足分をワールド内の在庫から補います。縁に挟んだ飾りは記録の対象ですが、「作成」後は手で縁に付けます。液が空でも縁に粉が付いていれば、白紙カードにその状態を記録できます。
+
+「再現」は液の残っていない器で始めます。縁に粉が付いたままでも開始できます。「あと」に続く表示は不足している味や香りなどの目安です。判定対象の各成分が目標の8割に達すると、液が記録した配合に整い、対応する縁の粉や模様が反映され、「完成」が約3秒間出ます。途中で同じ記録のカードを使うと、作りかけの飲み物を残して終了できます。別の処方に替えるときは、先に再現を終了するか器を空にします。
+
+VRではカードが本や器に触れていない場所で Use を押しても、パスワード画面を開けます。作成先には、液の量や味が変わる器を使います。繰り返し注げる瓶・タップや味が固定された容器に使うと「この器には作れません」と表示します。
 
 VR
 
@@ -1395,10 +1550,11 @@ VR
 対象・条件＝白紙のカードとレシピ本　操作ボタン・動作＝表示中の本にカードを当てて Use　起こること＝表示中の処方をカードに写す。
 対象・条件＝記録済みカードのモード切り替え　操作ボタン・動作＝カードのモード切替ボタンを押す　起こること＝作成と再現を切り替える。作者が用意した読取専用カードでも利用できる。
 対象・条件＝作成モードのカードと対応する空のグラス　操作ボタン・動作＝カードをグラスに当てて Use　起こること＝記録した飲み物を作成する。容量や在庫が足りない場合は結果表示で確認できる。ふたを開け、液や縁の粉が残っていないグラスを使う。
-対象・条件＝再現モードのカードとグラス　操作ボタン・動作＝対象のグラスに当てて Use　起こること＝再現の開始・終了を切り替える。材料を自分で加えるとヒント欄の進捗が変わる。
+対象・条件＝再現モードのカードとグラス　操作ボタン・動作＝対象のグラスに当てて Use　起こること＝再現の開始・終了を切り替える。材料を自分で加えると、ヒントの下に完成までの割合や不足する香味が表示される。
 対象・条件＝カードの「ドリンクのパスワード」　操作ボタン・動作＝背面のボタンを押す　起こること＝記録済みなら飲み物を表す文字列を表示する。書き込み可能な白紙カードでは文字列を読み込める。
 対象・条件＝パスワード画面の入力欄　操作ボタン・動作＝VRChat キーボードでコピー・貼り付け。読み込み時は「カードに入れる」を押す　起こること＝有効な文字列を白紙カードに読み込むと、その飲み物を作成・再現できる。不完全な文字列にはエラーが出る。
 対象・条件＝専用の送信機能を持つ自分のアバターと白紙カード　操作ボタン・動作＝アバターメニューでドリンクを選び、持ったカードを送信部にかざす　起こること＝受信表示の後、選んだ飲み物が書き込まれる。読取専用カードと記録済みカードには上書きできない。
+対象・条件＝再現中のグラスと同じ飲み物を記録したカード　操作ボタン・動作＝カードをグラスに当てて Use　起こること＝再現が終了し、それまでに入れた材料はグラスに残る。
 
 デスクトップ
 
@@ -1406,10 +1562,11 @@ VR
 対象・条件＝白紙のカードとレシピ本　操作ボタン・動作＝カードで本を狙って左クリック　起こること＝表示中の処方をカードに写す。
 対象・条件＝記録済みカードのモード切り替え　操作ボタン・動作＝カードを持って Q　起こること＝作成と再現を切り替える。作者が用意した読取専用カードでも利用できる。
 対象・条件＝作成モードのカードと対応する空のグラス　操作ボタン・動作＝空のグラスを狙い左クリック　起こること＝記録した飲み物を作成する。容量や在庫が足りない場合は結果表示で確認できる。ふたを開け、液や縁の粉が残っていないグラスを使う。
-対象・条件＝再現モードのカードとグラス　操作ボタン・動作＝グラスを狙って左クリック　起こること＝再現の開始・終了を切り替える。材料を自分で加えるとヒント欄の進捗が変わる。
+対象・条件＝再現モードのカードとグラス　操作ボタン・動作＝グラスを狙って左クリック　起こること＝再現の開始・終了を切り替える。材料を自分で加えると、ヒントの下に完成までの割合や不足する香味が表示される。
 対象・条件＝カードの「ドリンクのパスワード」　操作ボタン・動作＝カードを持って E　起こること＝記録済みなら飲み物を表す文字列を表示する。書き込み可能な白紙カードでは文字列を読み込める。
 対象・条件＝パスワード画面の入力欄　操作ボタン・動作＝Ctrl+C でコピー、Ctrl+V で貼り付け。読み込み時は「カードに入れる」を左クリック　起こること＝有効な文字列を白紙カードに読み込むと、その飲み物を作成・再現できる。不完全な文字列にはエラーが出る。
 対象・条件＝専用の送信機能を持つ自分のアバターと白紙カード　操作ボタン・動作＝アバターメニューでドリンクを選び、手に持ったカードと送信部を接触させる　起こること＝受信表示の後、選んだ飲み物が書き込まれる。読取専用カードと記録済みカードには上書きできない。
+対象・条件＝再現中のグラスと同じ飲み物を記録したカード　操作ボタン・動作＝カードを持ち、グラスを狙って左クリック。別の器に選択枠が移った場合は、枠を確かめてもう一度クリック　起こること＝選んだグラスの再現が終了し、中身は残る。
 
 ■ 記入済みカード
 
@@ -1417,23 +1574,27 @@ Extras/DrinkCard/DrinkCardAuthor · Extras/DrinkCard/Authored/DrinkCard_Mojito �
 
 DrinkCardAuthor はワールド作者が内容を設定する読取専用カードの元です。Authored のモヒート、シャンディ、ウォッカコリンズには飲み物があらかじめ記録されています。口の開いた空のグラスと一緒に置くと、すぐに作成または再現できます。回収後も作者が設定した内容で元の位置に戻り、来場者が書き換えることはできません。
 
+自作の飲み物を記入済みカードとして配布するには、Unity の Irise > 器と小物 > 作者のドリンクカードを開きます。ドリンクのパスワードを貼り付けるか、中身のあるグラスを Hierarchy で選んで「グラスから読み込む」を押します。日本語名または英語名を入力し、「カードを作成」から「シーンに置く」を選びます。同じ名前のカードを選んだ場合は「カードを上書き…」で内容を確認してから置き換えます。
+
 VR
 
 対象・条件＝記録済みカードのモード切り替え　操作ボタン・動作＝カードのモード切替ボタンを押す　起こること＝作成と再現を切り替える。作者が用意した読取専用カードでも利用できる。
 対象・条件＝作成モードのカードと対応する空のグラス　操作ボタン・動作＝カードをグラスに当てて Use　起こること＝記録した飲み物を作成する。容量や在庫が足りない場合は結果表示で確認できる。ふたを開け、液や縁の粉が残っていないグラスを使う。
-対象・条件＝再現モードのカードとグラス　操作ボタン・動作＝対象のグラスに当てて Use　起こること＝再現の開始・終了を切り替える。材料を自分で加えるとヒント欄の進捗が変わる。
+対象・条件＝再現モードのカードとグラス　操作ボタン・動作＝対象のグラスに当てて Use　起こること＝再現の開始・終了を切り替える。材料を自分で加えると、ヒントの下に完成までの割合や不足する香味が表示される。
 
 デスクトップ
 
 対象・条件＝記録済みカードのモード切り替え　操作ボタン・動作＝カードを持って Q　起こること＝作成と再現を切り替える。作者が用意した読取専用カードでも利用できる。
 対象・条件＝作成モードのカードと対応する空のグラス　操作ボタン・動作＝空のグラスを狙い左クリック　起こること＝記録した飲み物を作成する。容量や在庫が足りない場合は結果表示で確認できる。ふたを開け、液や縁の粉が残っていないグラスを使う。
-対象・条件＝再現モードのカードとグラス　操作ボタン・動作＝グラスを狙って左クリック　起こること＝再現の開始・終了を切り替える。材料を自分で加えるとヒント欄の進捗が変わる。
+対象・条件＝再現モードのカードとグラス　操作ボタン・動作＝グラスを狙って左クリック　起こること＝再現の開始・終了を切り替える。材料を自分で加えると、ヒントの下に完成までの割合や不足する香味が表示される。
 
 ■ 温冷プレート
 
 Extras/TemperaturePlate/　HeatPlate · CoolPlate
 
 HeatPlate は60 °C、CoolPlate は4 °Cに向けて、プレートに置いた器の飲み物の温度を徐々に変えます。器を載せたまま味センサーで測ると経過を読めます。途中で温冷台から器を移すこともできます。
+
+温度が変化する設定の飲み物は、台から降ろすと室温の25 °Cに徐々に近づきます。中身が50 °Cを超えると湯気、20 °C未満では冷気が見えます。温度は感じる味にも影響します。
 
 VR
 
@@ -1449,15 +1610,19 @@ Extras/TasteSensor/　TasteSensor
 
 持ったセンサーの上端を、測りたい液の層・グラスの縁・自分の口元へ近づけます。液では先端位置の味や香りのほか、器内の量、温度、粘度などを表示します。縁ではその位置に付いた粉、口元では直前に飲食して口に残った味・香りを読めます。時間が経つと口の中に残る味は薄れます。Use（デスクトップでは左クリック）で HOLD にすると測定値を固定でき、もう一度押すと LIVE に戻ります。取得できない値は「—」です。
 
+センサーは先端が向いた先を約50 cmまで測ります。自分の口元から約10 cm以内では口内を優先します。粉の入った対応容器へ向けると「粉」、グラスの縁へ向けると「縁」を測定します。液を測ったときは味のグラフ、香り、炭酸、アルコール度数のほか、量・温度・屈折率・粘度も読めます。口内では量や温度などが「—」になります。測定と表示の固定は持っている本人の画面に反映され、センサーを置くと次に測るまで直前の表示が残ります。
+
 VR
 
 対象・条件＝味センサーの先端　操作ボタン・動作＝液の層・グラスの縁・自分の口元へ近づける　起こること＝液では味・香り・温度など、縁では粉、口元では飲食後に残った味を読める。「—」は測れない項目。
 対象・条件＝センサーが LIVE のとき　操作ボタン・動作＝Use　起こること＝HOLD で表示を固定する。もう一度押すと LIVE に戻る。
+対象・条件＝容器に入った粉　操作ボタン・動作＝センサーを持ち、先端を粉に向ける　起こること＝表示が「粉」に切り替わり、香味を確認できる。
 
 デスクトップ
 
 対象・条件＝味センサーの先端　操作ボタン・動作＝持ったセンサーの先を測りたい位置に合わせる　起こること＝液では味・香り・温度など、縁では粉、口元では飲食後に残った味を読める。「—」は測れない項目。
 対象・条件＝センサーが LIVE のとき　操作ボタン・動作＝左クリック　起こること＝HOLD で表示を固定する。もう一度押すと LIVE に戻る。
+対象・条件＝容器に入った粉　操作ボタン・動作＝持ったセンサーの先を粉に向ける　起こること＝表示が「粉」に切り替わり、香味を確認できる。
 
 ■ まとめて置く
 
@@ -1469,25 +1634,165 @@ Sets/　SetBar · SetCafe · SetGathering · SetHome · SetIzakaya · SetParty
 
 用途別に器や材料を並べたセットです。内容、回収時間、本・マット・箱の有無はセット別の一覧で確認できます。
 
-■ 組み込み部品
+ALLInOne には、シャンパンタワーの対応品をまとめて戻す RespawnButtonTower と、見本全体の対応品を戻す RespawnButtonAll が入っています。ボタンを操作すると手に持たれていない対象に約12秒の予告が出ます。缶などを使い続けたい人は、予告中にその品をつかめます。
 
-以下は完成品に組み込む部品です。通常の設置では上の完成品を選んでください。
+■ 組み込み部品と制作見本
 
-_Parts/Property/　PropertyAbsinthe · PropertyAmaro · PropertyAppleCider · PropertyAppleJuice · PropertyAromaticBitters · PropertyBeerDry · PropertyBeerIPA · PropertyBeerKuro · PropertyBeerNama · PropertyBerryLiqueur · PropertyBitterAperitif · PropertyBlackTea · PropertyBlueCuracao · PropertyBrandy · PropertyCherryJuice · PropertyCoconutMilk · PropertyCoffee · PropertyCoffeeLiqueur · PropertyCola · PropertyCranberryJuice · PropertyCream · PropertyCreamLiqueur · PropertyDryFortifiedWhiteWine · PropertyDryVermouth · PropertyEggWhite · PropertyEggYolk · PropertyEnergyDrink · PropertyFalernum · PropertyGin · PropertyGingerAle · PropertyGingerJuice · PropertyGrapefruitPeelEssence · PropertyGreenTea · PropertyGrenadine · PropertyHerbalLiqueur · PropertyHoneySyrup · PropertyLemon · PropertyLemonPeelEssence · PropertyLemonPulpJuice · PropertyLimeJuice · PropertyLimePeelEssence · PropertyLovePotion · PropertyLycheeLiqueur · PropertyMaraschinoLiqueur · PropertyMelonLiqueur · PropertyMilk · PropertyMintJuice · PropertyOrangeBitters · PropertyOrangeBlossomEssence · PropertyOrangeJuice · PropertyOrangeLiqueur · PropertyOrangePeelEssence · PropertyOrangePulpJuice · PropertyOrgeat · PropertyPassionFruitSyrup · PropertyPeachLiqueur · PropertyPineappleJuice · PropertyPinkGrapefruitJuice · PropertyRaspberrySyrup · PropertyRedBitterLiqueur · PropertyRedWine · PropertyRoseEssence · PropertySimpleSyrup · PropertySloeLiqueur · PropertySparklingWater · PropertySparklingWine · PropertySpiceEssence · PropertyStrawberryJuice · PropertySweetFortifiedRedWine · PropertySweetVermouth · PropertyTequila · PropertyVodka · PropertyWater · PropertyWhiskey · PropertyWhiteRum · PropertyWhiteWine · PropertyWholeEgg
+このフォルダーには完成品を構成する部品と、模様を試せるグラスやスプレーが入っています。
+
+■ 飲み物の量・温度・香味の初期設定
+
+_Parts/Property/
 
 器・瓶・ディスペンサーに使う飲み物の設定です。上・中・下層の色や味、香味の成分、粘度、初期温度・量を保持します。炭酸水・生ビールなど設定した材料によって、同じサーバーでも吐出する飲み物が変わります。
 
-_Parts/Flavor/　DrinkFlavorAgave · DrinkFlavorAlcohol · DrinkFlavorAlmond · DrinkFlavorApple · DrinkFlavorBerry · DrinkFlavorBitterOrange · DrinkFlavorBlackTea · DrinkFlavorCaffeine · DrinkFlavorCarawaySeed · DrinkFlavorCherry · DrinkFlavorCider · DrinkFlavorCinnamon · DrinkFlavorCitrusPeel · DrinkFlavorCocoa · DrinkFlavorCoconut · DrinkFlavorCoffee · DrinkFlavorCoriander · DrinkFlavorCranberry · DrinkFlavorCream · DrinkFlavorEgg · DrinkFlavorGinger · DrinkFlavorGrape · DrinkFlavorGrapefruit · DrinkFlavorGrapefruitPeel · DrinkFlavorGreenTea · DrinkFlavorHerb · DrinkFlavorHoney · DrinkFlavorHop · DrinkFlavorJuniper · DrinkFlavorLemon · DrinkFlavorLemonPeel · DrinkFlavorLime · DrinkFlavorLimePeel · DrinkFlavorLove · DrinkFlavorLychee · DrinkFlavorMalt · DrinkFlavorMellow · DrinkFlavorMelon · DrinkFlavorMilk · DrinkFlavorMint · DrinkFlavorNutmeg · DrinkFlavorOak · DrinkFlavorOrange · DrinkFlavorOrangeBlossom · DrinkFlavorOrangePeel · DrinkFlavorPassionFruit · DrinkFlavorPeach · DrinkFlavorPineapple · DrinkFlavorPomegranate · DrinkFlavorPulp · DrinkFlavorRaspberry · DrinkFlavorRoasted · DrinkFlavorRose · DrinkFlavorSakura · DrinkFlavorSloe · DrinkFlavorSparkling · DrinkFlavorSpice · DrinkFlavorStrawberry · DrinkFlavorSugarcane · DrinkFlavorWine · DrinkFlavorWormwood
+下表は中身のプレハブ自体の初期値です。ワールドにそのまま置く瓶・缶・ピッチャーの設定は、各完成品の表にまとめています。たとえば PropertyBlackTea と PropertyGreenTea はカフェインを含みますが、β1の標準の紅茶・緑茶ピッチャーに入っている香味成分はそれぞれ紅茶・緑茶です。
+
+中身のプレハブ＝アブサン　PropertyAbsinthe　初期温度・液量＝20 °C・320 mL　香味・成分＝ニガヨモギ、スパイス（アルコール65%）
+中身のプレハブ＝アマーロ　PropertyAmaro　初期温度・液量＝20 °C・320 mL　香味・成分＝ハーブ、オレンジピール（アルコール26%）
+中身のプレハブ＝シードル　PropertyAppleCider　初期温度・液量＝20 °C・320 mL　香味・成分＝りんご、炭酸（アルコール5.5%）
+中身のプレハブ＝りんごジュース　PropertyAppleJuice　初期温度・液量＝20 °C・320 mL　香味・成分＝りんご
+中身のプレハブ＝アロマチックビターズ　PropertyAromaticBitters　初期温度・液量＝20 °C・200 mL　香味・成分＝スパイス（アルコール45%）
+中身のプレハブ＝ドライビール　PropertyBeerDry　初期温度・液量＝0 °C・320 mL　香味・成分＝炭酸、ホップ、麦芽（アルコール5.5%）
+中身のプレハブ＝IPA　PropertyBeerIPA　初期温度・液量＝0 °C・320 mL　香味・成分＝炭酸、ホップ、麦芽（アルコール6.5%）
+中身のプレハブ＝黒ビール　PropertyBeerKuro　初期温度・液量＝0 °C・320 mL　香味・成分＝炭酸、ホップ、麦芽（アルコール8%）
+中身のプレハブ＝生ビール　PropertyBeerNama　初期温度・液量＝0 °C・320 mL　香味・成分＝炭酸、ホップ、麦芽（アルコール5%）
+中身のプレハブ＝ベリーリキュール　PropertyBerryLiqueur　初期温度・液量＝20 °C・320 mL　香味・成分＝ミックスベリー（アルコール17%）
+中身のプレハブ＝ビターアペリティフ　PropertyBitterAperitif　初期温度・液量＝20 °C・200 mL　香味・成分＝オレンジ（アルコール25%）
+中身のプレハブ＝紅茶　PropertyBlackTea　初期温度・液量＝60 °C・320 mL　香味・成分＝紅茶、カフェイン
+中身のプレハブ＝ブルーキュラソー　PropertyBlueCuracao　初期温度・液量＝0 °C・320 mL　香味・成分＝オレンジ（アルコール21%）
+中身のプレハブ＝ブランデー　PropertyBrandy　初期温度・液量＝20 °C・200 mL　香味・成分＝ブドウ（アルコール40%）
+中身のプレハブ＝チェリー果汁　PropertyCherryJuice　初期温度・液量＝20 °C・200 mL　香味・成分＝さくらんぼ、果肉
+中身のプレハブ＝ココナッツミルク　PropertyCoconutMilk　初期温度・液量＝8 °C・320 mL　香味・成分＝ココナッツ
+中身のプレハブ＝コーヒー　PropertyCoffee　初期温度・液量＝20 °C・200 mL　香味・成分＝コーヒー、カフェイン
+中身のプレハブ＝コーヒーリキュール　PropertyCoffeeLiqueur　初期温度・液量＝20 °C・200 mL　香味・成分＝コーヒー、カフェイン（アルコール20%）
+中身のプレハブ＝コーラ　PropertyCola　初期温度・液量＝8 °C・320 mL　香味・成分＝スパイス、カフェイン、炭酸
+中身のプレハブ＝クランベリージュース　PropertyCranberryJuice　初期温度・液量＝20 °C・320 mL　香味・成分＝クランベリー
+中身のプレハブ＝クリーム　PropertyCream　初期温度・液量＝8 °C・320 mL　香味・成分＝ミルク
+中身のプレハブ＝クリームリキュール　PropertyCreamLiqueur　初期温度・液量＝8 °C・320 mL　香味・成分＝ミルク、ココア（アルコール17%）
+中身のプレハブ＝辛口の酒精強化白ワイン　PropertyDryFortifiedWhiteWine　初期温度・液量＝20 °C・320 mL　香味・成分＝ブドウ、樽（アルコール15%）
+中身のプレハブ＝ドライベルモット　PropertyDryVermouth　初期温度・液量＝5 °C・200 mL　香味・成分＝ニガヨモギ（アルコール18%）
+中身のプレハブ＝卵白　PropertyEggWhite　初期温度・液量＝8 °C・320 mL　香味・成分＝卵
+中身のプレハブ＝卵黄　PropertyEggYolk　初期温度・液量＝8 °C・320 mL　香味・成分＝卵
+中身のプレハブ＝エナジードリンク　PropertyEnergyDrink　初期温度・液量＝8 °C・320 mL　香味・成分＝パイナップル、さくらんぼ、カフェイン、炭酸
+中身のプレハブ＝ファレルナム　PropertyFalernum　初期温度・液量＝20 °C・320 mL　香味・成分＝ライムピール、アーモンド、しょうが、スパイス（アルコール11%）
+中身のプレハブ＝ジン　PropertyGin　初期温度・液量＝20 °C・200 mL　香味・成分＝ジュニパー（アルコール40%）
+中身のプレハブ＝ジンジャーエール　PropertyGingerAle　初期温度・液量＝8 °C・160 mL　香味・成分＝しょうが、炭酸
+中身のプレハブ＝しょうが汁　PropertyGingerJuice　初期温度・液量＝20 °C・320 mL　香味・成分＝しょうが
+中身のプレハブ＝グレープフルーツピール　PropertyGrapefruitPeelEssence　初期温度・液量＝20 °C・320 mL　香味・成分＝グレープフルーツピール
+中身のプレハブ＝緑茶　PropertyGreenTea　初期温度・液量＝60 °C・320 mL　香味・成分＝緑茶、カフェイン
+中身のプレハブ＝グレナデンシロップ　PropertyGrenadine　初期温度・液量＝20 °C・200 mL　香味・成分＝ザクロ
+中身のプレハブ＝ハーブリキュール　PropertyHerbalLiqueur　初期温度・液量＝20 °C・200 mL　香味・成分＝ハーブ（アルコール40%）
+中身のプレハブ＝はちみつシロップ　PropertyHoneySyrup　初期温度・液量＝20 °C・200 mL　香味・成分＝はちみつ
+中身のプレハブ＝レモン果汁　PropertyLemon　初期温度・液量＝25 °C・200 mL　香味・成分＝レモン
+中身のプレハブ＝レモンピール　PropertyLemonPeelEssence　初期温度・液量＝20 °C・320 mL　香味・成分＝レモンピール
+中身のプレハブ＝果肉入りレモン果汁　PropertyLemonPulpJuice　初期温度・液量＝20 °C・200 mL　香味・成分＝レモン、果肉
+中身のプレハブ＝ライム果汁　PropertyLimeJuice　初期温度・液量＝5 °C・200 mL　香味・成分＝ライム
+中身のプレハブ＝ライムピール　PropertyLimePeelEssence　初期温度・液量＝20 °C・320 mL　香味・成分＝ライムピール
+中身のプレハブ＝ラブポーション　PropertyLovePotion　初期温度・液量＝20 °C・320 mL　香味・成分＝ラブ
+中身のプレハブ＝ライチリキュール　PropertyLycheeLiqueur　初期温度・液量＝20 °C・320 mL　香味・成分＝ライチ（アルコール18%）
+中身のプレハブ＝マラスキーノリキュール　PropertyMaraschinoLiqueur　初期温度・液量＝20 °C・320 mL　香味・成分＝さくらんぼ、アーモンド（アルコール30%）
+中身のプレハブ＝メロンリキュール　PropertyMelonLiqueur　初期温度・液量＝0 °C・320 mL　香味・成分＝メロン（アルコール25%）
+中身のプレハブ＝牛乳　PropertyMilk　初期温度・液量＝10 °C・170 mL　香味・成分＝ミルク
+中身のプレハブ＝ミント液　PropertyMintJuice　初期温度・液量＝20 °C・200 mL　香味・成分＝ミント
+中身のプレハブ＝オレンジビターズ　PropertyOrangeBitters　初期温度・液量＝20 °C・200 mL　香味・成分＝オレンジピール（アルコール45%）
+中身のプレハブ＝オレンジの花のエッセンス　PropertyOrangeBlossomEssence　初期温度・液量＝20 °C・320 mL　香味・成分＝オレンジピール
+中身のプレハブ＝オレンジジュース　PropertyOrangeJuice　初期温度・液量＝10 °C・160 mL　香味・成分＝オレンジ
+中身のプレハブ＝オレンジリキュール　PropertyOrangeLiqueur　初期温度・液量＝20 °C・200 mL　香味・成分＝オレンジ（アルコール40%）
+中身のプレハブ＝オレンジピール　PropertyOrangePeelEssence　初期温度・液量＝20 °C・320 mL　香味・成分＝オレンジピール
+中身のプレハブ＝果肉入りオレンジ果汁　PropertyOrangePulpJuice　初期温度・液量＝20 °C・200 mL　香味・成分＝オレンジ、果肉
+中身のプレハブ＝オルジャーシロップ　PropertyOrgeat　初期温度・液量＝20 °C・320 mL　香味・成分＝アーモンド
+中身のプレハブ＝パッションフルーツシロップ　PropertyPassionFruitSyrup　初期温度・液量＝20 °C・320 mL　香味・成分＝パッションフルーツ
+中身のプレハブ＝ピーチリキュール　PropertyPeachLiqueur　初期温度・液量＝20 °C・320 mL　香味・成分＝桃（アルコール18%）
+中身のプレハブ＝パイナップルジュース　PropertyPineappleJuice　初期温度・液量＝5 °C・200 mL　香味・成分＝パイナップル
+中身のプレハブ＝ピンクグレープフルーツ果汁　PropertyPinkGrapefruitJuice　初期温度・液量＝20 °C・200 mL　香味・成分＝グレープフルーツ、果肉
+中身のプレハブ＝ラズベリーシロップ　PropertyRaspberrySyrup　初期温度・液量＝20 °C・320 mL　香味・成分＝ミックスベリー
+中身のプレハブ＝赤いビターリキュール　PropertyRedBitterLiqueur　初期温度・液量＝0 °C・320 mL　香味・成分＝コリアンダー、キャラウェイシード（アルコール20%）
+中身のプレハブ＝赤ワイン　PropertyRedWine　初期温度・液量＝17 °C・320 mL　香味・成分＝ブドウ、ミックスベリー、樽（アルコール12.5%）
+中身のプレハブ＝バラのエッセンス　PropertyRoseEssence　初期温度・液量＝20 °C・320 mL　香味・成分＝バラ
+中身のプレハブ＝シュガーシロップ　PropertySimpleSyrup　初期温度・液量＝20 °C・200 mL　香味・成分＝砂糖の甘味
+中身のプレハブ＝スローリキュール　PropertySloeLiqueur　初期温度・液量＝20 °C・320 mL　香味・成分＝スローベリー（アルコール25%）
+中身のプレハブ＝炭酸水　PropertySparklingWater　初期温度・液量＝10 °C・160 mL　香味・成分＝炭酸
+中身のプレハブ＝スパークリングワイン　PropertySparklingWine　初期温度・液量＝5 °C・200 mL　香味・成分＝ブドウ、炭酸（アルコール12%）
+中身のプレハブ＝スパイスのエッセンス　PropertySpiceEssence　初期温度・液量＝20 °C・320 mL　香味・成分＝スパイス
+中身のプレハブ＝いちご果汁　PropertyStrawberryJuice　初期温度・液量＝20 °C・200 mL　香味・成分＝いちご、果肉
+中身のプレハブ＝甘口の酒精強化赤ワイン　PropertySweetFortifiedRedWine　初期温度・液量＝20 °C・320 mL　香味・成分＝ブドウ、樽（アルコール20%）
+中身のプレハブ＝スイートベルモット　PropertySweetVermouth　初期温度・液量＝5 °C・200 mL　香味・成分＝ニガヨモギ（アルコール16%）
+中身のプレハブ＝テキーラ　PropertyTequila　初期温度・液量＝20 °C・200 mL　香味・成分＝アガベ（アルコール40%）
+中身のプレハブ＝ウォッカ　PropertyVodka　初期温度・液量＝20 °C・200 mL　香味・成分＝アルコール（アルコール40%）
+中身のプレハブ＝水　PropertyWater　初期温度・液量＝0 °C・1000 mL　香味・成分＝味や香りを加えずに冷やし、薄める
+中身のプレハブ＝ウイスキー　PropertyWhiskey　初期温度・液量＝20 °C・200 mL　香味・成分＝樽（アルコール40%）
+中身のプレハブ＝ホワイトラム　PropertyWhiteRum　初期温度・液量＝20 °C・200 mL　香味・成分＝サトウキビ（アルコール40%）
+中身のプレハブ＝白ワイン　PropertyWhiteWine　初期温度・液量＝10 °C・320 mL　香味・成分＝ブドウ、りんご（アルコール12.5%）
+中身のプレハブ＝全卵　PropertyWholeEgg　初期温度・液量＝8 °C・320 mL　香味・成分＝卵
+
+液量と注ぎ足し　ビール用の中身4種は使った分だけ液量が減り、ほかの飲み物を受けて味が変わります。コーラ・エナジードリンクの中身は液量が減り、味は固定です。チェリー・ピンクグレープフルーツ・いちご・果肉入りレモン・果肉入りオレンジ・ミントは、ペストルで素材をつぶしたときに移す液の設定です。移る量は素材ごとに決まり、表の初期量とは別です。
+
+■ 香味成分とプレハブ名の対応
+
+_Parts/Flavor/
+
+分類＝口当たり・演出　プレハブと、配布時に設定されている成分＝DrinkFlavorAlcohol（アルコール）　DrinkFlavorCaffeine（カフェイン）　DrinkFlavorSparkling（炭酸）　DrinkFlavorPulp（果肉）　DrinkFlavorMellow（まろやかさ）
+分類＝柑橘　プレハブと、配布時に設定されている成分＝DrinkFlavorLemon（レモン）　DrinkFlavorLime（ライム）　DrinkFlavorOrange（オレンジ）　DrinkFlavorGrapefruit（グレープフルーツ）　DrinkFlavorBitterOrange（ビターオレンジ）
+分類＝皮・花　プレハブと、配布時に設定されている成分＝DrinkFlavorCitrusPeel（シトラスピール）　DrinkFlavorLemonPeel（レモンピール）　DrinkFlavorLimePeel（ライムピール）　DrinkFlavorOrangePeel（オレンジピール）　DrinkFlavorGrapefruitPeel（グレープフルーツ皮）　DrinkFlavorOrangeBlossom（オレンジピール）　DrinkFlavorSakura（桜）　DrinkFlavorRose（バラ）
+分類＝果物　プレハブと、配布時に設定されている成分＝DrinkFlavorApple（りんご）　DrinkFlavorCider（りんご）　DrinkFlavorGrape（ブドウ）　DrinkFlavorWine（ワイン）　DrinkFlavorPeach（桃）　DrinkFlavorCherry（さくらんぼ）　DrinkFlavorMelon（メロン）
+分類＝ベリー類　プレハブと、配布時に設定されている成分＝DrinkFlavorBerry（ミックスベリー）　DrinkFlavorCranberry（クランベリー）　DrinkFlavorRaspberry（ミックスベリー）　DrinkFlavorSloe（スローベリー）　DrinkFlavorStrawberry（いちご）
+分類＝熱帯果実など　プレハブと、配布時に設定されている成分＝DrinkFlavorLychee（ライチ）　DrinkFlavorPassionFruit（パッションフルーツ）　DrinkFlavorPineapple（パイナップル）　DrinkFlavorPomegranate（ザクロ）　DrinkFlavorCoconut（ココナッツ）
+分類＝茶・乳製品など　プレハブと、配布時に設定されている成分＝DrinkFlavorBlackTea（紅茶）　DrinkFlavorGreenTea（緑茶）　DrinkFlavorCoffee（コーヒー）　DrinkFlavorCocoa（ココア）　DrinkFlavorMilk（ミルク）　DrinkFlavorCream（ミルク）　DrinkFlavorEgg（卵）
+分類＝香草・スパイス　プレハブと、配布時に設定されている成分＝DrinkFlavorHerb（ハーブ）　DrinkFlavorMint（ミント）　DrinkFlavorJuniper（ジュニパー）　DrinkFlavorWormwood（ニガヨモギ）　DrinkFlavorGinger（しょうが）　DrinkFlavorCinnamon（シナモン）　DrinkFlavorSpice（スパイス）　DrinkFlavorNutmeg（ナツメグ）　DrinkFlavorCoriander（コリアンダー）　DrinkFlavorCarawaySeed（キャラウェイシード）
+分類＝酒の原料・樽など　プレハブと、配布時に設定されている成分＝DrinkFlavorMalt（麦芽）　DrinkFlavorHop（ホップ）　DrinkFlavorAgave（アガベ）　DrinkFlavorSugarcane（サトウキビ）　DrinkFlavorOak（樽）
+分類＝その他の香味　プレハブと、配布時に設定されている成分＝DrinkFlavorAlmond（アーモンド）　DrinkFlavorHoney（はちみつ）　DrinkFlavorRoasted（香ばしさ）　DrinkFlavorLove（ラブ）
 
 中身に組み込む香味成分です。果実や香草の成分は香りを表し、甘味・酸味・苦味などは中身側の値で調整します。Alcohol は度数と揮発、Sparkling は炭酸の泡、Pulp は潰した果物の粒、Mellow はシェイクで増える口当たりにも関わります。
 
-_Parts/SurfacePatterns/　PatternCream · PatternGlass · PatternSpray0 · PatternSpray1 · PatternSpray10 · PatternSpray2 · PatternSpray3 · PatternSpray4 · PatternSpray5 · PatternSpray6 · PatternSpray7 · PatternSpray8 · PatternSpray9
+ひとつの液の層には通常の香味を5種類まで保持できます。同じ香味は強さが合わさります。種類が増えて収まりきらないと、弱い香味が雑味に回ります。炭酸、シェイクで泡に変わった炭酸、アルコール、果肉にはそれぞれ専用の枠があります。
+
+成分＝カフェイン・アルコール　飲み物に起こること＝飲んだ後に光の演出が出ます。カフェインとアルコールで色の変わる順序が異なります。
+成分＝炭酸・果肉・まろやかさ　飲み物に起こること＝炭酸は泡立ち、果肉は液中の粒ととろみ、まろやかさはシェイクによる口当たりに関わります。果実の香りと果肉は別々に扱われるため、果肉を濾した液にも香りが残ります。
+成分＝柑橘の皮　飲み物に起こること＝飲み物の作成ツールはレモン・ライム・オレンジ・グレープフルーツの各ピールを、シトラスピールとその果実の香りの組み合わせで登録します。
+成分＝以前の素材名からの読み替え　飲み物に起こること＝作成ツールでビターオレンジはシトラスピールとオレンジを組み合わせ、苦味を別に設定します。ワインの香りをブドウ、ラズベリーをベリー、オレンジの花をオレンジピール、クリームを牛乳、サイダーをりんごの香りに読み替えます。飲み物の甘味・酸味・苦味・度数はそれぞれの中身で決まります。
+
+■ 模様を付けるグラス・クリーム・スプレー
+
+_Parts/SurfacePatterns/
 
 液体や器の表面に表示する模様のプリセットです。作者が用意した模様スプレーを対応する器へ40 cm以内から向けて使うと、霧と音とともに模様が付きます。固定ボタンに割り当てた場合はボタンで付けられます。器は模様を最大4個まで保持します。
 
-_Parts/PowderSystem/GeneratedGlasses/　PowderCocktailGlass · PowderCoupeGlass · PowderFluteGlass · PowderRocksGlass · PowderSakeDish · PowderTumblerGlass · PowderWineGlass
+模様を試すには PatternGlass と好きな柄のスプレーをシーンに置きます。PatternGlass は容量200 mLで、最初からコーヒー色の液が140 mL入っています。PatternCream は手に取ってグラスに浮かべるクリームです。温かい飲み物に入れても溶けず、液面と一緒にクリームの上にも柄が映ります。
+
+プレハブ＝PatternSpray0　噴き付ける模様＝ラテアートのハート　模様が加える味＝甘味
+プレハブ＝PatternSpray1　噴き付ける模様＝フルーツソース　模様が加える味＝甘味・酸味
+プレハブ＝PatternSpray2　噴き付ける模様＝チョコソース　模様が加える味＝甘味・苦味
+プレハブ＝PatternSpray3　噴き付ける模様＝ビターズの星　模様が加える味＝苦味・甘味
+プレハブ＝PatternSpray4　噴き付ける模様＝コーヒーの三日月　模様が加える味＝苦味
+プレハブ＝PatternSpray5　噴き付ける模様＝バタフライピーの雪の結晶　模様が加える味＝追加の味なし
+プレハブ＝PatternSpray6　噴き付ける模様＝ビターズのコウモリ　模様が加える味＝苦味・甘味
+プレハブ＝PatternSpray7　噴き付ける模様＝ビターズの Cheers　模様が加える味＝苦味・甘味
+プレハブ＝PatternSpray8　噴き付ける模様＝コーヒーの音符　模様が加える味＝苦味
+プレハブ＝PatternSpray9　噴き付ける模様＝カラーチョコスプレー　模様が加える味＝甘味
+プレハブ＝PatternSpray10　噴き付ける模様＝食用ラメ　模様が加える味＝追加の味なし
+
+標準のスプレーは、正面の範囲内で最も近い対応器の中央に、使った人から読める向きで柄を付けます。ふたを閉じた器はふたを開けて使います。すでに柄が4個あるところへ吹き付けると、最も古い柄が消えて新しい柄が加わります。飲むと、そのとき表面にあった柄が消え、柄に設定した味が飲み物と一緒に口に残ります。ストローを使っても表面の柄を取り込みます。器をリスポーンさせると、模様はワールド作者が器に設定した初期状態に戻ります。
+
+Unity の Irise > 器と小物 > 模様のスプレー で柄を選び、プレビューの絵と味を確認して シーンに置く を押すと、その柄のスプレーを追加できます。
+
+■ 粉を付けられるグラスのモデル
+
+_Parts/PowderSystem/GeneratedGlasses/
 
 飲み口の形に合わせた縁取り用の器です。縁のどこが粉の山・液・口に触れたかを判定し、付いた範囲に合わせて粒を表示します。来場者に提供するときは Glasses 内から使いたい形の完成品を選べます。
+
+どの器も初めは空です。下表はこのフォルダーの器の容量です。Glasses フォルダーにある同じ形の完成品とは容量が異なります。
+
+縁取り用プレハブ＝PowderCocktailGlass　形＝カクテルグラス　容量＝157 mL
+縁取り用プレハブ＝PowderCoupeGlass　形＝クープ　容量＝160 mL
+縁取り用プレハブ＝PowderFluteGlass　形＝フルート　容量＝208 mL
+縁取り用プレハブ＝PowderRocksGlass　形＝ロックグラス　容量＝302 mL
+縁取り用プレハブ＝PowderSakeDish　形＝平盃　容量＝64 mL
+縁取り用プレハブ＝PowderTumblerGlass　形＝タンブラー　容量＝387 mL
+縁取り用プレハブ＝PowderWineGlass　形＝ワイングラス　容量＝433 mL
+
+■ 器に組み込む演出・操作・返却用の部品
 
 _Parts/PowderSystem/　PowderEmitEffecter
 
@@ -1515,7 +1820,7 @@ DesktopPourGuide は注ぐ器の開口部や操作内容を表示します。Flo
 
 _Parts/BasicPrefab/　EmitDirectionPlacer · LiquidVolumePlacer
 
-EmitDirectionPlacer は注ぎ口から出る位置・向き、LiquidVolumePlacer は器の内部に表示する液体の位置・大きさを合わせるための制作部品です。
+EmitDirectionPlacer は Unity の編集時に注ぎ口の位置と向きを合わせます。固定式では噴出の強さと太さも設定できます。LiquidVolumePlacer は旧プレハブとの互換用です。現在の器の寸法はコンテナ作成ツールで指定します。
 
 _Parts/BasicPrefab/　OralTasteEffecter
 
@@ -1523,7 +1828,7 @@ _Parts/BasicPrefab/　OralTasteEffecter
 
 _Parts/BasicPrefab/　RespawnButton · RespawnFeature · RespawnIndicator · RespawnTrashBox
 
-RespawnButton は手動返却の予告開始・取り消し、RespawnFeature は返却の待ち時間と初期位置への移動、RespawnIndicator は返却前の予告を受け持ちます。RespawnTrashBox は品が投入口に届いたときの音と回収演出に使われます。これらは缶やゴミ箱などに組み込まれています。
+RespawnButton は対象の返却予告の開始、RespawnFeature は返却の待ち時間と初期位置への移動、RespawnIndicator は返却前の予告を受け持ちます。RespawnTrashBox は品が投入口に届いたときの音と回収演出に使われます。これらは缶やゴミ箱などに組み込まれています。
 
 _Parts/BasicPrefab/　TowerNode
 
@@ -1577,7 +1882,7 @@ Assets/IriseGourmetPrefabs/Model/　IGP_IceTongsTemp
 
 まずワールドの机に Collider を設定し、その天板にセットの底を合わせてください。各品の最初の位置が戻り先です。壁掛けディスペンサーのあるセットは背を壁に合わせます。足りない本・マット・缶・箱は単品で追加できます。 標準の設置手順
 
-下の内訳の FruitTray… はトレーの名前です。果物を並べたトレーを追加する操作は果物のトレーを参照してください。
+下の内訳の FruitTray… は空のトレーです。セットに置くだけで果物が補充される機能はありません。SetCafe に別途置かれているソフトクリームとバニラアイスはそのまま使えます。果物を並べたトレーを追加する操作は果物のトレーを参照してください。
 
 セット＝SetBar　用途＝バー　自動返却＝1800秒　本＝1　マット＝1　ゴミ箱＝—
 セット＝SetCafe　用途＝カフェ　自動返却＝1800秒　本＝—　マット＝—　ゴミ箱＝—
@@ -1653,7 +1958,11 @@ Assets/IriseGourmetPrefabs/Model/　IGP_IceTongsTemp
 
 ■ SetGathering — 集会
 
-壁付けディスペンサー8台がソフトドリンクを満杯まで、ウイスキーを45 mL、赤白ワインを120 mLずつ提供。
+壁付けディスペンサー8台の内訳は次のとおりです。
+
+中身＝緑茶・炭酸水・ジンジャーエール・オレンジジュース・コーラ　手に持ったグラスで受ける量＝それぞれグラスの空き容量分　グラスを置き、手ぶらでレバーを操作したときの吐出量＝各30 mL
+中身＝ウイスキー　手に持ったグラスで受ける量＝45 mL　グラスを置き、手ぶらでレバーを操作したときの吐出量＝45 mL
+中身＝赤ワイン・白ワイン　手に持ったグラスで受ける量＝各120 mL　グラスを置き、手ぶらでレバーを操作したときの吐出量＝各120 mL
 
 - BarTools　StrawCharcoal · StrawJade · StrawPink · StrawWhite
 - Dispensers　BeerTap · LiquorDispenser × 8
@@ -1746,7 +2055,7 @@ OKです。詳しくはカクテルデータの利用条件をご覧ください
 
 【08】 配置数・互換性・用語
 
-置く数を決める。 グラスや道具ごとに Udon が動き、果物のトレーには複数の実物が入ります。ALLInOne は品選びに使い、本番では使うセットと人数に合わせてグラス・果物・氷の数を決めてください。セットから減らすときは完成した品ごとに外します。材料を外すと、本やカードで呼び出せる在庫も減ります。
+置く数を決める。 グラスや道具ごとに Udon が動き、果物を並べて配置したトレーでは、果物ごとに処理が動きます。ALLInOne は品選びに使い、本番では使うセットと人数に合わせてグラス・果物・氷の数を決めてください。セットから減らすときは完成した品ごとに外します。材料を外すと、レシピ本で呼び出せる在庫も減ります。
 
 PC と Quest。 ClientSim で設置を確認した後、Windows の実クライアントで2人分の操作と返却を試してください。Quest 単体では Android ビルドで、両眼の文字・液面、手で届く高さ、複数の器や炎が見える場面の負荷を確認します。すべての道具の同時操作・実機負荷は未確認です。手順は標準の設置手順を参照してください。
 
@@ -1762,7 +2071,7 @@ PC と Quest。 ClientSim で設置を確認した後、Windows の実クライ�
 用語＝バット・マット　この製品での意味＝バットは果物を並べる皿。バーマットは作業台で材料を受け取り片付ける場所。
 用語＝タップ・ディスペンサー　この製品での意味＝タップはレバーで液を流す供給装置。壁付けディスペンサーは、設定した分量を自動で量って注ぐ装置。
 用語＝ジガー・フレア　この製品での意味＝ジガーは両口の計量カップ。フレアは道具を投げてキャッチする技。
-用語＝風味・ドリンクカード　この製品での意味＝風味は液体の味や香り。カードは飲み物の情報を記録し、材料を呼び出したり中身を再現したりする道具。
+用語＝風味・ドリンクカード　この製品での意味＝風味は液体の味や香り。カードは飲み物の情報を記録し、記録した飲み物を作成したり、材料を自分で加えて再現したりする道具。
 
 【09】 クレジットと利用条件
 
