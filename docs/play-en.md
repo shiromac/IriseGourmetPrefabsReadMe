@@ -50,7 +50,7 @@ In-world text follows your VRChat language setting. It uses Japanese when Japane
 | Hold a closed bottle or sealed can | Press Use | Opens the cap or tab. Repeat to close a resealable bottle. A can stays open until returned. |
 | Hold a bottle, pitcher or open can above a glass | Tilt the outlet towards the opening | Liquid enters the glass and the level rises. Missing the opening spills the stream. |
 | A pouring vessel | Turn it upright | The stream stops. |
-| Hold a filled glass or an open can | Bring the open rim to your mouth and tilt it towards you | Each sip reduces the amount left. See the β1 can issues below. |
+| Hold a filled glass or an open can | Bring the open rim to your mouth and tilt it towards you | Each sip reduces the amount left. |
 | A sealed carbonated can | Shake, then press Use | Built-up foam can spray out as the tab opens. |
 | A straw and a filled glass | Lower the tip into the drink and release | The straw stays in the vessel. Lower it if the tip sits above the liquid. |
 | A straw with its lower tip submerged | Keep your mouth near its upper end | You sip gradually with the glass upright. |
@@ -68,7 +68,7 @@ In-world text follows your VRChat language setting. It uses Japanese when Japane
 | Aim a bottle or pitcher at the opening until “pour” appears | Hold left-click | Fills the glass. At the “spill” prompt the stream misses it. |
 | Aim a glass or can at another opening until the Q pour prompt appears | Hold Q | Pours from a drink-first vessel into the targeted vessel. |
 | Finish pouring or correct a spill | Release the left button or Q | Stops the flow so you can aim again. |
-| Hold a filled glass or an open can | Left-click at “drink” | Each sip reduces the amount left. See the β1 can issues below. |
+| Hold a filled glass or an open can | Left-click at “drink” | Each sip reduces the amount left. |
 | A pour-first pickup showing “Press Q to drink” | Press Q | Takes a sip from that pickup. |
 | A straw and a filled glass | Aim at the opening and left-click at the placement prompt | The straw stays in the vessel. Lower it if the tip sits above the liquid. |
 | A straw with its lower tip submerged | Move your avatar’s head near the upper end | You sip gradually with the glass upright. |
@@ -76,13 +76,13 @@ In-world text follows your VRChat language setting. It uses Japanese when Japane
 | Vessels with a clink sound | Move the held vessel into contact with another | The vessels clink. The pitch depends on the amount of liquid in the vessel. |
 | A spoon or straw standing in the receiving glass | Position the stick in the stream, aim the bottle at the opening and hold left-click | A stream that runs along the stick mixes more gently and produces less foam. |
 
-Stock beer bottles and pitchers supply repeat pours. All cans should empty as you drink or pour. In the β1 package, cider, ginger ale and sparkling water cans have a bug that prevents their contents from decreasing. If you cannot drink directly from a cola or energy drink can, pour it into a glass and sip from the glass.
+Beer bottles and pitchers can supply repeated pours. Every can loses liquid when you sip or pour. Once a can is empty, you can no longer drink or pour from it.
 
 ![Beer can viewed from above. Left, sealed. Right, tab opened.](photos/can-tabs.webp)
 
 *Beer can viewed from above. Left, sealed. Right, tab opened.*
 
-Prefab reference　[Glasses](contents.md#glasses) · [Beer and wine](contents.md#beer) · [Cans](contents.md#cans) · [Known β1 can issues (Japanese)](contents.md#refill-cans) · [Straws](contents.md#straws)
+Prefab reference　[Glasses](contents.md#glasses) · [Beer and wine](contents.md#beer) · [Cans](contents.md#cans) · [Straws](contents.md#straws)
 
 ## Use a tap, dispenser or champagne tower { #dispense }
 
