@@ -114,7 +114,7 @@ VRChat 公式のキーボード・マウス操作（https://docs.vrchat.com/docs
 道具・条件＝閉じた瓶・未開封の缶を持つ　操作方法＝Use を押す　操作結果＝栓やタブが開く。閉められる瓶は再操作で閉じる。缶のタブは回収まで開いたまま。
 道具・条件＝瓶・ピッチャー・開いた缶　操作方法＝グラスの口の上で注ぎ口を傾ける　操作結果＝液がグラスに入り、液面が上がる。注ぎ口がグラスの口から外れると、液がこぼれる。
 道具・条件＝注いでいる器　操作方法＝傾けた器を起こす　操作結果＝液の流れが止まる。
-道具・条件＝飲み物の入ったグラス・開封した缶を持つ　操作方法＝開いた飲み口を自分の口元で手前へ傾ける　操作結果＝飲んだ分だけ残量が減る。β1の一部の缶には下記の不具合がある。
+道具・条件＝飲み物の入ったグラス・開封した缶を持つ　操作方法＝開いた飲み口を自分の口元で手前へ傾ける　操作結果＝飲んだ分だけ残量が減る。
 道具・条件＝未開封の炭酸缶　操作方法＝振ってから Use で開ける　操作結果＝泡が十分にたまっていると開封時に噴き出す。
 道具・条件＝ストローを飲み物入りのグラスへ入れる　操作方法＝下端を液に浸して手放す　操作結果＝ストローが器に残る。下端が液面より上なら深く入れ直す。
 道具・条件＝液に浸かったストロー　操作方法＝上端に口を近づけて保つ　操作結果＝グラスを立てたまま少しずつ飲める。
@@ -130,7 +130,7 @@ VRChat 公式のキーボード・マウス操作（https://docs.vrchat.com/docs
 道具・条件＝瓶・ピッチャーでグラスの口を狙い「注ぐ」と表示されたとき　操作方法＝左クリックを長押しする　操作結果＝グラスに液が入る。「こぼす」のまま押すと、液はグラスの外にこぼれる。
 道具・条件＝飲む操作が優先されるグラス・缶　操作方法＝別の器の口を狙い、「Q 長押しで注ぐ」が出たら Q を長押しする　操作結果＝手に持ったグラスや缶から、狙った器に液が入る。
 道具・条件＝注ぎ終える、または「こぼす」が出たとき　操作方法＝押している左ボタンまたは Q を離す　操作結果＝注ぐ動作が止まり、別の開口部を狙い直せる。
-道具・条件＝飲み物の入ったグラス・開封した缶を持つ　操作方法＝「飲む」の表示で左クリック　操作結果＝飲んだ分だけ残量が減る。β1の一部の缶には下記の不具合がある。
+道具・条件＝飲み物の入ったグラス・開封した缶を持つ　操作方法＝「飲む」の表示で左クリック　操作結果＝飲んだ分だけ残量が減る。
 道具・条件＝「Q で飲む」が表示された注ぐ道具　操作方法＝Q を押す　操作結果＝道具の中の飲み物を飲む。
 道具・条件＝ストローを飲み物入りのグラスへ入れる　操作方法＝器の口を狙い、置き先の表示で左クリック　操作結果＝ストローが器に残る。下端が液面より上なら深く入れ直す。
 道具・条件＝液に浸かったストロー　操作方法＝上端までアバターの頭を近づける　操作結果＝グラスを立てたまま少しずつ飲める。
@@ -138,7 +138,7 @@ VRChat 公式のキーボード・マウス操作（https://docs.vrchat.com/docs
 道具・条件＝乾杯の音が設定された器　操作方法＝持った器を別の器に近づけて触れ合わせる　操作結果＝器が触れた音が鳴る。中の液量で音の高さが変わる。
 道具・条件＝グラスの中に立てたバースプーンやストロー　操作方法＝棒に沿って液が入るように配置し、瓶で開口部を狙って左クリック長押し　操作結果＝液が棒に沿って流れると、注いだときの混ざり方や泡立ちが穏やかになる。
 
-ビール瓶・ピッチャーは繰り返し注げます。缶はどの種類も飲んだ分・注いだ分だけ減り、空になります。β1ではシードル・ジンジャーエール・炭酸水の缶で残量が減らない不具合があります。コーラ・エナジードリンクの缶から直接飲めない場合は、グラスに移すと飲めます。
+ビール瓶・ピッチャーは繰り返し注げます。缶はどの種類も、飲んだ分・注いだ分だけ残量が減ります。空になると、それ以上は飲んだり注いだりできません。
 
 ■ サーバーから注ぐ・タワーに注ぐ
 
@@ -436,7 +436,7 @@ Target or condition＝Bottle on the shelf　Button or motion＝Grab the bottle�
 Target or condition＝Hold a closed bottle or sealed can　Button or motion＝Press Use　Result＝Opens the cap or tab. Repeat to close a resealable bottle. A can stays open until returned.
 Target or condition＝Hold a bottle, pitcher or open can above a glass　Button or motion＝Tilt the outlet towards the opening　Result＝Liquid enters the glass and the level rises. Missing the opening spills the stream.
 Target or condition＝A pouring vessel　Button or motion＝Turn it upright　Result＝The stream stops.
-Target or condition＝Hold a filled glass or an open can　Button or motion＝Bring the open rim to your mouth and tilt it towards you　Result＝Each sip reduces the amount left. See the β1 can issues below.
+Target or condition＝Hold a filled glass or an open can　Button or motion＝Bring the open rim to your mouth and tilt it towards you　Result＝Each sip reduces the amount left.
 Target or condition＝A sealed carbonated can　Button or motion＝Shake, then press Use　Result＝Built-up foam can spray out as the tab opens.
 Target or condition＝A straw and a filled glass　Button or motion＝Lower the tip into the drink and release　Result＝The straw stays in the vessel. Lower it if the tip sits above the liquid.
 Target or condition＝A straw with its lower tip submerged　Button or motion＝Keep your mouth near its upper end　Result＝You sip gradually with the glass upright.
@@ -452,7 +452,7 @@ Target or condition＝Hold a closed bottle or sealed can　Button or motion＝Pr
 Target or condition＝Aim a bottle or pitcher at the opening until “pour” appears　Button or motion＝Hold left-click　Result＝Fills the glass. At the “spill” prompt the stream misses it.
 Target or condition＝Aim a glass or can at another opening until the Q pour prompt appears　Button or motion＝Hold Q　Result＝Pours from a drink-first vessel into the targeted vessel.
 Target or condition＝Finish pouring or correct a spill　Button or motion＝Release the left button or Q　Result＝Stops the flow so you can aim again.
-Target or condition＝Hold a filled glass or an open can　Button or motion＝Left-click at “drink”　Result＝Each sip reduces the amount left. See the β1 can issues below.
+Target or condition＝Hold a filled glass or an open can　Button or motion＝Left-click at “drink”　Result＝Each sip reduces the amount left.
 Target or condition＝A pour-first pickup showing “Press Q to drink”　Button or motion＝Press Q　Result＝Takes a sip from that pickup.
 Target or condition＝A straw and a filled glass　Button or motion＝Aim at the opening and left-click at the placement prompt　Result＝The straw stays in the vessel. Lower it if the tip sits above the liquid.
 Target or condition＝A straw with its lower tip submerged　Button or motion＝Move your avatar’s head near the upper end　Result＝You sip gradually with the glass upright.
@@ -460,7 +460,7 @@ Target or condition＝An essence bottle or Love Potion over an open vessel　But
 Target or condition＝Vessels with a clink sound　Button or motion＝Move the held vessel into contact with another　Result＝The vessels clink. The pitch depends on the amount of liquid in the vessel.
 Target or condition＝A spoon or straw standing in the receiving glass　Button or motion＝Position the stick in the stream, aim the bottle at the opening and hold left-click　Result＝A stream that runs along the stick mixes more gently and produces less foam.
 
-Stock beer bottles and pitchers supply repeat pours. All cans should empty as you drink or pour. In the β1 package, cider, ginger ale and sparkling water cans have a bug that prevents their contents from decreasing. If you cannot drink directly from a cola or energy drink can, pour it into a glass and sip from the glass.
+Beer bottles and pitchers can supply repeated pours. Every can loses liquid when you sip or pour. Once a can is empty, you can no longer drink or pour from it.
 
 ■ Use a tap, dispenser or champagne tower
 
@@ -826,7 +826,7 @@ VR
 
 フォルダーは Cans/ です。
 
-缶は全9種とも、開封して飲んだ分・注いだ分だけ残量が減り、空になるのが本来の動作です。ビール缶4種は容量350 mL、初期量320 mLです。開けたビール缶は、空いた分に別の飲み物を注ぎ足せます。β1で残量が変わらない場合は、下の缶の既知の不具合を確認してください。
+全9種とも、開封した缶から直接飲んだり、グラスに注いだりできます。飲んだ分・注いだ分だけ残量が減り、空になると止まります。ビール缶4種は容量350 mL、初期量320 mLです。開けたビール缶には、空いた分だけ別の飲み物を注ぎ足せます。
 
 使い終えた缶が戻る場所に未開封の缶を配置します。開けたプルタブはその場では閉じ直せません。ゴミ箱に入れるか自動返却を待つと、元の棚に初期量の未開封缶が戻ります。
 
@@ -834,14 +834,14 @@ VR
 
 容器の状態＝閉じた瓶・未開封の缶を持つ　操作方法＝Use を押す　栓・泡・残量の変化＝栓やタブが開く。閉められる瓶は再操作で閉じる。缶のタブは回収まで開いたまま。
 容器の状態＝瓶・ピッチャー・開いた缶　操作方法＝グラスの口の上で注ぎ口を傾ける　栓・泡・残量の変化＝液がグラスに入り、液面が上がる。注ぎ口がグラスの口から外れると、液がこぼれる。
-容器の状態＝飲み物の入ったグラス・開封した缶を持つ　操作方法＝開いた飲み口を自分の口元で手前へ傾ける　栓・泡・残量の変化＝飲んだ分だけ残量が減る。β1の一部の缶には下記の不具合がある。
+容器の状態＝飲み物の入ったグラス・開封した缶を持つ　操作方法＝開いた飲み口を自分の口元で手前へ傾ける　栓・泡・残量の変化＝飲んだ分だけ残量が減る。
 容器の状態＝未開封の炭酸缶　操作方法＝振ってから Use で開ける　栓・泡・残量の変化＝泡が十分にたまっていると開封時に噴き出す。
 
 デスクトップ
 
 容器の状態＝閉じた瓶・未開封の缶を持つ　操作方法＝開封だけなら E。飲む・注ぐ操作でも自動で開く　栓・泡・残量の変化＝栓やタブが開く。閉められる瓶は再操作で閉じる。缶のタブは回収まで開いたまま。
 容器の状態＝飲む操作が優先されるグラス・缶　操作方法＝別の器の口を狙い、「Q 長押しで注ぐ」が出たら Q を長押しする　栓・泡・残量の変化＝手に持ったグラスや缶から、狙った器に液が入る。
-容器の状態＝飲み物の入ったグラス・開封した缶を持つ　操作方法＝「飲む」の表示で左クリック　栓・泡・残量の変化＝飲んだ分だけ残量が減る。β1の一部の缶には下記の不具合がある。
+容器の状態＝飲み物の入ったグラス・開封した缶を持つ　操作方法＝「飲む」の表示で左クリック　栓・泡・残量の変化＝飲んだ分だけ残量が減る。
 
 中身とプレハブ名＝ドライビール　CanBeerDry　初期温度＝0 °C　アルコール度数＝5.5%　香味・成分の特徴＝炭酸、ホップ、麦芽。ビール4種で炭酸が最も強く、苦味は最も弱い
 中身とプレハブ名＝IPA　CanBeerIPA　初期温度＝0 °C　アルコール度数＝6.5%　香味・成分の特徴＝炭酸、ホップ、麦芽。ビール4種でホップの香りと苦味が最も強い
@@ -852,11 +852,6 @@ VR
 中身とプレハブ名＝シードル　CanAppleCider　初期温度＝20 °C　アルコール度数＝5.5%　香味・成分の特徴＝りんご、炭酸
 中身とプレハブ名＝ジンジャーエール　CanGingerAle　初期温度＝8 °C　アルコール度数＝0%　香味・成分の特徴＝しょうが、炭酸
 中身とプレハブ名＝炭酸水　CanSparklingWater　初期温度＝10 °C　アルコール度数＝0%　香味・成分の特徴＝炭酸
-
-■ β1で缶の残量が減らないとき
-
-該当する缶＝シードル・ジンジャーエール・炭酸水　β1配布パッケージで確認した不具合＝開封して飲んでも、グラスに注ぎ続けても、缶の残量が減りません。　使用時にできること＝グラスに注ぐことはできます。缶が空になるまでの動作を確認するには、ビール缶を使えます。
-該当する缶＝コーラ・エナジードリンク　β1配布パッケージで確認した不具合＝注いだ分は減りますが、缶から直接飲もうとしても残量が減らず、味が口に残りません。　使用時にできること＝グラスに注いでから、そのグラスで飲めます。
 
 ■ リスポーンの設定と予告
 
@@ -2004,7 +1999,6 @@ Hierarchy の 右クリック > Irise > 瓶の口 はポアラーまたは開い
 症状＝「材料を呼ぶ」で一部だけ来る　確認方法・対処方法＝レシピに対応する実物をシーンに配置したか確認。使用中なら点線をたどり、元の棚に返したあと再試行します。Play 中に在庫を編集した場合は Play を開始し直します。
 症状＝クリックしても本を操作できない　確認方法・対処方法＝デスクトップでは本を読みやすい角度で手放し、左ページの項目をクリックします。
 症状＝「こぼす」と表示される　確認方法・対処方法＝ボタンを放し、受ける器の側面から口へ照準を移し、「注ぐ」が出てから押します。デスクトップで注ぐ操作
-症状＝缶を開けて注ぎ続けても空にならない　確認方法・対処方法＝β1に含まれるシードル・ジンジャーエール・炭酸水の缶で起きる不具合です。設置を確認するには生ビール缶を使い、開封後に注ぐと残量が減ることを確かめます。該当する缶と症状
 症状＝缶がゴミ箱に戻らない　確認方法・対処方法＝缶の元の位置を覚え、箱の口のすぐ近くで手を放して試します。複数の箱を同じ親に置いたら、Hierarchy 上でそれぞれ別の名前にします。
 症状＝置いた物がいつまでも戻らない　確認方法・対処方法＝対象の行の自動返却と待ち時間を確認。初期位置から動かして放し、持ち主がその場を離れて試します。スタッフ用は30分です。
 症状＝ストローで飲めない　確認方法・対処方法＝下端が液面より下にあるか確認。
@@ -2130,7 +2124,6 @@ https://uv-license.com/ja/license?utf8=%E2%9C%93&pcu=true&ccu=true&ddw=true&dmd=
 移行時の注意
 β1はα v1〜v7と互換性がありません。プロジェクトのコピーで移行する手順を確認してください。
 
-- 大盃（GlassSakazukiLarge）は不具合のため一時的に除外しました。
 - ワールドの用途ごとのセットプレハブを追加（バー、カフェ、パーティー会場、居酒屋・ビアガーデン、自宅、集会会場）
 - フォルダを容器や道具の種類ごとに整理
 - プレハブの名前を「容器の形 + 中身」に統一
