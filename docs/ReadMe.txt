@@ -114,7 +114,7 @@ VRChat 公式のキーボード・マウス操作（https://docs.vrchat.com/docs
 対象・条件＝閉じた瓶・未開封の缶を持つ　操作ボタン・動作＝Use を押す　起こること＝栓やタブが開く。閉められる瓶は再操作で閉じる。缶のタブは回収まで開いたまま。
 対象・条件＝瓶・ピッチャー・開いた缶をグラスの上に持つ　操作ボタン・動作＝注ぎ口をグラスの口へ向けて傾ける　起こること＝液がグラスに入り、液面が上がる。口を外すと液がこぼれる。
 対象・条件＝注いでいる器　操作ボタン・動作＝手で起こす　起こること＝液の流れが止まる。
-対象・条件＝グラス・ビール缶・中身が尽きない缶を持つ　操作ボタン・動作＝開いた飲み口を自分の口元で手前へ傾ける　起こること＝飲み物を飲む。有限の器では残量が減る。
+対象・条件＝飲み物の入ったグラス・開封した缶を持つ　操作ボタン・動作＝開いた飲み口を自分の口元で手前へ傾ける　起こること＝飲んだ分だけ残量が減る。β1の一部の缶には下記の不具合がある。
 対象・条件＝未開封の炭酸缶　操作ボタン・動作＝振ってから Use で開ける　起こること＝泡が十分にたまっていると開封時に噴き出す。
 対象・条件＝ストローを飲み物入りのグラスへ入れる　操作ボタン・動作＝下端を液に浸して手放す　起こること＝ストローが器に残る。下端が液面より上なら深く入れ直す。
 対象・条件＝液に浸かったストロー　操作ボタン・動作＝上端に口を近づけて保つ　起こること＝グラスを立てたまま少しずつ飲める。
@@ -130,7 +130,7 @@ VRChat 公式のキーボード・マウス操作（https://docs.vrchat.com/docs
 対象・条件＝瓶・ピッチャーでグラスの口を狙い「注ぐ」を表示　操作ボタン・動作＝左クリック長押し　起こること＝グラスに注ぐ。「こぼす」の表示で押すと液はグラスを外れる。
 対象・条件＝グラス・缶で別の器の口を狙い「Q 長押しで注ぐ」を表示　操作ボタン・動作＝Q 長押し　起こること＝飲用が主操作の器から、狙った器へ注ぐ。
 対象・条件＝注ぎ終える、または「こぼす」が出たとき　操作ボタン・動作＝押している左ボタンまたは Q を離す　起こること＝注ぐ動作が止まり、別の開口部を狙い直せる。
-対象・条件＝グラス・ビール缶・中身が尽きない缶を持つ　操作ボタン・動作＝「飲む」の表示で左クリック　起こること＝飲み物を飲む。有限の器では残量が減る。
+対象・条件＝飲み物の入ったグラス・開封した缶を持つ　操作ボタン・動作＝「飲む」の表示で左クリック　起こること＝飲んだ分だけ残量が減る。β1の一部の缶には下記の不具合がある。
 対象・条件＝「Q で飲む」が表示された注ぐ道具　操作ボタン・動作＝Q を押す　起こること＝道具の中の飲み物を飲む。
 対象・条件＝ストローを飲み物入りのグラスへ入れる　操作ボタン・動作＝器の口を狙い、置き先の表示で左クリック　起こること＝ストローが器に残る。下端が液面より上なら深く入れ直す。
 対象・条件＝液に浸かったストロー　操作ボタン・動作＝上端までアバターの頭を近づける　起こること＝グラスを立てたまま少しずつ飲める。
@@ -138,7 +138,7 @@ VRChat 公式のキーボード・マウス操作（https://docs.vrchat.com/docs
 対象・条件＝乾杯の音が設定された器　操作ボタン・動作＝持った器を別の器に近づけて触れ合わせる　起こること＝器が触れた音が鳴る。中の液量で音の高さが変わる。
 対象・条件＝グラスの中に立てたバースプーンやストロー　操作ボタン・動作＝棒に沿って液が入るように配置し、瓶で開口部を狙って左クリック長押し　起こること＝液が棒に沿って流れると、注いだときの混ざり方や泡立ちが穏やかになる。
 
-ビール瓶・ピッチャーは繰り返し注げます。ビール缶は飲んだ分・注いだ分だけ減ります。コーラ缶・エナジードリンク缶は注ぐと減り、グラスに移して飲めます。アップルサイダー・ジンジャーエール・炭酸水の缶は中身が尽きません。
+ビール瓶・ピッチャーは繰り返し注げます。缶はどの種類も飲んだ分・注いだ分だけ減り、空になります。β1ではシードル・ジンジャーエール・炭酸水の缶で残量が減らない不具合があります。コーラ・エナジードリンクの缶から直接飲めない場合は、グラスに移すと飲めます。
 
 ■ サーバーから注ぐ・タワーに注ぐ
 
@@ -303,7 +303,7 @@ VRChat 公式のキーボード・マウス操作（https://docs.vrchat.com/docs
 対象・条件＝バーナーと開いた器の液面　操作ボタン・動作＝Use 長押しで先端を液面へ近づける　起こること＝先端に炎が出る。表面層のアルコール度数が20%以上なら飲み物に火が付く。
 対象・条件＝点火中のバーナー　操作ボタン・動作＝Use を離す　起こること＝バーナーの火が消える。点火済みの飲み物は表面のアルコールを消費し、度数が10%まで下がると消火する。
 対象・条件＝燃えている飲み物と閉められるふた　操作ボタン・動作＝ふたを閉じる　起こること＝飲み物の火が消える。
-対象・条件＝中身を温めたいグラス・閉じた有限の缶　操作ボタン・動作＝バーナーを持って Use を押し続け、炎を容器の側面に当てる　起こること＝中身の温度が上がる。味センサーで温度を確認できる。
+対象・条件＝中身を温めたいグラス・閉じたビール缶　操作ボタン・動作＝バーナーを持って Use を押し続け、炎を容器の側面に当てる　起こること＝中身の温度が上がる。味センサーで温度を確認できる。
 対象・条件＝液面の炎を消す　操作ボタン・動作＝VR内の空いた手か指先を液面の炎に触れさせる　起こること＝液面の炎が消え、燃焼が止まる。
 
 ■ デスクトップ
@@ -312,7 +312,7 @@ VRChat 公式のキーボード・マウス操作（https://docs.vrchat.com/docs
 対象・条件＝バーナーと開いた器の液面　操作ボタン・動作＝左クリック長押しで先端を液面へ近づける　起こること＝先端に炎が出る。表面層のアルコール度数が20%以上なら飲み物に火が付く。
 対象・条件＝点火中のバーナー　操作ボタン・動作＝左ボタンを離す　起こること＝バーナーの火が消える。点火済みの飲み物は表面のアルコールを消費し、度数が10%まで下がると消火する。
 対象・条件＝燃えている飲み物と閉められるふた　操作ボタン・動作＝開閉表示で E　起こること＝飲み物の火が消える。
-対象・条件＝中身を温めたいグラス・閉じた有限の缶　操作ボタン・動作＝バーナーを持って左クリックを長押しし、炎を容器の側面に当てる　起こること＝中身の温度が上がる。味センサーで温度を確認できる。
+対象・条件＝中身を温めたいグラス・閉じたビール缶　操作ボタン・動作＝バーナーを持って左クリックを長押しし、炎を容器の側面に当てる　起こること＝中身の温度が上がる。味センサーで温度を確認できる。
 
 ■ レシピを調べる・材料を呼ぶ
 
@@ -436,7 +436,7 @@ Target or condition＝Bottle on the shelf　Button or motion＝Grab the bottle�
 Target or condition＝Hold a closed bottle or sealed can　Button or motion＝Press Use　Result＝Opens the cap or tab. Repeat to close a resealable bottle. A can stays open until returned.
 Target or condition＝Hold a bottle, pitcher or open can above a glass　Button or motion＝Tilt the outlet towards the opening　Result＝Liquid enters the glass and the level rises. Missing the opening spills the stream.
 Target or condition＝A pouring vessel　Button or motion＝Turn it upright　Result＝The stream stops.
-Target or condition＝Hold a filled glass, beer can or unlimited can　Button or motion＝Bring the open rim to your mouth and tilt it towards you　Result＝You take a sip. A finite vessel loses volume.
+Target or condition＝Hold a filled glass or an open can　Button or motion＝Bring the open rim to your mouth and tilt it towards you　Result＝Each sip reduces the amount left. See the β1 can issues below.
 Target or condition＝A sealed carbonated can　Button or motion＝Shake, then press Use　Result＝Built-up foam can spray out as the tab opens.
 Target or condition＝A straw and a filled glass　Button or motion＝Lower the tip into the drink and release　Result＝The straw stays in the vessel. Lower it if the tip sits above the liquid.
 Target or condition＝A straw with its lower tip submerged　Button or motion＝Keep your mouth near its upper end　Result＝You sip gradually with the glass upright.
@@ -452,7 +452,7 @@ Target or condition＝Hold a closed bottle or sealed can　Button or motion＝Pr
 Target or condition＝Aim a bottle or pitcher at the opening until “pour” appears　Button or motion＝Hold left-click　Result＝Fills the glass. At the “spill” prompt the stream misses it.
 Target or condition＝Aim a glass or can at another opening until the Q pour prompt appears　Button or motion＝Hold Q　Result＝Pours from a drink-first vessel into the targeted vessel.
 Target or condition＝Finish pouring or correct a spill　Button or motion＝Release the left button or Q　Result＝Stops the flow so you can aim again.
-Target or condition＝Hold a filled glass, beer can or unlimited can　Button or motion＝Left-click at “drink”　Result＝You take a sip. A finite vessel loses volume.
+Target or condition＝Hold a filled glass or an open can　Button or motion＝Left-click at “drink”　Result＝Each sip reduces the amount left. See the β1 can issues below.
 Target or condition＝A pour-first pickup showing “Press Q to drink”　Button or motion＝Press Q　Result＝Takes a sip from that pickup.
 Target or condition＝A straw and a filled glass　Button or motion＝Aim at the opening and left-click at the placement prompt　Result＝The straw stays in the vessel. Lower it if the tip sits above the liquid.
 Target or condition＝A straw with its lower tip submerged　Button or motion＝Move your avatar’s head near the upper end　Result＝You sip gradually with the glass upright.
@@ -460,7 +460,7 @@ Target or condition＝An essence bottle or Love Potion over an open vessel　But
 Target or condition＝Vessels with a clink sound　Button or motion＝Move the held vessel into contact with another　Result＝The vessels clink. The pitch depends on the amount of liquid in the vessel.
 Target or condition＝A spoon or straw standing in the receiving glass　Button or motion＝Position the stick in the stream, aim the bottle at the opening and hold left-click　Result＝A stream that runs along the stick mixes more gently and produces less foam.
 
-Stock beer bottles and pitchers supply repeat pours. Beer cans lose liquid when you sip or pour. Cola and energy drink cans lose liquid when poured. To taste them, pour into a glass and drink from it. Apple cider, ginger ale and sparkling water cans have unlimited contents.
+Stock beer bottles and pitchers supply repeat pours. All cans should empty as you drink or pour. In the β1 package, cider, ginger ale and sparkling water cans have a bug that prevents their contents from decreasing. If you cannot drink directly from a cola or energy drink can, pour it into a glass and sip from the glass.
 
 ■ Use a tap, dispenser or champagne tower
 
@@ -625,7 +625,7 @@ Target or condition＝A compatible filled vessel and a temperature plate　Butto
 Target or condition＝A burner and an exposed drink surface　Button or motion＝Hold Use and bring the tip to the surface　Result＝Produces a flame at the tip. A surface layer of at least 20% alcohol can ignite.
 Target or condition＝A lit burner　Button or motion＝Release Use　Result＝Extinguishes the burner. A lit drink consumes surface alcohol and goes out at 10%.
 Target or condition＝A lit drink with a closable lid　Button or motion＝Close the lid　Result＝Extinguishes the drink.
-Target or condition＝A filled glass or a closed finite can　Button or motion＝Hold Use and direct the burner flame at the side of the container.　Result＝The drink warms up. Check its temperature with the taste sensor.
+Target or condition＝A filled glass or a closed beer can　Button or motion＝Hold Use and direct the burner flame at the side of the container.　Result＝The drink warms up. Check its temperature with the taste sensor.
 Target or condition＝A virtual flame on a drink　Button or motion＝Touch the surface flame with an empty avatar hand or fingertip　Result＝The flame goes out and the drink stops burning.
 
 ■ Desktop
@@ -634,7 +634,7 @@ Target or condition＝A compatible filled vessel and a temperature plate　Butto
 Target or condition＝A burner and an exposed drink surface　Button or motion＝Hold left-click and bring the tip to the surface　Result＝Produces a flame at the tip. A surface layer of at least 20% alcohol can ignite.
 Target or condition＝A lit burner　Button or motion＝Release the left button　Result＝Extinguishes the burner. A lit drink consumes surface alcohol and goes out at 10%.
 Target or condition＝A lit drink with a closable lid　Button or motion＝Press E to open separately, or start drinking or pouring to open automatically　Result＝Extinguishes the drink.
-Target or condition＝A filled glass or a closed finite can　Button or motion＝Hold the left mouse button with the burner aimed at the side of the container.　Result＝The drink warms up. Check its temperature with the taste sensor.
+Target or condition＝A filled glass or a closed beer can　Button or motion＝Hold the left mouse button with the burner aimed at the side of the container.　Result＝The drink warms up. Check its temperature with the taste sensor.
 
 ■ Look up recipes and bring ingredients
 
@@ -822,11 +822,11 @@ VR
 対象・条件＝返却予告中の道具　操作ボタン・動作＝道具を狙って左クリック　起こること＝予告が中断し、道具を使い続けられる。
 対象・条件＝ゴミ箱へ飛んでいる缶　操作ボタン・動作＝手の届く位置に来た缶を狙い、投入口に着く前に左クリック　起こること＝回収を中断して受け取る。投入口の直前ではつかめない。
 
-■ 注ぐと減る缶
+■ 缶の開封・残量・回収
 
 フォルダーは Cans/ です。
 
-未開封で配置され、容量350 mLの缶に飲み物が320 mL入っています。開封して注ぐと中身が減ります。ビール缶4種は缶から直接飲めて、空いた分に別の飲み物を注ぎ足せます。コーラ缶とエナジードリンク缶は中身の味が固定で、別の飲み物を注ぎ足せません。直接「飲む」を操作しても缶の液量と口に残る味は変わりません。グラスに移せばそのグラスから飲めます。
+缶は全9種とも、開封して飲んだ分・注いだ分だけ残量が減り、空になるのが本来の動作です。ビール缶4種は容量350 mL、初期量320 mLです。開けたビール缶は、空いた分に別の飲み物を注ぎ足せます。β1で残量が変わらない場合は、下の缶の既知の不具合を確認してください。
 
 使い終えた缶が戻る場所に未開封の缶を配置します。開けたプルタブはその場では閉じ直せません。ゴミ箱に入れるか自動返却を待つと、元の棚に初期量の未開封缶が戻ります。
 
@@ -834,14 +834,14 @@ VR
 
 対象・条件＝閉じた瓶・未開封の缶を持つ　操作ボタン・動作＝Use を押す　起こること＝栓やタブが開く。閉められる瓶は再操作で閉じる。缶のタブは回収まで開いたまま。
 対象・条件＝瓶・ピッチャー・開いた缶をグラスの上に持つ　操作ボタン・動作＝注ぎ口をグラスの口へ向けて傾ける　起こること＝液がグラスに入り、液面が上がる。口を外すと液がこぼれる。
-対象・条件＝グラス・ビール缶・中身が尽きない缶を持つ　操作ボタン・動作＝開いた飲み口を自分の口元で手前へ傾ける　起こること＝飲み物を飲む。有限の器では残量が減る。
+対象・条件＝飲み物の入ったグラス・開封した缶を持つ　操作ボタン・動作＝開いた飲み口を自分の口元で手前へ傾ける　起こること＝飲んだ分だけ残量が減る。β1の一部の缶には下記の不具合がある。
 対象・条件＝未開封の炭酸缶　操作ボタン・動作＝振ってから Use で開ける　起こること＝泡が十分にたまっていると開封時に噴き出す。
 
 デスクトップ
 
 対象・条件＝閉じた瓶・未開封の缶を持つ　操作ボタン・動作＝開封だけなら E。飲む・注ぐ操作でも自動で開く　起こること＝栓やタブが開く。閉められる瓶は再操作で閉じる。缶のタブは回収まで開いたまま。
 対象・条件＝グラス・缶で別の器の口を狙い「Q 長押しで注ぐ」を表示　操作ボタン・動作＝Q 長押し　起こること＝飲用が主操作の器から、狙った器へ注ぐ。
-対象・条件＝グラス・ビール缶・中身が尽きない缶を持つ　操作ボタン・動作＝「飲む」の表示で左クリック　起こること＝飲み物を飲む。有限の器では残量が減る。
+対象・条件＝飲み物の入ったグラス・開封した缶を持つ　操作ボタン・動作＝「飲む」の表示で左クリック　起こること＝飲んだ分だけ残量が減る。β1の一部の缶には下記の不具合がある。
 
 中身とプレハブ名＝ドライビール　CanBeerDry　初期温度＝0 °C　アルコール度数＝5.5%　香味・成分の特徴＝炭酸、ホップ、麦芽。ビール4種で炭酸が最も強く、苦味は最も弱い
 中身とプレハブ名＝IPA　CanBeerIPA　初期温度＝0 °C　アルコール度数＝6.5%　香味・成分の特徴＝炭酸、ホップ、麦芽。ビール4種でホップの香りと苦味が最も強い
@@ -849,28 +849,14 @@ VR
 中身とプレハブ名＝生ビール　CanBeerNama　初期温度＝0 °C　アルコール度数＝5%　香味・成分の特徴＝炭酸、ホップ、麦芽。ホップと麦芽の香りが同じ強さ
 中身とプレハブ名＝コーラ　CanCola　初期温度＝8 °C　アルコール度数＝0%　香味・成分の特徴＝スパイス、カフェイン、炭酸
 中身とプレハブ名＝エナジードリンク　CanEnergyDrink　初期温度＝8 °C　アルコール度数＝0%　香味・成分の特徴＝パイナップル、さくらんぼ、カフェイン、炭酸
-
-■ 繰り返し注げる缶
-
-フォルダーは Cans/ です。
-
-アップルサイダー、ジンジャーエール、炭酸水の缶は未開封で並べます。開けてから飲んだりグラスへ注いだりでき、注ぎ続けても供給は尽きません。ビールの有限缶に注ぎ足す割り材としても使えます。プルタブは開封したままで、回収すると最初に配置した位置に未開封で戻ります。
-
-VR
-
-対象・条件＝閉じた瓶・未開封の缶を持つ　操作ボタン・動作＝Use を押す　起こること＝栓やタブが開く。閉められる瓶は再操作で閉じる。缶のタブは回収まで開いたまま。
-対象・条件＝瓶・ピッチャー・開いた缶をグラスの上に持つ　操作ボタン・動作＝注ぎ口をグラスの口へ向けて傾ける　起こること＝液がグラスに入り、液面が上がる。口を外すと液がこぼれる。
-対象・条件＝グラス・ビール缶・中身が尽きない缶を持つ　操作ボタン・動作＝開いた飲み口を自分の口元で手前へ傾ける　起こること＝飲み物を飲む。有限の器では残量が減る。
-
-デスクトップ
-
-対象・条件＝閉じた瓶・未開封の缶を持つ　操作ボタン・動作＝開封だけなら E。飲む・注ぐ操作でも自動で開く　起こること＝栓やタブが開く。閉められる瓶は再操作で閉じる。缶のタブは回収まで開いたまま。
-対象・条件＝グラス・缶で別の器の口を狙い「Q 長押しで注ぐ」を表示　操作ボタン・動作＝Q 長押し　起こること＝飲用が主操作の器から、狙った器へ注ぐ。
-対象・条件＝グラス・ビール缶・中身が尽きない缶を持つ　操作ボタン・動作＝「飲む」の表示で左クリック　起こること＝飲み物を飲む。有限の器では残量が減る。
-
 中身とプレハブ名＝シードル　CanAppleCider　初期温度＝20 °C　アルコール度数＝5.5%　香味・成分の特徴＝りんご、炭酸
 中身とプレハブ名＝ジンジャーエール　CanGingerAle　初期温度＝8 °C　アルコール度数＝0%　香味・成分の特徴＝しょうが、炭酸
 中身とプレハブ名＝炭酸水　CanSparklingWater　初期温度＝10 °C　アルコール度数＝0%　香味・成分の特徴＝炭酸
+
+■ β1で缶の残量が減らないとき
+
+該当する缶＝シードル・ジンジャーエール・炭酸水　β1配布パッケージで確認した不具合＝開封して飲んでも、グラスに注ぎ続けても、缶の残量が減りません。　使用時にできること＝グラスに注ぐことはできます。缶が空になるまでの動作を確認するには、ビール缶を使えます。
+該当する缶＝コーラ・エナジードリンク　β1配布パッケージで確認した不具合＝注いだ分は減りますが、缶から直接飲もうとしても残量が減らず、味が口に残りません。　使用時にできること＝グラスに注いでから、そのグラスで飲めます。
 
 ■ リスポーンの設定と予告
 
@@ -1458,7 +1444,7 @@ VR
 対象・条件＝バーナーと開いた器の液面　操作ボタン・動作＝Use 長押しで先端を液面へ近づける　起こること＝先端に炎が出る。表面層のアルコール度数が20%以上なら飲み物に火が付く。
 対象・条件＝点火中のバーナー　操作ボタン・動作＝Use を離す　起こること＝バーナーの火が消える。点火済みの飲み物は表面のアルコールを消費し、度数が10%まで下がると消火する。
 対象・条件＝燃えている飲み物と閉められるふた　操作ボタン・動作＝ふたを閉じる　起こること＝飲み物の火が消える。
-対象・条件＝中身を温めたいグラス・閉じた有限の缶　操作ボタン・動作＝バーナーを持って Use を押し続け、炎を容器の側面に当てる　起こること＝中身の温度が上がる。味センサーで温度を確認できる。
+対象・条件＝中身を温めたいグラス・閉じたビール缶　操作ボタン・動作＝バーナーを持って Use を押し続け、炎を容器の側面に当てる　起こること＝中身の温度が上がる。味センサーで温度を確認できる。
 対象・条件＝液面の炎を消す　操作ボタン・動作＝VR内の空いた手か指先を液面の炎に触れさせる　起こること＝液面の炎が消え、燃焼が止まる。
 
 デスクトップ
@@ -1466,7 +1452,7 @@ VR
 対象・条件＝バーナーと開いた器の液面　操作ボタン・動作＝左クリック長押しで先端を液面へ近づける　起こること＝先端に炎が出る。表面層のアルコール度数が20%以上なら飲み物に火が付く。
 対象・条件＝点火中のバーナー　操作ボタン・動作＝左ボタンを離す　起こること＝バーナーの火が消える。点火済みの飲み物は表面のアルコールを消費し、度数が10%まで下がると消火する。
 対象・条件＝燃えている飲み物と閉められるふた　操作ボタン・動作＝開閉表示で E　起こること＝飲み物の火が消える。
-対象・条件＝中身を温めたいグラス・閉じた有限の缶　操作ボタン・動作＝バーナーを持って左クリックを長押しし、炎を容器の側面に当てる　起こること＝中身の温度が上がる。味センサーで温度を確認できる。
+対象・条件＝中身を温めたいグラス・閉じたビール缶　操作ボタン・動作＝バーナーを持って左クリックを長押しし、炎を容器の側面に当てる　起こること＝中身の温度が上がる。味センサーで温度を確認できる。
 
 ■ 粉の振り出し容器
 
@@ -2019,6 +2005,7 @@ Hierarchy の 右クリック > Irise > 瓶の口 はポアラーまたは開い
 症状＝「材料を呼ぶ」で一部だけ来る　確認すること＝レシピに対応する実物をシーンに配置したか確認。使用中なら点線をたどり、元の棚に返したあと再試行します。Play 中に在庫を編集した場合は Play を開始し直します。
 症状＝クリックしても本を操作できない　確認すること＝デスクトップでは本を読みやすい角度で手放し、左ページの項目をクリックします。
 症状＝「こぼす」と表示される　確認すること＝ボタンを放し、受ける器の側面から口へ照準を移し、「注ぐ」が出てから押します。デスクトップで注ぐ操作
+症状＝缶を開けて注ぎ続けても空にならない　確認すること＝β1に含まれるシードル・ジンジャーエール・炭酸水の缶で起きる不具合です。設置を確認するには生ビール缶を使い、開封後に注ぐと残量が減ることを確かめます。該当する缶と症状
 症状＝缶がゴミ箱に戻らない　確認すること＝缶の元の位置を覚え、箱の口のすぐ近くで手を放して試します。複数の箱を同じ親に置いたら、Hierarchy 上でそれぞれ別の名前にします。
 症状＝置いた物がいつまでも戻らない　確認すること＝対象の行の自動返却と待ち時間を確認。初期位置から動かして放し、持ち主がその場を離れて試します。スタッフ用は30分です。
 症状＝ストローで飲めない　確認すること＝下端が液面より下にあるか確認。
