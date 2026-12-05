@@ -8,22 +8,22 @@ site_url: 'https://shiromac.github.io/IriseGourmetPrefabsReadMe/'
 copyright: 'Copyright (c) 2026 Irise, Kagerou'
 
 nav:
-  - ホーム (Home): index.md
-  - 標準の設置手順 (Standard Setup): gettingstart.md
-  - セットプレハブ (Set Prefabs): sets.md
-  - 写真で探す (Photo Index): gallery.md
-  - できること・遊び方: howtoplay.md
-  - What you can do (English): play-en.md
-  - プレハブ仕様 (Prefab Reference): contents.md
-  - 設定ツール (Editor Tools): editor.md
-  - 制限 (Limitations): limitations.md
-  - ライセンス (License): license.md
-  - 困ったとき (FAQ): faq.md
-  - クレジット (Credit):
-    - クレジット (Credit): credit.md
-    - カクテル DB の出典 (Cocktail Database Sources): CocktailRecipeSources.md
-  - 用語 (Glossary): glossary.md
-  - 更新履歴 (Change Log): changelog.md
+  - ホーム: index.md
+  - 標準の設置手順: gettingstart.md
+  - セットプレハブ: sets.md
+  - 写真で探す: gallery.md
+  - 操作ガイド: howtoplay.md
+  - How to (English): play-en.md
+  - プレハブ仕様: contents.md
+  - 設定ツール: editor.md
+  - 制限: limitations.md
+  - ライセンス: license.md
+  - 困ったとき: faq.md
+  - クレジット:
+    - クレジット: credit.md
+    - カクテル DB の出典: CocktailRecipeSources.md
+  - 用語: glossary.md
+  - 更新履歴: changelog.md
 
 plugins:
   - search
@@ -33,6 +33,7 @@ use_directory_urls: false
 docs_dir: 'docs'
 theme:
   name: 'material'
+  custom_dir: overrides
   language: 'ja'
   palette:
     primary: 'deep orange'

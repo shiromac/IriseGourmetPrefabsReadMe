@@ -1,624 +1,1142 @@
-# プレハブ仕様 / Prefab reference
+# プレハブ仕様
 
 Project の Assets/IriseGourmetPrefabs/Prefab/ からの相対名です。拡張子は .prefab。ALLInOne だけは一つ上のフォルダーにあります。設置は[標準の設置手順](gettingstart.md)から始めてください。
 
-Paths start at Assets/IriseGourmetPrefabs/Prefab/. Add .prefab to the names below. ALLInOne is one directory above Prefab. Start with the [standard setup](gettingstart.md).
+[机](#surfaces) ・ [レシピ本](#book) ・ [バーマット](#mat) ・ [缶](#cans) ・ [ゴミ箱](#bins) ・ [リスポーン](#respawn) ・ [器の容量](#glasses) ・ [ディスペンサー](#dispenser) ・ [粉皿](#dishes)
 
-## 作業台と片付け / Workstation and returns
+## 作業台と片付け
 
-### レシピ本 / Recipe book { #book }
-
-**Extras/**　`RecipeBook`
-
-左ページで名前・材料を選び、右ページで分量・作り方・別処方を読みます。「材料を呼ぶ」で棚から実物を呼び、「片付ける」で返します。白紙カードを持って本に当て Use（デスクトップは本を狙ってクリック）で表示中のレシピを写せます。
-
-Search by name or ingredients on the left. Read quantities, method and available variants on the right. Bring Ingredients and Put Away move the actual stock. To copy the displayed recipe, touch the book with a blank drink card and press Use, or aim at it and click on desktop.
-
-[ワールドでの操作](howtoplay.md#recipes) · [Controls and behaviour](play-en.md#recipes)
-
-### バーマット / Bar mat { #mat }
-
-**BarTools/**　`BarMat`
-
-本・ドリンクカードから呼んだ材料の置き先です。空けて水平に設置します。片付けボタンはマット上の対象物を棚に戻し、個数を表示します。固定・可動の選択と机での代用は標準手順2を参照してください。
-
-A landing area for ingredients called from a book or drink card. Leave the mat level and clear. Its button returns eligible items on the mat and displays the number returned. Setup step 2 covers the optional edge grip and using a desk instead.
-
-[ワールドでの操作](howtoplay.md#recipes) · [Controls and behaviour](play-en.md#recipes)
-
-### ゴミ箱 / Return bins { #bins }
-
-**Extras/**　`TrashBoxPlastic` · `TrashBoxSteel` · `TrashBoxWood`
-
-樹脂・金属・木製の回収箱。回収操作は共通です。缶など回収対応品を開口部で放すか投げ入れると、演出後にその品の初期状態・初期位置に戻ります。箱を複数置けます。
-
-Plastic, steel and wood bins use the same return mechanism. Release an eligible pickup at the opening or throw it in. After the effect the item resets at its starting point. You can place several bins.
-
-[ワールドでの操作](howtoplay.md#return) · [Controls and behaviour](play-en.md#return)
-
-### 飲むと減る缶 / Finite cans { #cans }
-
-**Cans/**　`CanBeerDry` · `CanBeerIPA` · `CanBeerKuro` · `CanBeerNama` · `CanCola` · `CanEnergyDrink`
-
-有限。容量350 mL、初期量320 mL。注いだ量や飲んだ量だけ減ります。 初期は未開封。VR は Use で開けて傾け、デスクトップはクリックで飲用、Q 長押しで注ぎます。回収すると未開封に戻ります。
-
-Finite. Each 350 mL can starts with 320 mL. Pouring and drinking reduce the contents. In VR use the tab and tilt. On desktop click to drink or hold Q to pour. Return the can to reset the tab.
-
-ビール缶4種は開封後、空いた分に別の飲み物を注いで混ぜられます。コーラ缶とエナジードリンク缶は飲むと減りますが、中身の味は固定で、注ぎ足しには使えません。
-
-The four beer cans can receive another drink once open and below capacity. Cola and energy drink cans lose volume when used, but have a fixed flavour and do not accept a refill.
-
-[ワールドでの操作](howtoplay.md#pour) · [Controls and behaviour](play-en.md#pour)
-
-### 繰り返し注げる缶 / Unlimited cans { #refill-cans }
-
-**Cans/**　`CanAppleCider` · `CanGingerAle` · `CanSparklingWater`
-
-供給量は無限。開栓・飲用・回収操作はほかの缶と共通です。 初期は未開封。VR は Use で開けて傾け、デスクトップはクリックで飲用、Q 長押しで注ぎます。回収すると未開封に戻ります。
-
-Unlimited supply. These use the same tab, drinking and bin controls as the other cans. In VR use the tab and tilt. On desktop click to drink or hold Q to pour. Return the can to reset the tab.
-
-[ワールドでの操作](howtoplay.md#pour) · [Controls and behaviour](play-en.md#pour)
-
-### 天板の接地面 / Table support surfaces { #surfaces }
+### 天板の接地面 { #surfaces }
 
 **Extras/**　`TableColliderRect` · `TableColliderRound`
 
-β1に同梱された、手動配置用の長方形・円形の接地面です。使う場合は天板の高さ、大きさ、輪郭に合わせます。新しい机は標準手順1の自動設定で既存面と不足範囲を確認できます。
+机の見た目を作るメッシュとは別に、缶やグラスの底を支える当たり判定が必要です。まず Hierarchy で机を選び、**Irise > ワールド配置 > テーブルコライダー自動設定**を開きます。配膳面の高さを選んで設定し、シーンを保存します。Play で空のグラスを天板の中央・端・継ぎ目で手放し、底が天板と同じ高さで止まることを確認します。
 
-Rectangular and round support surfaces supplied in beta 1 for manual placement. If used, fit the collider to the height and outline of the tabletop. The table tool in setup step 1 checks coverage on a new counter.
+β1には長方形・円形の接地面も同梱しています。手動で置くときは、天板と一緒に動く子にし、上面の高さと外周を合わせます。四角い机なら **Box Collider** の **Is Trigger** をオフにした接地面も使えます。器の接地判定は Default または PickupNoEnvironment レイヤーが対象です。
 
-## グラスと器 / Serving vessels { #glasses }
+### レシピ本 { #book }
 
-空の器は直立させて注ぎ口を空けます。飲み物を重ねると層ができ、混ぜると色・味・香りが変わります。形と容量で選んでください。 / Place empty vessels upright with room above the rim. Pour into the opening. Layer or mix drinks to change their colour and flavour. Choose a vessel by shape and capacity.
+**Extras/**　`RecipeBook`
 
-| プレハブ / Prefab | 形 / Shape | 容量 / Capacity |
-|---|---|---:|
-| `Glasses/GlassBeerMug` | ジョッキ / Beer mug | 320 mL |
-| `Glasses/GlassCocktail` | 逆三角形 / Cocktail glass | 90 mL |
-| `Glasses/GlassCoupe` | 浅い丸杯 / Coupe | 120 mL |
-| `Glasses/GlassCup` | コップ / Cup | 200 mL |
-| `Glasses/GlassFlute` | 細長い脚付き / Flute | 180 mL |
-| `Glasses/GlassRocks` | 背の低い広口 / Rocks glass | 200 mL |
-| `Glasses/GlassSakazukiLarge` | 大盃 / Large sake bowl | 5243 mL |
-| `Glasses/GlassSake` | 酒器 / Sake cup | 91 mL |
-| `Glasses/GlassShot` | ショット / Shot | 30 mL |
-| `Glasses/GlassTumbler` | 背の高いグラス / Tumbler | 365 mL |
-| `Glasses/GlassWine` | ワイングラス / Wine glass | 475 mL |
-| `Glasses/PlateWhite` | 白い浅皿 / Shallow white plate | 304 mL |
+本を開いた状態でページが読める高さに置き、呼び出したい瓶・ピッチャー・飾り・道具を元の棚に置きます。呼び出し先には手の届く天板にバーマットを置きます。本、材料、マットの参照は Play またはビルド時に設定されます。閲覧だけなら本単体で使えます。
 
-### シャンパンタワー / Champagne tower { #tower }
+左ページで名前を入力するか、索引や材料から候補を選びます。右ページには材料名、分量、調製方法、飾り、収録されている別処方や出典が表示されます。誰かが別のレシピを開いても、自分の閲覧ページは切り替わりません。
+
+**材料を呼ぶ**を押すと、棚にある実物がマットに並びます。シェイクではシェーカーとジガー、ステアや層を重ねる処方ではバースプーンも対象です。呼び出せる材料・道具は一度に最大12点です。棚に同じ材料が複数あれば近くの空いている品を選びます。使用中の品には位置を示す目印と点線が出て、未配置の材料名はメッセージで分かります。**片付ける**で、この本から呼んだ品を棚へ戻せます。
+
+たとえば **スクリュードライバー** の設置確認には、棚にウォッカ瓶・オレンジジュースのピッチャー・バースプーンを置きます。ページにウォッカ45 mL、オレンジジュース105 mLと表示され、呼んだ材料と道具がマットに届けば設置完了です。表示中の処方は、白紙のドリンクカードにも写せます。
+
+**VR**
+
+| 対象・条件 | 操作ボタン・動作 | 起こること |
+|---|---|---|
+| レシピ本の左ページ | 名前・材料のタブや候補を指して選ぶ | 名前・材料で候補を探せる。選んだレシピの分量と作り方が右ページに出る。 |
+| 本の検索欄・材料フィルター・ページ送り | 検索語を入力、または画面の項目を押す | 検索条件が変わる。解除で絞り込みを戻し、前後のページや別処方を選べる。 |
+| 選んだレシピの「材料を呼ぶ」 | 本のボタンを押す | 空いている実物の材料と道具が近くのマットに届く。使用中の品は点線、未配置の品はメッセージで分かる。 |
+
+**デスクトップ**
+
+| 対象・条件 | 操作ボタン・動作 | 起こること |
+|---|---|---|
+| レシピ本の左ページ | 本を机に置き、タブや候補を左クリック | 名前・材料で候補を探せる。選んだレシピの分量と作り方が右ページに出る。 |
+| 本の検索欄・材料フィルター・ページ送り | 検索語を入力、または項目を左クリック | 検索条件が変わる。解除で絞り込みを戻し、前後のページや別処方を選べる。 |
+| 選んだレシピの「材料を呼ぶ」 | 置いた本のボタンを左クリック | 空いている実物の材料と道具が近くのマットに届く。使用中の品は点線、未配置の品はメッセージで分かる。 |
+
+![左ページで選んだ処方の分量が右ページに表示されます。](photos/recipe.webp)
+
+*左ページで選んだ処方の分量が右ページに表示されます。*
+
+[ワールドでの操作](howtoplay.md#recipes)
+
+### バーマット { #mat }
+
+**BarTools/**　`BarMat`
+
+標準サイズは幅60 cm、奥行き30 cmです。コライダーを設定した机に水平に置き、マット上を空けます。レシピ本とドリンクカードはプレイヤーからの水平距離が身長の0.8倍以内にある最寄りのマットへ、材料・道具の実物を運びます。マットが複数あっても本との手動の関連付けは不要です。
+
+範囲内にマットがない場合は、プレイヤーの正面、身長のおよそ半分先にある **Default** または **Environment** のほぼ水平な非 Trigger 面を探します。机の自動設定で作られる PickupNoEnvironment の面だけがある机では、この呼び出し用の面を検出できません。「近くに置く所がありません」と表示されたら、マットに近づくか Default の机に向き直して呼びます。
+
+**片付け**ボタンは誰が呼んだ品でも、マット上の対象物を元の場所・初期状態へ戻し、片付けた個数を表示します。シェーカーの中身も戻るので、調製中の飲み物を残したいときはシェーカーをマットから移します。
+
+マットは標準で固定です。**BarMatGrip > プレイヤーが移動できる**をオンにすると、端の取っ手が有効になります。取っ手で持ち上げると、載っていた対応の器・飾りも一緒に運べます。人が手に持っている品は各人の手元に残ります。**SetBar** は本とマット入り、**SetHome** は本入りです。
+
+**VR**
+
+| 対象・条件 | 操作ボタン・動作 | 起こること |
+|---|---|---|
+| マット上の材料や道具 | マットの片付けボタンを押す | 誰が呼んだ品でも、対象物を返して個数を表示する。シェーカーの中身も初期状態に戻る。 |
+
+**デスクトップ**
+
+| 対象・条件 | 操作ボタン・動作 | 起こること |
+|---|---|---|
+| マット上の材料や道具 | マットの片付けボタンを左クリック | 誰が呼んだ品でも、対象物を返して個数を表示する。シェーカーの中身も初期状態に戻る。 |
+
+![平らな面が材料の着地点です。移動を有効にした場合は端の取っ手で運べます。](photos/mat.webp)
+
+*平らな面が材料の着地点です。移動を有効にした場合は端の取っ手で運べます。*
+
+**移動を有効にしたマット**
+
+| 環境 | 操作 | 結果 |
+|---|---|---|
+| VR | 端の取っ手を Grab して持ち上げる。 | 対応する器や飾りが載ったまま移動する。 |
+| デスクトップ | 取っ手を左クリックして移動し、右クリックで置く。 | 対応する器や飾りをまとめて運べる。 |
+
+[ワールドでの操作](howtoplay.md#recipes)
+
+### ゴミ箱 { #bins }
+
+**Extras/**　`TrashBoxPlastic` · `TrashBoxSteel` · `TrashBoxWood`
+
+樹脂、金属、木の箱は外観違いです。投入口を手の届く高さに置き、上を空けます。缶やカードとは自動で関連付けられるため、棚と箱の組を手で指定する必要はありません。
+
+缶を投入口で放すか、投げ入れると回収され、演出の後に最初に配置した棚へ未開封の状態で戻ります。飲み残しがあっても回収できます。書き込み用カードは白紙、作者が用意したカードは設定済みの内容に戻ります。
+
+自動返却で箱を経由する設定の品は最寄りの箱へ向かいます。箱がない場合は直接戻ります。**Irise > シーン配置物の管理 > リスポーン設定**で品ごとに有効・無効、待ち時間、持ち主が近い間の延長を設定できます。標準の単品缶は60秒です。返却予告は待ち時間の最後の約12秒で、予告中につかむと中断できます。
+
+**VR**
+
+| 対象・条件 | 操作ボタン・動作 | 起こること |
+|---|---|---|
+| ゴミ箱の投入口と使用済みの缶・カード | 投入口で手放すか投げ入れる | 演出後に元の位置へ戻る。飲み残した缶も未開封に戻る。書き込み用カードは白紙、作者カードは設定済みの内容に戻る。 |
+| 自動返却が有効な道具 | 移動した道具を机で手放す | 設定時間の終盤に約12秒の予告が出る。対応する品は最寄りの箱を経由し、箱がなければ直接戻る。 |
+| 返却予告中の道具 | Grab | 予告が中断し、道具を使い続けられる。 |
+
+**デスクトップ**
+
+| 対象・条件 | 操作ボタン・動作 | 起こること |
+|---|---|---|
+| ゴミ箱の投入口と使用済みの缶・カード | 缶やカードを口まで運び、右クリックで放す | 演出後に元の位置へ戻る。飲み残した缶も未開封に戻る。書き込み用カードは白紙、作者カードは設定済みの内容に戻る。 |
+| 自動返却が有効な道具 | 移動した道具を右クリックで置く | 設定時間の終盤に約12秒の予告が出る。対応する品は最寄りの箱を経由し、箱がなければ直接戻る。 |
+| 返却予告中の道具 | 道具を狙って左クリック | 予告が中断し、道具を使い続けられる。 |
+
+![開いた投入口で缶を手放します。](photos/bin.webp)
+
+*開いた投入口で缶を手放します。*
+
+[ワールドでの操作](howtoplay.md#return)
+
+### 飲むと減る缶 { #cans }
+
+フォルダーは `Cans/` です。
+
+未開封で配置され、容量350 mLの缶に飲み物が320 mL入っています。開封後は飲んだ量・注いだ量に合わせて中身が減ります。ビール缶は空いた分に別の飲み物を注いで味を変えられます。コーラ缶とエナジードリンク缶は中身の味が固定で、注ぎ足しには使えません。
+
+使い終えた缶が戻る場所に未開封の缶を配置します。開けたプルタブはその場では閉じ直せません。ゴミ箱に入れるか自動返却を待つと、元の棚に初期量の未開封缶が戻ります。
+
+**VR**
+
+| 対象・条件 | 操作ボタン・動作 | 起こること |
+|---|---|---|
+| 閉じた瓶・未開封の缶を持つ | Use を押す | 栓やタブが開く。閉められる瓶は再操作で閉じる。缶のタブは回収まで開いたまま。 |
+| 瓶・ピッチャー・開いた缶をグラスの上に持つ | 注ぎ口をグラスの口へ向けて傾ける | 液がグラスに入り、液面が上がる。口を外すと液がこぼれる。 |
+| 飲み物の入ったグラス・缶を持つ | 開いた飲み口を自分の口元で手前へ傾ける | 飲み物を飲む。有限の器では残量が減る。 |
+| 未開封の炭酸缶 | 振ってから Use で開ける | 泡が十分にたまっていると開封時に噴き出す。 |
+
+**デスクトップ**
+
+| 対象・条件 | 操作ボタン・動作 | 起こること |
+|---|---|---|
+| 閉じた瓶・未開封の缶を持つ | 開封だけなら E。飲む・注ぐ操作でも自動で開く | 栓やタブが開く。閉められる瓶は再操作で閉じる。缶のタブは回収まで開いたまま。 |
+| グラス・缶で別の器の口を狙い「Q 長押しで注ぐ」を表示 | Q 長押し | 飲用が主操作の器から、狙った器へ注ぐ。 |
+| 飲み物の入ったグラス・缶を持つ | 「飲む」の表示で左クリック | 飲み物を飲む。有限の器では残量が減る。 |
+
+| 中身とプレハブ名 | 初期温度 | アルコール度数 | 香味・成分の特徴 |
+|---|---:|---:|---|
+| ドライビール<br>`CanBeerDry` | 0 °C | 5.5% | 炭酸、ホップ、麦芽。ビール4種で炭酸が最も強く、苦味は最も弱い |
+| IPA<br>`CanBeerIPA` | 0 °C | 6.5% | 炭酸、ホップ、麦芽。ビール4種でホップの香りと苦味が最も強い |
+| 黒ビール<br>`CanBeerKuro` | 0 °C | 8% | 炭酸、ホップ、麦芽。ビール4種で麦芽の香りが最も強く、炭酸は最も弱い |
+| 生ビール<br>`CanBeerNama` | 0 °C | 5% | 炭酸、ホップ、麦芽。ホップと麦芽の香りが同じ強さ |
+| コーラ<br>`CanCola` | 8 °C | 0% | スパイス、カフェイン、炭酸 |
+| エナジードリンク<br>`CanEnergyDrink` | 8 °C | 0% | パイナップル、さくらんぼ、カフェイン、炭酸 |
+
+[ワールドでの操作](howtoplay.md#pour)
+
+### 繰り返し注げる缶 { #refill-cans }
+
+フォルダーは `Cans/` です。
+
+アップルサイダー、ジンジャーエール、炭酸水の缶は未開封で並べます。開けてから飲んだりグラスへ注いだりでき、注ぎ続けても供給は尽きません。ビールの有限缶に注ぎ足す割り材としても使えます。プルタブは開封したままで、回収すると最初に配置した位置に未開封で戻ります。
+
+**VR**
+
+| 対象・条件 | 操作ボタン・動作 | 起こること |
+|---|---|---|
+| 閉じた瓶・未開封の缶を持つ | Use を押す | 栓やタブが開く。閉められる瓶は再操作で閉じる。缶のタブは回収まで開いたまま。 |
+| 瓶・ピッチャー・開いた缶をグラスの上に持つ | 注ぎ口をグラスの口へ向けて傾ける | 液がグラスに入り、液面が上がる。口を外すと液がこぼれる。 |
+| 飲み物の入ったグラス・缶を持つ | 開いた飲み口を自分の口元で手前へ傾ける | 飲み物を飲む。有限の器では残量が減る。 |
+
+**デスクトップ**
+
+| 対象・条件 | 操作ボタン・動作 | 起こること |
+|---|---|---|
+| 閉じた瓶・未開封の缶を持つ | 開封だけなら E。飲む・注ぐ操作でも自動で開く | 栓やタブが開く。閉められる瓶は再操作で閉じる。缶のタブは回収まで開いたまま。 |
+| グラス・缶で別の器の口を狙い「Q 長押しで注ぐ」を表示 | Q 長押し | 飲用が主操作の器から、狙った器へ注ぐ。 |
+| 飲み物の入ったグラス・缶を持つ | 「飲む」の表示で左クリック | 飲み物を飲む。有限の器では残量が減る。 |
+
+| 中身とプレハブ名 | 初期温度 | アルコール度数 | 香味・成分の特徴 |
+|---|---:|---:|---|
+| シードル<br>`CanAppleCider` | 20 °C | 5.5% | りんご、炭酸 |
+| ジンジャーエール<br>`CanGingerAle` | 8 °C | 0% | しょうが、炭酸 |
+| 炭酸水<br>`CanSparklingWater` | 10 °C | 0% | 炭酸 |
+
+[ワールドでの操作](howtoplay.md#pour)
+
+### リスポーンの設定と予告 { #respawn }
+
+缶や器が戻る位置はシーンに最初に置いた位置です。Unity の **Irise > シーン配置物の管理 > リスポーン設定** で名前または Hierarchy の場所を絞り、対象の行で有効・無効、待ち時間（秒）、持ち主が近い間の延長を選びます。まとめて適用すると、表示中の対象すべてにこの3項目が書き込まれます。
+
+| 初期設定の対象 | 棚へ戻るまで |
+|---|---|
+| 単品の缶、SetHome・SetIzakaya・SetGathering の自動返却対象 | 60秒 |
+| SetBar・SetCafe・SetParty の自動返却対象 | 1800秒（30分） |
+
+缶を別の机に置き、持ち主がその場を離れると、待ち時間の最後の約12秒に予告が出ます。予告中につかむと返却を中断できます。ゴミ箱に直接入れたときはこの待ち時間を待たずに回収されます。[逆さでの返却・返却ボタンの操作](howtoplay.md#return)
+
+## グラスと器 { #glasses }
+
+| プレハブ | 形 | 容量 |
+| --- | --- | ---: |
+| `Glasses/GlassBeerMug` | ジョッキ | 320 mL |
+| `Glasses/GlassCocktail` | 逆三角形 | 90 mL |
+| `Glasses/GlassCoupe` | 浅い丸杯 | 120 mL |
+| `Glasses/GlassCup` | コップ | 200 mL |
+| `Glasses/GlassFlute` | 細長い脚付き | 180 mL |
+| `Glasses/GlassRocks` | 背の低い広口 | 200 mL |
+| `Glasses/GlassSakazukiLarge` | 大盃 | 5243 mL |
+| `Glasses/GlassSake` | 酒器 | 91 mL |
+| `Glasses/GlassShot` | ショット | 30 mL |
+| `Glasses/GlassTumbler` | 背の高いグラス | 365 mL |
+| `Glasses/GlassWine` | ワイングラス | 475 mL |
+| `Glasses/PlateWhite` | 白い浅皿 | 304 mL |
+
+表の容量は満杯までの液量です。平らな天板に底を合わせ、飲み口の上に瓶を傾けられる空間を空けます。飲み物を注ぐと液面が上がり、別の器に注ぐか口に運ぶと減ります。異なる材料を重ねると上層・中層・下層に色の違いが見え、スプーンでかき混ぜると境目がなじみます。対応する器では氷や果物を中に入れ、飾りを縁に掛けられます。浅皿も液体を受けられます。
+
+### シャンパンタワー { #tower }
 
 **Glasses/**　`ChampagneTower`
 
-水平で広い台に置き、頂上のグラスに注ぎます。満杯になると下の段へ流れます。段数を変える場合は「ワールド配置 > シャンパンタワー」で元のグラスと段数を選んで配置します。
+五段のタワーでは上から順に、各段にグラスが1個、4個、9個、16個、25個あります。水平な台に底を合わせ、最上段より上に瓶の口を運べる高さを確保します。頂上に注いだ飲み物が満杯になると下の器に流れ、順に液面が上がります。別の大きさで組むときは **Irise > ワールド配置 > シャンパンタワー** で元のグラスと段数を選びます。
 
-Place on a broad, level surface and pour into the top glass. Overflow feeds the rows below. Use World Placement > Champagne Tower to choose the source glass and tier count for a new tower.
+**VR**
 
-[ワールドでの操作](howtoplay.md#dispense) · [Controls and behaviour](play-en.md#dispense)
+| 対象・条件 | 操作ボタン・動作 | 起こること |
+|---|---|---|
+| シャンパンタワー最上段の杯 | 瓶の口を合わせて傾ける | 頂上の杯が満ちると、あふれた液が下の段へ流れる。 |
 
-## 瓶とピッチャー / Bottles and pitchers
+**デスクトップ**
 
-標準の飲料瓶・ピッチャーは繰り返し使える供給源です。ラベルが見えるよう棚に立て、作業台に受けるグラスを用意します。VR は瓶口を液面より低くして注ぎ、起こすと止まります。デスクトップはグラスの口を狙って左クリック長押し。シロップやエッセンスを少量量りたいときはジガーで受けます。
+| 対象・条件 | 操作ボタン・動作 | 起こること |
+|---|---|---|
+| シャンパンタワー最上段の杯 | 瓶で杯の口を狙い、左クリック長押し | 頂上の杯が満ちると、あふれた液が下の段へ流れる。 |
 
-Stock bottles and pitchers are unlimited sources. Stand them upright with labels facing the visitor. In VR tilt the mouth below the liquid level and straighten to stop. On desktop aim at the receiving rim and hold left-click. Use a jigger for small measures of syrup or essence.
+[ワールドでの操作](howtoplay.md#dispense)
 
-### ビール・ワイン / Beer and wine { #beer }
+## 瓶とピッチャー
 
-**Bottles/**　`BottleBeerDry` · `BottleBeerIPA` · `BottleBeerKuro` · `BottleBeerNama` · `BottleRedWine` · `BottleSparklingWine`
+瓶・ピッチャーは棚の定位置から何度でも使える材料です。通常の瓶は傾けて注ぎ、エッセンス瓶はひと振りずつ出します。下の表の温度・度数・香味はβ1の初期値です。
 
-ビール4種・赤ワイン・スパークリング。標準では栓が閉じています。VR は Use で開けてから注ぎます。
+**VR**
 
-Four beers, red wine and sparkling wine start closed. In VR press Use to open before pouring.
+| 対象・条件 | 操作ボタン・動作 | 起こること |
+|---|---|---|
+| 閉じた瓶・未開封の缶を持つ | Use を押す | 栓やタブが開く。閉められる瓶は再操作で閉じる。缶のタブは回収まで開いたまま。 |
+| 瓶・ピッチャー・開いた缶をグラスの上に持つ | 注ぎ口をグラスの口へ向けて傾ける | 液がグラスに入り、液面が上がる。口を外すと液がこぼれる。 |
+| 注いでいる器 | 手で起こす | 液の流れが止まる。 |
 
-[ワールドでの操作](howtoplay.md#pour) · [Controls and behaviour](play-en.md#pour)
+**デスクトップ**
 
-### 蒸留酒 / Spirits { #spirits }
+| 対象・条件 | 操作ボタン・動作 | 起こること |
+|---|---|---|
+| 閉じた瓶・未開封の缶を持つ | 開封だけなら E。飲む・注ぐ操作でも自動で開く | 栓やタブが開く。閉められる瓶は再操作で閉じる。缶のタブは回収まで開いたまま。 |
+| 瓶・ピッチャーでグラスの口を狙い「注ぐ」を表示 | 左クリック長押し | グラスに注ぐ。「こぼす」の表示で押すと液はグラスを外れる。 |
+| 注ぎ終える、または「こぼす」が出たとき | 押している左ボタンまたは Q を離す | 注ぐ動作が止まり、別の開口部を狙い直せる。 |
 
-**Bottles/**　`BottleAbsinthe` · `BottleBrandy` · `BottleGin` · `BottleTequila` · `BottleVodka` · `BottleWhiskey` · `BottleWhiteRum`
+### ビール・ワイン { #beer }
 
-ベースの蒸留酒。開いた注ぎ口をジガーやグラスへ向けます。
+フォルダーは `Bottles/` です。
 
-Base spirits start open. Direct the outlet into the jigger or serving glass.
+ビール4種と赤ワイン、スパークリングワインの供給瓶です。瓶を持ち、閉じた栓を開けてから、瓶口をグラスの開口部の上へ運びます。傾けて注いでも供給は尽きません。泡の出る飲み物は注ぎ方によって泡立ちが変わります。
 
-[ワールドでの操作](howtoplay.md#pour) · [Controls and behaviour](play-en.md#pour)
+| 中身とプレハブ名 | 初期温度 | アルコール度数 | 香味・成分の特徴 |
+|---|---:|---:|---|
+| ドライビール<br>`BottleBeerDry` | 0 °C | 5.5% | 炭酸、ホップ、麦芽。ビール4種で炭酸が最も強く、苦味は最も弱い |
+| IPA<br>`BottleBeerIPA` | 0 °C | 6.5% | 炭酸、ホップ、麦芽。ビール4種でホップの香りと苦味が最も強い |
+| 黒ビール<br>`BottleBeerKuro` | 0 °C | 8% | 炭酸、ホップ、麦芽。ビール4種で麦芽の香りが最も強く、炭酸は最も弱い |
+| 生ビール<br>`BottleBeerNama` | 0 °C | 5% | 炭酸、ホップ、麦芽。ホップと麦芽の香りが同じ強さ |
+| 赤ワイン<br>`BottleRedWine` | 17 °C | 12.5% | ブドウ、ミックスベリー、樽 |
+| スパークリングワイン<br>`BottleSparklingWine` | 5 °C | 12% | ブドウ、炭酸 |
 
-### リキュール / Liqueurs { #liqueurs }
+[ワールドでの操作](howtoplay.md#pour)
 
-**Bottles/**　`BottleAmaro` · `BottleBerryLiqueur` · `BottleBitterAperitif` · `BottleCoffeeLiqueur` · `BottleCreamLiqueur` · `BottleFalernum` · `BottleHerbalLiqueur` · `BottleLiqueurBlue` · `BottleLiqueurGreen` · `BottleLiqueurRed` · `BottleLycheeLiqueur` · `BottleMaraschinoLiqueur` · `BottleOrangeLiqueur` · `BottlePeachLiqueur` · `BottleSloeLiqueur`
+### 蒸留酒 { #spirits }
 
-リキュール・アペリティフ。青はブルーキュラソー、緑はメロン、赤は赤いビター系。必要な風味の瓶を棚に置きます。
+フォルダーは `Bottles/` です。
 
-Liqueurs and aperitifs. Blue is blue curaçao, green is melon and red is a red bitter liqueur. Stock the flavours your recipes require.
+アブサン、ブランデー、ジン、テキーラ、ウォッカ、ウイスキー、ホワイトラムの供給瓶です。注ぎ口は初めから開いており、傾けてジガーやグラスに注げます。ジガーに量ってから移せば、受ける器へ加えた分量が分かります。
 
-[ワールドでの操作](howtoplay.md#pour) · [Controls and behaviour](play-en.md#pour)
+| 中身とプレハブ名 | 初期温度 | アルコール度数 | 香味・成分の特徴 |
+|---|---:|---:|---|
+| アブサン<br>`BottleAbsinthe` | 20 °C | 65% | ニガヨモギ、スパイス |
+| ブランデー<br>`BottleBrandy` | 20 °C | 40% | ブドウ |
+| ジン<br>`BottleGin` | 20 °C | 40% | ジュニパー |
+| テキーラ<br>`BottleTequila` | 20 °C | 40% | アガベ |
+| ウォッカ<br>`BottleVodka` | 20 °C | 40% | アルコール。基本味には苦味と甘味を含む |
+| ウイスキー<br>`BottleWhiskey` | 20 °C | 40% | 樽 |
+| ホワイトラム<br>`BottleWhiteRum` | 20 °C | 40% | サトウキビ |
 
-### 酒精強化ワイン・ベルモット / Fortified wine and vermouth { #fortified }
+[ワールドでの操作](howtoplay.md#pour)
 
-**Bottles/**　`BottleDryFortifiedWhiteWine` · `BottleSweetFortifiedRedWine` · `BottleDryVermouth` · `BottleSweetVermouth`
+### リキュール { #liqueurs }
 
-酒精強化ワインとベルモット。白・赤、辛口・甘口をレシピに合わせて量ります。
+フォルダーは `Bottles/` です。
 
-Fortified wines and vermouths. Measure the dry or sweet ingredient specified in the recipe.
+材料に色と香味を加える供給瓶です。瓶名の Blue はブルーキュラソー、Green はメロン、Red はビター系の赤いリキュールを表します。棚に置いた実物を本から呼び出し、ジガーやグラスで受けられます。
 
-[ワールドでの操作](howtoplay.md#pour) · [Controls and behaviour](play-en.md#pour)
+| 中身とプレハブ名 | 初期温度 | アルコール度数 | 香味・成分の特徴 |
+|---|---:|---:|---|
+| アマーロ<br>`BottleAmaro` | 20 °C | 26% | ハーブ、オレンジピール |
+| ベリーリキュール<br>`BottleBerryLiqueur` | 20 °C | 17% | ミックスベリー |
+| ビターアペリティフ<br>`BottleBitterAperitif` | 20 °C | 25% | オレンジ |
+| コーヒーリキュール<br>`BottleCoffeeLiqueur` | 20 °C | 20% | コーヒー、カフェイン |
+| クリームリキュール<br>`BottleCreamLiqueur` | 8 °C | 17% | ミルク、ココア |
+| ファレルナム<br>`BottleFalernum` | 20 °C | 11% | ライムピール、アーモンド、しょうが、スパイス |
+| ハーブリキュール<br>`BottleHerbalLiqueur` | 20 °C | 40% | ハーブ |
+| ブルーキュラソー<br>`BottleLiqueurBlue` | 0 °C | 21% | オレンジ |
+| メロンリキュール<br>`BottleLiqueurGreen` | 0 °C | 25% | メロン |
+| 赤いビターリキュール<br>`BottleLiqueurRed` | 0 °C | 20% | コリアンダー、キャラウェイシード |
+| ライチリキュール<br>`BottleLycheeLiqueur` | 20 °C | 18% | ライチ |
+| マラスキーノリキュール<br>`BottleMaraschinoLiqueur` | 20 °C | 30% | さくらんぼ、アーモンド |
+| オレンジリキュール<br>`BottleOrangeLiqueur` | 20 °C | 40% | オレンジ |
+| ピーチリキュール<br>`BottlePeachLiqueur` | 20 °C | 18% | 桃 |
+| スローリキュール<br>`BottleSloeLiqueur` | 20 °C | 25% | スローベリー |
 
-### 割り材・果汁 / Mixers and juices { #juices }
+[ワールドでの操作](howtoplay.md#pour)
 
-**Bottles/**　`BottleAppleCider` · `BottleAppleJuice` · `BottleCranberryJuice` · `BottleGingerAle` · `BottleLemonJuice` · `BottleLimeJuice` · `BottlePineappleJuice`
+### 酒精強化ワイン・ベルモット { #fortified }
 
-サイダー、ジュース、ジンジャーエール。柑橘果汁は酸味を含む材料です。
+フォルダーは `Bottles/` です。
 
-Cider, juices and ginger ale. Use the lemon and lime juice bottles for the fruit's juice flavour.
+酒精強化ワインの白・赤とベルモットの辛口・甘口は、それぞれ別の材料としてレシピ本から呼び出せます。中身は尽きず、注ぐごとに受ける器へその材料の色・香味が加わります。
 
-[ワールドでの操作](howtoplay.md#pour) · [Controls and behaviour](play-en.md#pour)
+| 中身とプレハブ名 | 初期温度 | アルコール度数 | 香味・成分の特徴 |
+|---|---:|---:|---|
+| 辛口の酒精強化白ワイン<br>`BottleDryFortifiedWhiteWine` | 20 °C | 15% | ブドウ、樽 |
+| 甘口の酒精強化赤ワイン<br>`BottleSweetFortifiedRedWine` | 20 °C | 20% | ブドウ、樽 |
+| ドライベルモット<br>`BottleDryVermouth` | 5 °C | 18% | ニガヨモギ |
+| スイートベルモット<br>`BottleSweetVermouth` | 5 °C | 16% | ニガヨモギ |
 
-### ビターズ・シロップ / Bitters and syrups { #syrups }
+[ワールドでの操作](howtoplay.md#pour)
 
-**Bottles/**　`BottleAromaticBitters` · `BottleOrangeBitters` · `BottleGrenadine` · `BottleHoneySyrup` · `BottleOrgeat` · `BottlePassionFruitSyrup` · `BottleRaspberrySyrup` · `BottleSimpleSyrup`
+### 割り材・果汁 { #juices }
 
-ビターズとシロップ。オルジャーはアーモンド、グレナデンはザクロのシロップです。
+フォルダーは `Bottles/` です。
 
-Bitters and syrups. Orgeat supplies almond flavour and grenadine supplies pomegranate.
+サイダーとジンジャーエールは炭酸、果汁は各果実の香味を加える供給瓶です。レモン・ライム果汁は酸味のある液体です。ピールのエッセンスは果皮の香りを少しずつ加える別の道具です。
 
-[ワールドでの操作](howtoplay.md#pour) · [Controls and behaviour](play-en.md#pour)
+| 中身とプレハブ名 | 初期温度 | アルコール度数 | 香味・成分の特徴 |
+|---|---:|---:|---|
+| シードル<br>`BottleAppleCider` | 20 °C | 5.5% | りんご、炭酸 |
+| りんごジュース<br>`BottleAppleJuice` | 20 °C | 0% | りんご |
+| クランベリージュース<br>`BottleCranberryJuice` | 20 °C | 0% | クランベリー |
+| ジンジャーエール<br>`BottleGingerAle` | 8 °C | 0% | しょうが、炭酸 |
+| レモン果汁<br>`BottleLemonJuice` | 25 °C | 0% | レモン |
+| ライム果汁<br>`BottleLimeJuice` | 5 °C | 0% | ライム |
+| パイナップルジュース<br>`BottlePineappleJuice` | 5 °C | 0% | パイナップル |
 
-### 香りを加える瓶 / Essences { #essences }
+[ワールドでの操作](howtoplay.md#pour)
 
-**Bottles/**　`BottleGrapefruitPeelEssence` · `BottleLemonPeelEssence` · `BottleLimePeelEssence` · `BottleOrangeBlossomEssence` · `BottleOrangePeelEssence` · `BottleRoseEssence` · `BottleSpiceEssence` · `BottleLovePotion`
+### ビターズ・シロップ { #syrups }
 
-ピール、花、スパイスの香味とラブポーション。Peel は果皮、Blossom は花の香りです。
+フォルダーは `Bottles/` です。
 
-Peel, floral and spice essences and Love Potion. Choose Peel for the fruit's rind or Orange Blossom for its flowers.
+香り・苦味を加えるビターズと、甘味を加えるシロップです。グレナデンはザクロ、オルジャーはアーモンドの材料として収録しています。エッセンスの振り出し容器とは操作が異なり、瓶を傾けてジガーやグラスへ注げます。
 
-[ワールドでの操作](howtoplay.md#pour) · [Controls and behaviour](play-en.md#pour)
+| 中身とプレハブ名 | 初期温度 | アルコール度数 | 香味・成分の特徴 |
+|---|---:|---:|---|
+| アロマチックビターズ<br>`BottleAromaticBitters` | 20 °C | 45% | スパイス |
+| オレンジビターズ<br>`BottleOrangeBitters` | 20 °C | 45% | オレンジピール |
+| グレナデンシロップ<br>`BottleGrenadine` | 20 °C | 0% | ザクロ |
+| はちみつシロップ<br>`BottleHoneySyrup` | 20 °C | 0% | はちみつ |
+| オルジャーシロップ<br>`BottleOrgeat` | 20 °C | 0% | アーモンド |
+| パッションフルーツシロップ<br>`BottlePassionFruitSyrup` | 20 °C | 0% | パッションフルーツ |
+| ラズベリーシロップ<br>`BottleRaspberrySyrup` | 20 °C | 0% | ミックスベリー |
+| シュガーシロップ<br>`BottleSimpleSyrup` | 20 °C | 0% | 砂糖の甘味 |
 
-### ワインの瓶モデル / Wine bottle variants { #generated-wine }
+[ワールドでの操作](howtoplay.md#pour)
 
-**Bottles/Generated/**　`WhiteWineBottle` · `WineBottle`
+### 香りを加える瓶 { #essences }
 
-白ワイン・赤ワインの供給瓶。VR で閉じている栓を開け、グラスに注ぎます。
+フォルダーは `Bottles/` です。
 
-White and red wine sources. Open the closure in VR and tip into a glass.
+果皮・花・スパイスの香りやラブポーションの効果を少量ずつ加える振り出し瓶です。液体のエッセンスはクリックするたびに振り出せます。
 
-[ワールドでの操作](howtoplay.md#pour) · [Controls and behaviour](play-en.md#pour)
+**VR**
 
-### エッセンス・果汁の瓶モデル / Essence and juice bottle variants { #generated-juice }
+| 対象・条件 | 操作ボタン・動作 | 起こること |
+|---|---|---|
+| エッセンス瓶またはラブポーションと開いた器 | 穴を下に向け、器の上でひと振りする | 香味液を少量加える。さらに加えるときは振るか、もう一度クリックする。 |
+
+**デスクトップ**
+
+| 対象・条件 | 操作ボタン・動作 | 起こること |
+|---|---|---|
+| エッセンス瓶またはラブポーションと開いた器 | 器の口を狙って左クリック | 香味液を少量加える。さらに加えるときは振るか、もう一度クリックする。 |
+
+| 中身とプレハブ名 | 初期温度 | アルコール度数 | 香味・成分の特徴 |
+|---|---:|---:|---|
+| グレープフルーツピール<br>`BottleGrapefruitPeelEssence` | 20 °C | 0% | グレープフルーツピール |
+| レモンピール<br>`BottleLemonPeelEssence` | 20 °C | 0% | レモンピール |
+| ライムピール<br>`BottleLimePeelEssence` | 20 °C | 0% | ライムピール |
+| オレンジの花のエッセンス<br>`BottleOrangeBlossomEssence` | 20 °C | 0% | オレンジピール |
+| オレンジピール<br>`BottleOrangePeelEssence` | 20 °C | 0% | オレンジピール |
+| バラのエッセンス<br>`BottleRoseEssence` | 20 °C | 0% | バラ |
+| スパイスのエッセンス<br>`BottleSpiceEssence` | 20 °C | 0% | スパイス |
+| ラブポーション<br>`BottleLovePotion` | 20 °C | 0% | ラブ |
+
+[ワールドでの操作](howtoplay.md#pour)
+
+### ワインの瓶モデル { #generated-wine }
+
+フォルダーは `Bottles/Generated/` です。
+
+白ワインと赤ワインを繰り返し供給できる完成品です。閉じた栓を開け、ワイングラスなどの開口部で受けます。外観だけを配置する果汁瓶・エッセンス瓶のモデルとは異なり、棚から手に取って使用できます。
+
+| 中身とプレハブ名 | 初期温度 | アルコール度数 | 香味・成分の特徴 |
+|---|---:|---:|---|
+| 白ワイン<br>`WhiteWineBottle` | 10 °C | 12.5% | ブドウ、りんご |
+| 赤ワイン<br>`WineBottle` | 17 °C | 12.5% | ブドウ、ミックスベリー、樽 |
+
+[ワールドでの操作](howtoplay.md#pour)
+
+### エッセンス・果汁の瓶モデル { #generated-juice }
 
 **Bottles/Generated/**　`EssenceBottle` · `FruitsJuiceBottle`
 
-エッセンス瓶と果汁瓶の外観モデル。飲料を提供するときは Bottles/ の中身の名前が付いた完成品を選びます。
+外観を作るためのモデルです。成分や操作を含む供給瓶をシーンに置くには、材料名の付いた完成品（例：BottleLemonJuice、BottleRoseEssence）を選びます。
 
-Bottle models for essence and fruit juice. To serve a drink, choose the finished, ingredient-named pickup under Bottles/.
+[ワールドでの操作](howtoplay.md#pour)
 
-[ワールドでの操作](howtoplay.md#pour) · [Controls and behaviour](play-en.md#pour)
+### ピッチャー { #pitchers }
 
-### ピッチャー / Pitchers { #pitchers }
+フォルダーは `Pitchers/` です。
 
-**Pitchers/**　`PitcherBlackTea` · `PitcherCoconutMilk` · `PitcherCoffee` · `PitcherCream` · `PitcherEggWhite` · `PitcherEggYolk` · `PitcherGingerJuice` · `PitcherGreenTea` · `PitcherMilk` · `PitcherOrangeJuice` · `PitcherSparklingWater` · `PitcherWholeEgg`
+口が初めから開いた供給用ピッチャーです。注ぎ口のある側に傾けてグラスやジガーへ注ぎ、起こすと止まります。液体の供給は尽きません。全卵・卵黄・卵白は個別の材料で、レシピ本からも区別して呼び出せます。
 
-紅茶・緑茶、コーヒー、乳・クリーム・ココナッツミルク、果汁・炭酸水、全卵・卵黄・卵白の材料。口は初めから開いています。持って注ぎ口を受ける器に向け、必要量で起こします。
+| 中身とプレハブ名 | 初期温度 | アルコール度数 | 香味・成分の特徴 |
+|---|---:|---:|---|
+| 紅茶<br>`PitcherBlackTea` | 60 °C | 0% | 紅茶 |
+| ココナッツミルク<br>`PitcherCoconutMilk` | 8 °C | 0% | ココナッツ |
+| コーヒー<br>`PitcherCoffee` | 20 °C | 0% | コーヒー、カフェイン |
+| クリーム<br>`PitcherCream` | 8 °C | 0% | ミルク |
+| 卵白<br>`PitcherEggWhite` | 8 °C | 0% | 卵 |
+| 卵黄<br>`PitcherEggYolk` | 8 °C | 0% | 卵 |
+| しょうが汁<br>`PitcherGingerJuice` | 20 °C | 0% | しょうが |
+| 緑茶<br>`PitcherGreenTea` | 60 °C | 0% | 緑茶 |
+| 牛乳<br>`PitcherMilk` | 10 °C | 0% | ミルク |
+| オレンジジュース<br>`PitcherOrangeJuice` | 10 °C | 0% | オレンジ |
+| 炭酸水<br>`PitcherSparklingWater` | 10 °C | 0% | 炭酸 |
+| 全卵<br>`PitcherWholeEgg` | 8 °C | 0% | 卵 |
 
-Open pitchers for tea, coffee, milk, cream, coconut milk, juice, soda water and whole egg, yolk or white. Pick one up, tip the spout over the receiver and straighten at the desired amount.
+[ワールドでの操作](howtoplay.md#pour)
 
-[ワールドでの操作](howtoplay.md#pour) · [Controls and behaviour](play-en.md#pour)
+## ディスペンサー
 
-## ディスペンサー / Fixed dispensers
+### ビアタップ { #taps }
 
-### ビアタップ・炭酸水タップ / Beer and soda taps { #taps }
+**Dispensers/**　`BeerTap` · `BeerBarrelTap`
 
-**Dispensers/**　`BeerTap` · `BeerBarrelTap` · `TapSparklingWater`
+卓上のサーバーと樽型のサーバーはどちらも、単品の初期設定では生ビールを出します。注ぎ口の下にグラスが入る高さで固定します。何も持たずにレバーを操作すると約5秒流れ、流れている間にもう一度操作すると止まります。標準設定では、手持ちのグラスの開口部を注ぎ口の真下に入れると空き容量分を注いで自動停止します。セット内で供給する飲み物は、単品と異なる場合があります。
 
-卓上型と樽型。`TapSparklingWater` は中身が炭酸水の卓上型です。注ぎ口の下にグラスが入る高さで固定します。標準はレバーを Interact で5秒間、手持ちの器の口を注ぎ口の真下に入れると満杯分を注ぎます。デスクトップでは器を持ったまま注ぎ口を狙ってクリックします。セット内は中身が異なる場合があります。
+**VR**
 
-Counter and barrel taps. `TapSparklingWater` is a counter tap of soda water. Leave a glass-height gap under the spout. Interact dispenses for five seconds. Holding a vessel with its opening right under the spout dispenses its remaining capacity. On desktop, hold the vessel, aim at the spout and click. Sets can change the drink on tap.
+| 対象・条件 | 操作ボタン・動作 | 起こること |
+|---|---|---|
+| 固定タップの注ぎ口の下にグラスを置く | レバーを Interact | 標準で5秒間流れる。途中で同じレバーを操作すると止まる。 |
+| ビアタップと手に持ったグラス | 器の口を注ぎ口の真下へ入れる | 標準設定では空き容量分を注ぐ。 |
 
-[ワールドでの操作](howtoplay.md#dispense) · [Controls and behaviour](play-en.md#dispense)
+**デスクトップ**
 
-### 壁付けディスペンサー / Wall-mounted dispenser { #dispenser }
+| 対象・条件 | 操作ボタン・動作 | 起こること |
+|---|---|---|
+| 固定タップの注ぎ口の下にグラスを置く | レバーを狙って左クリック | 標準で5秒間流れる。途中で同じレバーを操作すると止まる。 |
+| ビアタップと手に持ったグラス | グラスを持って注ぎ口を狙い、左クリック | 標準設定では空き容量分を注ぐ。 |
+
+[ワールドでの操作](howtoplay.md#dispense)
+
+### 壁付けディスペンサー { #dispenser }
 
 **Dispensers/**　`LiquorDispenser`
 
-壁や吊り金具に設置する定量式。初期の中身は炭酸水で、手持ちの器の口を注ぎ口の真下に入れると満杯まで注ぎます。デスクトップでは器を持ったまま注ぎ口を狙ってクリックします。何も持たずに Interact すると30 mL。配置ツールで中身と定量／満杯を選べます。
+**ジンを毎回30 mLずつ量って注げます。** 定量が出ると自動で止まり、注ぎ終えるまで次の操作を重ねても量は増えません。
 
-Metered dispenser for a wall or overhead mount. It comes with soda water and fills a held vessel up when its opening is right under the nozzle. On desktop, hold the vessel, aim at the nozzle and click. Interact with empty hands dispenses 30 mL. The placement tool lets you choose the drink and a fixed measure or fill-to-full.
+グラスを置いたまま受ける場合は注ぎ口の直下に置いてレバーを操作します。グラスを手に持っている場合も、標準の単品は30 mLで止まります。**Irise > ワールド配置 > ディスペンサー**で中身・定量を選べます。**満杯まで**に設定すると、手持ちの対応グラスの空き容量に合わせて吐出量が変わります。設置時は壁または天井に固定し、使うグラスを注ぎ口の下へ差し込める高さにします。
 
-[ワールドでの操作](howtoplay.md#dispense) · [Controls and behaviour](play-en.md#dispense)
+**VR**
 
-## 氷とガーニッシュ / Ice and garnish
+| 対象・条件 | 操作ボタン・動作 | 起こること |
+|---|---|---|
+| 壁付けディスペンサーと手に持ったグラス | 器の口を注ぎ口の真下へ入れる | 定量設定では指定した分量を注いで自動停止。満杯設定ではグラスの空き容量分を注ぐ。 |
+| 手に器を持たず、壁付けディスペンサーの下に器を置く | ディスペンサーを Interact | グラスを手に持たずに操作した標準の単品は30 mLを注いで止まる。ワールドの設定により吐出量は変わる。 |
 
-### 丸氷のバケツ / Round ice { #round-ice }
+**デスクトップ**
+
+| 対象・条件 | 操作ボタン・動作 | 起こること |
+|---|---|---|
+| 壁付けディスペンサーと手に持ったグラス | グラスを持って注ぎ口を狙い、左クリック | 定量設定では指定した分量を注いで自動停止。満杯設定ではグラスの空き容量分を注ぐ。 |
+| 手に器を持たず、壁付けディスペンサーの下に器を置く | ディスペンサーを左クリック | グラスを手に持たずに操作した標準の単品は30 mLを注いで止まる。ワールドの設定により吐出量は変わる。 |
+
+![注ぎ口の真下でグラスに受けます。標準の吐出量は30 mLです。](photos/dispenser-glass.webp)
+
+*注ぎ口の真下でグラスに受けます。標準の吐出量は30 mLです。*
+
+[ワールドでの操作](howtoplay.md#dispense)
+
+## 氷とガーニッシュ
+
+### 丸氷のバケツ { #round-ice }
 
 **Ice/**　`IceBucketRound`
 
-直径5.8 cmの丸氷13個。広いグラスに一つ入れると浮き方と液面を確認できます。
+丸氷の直径は5.8 cmで、バケツには丸氷が13個入っています。広口のグラスなら氷をそのまま入れられます。氷が通らないときは口の広い器を選ぶか、アイスピックで削って小さくできます。グラスの中では液に浮き、飲み物が4 °Cより温かいと徐々に溶け、溶けた水が飲み物に加わります。
 
-Holds 13 round ice pieces, 5.8 cm across. Place one in a wide glass to see it float.
+[ワールドでの操作](howtoplay.md#ice)
 
-[ワールドでの操作](howtoplay.md#ice) · [Controls and behaviour](play-en.md#ice)
-
-### 角氷・クラッシュアイス・空のバケツ / Ice buckets { #ice-buckets }
+### 角氷・クラッシュアイス・空のバケツ { #ice-buckets }
 
 **Ice/**　`IceCubeBucket` · `CrushedIceBucket` · `IceBucketEmpty`
 
-角氷13個入り、16すくいのクラッシュアイス入り、空のバケツ。必要な粒の大きさで選びます。氷は4 °Cより温かい飲み物で溶け、飲料を冷やします。
+角氷のバケツには氷が13個、クラッシュアイスのバケツにはトングで取れる氷が16すくい分入っています。氷を手やアイストングで移すと、受けたグラスでは液面が上がり、氷が占めた分だけ飲み物の入る空間が減ります。クラッシュアイスが多いと、飲み物を揺らしたときの動きも鈍くなります。空のバケツには氷が入っていないため、別のバケツから移した氷をまとめるのに使えます。
 
-Choose a bucket of 13 ice cubes, a bucket with 16 portions of crushed ice, or an empty bucket for collecting pieces. Ice melts in drinks warmer than 4 °C and cools them.
+[ワールドでの操作](howtoplay.md#ice)
 
-[ワールドでの操作](howtoplay.md#ice) · [Controls and behaviour](play-en.md#ice)
-
-### アイストング / Ice tongs { #tongs }
+### アイストング { #tongs }
 
 **Ice/**　`IceTongs`
 
-先端を氷に寄せ Use で1個つかみ、グラス内でもう一度 Use で放します。デスクトップは氷、グラスの順に照準を合わせてクリックします。
+丸氷、角氷、クラッシュアイスをバケツからグラスへ移せます。つかんだ氷はトングの先に付いてきます。
 
-Touch the tips to ice and press Use. Press Use in the glass to release. On desktop aim and click first on the ice, then on the glass.
+**VR**
 
-[ワールドでの操作](howtoplay.md#ice) · [Controls and behaviour](play-en.md#ice)
+| 対象・条件 | 操作ボタン・動作 | 起こること |
+|---|---|---|
+| 丸氷・角氷・クラッシュアイスにトングの先を向ける | 氷に先端を当てて Use | トングが氷をつかむ。 |
+| 氷をつかんだトングとグラス | 先端を器の中に入れ、もう一度 Use | 氷が器に入る。液に浮き、器を運ぶと一緒に動く。 |
 
-### アイスピック / Ice pick { #pick }
+**デスクトップ**
+
+| 対象・条件 | 操作ボタン・動作 | 起こること |
+|---|---|---|
+| 丸氷・角氷・クラッシュアイスにトングの先を向ける | 氷を狙って左クリック | トングが氷をつかむ。 |
+| 氷をつかんだトングとグラス | グラスの口を狙い「氷を入れる」で左クリック | 氷が器に入る。液に浮き、器を運ぶと一緒に動く。 |
+
+[ワールドでの操作](howtoplay.md#ice)
+
+### アイスピック { #pick }
 
 **Ice/**　`IcePick`
 
-爪で氷を突くか、接触中に Use を押すと一回り削れます。デスクトップは氷にひし形が出たら1回クリック。1回で直径が1%減り、最小サイズで止まります。
+氷の直径を少しずつ削る道具です。ひと突きごとにその時点の直径が1%減り、最小サイズに達すると削れなくなります。
 
-Stab ice or use the pick while its tips touch it. On desktop aim for the diamond and click once. Each hit shaves 1% off its diameter down to the minimum size.
+**VR**
 
-[ワールドでの操作](howtoplay.md#ice) · [Controls and behaviour](play-en.md#ice)
+| 対象・条件 | 操作ボタン・動作 | 起こること |
+|---|---|---|
+| アイスピックと氷 | 爪で突く、または先端を当てて Use | 突くたびに直径が1%ずつ小さくなる。最小サイズに達すると止まる。 |
 
-### 果物のトレー / Garnish trays { #trays }
+**デスクトップ**
+
+| 対象・条件 | 操作ボタン・動作 | 起こること |
+|---|---|---|
+| アイスピックと氷 | 氷にひし形を合わせて左クリック | 突くたびに直径が1%ずつ小さくなる。最小サイズに達すると止まる。 |
+
+[ワールドでの操作](howtoplay.md#ice)
+
+### 果物のトレー { #trays }
 
 **Fruits/Trays/**　`FruitTrayCherry` · `FruitTrayLemonHalfSlice` · `FruitTrayLemonSlice` · `FruitTrayLimeHalfSlice` · `FruitTrayLimeSlice` · `FruitTrayMintSprig` · `FruitTrayOrangeHalfSlice` · `FruitTrayOrangeSlice` · `FruitTrayPineappleSlice` · `FruitTrayPinkGrapefruitHalfSlice` · `FruitTrayPinkGrapefruitSlice` · `FruitTrayStrawberry` · `FruitTrayStrawberryHalf`
 
-単体で置くと空のトレーです。果物を並べた状態で配置するには、Unity の **Irise > ワールド配置 > 果物のバット** で果物・個数・並べ方を選び、**バットを作って配置** を押します。果物は1個ずつ手やピンセットで取り出せます。
+単体で置くと空のトレーです。最初から果物を並べておくには **Irise > ワールド配置 > 果物のバット** で果物の種類・個数・大きさ・並べ方を選び、**バットを作って配置**を押します。果物の山、リング、らせんなどを選ぶとトレー上の配置が変わります。来場者は果物を個別に取り出し、手やピンセットでグラスへ移せます。
 
-Each standalone prefab places an empty tray. To stock it, open **Irise > World Placement > Fruit Tray**, choose the fruit, count and arrangement, then select **Create and Place Tray**. Visitors can take individual pieces by hand or with tweezers.
+[ワールドでの操作](howtoplay.md#fruit)
 
-[ワールドでの操作](howtoplay.md#fruit) · [Controls and behaviour](play-en.md#fruit)
-
-### 果物とミント / Fruit and mint { #garnishes }
+### 果物とミント { #garnishes }
 
 **Fruits/Garnish/**　`Cherry` · `LemonHalfSlice` · `LemonSlice` · `LimeHalfSlice` · `LimeSlice` · `MintSprig` · `OrangeHalfSlice` · `OrangeSlice` · `PineappleSlice` · `PinkGrapefruitHalfSlice` · `PinkGrapefruitSlice` · `Strawberry` · `StrawberryHalf`
 
-単品の果物・葉。Slice は輪切り、HalfSlice は半月、StrawberryHalf は半分のいちご。縁や器内に置きます。食用の物はVRで持って口へ、デスクトップでは置き先の目印がない状態で Use を長押しします。
+Slice は輪切り、HalfSlice は半月形、StrawberryHalf は半分のいちごです。手やピンセットでグラスの中へ放すか、縁の目印に合わせると飾りとして付き、グラスと一緒に移動します。器の中でペストルを押し付けると、対応する果物は果汁、ミントはミント液に変わります。食用の飾りを持って口に運ぶと姿が消えて味が口に残り、設定時間が経つと戻ります。
 
-Individual fruit or herb pickups. Slice is a wheel, HalfSlice a half-wheel and StrawberryHalf half a berry. Seat on a compatible rim or place inside a glass. To eat an edible garnish, bring it to the mouth while held in VR, or hold Use on desktop away from placement prompts.
+**VR**
 
-[ワールドでの操作](howtoplay.md#fruit) · [Controls and behaviour](play-en.md#fruit)
+| 対象・条件 | 操作ボタン・動作 | 起こること |
+|---|---|---|
+| 手で持った飾り | 取り付けたい位置で放す | 狙った位置に飾りが付く。 |
+| 手で持った食用の果物 | 果物を自分の口に運ぶ | 食べた素材の味が口に残る。素材は設定時間後に戻る。 |
 
-### ソフトクリームとアイス / Ice cream { #ice-cream }
+**デスクトップ**
+
+| 対象・条件 | 操作ボタン・動作 | 起こること |
+|---|---|---|
+| 手で持った飾り | 器内または縁の目印に合わせて左クリック | 狙った位置に飾りが付く。 |
+| 手で持った食用の果物 | 置き先の目印がない所で左クリック長押し | 食べた素材の味が口に残る。素材は設定時間後に戻る。 |
+
+**標準サイズの素材をペストルでつぶしたときに加わる液量**
+
+| 素材 | 形と果汁・ミント液の量 |
+|---|---|
+| レモン・ライム | 輪切り20 mL、半月切り10 mL |
+| オレンジ | 輪切り60 mL、半月切り30 mL |
+| ピンクグレープフルーツ | 輪切り40 mL、半月切り20 mL |
+| いちご | 丸ごと15 mL、半分8 mL |
+| チェリー、パイナップル、ミント | チェリー10 mL、パイナップル15 mL、ミント5 mL |
+
+配置ツールで素材のサイズを変えると、体積に合わせて得られる量も変わります。
+
+[ワールドでの操作](howtoplay.md#fruit)
+
+### ソフトクリームとアイス { #ice-cream }
 
 **Fruits/Garnish/**　`SoftServe` · `VanillaIceCream`
 
-単品のソフトクリームとバニラアイス。デザートやフロートに使う分を置き、グラスや皿に載せます。
+ソフトクリームとバニラアイスは手に取れる食用の飾りです。グラスに載せると液面に浮き、皿にも飾れます。自分で持って口に運ぶと食べられ、甘味が残ります。デスクトップでは置き先の目印が出ていない所で左クリックを長押しします。
 
-Individual soft-serve and vanilla ice cream toppings. Place the portions you want to serve, and add them to a glass or plate.
+**VR**
 
-[ワールドでの操作](howtoplay.md#fruit) · [Controls and behaviour](play-en.md#fruit)
+| 対象・条件 | 操作ボタン・動作 | 起こること |
+|---|---|---|
+| 手で持った飾り | 取り付けたい位置で放す | 狙った位置に飾りが付く。 |
 
-### 飾りの表示モデル / Garnish visuals { #fruit-models }
+**デスクトップ**
+
+| 対象・条件 | 操作ボタン・動作 | 起こること |
+|---|---|---|
+| 手で持った飾り | 器内または縁の目印に合わせて左クリック | 狙った位置に飾りが付く。 |
+
+[ワールドでの操作](howtoplay.md#fruit)
+
+### 飾りの表示モデル { #fruit-models }
 
 **Fruits/Garnish/**　`Cherry_Visual` · `LemonHalfSlice_Visual` · `LemonSlice_Visual` · `MintSprig_Visual` · `OrangeHalfSlice_Visual` · `OrangeSlice_Visual` · `PineappleSlice_Visual` · `PinkGrapefruitHalfSlice_Visual` · `PinkGrapefruitSlice_Visual` · `SoftServe_Visual` · `StrawberryHalf_Visual` · `Strawberry_Visual` · `VanillaIceCream_Visual`
 
-飾りの表示用モデル。つかめる果物には同名の _Visual なしの単品、またはトレーを使います。
+名前の末尾が **_Visual** のファイルは、形と色だけを表示する部品です。手に取る、食べる、グラスに取り付ける動作を使う場合は、同じ素材名で **_Visual** の付かないプレハブを配置します。
 
-Garnish visuals used inside the pickups. For a piece visitors can hold, place the corresponding name without _Visual or use its tray.
+## 調製・仕上げの道具
 
-## 調製・仕上げの道具 / Mixing and finishing tools
-
-### ジガー / Measuring jiggers { #jigger }
+### ジガー { #jigger }
 
 **BarTools/**　`Jigger` · `Jigger30_45`
 
-両口のメジャーカップ。Jigger は30/60 mL、Jigger30_45 は30/45 mL。使う側を上にして目盛りまで注ぎ、別の器へ移します。30 mL 側の中間目盛りは10・20 mL。
+上下が独立した計量カップです。標準の Jigger は30 mL側と60 mL側、Jigger30_45 は30 mL側と45 mL側を備えます。内側の目盛りは、30 mL側が10・20 mL、45 mL側が15・30 mL、60 mL側が15・30・45 mLです。縁まで入れるとその側の容量になります。使う側が上を向くように置き、液面が目盛りに達したら注ぐのを止め、ジガーを傾けてグラスやシェーカーへ移します。デスクトップではジガーを持って E を押すと上下を反転できます。
 
-Double-ended measures. Jigger is 30/60 mL and Jigger30_45 is 30/45 mL. Turn the desired side up, fill to a mark and pour into the mixing vessel. The 30 mL end has 10 and 20 mL marks.
+**VR**
 
-[ワールドでの操作](howtoplay.md#measure) · [Controls and behaviour](play-en.md#measure)
+| 対象・条件 | 操作ボタン・動作 | 起こること |
+|---|---|---|
+| ジガーの大小のカップ | 使いたい側を上にして置く | 上を向いたカップで量れる。上下のカップの中身は独立している。 |
+| 机に立てたジガーと瓶 | 瓶を傾け、液面が目盛りに達したら起こす | 必要な量がジガーに残る。透明な液は内壁の濡れた境目で読む。 |
+| 量り終えたジガーとグラス・シェーカー | ジガーを持って受ける器へ傾ける | 量った液が受ける器へ移る。 |
 
-### 2ピースシェーカー / Two-piece shaker { #shaker }
+**デスクトップ**
+
+| 対象・条件 | 操作ボタン・動作 | 起こること |
+|---|---|---|
+| ジガーの大小のカップ | ジガーを持って E で上下反転し、右クリックで置く | 上を向いたカップで量れる。上下のカップの中身は独立している。 |
+| 机に立てたジガーと瓶 | ジガーの口を狙い、左クリック長押し。目盛りで離す | 必要な量がジガーに残る。透明な液は内壁の濡れた境目で読む。 |
+| 量り終えたジガーとグラス・シェーカー | ジガーを持ち、受ける器の口を狙って「注ぐ」で左クリック長押し | 量った液が受ける器へ移る。 |
+
+[ワールドでの操作](howtoplay.md#measure)
+
+### 2ピースシェーカー { #shaker }
 
 **BarTools/**　`Shaker`
 
-2ピース式一組。本体へ材料を入れ、逆さのふたを口で手放し、接合してから振ります。VR は両手で引き離し、デスクトップは本体を持ってふたの近くで E で開閉、密閉中に Q 長押しで振ります。
+本体と小さいふたを対にしたプレハブです。本体へ材料を入れ、ふたを逆さにして口どうしを合わせて放すと接合し、振ると中の層が混ざります。VRでは左右の手で部品を持って引き離すと開きます。デスクトップではふたが近くにあるとき本体を持って E で開閉し、密閉中は Q 長押しで振れます。開けてから本体を傾けると混ぜた飲み物をグラスへ移せます。
 
-Complete two-piece shaker. Fill the tin, invert the lid, release it at the opening and shake once joined. Pull the pieces apart with two hands in VR. On desktop hold the tin with the lid nearby, use E to toggle and hold Q to shake when sealed.
+**VR**
 
-[ワールドでの操作](howtoplay.md#mix) · [Controls and behaviour](play-en.md#mix)
+| 対象・条件 | 操作ボタン・動作 | 起こること |
+|---|---|---|
+| 2ピース式の本体とふた | 逆さにしたふたの口を本体の口に合わせて放す | 部品がつながり、密閉して振れる。 |
+| 密閉したシェーカー | 手に持って振る | 中の材料が混ざる。 |
+| 2ピース式を開く | 左右の手で部品を持ち、引き離す | 本体の広い口から注げる。 |
 
-### 2ピースの本体とふた / Two-piece tins { #shaker-parts }
+**デスクトップ**
+
+| 対象・条件 | 操作ボタン・動作 | 起こること |
+|---|---|---|
+| 2ピース式の本体とふた | 本体を持ち、ふたを近くに置き、開閉表示で E | 部品がつながり、密閉して振れる。 |
+| 密閉したシェーカー | 「Q 長押しで振る」で Q 長押し。離すと停止 | 中の材料が混ざる。 |
+| 2ピース式を開く | 本体を持ち、開閉表示で E | 本体の広い口から注げる。 |
+
+[ワールドでの操作](howtoplay.md#mix)
+
+### 2ピースの本体とふた { #shaker-parts }
 
 **BarTools/**　`ShakerTin` · `ShakerLid`
 
-2ピース式の本体とふたの個別プレハブ。組として接合・開閉する標準配置は Shaker を選びます。
+ShakerTin は容量728 mLの本体、ShakerLid は容量424 mLの小さい器です。両方とも初期状態は空で、開いた器として液を受けられます。本体とふたを接合して振る動作を使う標準配置には、部品の組み合わせが設定された **BarTools/Shaker** を選びます。
 
-Individual tin and lid used by the two-piece set. Place Shaker for a paired, working assembly.
+[ワールドでの操作](howtoplay.md#mix)
 
-[ワールドでの操作](howtoplay.md#mix) · [Controls and behaviour](play-en.md#mix)
-
-### 3ピースシェーカー / Three-piece shaker { #cobbler }
+### 3ピースシェーカー { #cobbler }
 
 **BarTools/ThreePieceShaker/**　`ThreePieceShaker`
 
-3ピース式。本体、ストレーナー、キャップが別々に持てます。本体に材料を入れ、ストレーナーとキャップを装着して振り、キャップだけを外すと細い口から注げます。
+本体、穴あきのストレーナー、キャップの組です。初めは組み上がっており、飲み物は容量500 mLの本体に入ります。ストレーナーを外すと本体の広い口から材料や氷を入れられます。ストレーナーとキャップを戻して密閉すると振って混ぜられます。キャップだけを外すと、ストレーナーが氷を止め、細い注ぎ口から液を移せます。
 
-Three-piece cobbler shaker. Add ingredients to the body, fit the strainer and cap and shake while sealed. Remove just the cap to pour through the narrow outlet.
+**VR**
 
-[ワールドでの操作](howtoplay.md#mix) · [Controls and behaviour](play-en.md#mix)
+| 対象・条件 | 操作ボタン・動作 | 起こること |
+|---|---|---|
+| 3ピース式の本体・ストレーナー・キャップ | 本体の広い口で材料を受け、ストレーナー、キャップの順に合わせる | 密閉して振れる。キャップだけを外すと細い注ぎ口が開く。 |
+| 密閉したシェーカー | 手に持って振る | 中の材料が混ざる。 |
 
-### 3ピースの本体 / Three-piece body { #cobbler-body }
+**デスクトップ**
+
+| 対象・条件 | 操作ボタン・動作 | 起こること |
+|---|---|---|
+| ストレーナー装着済みの3ピース本体 | 本体を持ち、キャップが近くにある状態で E | キャップが開閉する。外すとストレーナーの細い口から注げる。 |
+| 密閉したシェーカー | 「Q 長押しで振る」で Q 長押し。離すと停止 | 中の材料が混ざる。 |
+| 本体を手動で回す | マウス中央ボタンを押しながら動かす | 手動回転中は自動の注ぎ・シェイクが止まる。 |
+
+[ワールドでの操作](howtoplay.md#mix)
+
+### 3ピースの本体 { #cobbler-body }
 
 **BarTools/ThreePieceShaker/**　`Body`
 
-3ピース式の本体部品。組み立て済みの上記プレハブをシーンへ置きます。
+容量500 mL、初期状態は空の本体です。組としてのふたの接合・ストレーナー越しの注ぎ・密閉中のシェイクは、3部品とその接合が設定された **ThreePieceShaker** で使えます。
 
-Body component of the cobbler shaker. Use the assembled prefab above for serving.
+[ワールドでの操作](howtoplay.md#mix)
 
-[ワールドでの操作](howtoplay.md#mix) · [Controls and behaviour](play-en.md#mix)
-
-### バースプーン / Bar spoon { #spoon }
+### バースプーン { #spoon }
 
 **BarTools/**　`BarSpoon`
 
-VR はスプーンの先をグラスの内壁に当て、小さい円を描いて層を混ぜます。デスクトップはグラスを狙いクリック長押し。味見の表示が出たら E。
+液に入れてグラスの内壁に沿って回すと、層が混ざります。立てたスプーンに沿わせて別の液を注ぐと、混ざり方や泡立ちを抑えられます。VRでは液面をすくって空いた手の甲に滴を移し、その手を口元へ運ぶと味見できます。デスクトップでは開いたグラスを狙って左クリックを長押しするとステア、Q でスプーンをグラスに残し、味見の表示で E を押すと液面付近の味と香りが分かります。味見では器の液量は減りません。
 
-Trace small circles against the inner wall in VR to mix layers. On desktop aim at the opening and hold left-click. Press E when the tasting prompt appears.
+**VR**
 
-[ワールドでの操作](howtoplay.md#taste) · [Controls and behaviour](play-en.md#taste)
+| 対象・条件 | 操作ボタン・動作 | 起こること |
+|---|---|---|
+| バースプーンと開いたグラス | スプーンの先を液に入れ、内壁に沿って円を描く | 液の層の境目が薄れ、色と味が混ざる。 |
+| バースプーンを器内に残す | 器の中で手放す | スプーンが器内に残る。静止したスプーンはかき混ぜる動作をしない。 |
 
-### カクテルストレーナー / Cocktail strainer { #strainer }
+**デスクトップ**
+
+| 対象・条件 | 操作ボタン・動作 | 起こること |
+|---|---|---|
+| バースプーンと開いたグラス | スプーンで器の口を狙い、左クリック長押し | 液の層の境目が薄れ、色と味が混ざる。 |
+| バースプーンを器内に残す | 「Q で置く」で Q | スプーンが器内に残る。静止したスプーンはかき混ぜる動作をしない。 |
+
+**味見**
+
+| 環境 | 操作 | 結果 |
+|---|---|---|
+| VR | 液面をすくい、空いた手の甲に滴を移して口に運ぶ。 | すくった位置の味と香りが分かる。 |
+| デスクトップ | スプーンで開いた器を狙い、味見の表示で E。 | 液面付近の味と香りが分かる。 |
+
+[ワールドでの操作](howtoplay.md#taste)
+
+### カクテルストレーナー { #strainer }
 
 **BarTools/**　`CocktailStrainer`
 
-注ぐ側の器の口に掛けます。穴のある面を通して注ぐと氷や果物を元の器に残し、果肉を濾せます。
+**注ぐ側**のシェーカーやグラスの口に穴あき板を掛けてから傾けます。液は通り、氷や果物は注ぐ側に残ります。果肉を含む液はこされ、果肉に由来する粘りも減ります。
 
-Seat the julep strainer in the pouring vessel. Pour through the perforated plate to retain ice and fruit and filter pulp.
+**VR**
 
-[ワールドでの操作](howtoplay.md#strain) · [Controls and behaviour](play-en.md#strain)
+| 対象・条件 | 操作ボタン・動作 | 起こること |
+|---|---|---|
+| カクテルストレーナーと**注ぐ側**の器 | 穴あき板を器の口に載せて放す | 注いでも氷や果物は元の器に残り、果肉が濾される。 |
 
-### 茶こし / Tea strainer { #sieve }
+**デスクトップ**
+
+| 対象・条件 | 操作ボタン・動作 | 起こること |
+|---|---|---|
+| カクテルストレーナーと**注ぐ側**の器 | ストレーナーで器の口を狙い、取り付け表示で左クリック | 注いでも氷や果物は元の器に残り、果肉が濾される。 |
+
+[ワールドでの操作](howtoplay.md#strain)
+
+### 茶こし { #sieve }
 
 **BarTools/**　`TeaStrainer`
 
-受ける側のグラスの上に保持するか、口の近くで手放して載せます。網を通すと果肉が除かれ、とろみが下がります。
+**受ける側**のグラスの開口部に網を載せるか、その少し上に持って注ぎます。果肉の入った果汁が網を通ると、受けた液の果肉とそれに由来するとろみが減ります。グラスも網も立てて、網をグラスの口付近で放すと上に載り、グラスと一緒に動かせます。
 
-Hold over the receiving glass or release near its opening to seat it. Liquid poured through the mesh loses pulp and its associated thickness.
+**VR**
 
-[ワールドでの操作](howtoplay.md#strain) · [Controls and behaviour](play-en.md#strain)
+| 対象・条件 | 操作ボタン・動作 | 起こること |
+|---|---|---|
+| 茶こしと**受ける側**のグラス | 網を縁で放すか、注ぐ間は開口部の上に保持する | 網を通った液の果肉が減り、果肉によるとろみも下がる。 |
 
-### ペストル / Muddler { #pestle }
+**デスクトップ**
+
+| 対象・条件 | 操作ボタン・動作 | 起こること |
+|---|---|---|
+| 茶こしと**受ける側**のグラス | 茶こしで開いたグラスの口を狙い、取り付け表示で左クリック | 網を通った液の果肉が減り、果肉によるとろみも下がる。 |
+
+[ワールドでの操作](howtoplay.md#strain)
+
+### ペストル { #pestle }
 
 **BarTools/**　`CocktailPestle`
 
-果物やミントを器の底・壁に押し付けて1個ずつ果汁・ミント液にします。デスクトップは器内の材料にひし形を合わせ Use。
+適した果物やミントを先に開いた器の中に入れます。ペストルの平らな先端で器の底や内壁に押し付けると、押された素材が果汁またはミント液に変わり、器に加わります。先端を持ち上げて次の素材を押すと、順に加工できます。
 
-Press a fruit or mint garnish against the inside of the vessel to convert one piece to its juice. On desktop aim at the ingredient and press Use when the diamond appears.
+**VR**
 
-[ワールドでの操作](howtoplay.md#fruit) · [Controls and behaviour](play-en.md#fruit)
+| 対象・条件 | 操作ボタン・動作 | 起こること |
+|---|---|---|
+| 器内の果物・ミントとペストル | ペストルで素材を底や内壁に押し付ける | 押した素材が果汁またはミント液に変わる。 |
 
-### ピンセット / Garnish tweezers { #tweezers }
+**デスクトップ**
+
+| 対象・条件 | 操作ボタン・動作 | 起こること |
+|---|---|---|
+| 器内の果物・ミントとペストル | 器内の素材にひし形を合わせ、「つぶす」で左クリック | 押した素材が果汁またはミント液に変わる。 |
+
+[ワールドでの操作](howtoplay.md#fruit)
+
+### ピンセット { #tweezers }
 
 **BarTools/**　`CocktailTweezers`
 
-先端を果物に当て Use でつかみ、向きを決めて Use で放します。デスクトップでは丸が器内、ひし形が縁の置き先です。
+手の代わりに先端で果物やミントをつかみ、飾りの向きと位置を決められます。
 
-Grip one garnish at the tips with Use, orient it and press Use to release. Desktop shows a circle for the inside of a vessel and a diamond for the rim.
+**VR**
 
-[ワールドでの操作](howtoplay.md#fruit) · [Controls and behaviour](play-en.md#fruit)
+| 対象・条件 | 操作ボタン・動作 | 起こること |
+|---|---|---|
+| 果物・ミントとピンセット | 先端を素材に当てて Use | ピンセットが素材をつかむ。手で直接持つこともできる。 |
+| ピンセットで持った素材とグラス | 器の中または対応する縁で Use | 器に素材が入るか、縁に飾りが付く。縁の飾りは器と一緒に動く。 |
 
-### ストロー / Straws { #straws }
+**デスクトップ**
+
+| 対象・条件 | 操作ボタン・動作 | 起こること |
+|---|---|---|
+| 果物・ミントとピンセット | 素材を狙って左クリック | ピンセットが素材をつかむ。手で直接持つこともできる。 |
+| ピンセットで持った素材とグラス | 器内の丸、または縁のひし形を狙って左クリック | 器に素材が入るか、縁に飾りが付く。縁の飾りは器と一緒に動く。 |
+
+[ワールドでの操作](howtoplay.md#fruit)
+
+### ストロー { #straws }
 
 `BarTools/Straw` · `BarTools/Straws/StrawCharcoal` · `BarTools/Straws/StrawCoralSpiral` · `BarTools/Straws/StrawGrapeSpiral` · `BarTools/Straws/StrawIvory` · `BarTools/Straws/StrawJade` · `BarTools/Straws/StrawLightBlue` · `BarTools/Straws/StrawMintPinstripe` · `BarTools/Straws/StrawPink` · `BarTools/Straws/StrawRaspberrySpiral` · `BarTools/Straws/StrawSodaSpiral` · `BarTools/Straws/StrawWhite` · `BarTools/Straws/StrawYellow`
 
-ストローは色・模様違い。下端が液に沈む深さでグラス内に放します。上端に口を近づけるとグラスを立てたまま飲めます。
+色やしま模様が違うストローは、飲み方が共通です。下端が液に浸かる深さでグラスに挿し、上端へ口を近づけると、グラスを傾けずに飲めます。下端が液面から出ると吸えなくなります。粉を付けたグラスでも口が縁に触れないため、ストローを使った分だけ液量が減り、縁取りは残ります。
 
-Straws share the drinking action across colours and patterns. Release one in the glass with its lower end submerged. Drink at the upper end with the glass upright.
+**VR**
 
-[ワールドでの操作](howtoplay.md#pour) · [Controls and behaviour](play-en.md#pour)
+| 対象・条件 | 操作ボタン・動作 | 起こること |
+|---|---|---|
+| ストローを飲み物入りのグラスへ入れる | 下端を液に浸して手放す | ストローが器に残る。下端が液面より上なら深く入れ直す。 |
+| 液に浸かったストロー | 上端に口を近づけて保つ | グラスを立てたまま少しずつ飲める。 |
 
-### バーナー / Burner { #burner }
+**デスクトップ**
+
+| 対象・条件 | 操作ボタン・動作 | 起こること |
+|---|---|---|
+| ストローを飲み物入りのグラスへ入れる | 器の口を狙い、置き先の表示で左クリック | ストローが器に残る。下端が液面より上なら深く入れ直す。 |
+| 液に浸かったストロー | 上端までアバターの頭を近づける | グラスを立てたまま少しずつ飲める。 |
+
+[ワールドでの操作](howtoplay.md#pour)
+
+### バーナー { #burner }
 
 **BarTools/**　`FireBurner`
 
-持って Use を押している間に炎を開いた器の液面へ近づけます。表面層の度数が20%以上で点火。Use を放すとバーナーが消え、器の炎は蓋を閉じるなどして消せます。
+手に持って Use を押している間だけ先端に炎が出ます。開いた器の表面に近づけると、上層のアルコール度数が20%以上の飲み物に着火できます。ボタンを離すとバーナーの火は消えます。着火した飲み物は表面のアルコールを消費し、度数が10%まで下がるか、対応するふたを閉じると消えます。
 
-Hold Use and touch the flame to the exposed liquid surface. A surface layer of at least 20% ABV can ignite. Release Use to turn off the burner. Closing the vessel extinguishes its flame.
+**VR**
 
-[ワールドでの操作](howtoplay.md#temp) · [Controls and behaviour](play-en.md#temp)
+| 対象・条件 | 操作ボタン・動作 | 起こること |
+|---|---|---|
+| バーナーと開いた器の液面 | Use 長押しで先端を液面へ近づける | 先端に炎が出る。表面層のアルコール度数が20%以上なら飲み物に火が付く。 |
+| 点火中のバーナー | Use を離す | バーナーの火が消える。点火済みの飲み物は表面のアルコールを消費し、度数が10%まで下がると消火する。 |
+| 燃えている飲み物と閉められるふた | ふたを閉じる | 飲み物の火が消える。 |
 
-### 粉の振り出し容器 / Powder shakers { #powders }
+**デスクトップ**
+
+| 対象・条件 | 操作ボタン・動作 | 起こること |
+|---|---|---|
+| バーナーと開いた器の液面 | 左クリック長押しで先端を液面へ近づける | 先端に炎が出る。表面層のアルコール度数が20%以上なら飲み物に火が付く。 |
+| 点火中のバーナー | 左ボタンを離す | バーナーの火が消える。点火済みの飲み物は表面のアルコールを消費し、度数が10%まで下がると消火する。 |
+| 燃えている飲み物と閉められるふた | 開閉表示で E | 飲み物の火が消える。 |
+
+[ワールドでの操作](howtoplay.md#temp)
+
+### 粉の振り出し容器 { #powders }
 
 **BarTools/PowderShakers/**　`CinnamonDispenser` · `CocoaDispenser` · `NutmegDispenser` · `SaltDispenser` · `SugarDispenser`
 
-塩、砂糖、ココア、シナモン、ナツメグの振り出し容器。穴を水平より下に向けて振ります。デスクトップは開いた器を狙いクリックでひと振り（0.5 mL）、長押しで連続します。
+穴から塩・砂糖・ココア・シナモン・ナツメグを少しずつ振り出す道具です。飲み物へ加えると中身の味・香りが変わります。塩や砂糖でグラスの縁を飾るときは、粉の入った皿を使います。
 
-Salt, sugar, cocoa, cinnamon and nutmeg shakers. Point the holes down and shake. On desktop aim at an open vessel and click for one 0.5 mL sprinkle, or hold for repeated sprinkles.
+**VR**
 
-[ワールドでの操作](howtoplay.md#powder) · [Controls and behaviour](play-en.md#powder)
+| 対象・条件 | 操作ボタン・動作 | 起こること |
+|---|---|---|
+| 塩・砂糖・ココア・シナモン・ナツメグの振り出し容器 | 穴を水平より下に向け、受ける器の上で振る | 粉が器に入り、中身に素材の味や香りが加わる。 |
+| 粉を止める・別の器に移る | 振るのをやめる | 粉の放出が止まる。 |
 
-### 塩皿・砂糖皿 / Rimming dishes { #dishes }
+**デスクトップ**
+
+| 対象・条件 | 操作ボタン・動作 | 起こること |
+|---|---|---|
+| 塩・砂糖・ココア・シナモン・ナツメグの振り出し容器 | 器の口を狙い、左クリックで0.5 mL振り入れる。連続で振るには長押し | 粉が器に入り、中身に素材の味や香りが加わる。 |
+| 粉を止める・別の器に移る | 左ボタンを離して狙い直す | 粉の放出が止まる。 |
+
+[ワールドでの操作](howtoplay.md#powder)
+
+### 塩皿・砂糖皿 { #dishes }
 
 **BarTools/**　`SaltDish` · `SugarDish`
 
-塩・砂糖の粉皿。対応する空のグラスの縁を粉に当て、回して縁取りします。デスクトップは空のグラスを持って皿を狙い、表示に従ってクリックまたは長押しします。
+塩皿・砂糖皿には約14.7 mLの粉が入っています。机に水平に置き、上を空け、隣に空の対応グラスを置きます。VRではグラスを逆さにし、縁を粉に当てます。少し傾けて片側だけ触れさせると、その側だけに粒が付きます。接触した状態でグラスを回すと、粉が付く範囲が広がります。
 
-Salt and sugar dishes for coating a rim. Touch an eligible empty glass rim to the powder and roll it. On desktop hold the empty glass, aim at the dish and click or hold when prompted.
+起こしたグラスには粉が付いた箇所に粒が残ります。その側を口に当てると、触れたところの粉が減り、塩なら塩味、砂糖なら甘味が口に残ります。口に付けなかった側の粉は残り、味センサーを近づけると位置ごとの違いを読めます。ストローで飲むと縁取りは残ります。粉の付いた縁を別の器の液に浸すと、粉が溶けて液に味が移ります。
 
-[ワールドでの操作](howtoplay.md#powder) · [Controls and behaviour](play-en.md#powder)
+**VR**
 
-## 提供・記録・計測 / Serving, recording and measuring
+| 対象・条件 | 操作ボタン・動作 | 起こること |
+|---|---|---|
+| 縁取りに対応した空のグラスと塩皿・砂糖皿 | グラスを逆さにし、縁を粉に当てて回す | 粉に触れた部分に縁取りが付く。付いた場所を味センサーで測れる。 |
+| 粉が付いたグラスの縁 | 粉の付いた側を自分の口元に当てる | 口に触れた位置の粉が減り、塩なら塩味、砂糖なら甘味が口に残る。触れていない側の粉は残る。 |
+| 縁に粉が付いたグラスとストロー | ストローの下端を液に浸し、上端に口を近づける | ストローから飲むと液が減る。縁に口を付けないので、縁の粉は残る。 |
 
-### カクテルの名前札 / Cocktail nameplate { #nameplate }
+**デスクトップ**
+
+| 対象・条件 | 操作ボタン・動作 | 起こること |
+|---|---|---|
+| 縁取りに対応した空のグラスと塩皿・砂糖皿 | 空のグラスで皿を狙い、左クリック。回すには長押し | 粉に触れた部分に縁取りが付く。付いた場所を味センサーで測れる。 |
+| 粉が付いたグラスの縁 | グラスを持ち「飲む」で左クリック | 口に触れた位置の粉が減り、塩なら塩味、砂糖なら甘味が口に残る。触れていない側の粉は残る。 |
+| 縁に粉が付いたグラスとストロー | ストローの下端を液に浸し、上端に口を近づける | ストローから飲むと液が減る。縁に口を付けないので、縁の粉は残る。 |
+
+![空のグラスを逆さにして片側の縁を塩に当てます。](photos/rim-contact.webp)
+
+*空のグラスを逆さにして片側の縁を塩に当てます。*
+
+![グラスを起こすと、粉に触れた縁に白い粒が残ります。](photos/rim-result.webp)
+
+*グラスを起こすと、粉に触れた縁に白い粒が残ります。*
+
+[ワールドでの操作](howtoplay.md#powder)
+
+## 提供・記録・計測
+
+### カクテルの名前札 { #nameplate }
 
 **Extras/**　`CocktailNamePlate`
 
-対応グラスに組み込まれている名前表示。飲み物の入ったグラスを立てて手放すと、材料や飾りが一致するカクテルの名前と星が足元に現れます。通常のグラス配置では札を別途取り付ける必要はありません。
+対応するグラスには名前札が組み込まれています。飲み物を入れ、グラスを立てて手放すと、材料の比率や飾りに合うカクテル名と星が底の周囲に現れ、約10秒で消えます。候補を区別できない飲み物では複数の名前が表示され、どの処方にも合わないときは文字が出ません。標準ではグラスから4 m以内で読めます。
 
-Name display included in supported serving glasses. Set the filled glass down upright. A matching recipe and garnish produce a name and stars around its base. The included glasses already have the display.
+**VR**
 
-[ワールドでの操作](howtoplay.md#cards) · [Controls and behaviour](play-en.md#cards)
+| 対象・条件 | 操作ボタン・動作 | 起こること |
+|---|---|---|
+| 飲み物の入った対応グラス | グラスを立てて手放す | 材料の比率と飾りが処方に合うと、足元にカクテル名と星が出る。合う候補がなければ表示は空欄。 |
 
-### ドリンクカード / Drink card { #card }
+**デスクトップ**
+
+| 対象・条件 | 操作ボタン・動作 | 起こること |
+|---|---|---|
+| 飲み物の入った対応グラス | グラスを立て、右クリックで置く | 材料の比率と飾りが処方に合うと、足元にカクテル名と星が出る。合う候補がなければ表示は空欄。 |
+
+[ワールドでの操作](howtoplay.md#cards)
+
+### ドリンクカード { #card }
 
 **Extras/DrinkCard/**　`DrinkCard`
 
-白紙の記録カード。飲み物入りの器に当て Use で1杯を記録。記録済みカードを空の対応グラスに使うと作成できます。再現モードではヒント欄から材料を呼び、自分で加え、進捗を見ながら作ります。デスクトップは照準で対象を選び、Q でモード切替。ゴミ箱で白紙に戻せます。
+白紙のカードを飲み物の入ったグラスに使うと、その飲み物の層や飾りを記録できます。レシピ本に使うと、表示中の処方を写せます。記録済みカードは上書きされません。ゴミ箱で回収すると、白紙のカードが元の位置に戻ります。
 
-Writable card for one drink. Touch a filled vessel and use it to record. Use the recorded card on an eligible empty glass to make the drink, or switch to Reproduce Mode to call ingredients from the hints panel, mix them yourself and follow progress. On desktop aim to select and use Q to switch modes. Return it to a bin to clear it.
+**作成**では、液や縁の粉が残っていない、口の開いたグラスにカードを使います。容量を超える量、ワールドにない香味・飾り、器にない模様などは可能な範囲で作成し、制限を表示します。**再現**ではカードを器に使って開始し、自分で材料を加えるとヒント欄の進捗が変わります。ヒント欄から材料を呼び、使い終わったらその呼び出しで移動した品を返せます。
 
-[ワールドでの操作](howtoplay.md#cards) · [Controls and behaviour](play-en.md#cards)
+カードの背面から「ドリンクのパスワード」を開くと、記録した飲み物を文字列としてコピーできます。白紙カードには文字列を貼り付けて読み込めます。デスクトップでは持ったまま Q で作成・再現の切り替え、E でパスワード画面を開きます。対応する送信機能を組み込んだ自分のアバターからは、手に持った白紙カードへ飲み物を受け取れます。
 
-### 記入済みカード / Authored cards { #author-cards }
+**VR**
+
+| 対象・条件 | 操作ボタン・動作 | 起こること |
+|---|---|---|
+| 白紙のカードと飲み物入りの器 | カードを器に当てて Use | 器の飲み物をドリンクカードに記録する。 |
+| 白紙のカードとレシピ本 | 表示中の本にカードを当てて Use | 表示中の処方をカードに写す。 |
+| 記録済みカードのモード切り替え | カードのモード切替ボタンを押す | 作成と再現を切り替える。作者が用意した読取専用カードでも利用できる。 |
+| 作成モードのカードと対応する空のグラス | カードをグラスに当てて Use | 記録した飲み物を作成する。容量や在庫が足りない場合は結果表示で確認できる。ふたを開け、液や縁の粉が残っていないグラスを使う。 |
+| 再現モードのカードとグラス | 対象のグラスに当てて Use | 再現の開始・終了を切り替える。材料を自分で加えるとヒント欄の進捗が変わる。 |
+| カードの「ドリンクのパスワード」 | 背面のボタンを押す | 記録済みなら飲み物を表す文字列を表示する。書き込み可能な白紙カードでは文字列を読み込める。 |
+| パスワード画面の入力欄 | VRChat キーボードでコピー・貼り付け。読み込み時は「カードに入れる」を押す | 有効な文字列を白紙カードに読み込むと、その飲み物を作成・再現できる。不完全な文字列にはエラーが出る。 |
+| 専用の送信機能を持つ自分のアバターと白紙カード | アバターメニューでドリンクを選び、持ったカードを送信部にかざす | 受信表示の後、選んだ飲み物が書き込まれる。読取専用カードと記録済みカードには上書きできない。 |
+
+**デスクトップ**
+
+| 対象・条件 | 操作ボタン・動作 | 起こること |
+|---|---|---|
+| 白紙のカードと飲み物入りの器 | カードを持ち、器を狙って左クリック | 器の飲み物をドリンクカードに記録する。 |
+| 白紙のカードとレシピ本 | カードで本を狙って左クリック | 表示中の処方をカードに写す。 |
+| 記録済みカードのモード切り替え | カードを持って Q | 作成と再現を切り替える。作者が用意した読取専用カードでも利用できる。 |
+| 作成モードのカードと対応する空のグラス | 空のグラスを狙い左クリック | 記録した飲み物を作成する。容量や在庫が足りない場合は結果表示で確認できる。ふたを開け、液や縁の粉が残っていないグラスを使う。 |
+| 再現モードのカードとグラス | グラスを狙って左クリック | 再現の開始・終了を切り替える。材料を自分で加えるとヒント欄の進捗が変わる。 |
+| カードの「ドリンクのパスワード」 | カードを持って E | 記録済みなら飲み物を表す文字列を表示する。書き込み可能な白紙カードでは文字列を読み込める。 |
+| パスワード画面の入力欄 | Ctrl+C でコピー、Ctrl+V で貼り付け。読み込み時は「カードに入れる」を左クリック | 有効な文字列を白紙カードに読み込むと、その飲み物を作成・再現できる。不完全な文字列にはエラーが出る。 |
+| 専用の送信機能を持つ自分のアバターと白紙カード | アバターメニューでドリンクを選び、手に持ったカードと送信部を接触させる | 受信表示の後、選んだ飲み物が書き込まれる。読取専用カードと記録済みカードには上書きできない。 |
+
+![白紙のカードと、飲み物の名前や層が表示されたカード。](photos/cards.webp)
+
+*白紙のカードと、飲み物の名前や層が表示されたカード。*
+
+[ワールドでの操作](howtoplay.md#cards)
+
+### 記入済みカード { #author-cards }
 
 `Extras/DrinkCard/DrinkCardAuthor` · `Extras/DrinkCard/Authored/DrinkCard_Mojito` · `Extras/DrinkCard/Authored/DrinkCard_Shandy` · `Extras/DrinkCard/Authored/DrinkCard_Vodka_Collins`
 
-作者が配る読取専用カード。DrinkCardAuthor は編集用の元、Authored はモヒート、シャンディ、ウォッカコリンズの記入済みカードです。空のグラスと一緒に置きます。回収時は作者が設定した内容に戻ります。
+DrinkCardAuthor はワールド作者が内容を設定する読取専用カードの元です。Authored のモヒート、シャンディ、ウォッカコリンズには飲み物があらかじめ記録されています。口の開いた空のグラスと一緒に置くと、すぐに作成または再現できます。回収後も作者が設定した内容で元の位置に戻り、来場者が書き換えることはできません。
 
-Read-only author cards. DrinkCardAuthor is the authoring base. Authored contains ready-to-use Mojito, Shandy and Vodka Collins cards. Place them beside empty glasses. Returning one restores its authored drink.
+**VR**
 
-[ワールドでの操作](howtoplay.md#cards) · [Controls and behaviour](play-en.md#cards)
+| 対象・条件 | 操作ボタン・動作 | 起こること |
+|---|---|---|
+| 記録済みカードのモード切り替え | カードのモード切替ボタンを押す | 作成と再現を切り替える。作者が用意した読取専用カードでも利用できる。 |
+| 作成モードのカードと対応する空のグラス | カードをグラスに当てて Use | 記録した飲み物を作成する。容量や在庫が足りない場合は結果表示で確認できる。ふたを開け、液や縁の粉が残っていないグラスを使う。 |
+| 再現モードのカードとグラス | 対象のグラスに当てて Use | 再現の開始・終了を切り替える。材料を自分で加えるとヒント欄の進捗が変わる。 |
 
-### 温冷プレート / Heating and cooling plates { #plates }
+**デスクトップ**
+
+| 対象・条件 | 操作ボタン・動作 | 起こること |
+|---|---|---|
+| 記録済みカードのモード切り替え | カードを持って Q | 作成と再現を切り替える。作者が用意した読取専用カードでも利用できる。 |
+| 作成モードのカードと対応する空のグラス | 空のグラスを狙い左クリック | 記録した飲み物を作成する。容量や在庫が足りない場合は結果表示で確認できる。ふたを開け、液や縁の粉が残っていないグラスを使う。 |
+| 再現モードのカードとグラス | グラスを狙って左クリック | 再現の開始・終了を切り替える。材料を自分で加えるとヒント欄の進捗が変わる。 |
+
+[ワールドでの操作](howtoplay.md#cards)
+
+### 温冷プレート { #plates }
 
 **Extras/TemperaturePlate/**　`HeatPlate` · `CoolPlate`
 
-飲料の入った器を上に置く温冷台。温める台は60 °C、冷やす台は4 °Cを目標に温度を変えます。味センサーで同じ層を測ると変化を確かめられます。
+HeatPlate は60 °C、CoolPlate は4 °Cに向けて、プレートに置いた器の飲み物の温度を徐々に変えます。器を載せたまま味センサーで測ると経過を読めます。途中で温冷台から器を移すこともできます。
 
-Place the filled vessel on the plate to warm it toward 60 °C or cool it toward 4 °C. Sample the same liquid layer with the taste sensor to see the change.
+**VR**
 
-[ワールドでの操作](howtoplay.md#temp) · [Controls and behaviour](play-en.md#temp)
+| 対象・条件 | 操作ボタン・動作 | 起こること |
+|---|---|---|
+| 飲み物の入った対応容器と温冷プレート | プレートの上で手放す | 温める台では60 °C、冷やす台では4 °Cに近づく。味センサーで同じ層を測ると温度の変化が分かる。 |
 
-### 味センサー / Taste sensor { #sensor }
+**デスクトップ**
+
+| 対象・条件 | 操作ボタン・動作 | 起こること |
+|---|---|---|
+| 飲み物の入った対応容器と温冷プレート | プレートの上で右クリックして置く | 温める台では60 °C、冷やす台では4 °Cに近づく。味センサーで同じ層を測ると温度の変化が分かる。 |
+
+[ワールドでの操作](howtoplay.md#temp)
+
+### 味センサー { #sensor }
 
 **Extras/TasteSensor/**　`TasteSensor`
 
-持って上端の先を液の層、グラスの縁、自分の口元に向けて味・香りを読みます。Use で表示を固定・解除。値を取得できない場所は「—」です。
+持ったセンサーの上端を、測りたい**液の層・グラスの縁・自分の口元**へ近づけます。液では先端位置の味や香りのほか、器内の量、温度、粘度などを表示します。縁ではその位置に付いた粉、口元では直前に飲食して口に残った味・香りを読めます。時間が経つと口の中に残る味は薄れます。Use（デスクトップでは左クリック）で **HOLD** にすると測定値を固定でき、もう一度押すと **LIVE** に戻ります。取得できない値は「—」です。
 
-Hold the sensor and aim its probe at a liquid layer, rim or your own mouth to read taste and aroma. Use freezes or releases the reading. A dash indicates an unavailable reading.
+**VR**
 
-[ワールドでの操作](howtoplay.md#taste) · [Controls and behaviour](play-en.md#taste)
+| 対象・条件 | 操作ボタン・動作 | 起こること |
+|---|---|---|
+| 味センサーの先端 | 液の層・グラスの縁・自分の口元へ近づける | 液では味・香り・温度など、縁では粉、口元では飲食後に残った味を読める。「—」は測れない項目。 |
+| センサーが LIVE のとき | Use | HOLD で表示を固定する。もう一度押すと LIVE に戻る。 |
 
-## まとめて置く / Collections { #allinone }
+**デスクトップ**
+
+| 対象・条件 | 操作ボタン・動作 | 起こること |
+|---|---|---|
+| 味センサーの先端 | 持ったセンサーの先を測りたい位置に合わせる | 液では味・香り・温度など、縁では粉、口元では飲食後に残った味を読める。「—」は測れない項目。 |
+| センサーが LIVE のとき | 左クリック | HOLD で表示を固定する。もう一度押すと LIVE に戻る。 |
+
+[ワールドでの操作](howtoplay.md#taste)
+
+## まとめて置く { #allinone }
 
 `ALLInOne`
 
-製品の見本を並べた配置です。試用シーンの広い天板に合わせて置き、必要な品を選ぶために使います。
-
-A showroom collection for trying the range. Align it with a large supported surface in a test scene and use it to choose stock.
+ALLInOne は製品の見本を広い場所に並べた配置です。試用する机の高さに底を合わせます。サービス用のセットは必要な品が初期配置済みで、棚の位置が各品の戻り先になります。SetBar はレシピ本とバーマット、SetHome はレシピ本と缶・木のゴミ箱、SetGathering は壁付けの定量ディスペンサーと金属のゴミ箱を含みます。SetCafe はデザート用の器と温冷台、SetParty はシャンパンタワー、SetIzakaya はビールサーバーと樹脂のゴミ箱を備えます。自動返却は SetBar・SetCafe・SetParty の対象品が1800秒、その他のセットの対象品が60秒です。
 
 **Sets/**　`SetBar` · `SetCafe` · `SetGathering` · `SetHome` · `SetIzakaya` · `SetParty`
 
 用途別に器や材料を並べたセットです。内容、回収時間、本・マット・箱の有無は[セット別の一覧](sets.md)で確認できます。
 
-Prearranged service stations. See [set inventories](sets.md) for exact contents, return delays and which include the book, mat and bin.
+## 組み込み部品
 
-## 組み込み部品 / Prefab components
-
-以下は完成品に組み込む部品です。通常の設置では上の完成品を選んでください。 / The following components are included inside finished products. Use the assembled items above for standard placement.
+以下は完成品に組み込む部品です。通常の設置では上の完成品を選んでください。
 
 **_Parts/Property/**　`PropertyAbsinthe` · `PropertyAmaro` · `PropertyAppleCider` · `PropertyAppleJuice` · `PropertyAromaticBitters` · `PropertyBeerDry` · `PropertyBeerIPA` · `PropertyBeerKuro` · `PropertyBeerNama` · `PropertyBerryLiqueur` · `PropertyBitterAperitif` · `PropertyBlackTea` · `PropertyBlueCuracao` · `PropertyBrandy` · `PropertyCherryJuice` · `PropertyCoconutMilk` · `PropertyCoffee` · `PropertyCoffeeLiqueur` · `PropertyCola` · `PropertyCranberryJuice` · `PropertyCream` · `PropertyCreamLiqueur` · `PropertyDryFortifiedWhiteWine` · `PropertyDryVermouth` · `PropertyEggWhite` · `PropertyEggYolk` · `PropertyEnergyDrink` · `PropertyFalernum` · `PropertyGin` · `PropertyGingerAle` · `PropertyGingerJuice` · `PropertyGrapefruitPeelEssence` · `PropertyGreenTea` · `PropertyGrenadine` · `PropertyHerbalLiqueur` · `PropertyHoneySyrup` · `PropertyLemon` · `PropertyLemonPeelEssence` · `PropertyLemonPulpJuice` · `PropertyLimeJuice` · `PropertyLimePeelEssence` · `PropertyLovePotion` · `PropertyLycheeLiqueur` · `PropertyMaraschinoLiqueur` · `PropertyMelonLiqueur` · `PropertyMilk` · `PropertyMintJuice` · `PropertyOrangeBitters` · `PropertyOrangeBlossomEssence` · `PropertyOrangeJuice` · `PropertyOrangeLiqueur` · `PropertyOrangePeelEssence` · `PropertyOrangePulpJuice` · `PropertyOrgeat` · `PropertyPassionFruitSyrup` · `PropertyPeachLiqueur` · `PropertyPineappleJuice` · `PropertyPinkGrapefruitJuice` · `PropertyRaspberrySyrup` · `PropertyRedBitterLiqueur` · `PropertyRedWine` · `PropertyRoseEssence` · `PropertySimpleSyrup` · `PropertySloeLiqueur` · `PropertySparklingWater` · `PropertySparklingWine` · `PropertySpiceEssence` · `PropertyStrawberryJuice` · `PropertySweetFortifiedRedWine` · `PropertySweetVermouth` · `PropertyTequila` · `PropertyVodka` · `PropertyWater` · `PropertyWhiskey` · `PropertyWhiteRum` · `PropertyWhiteWine` · `PropertyWholeEgg`
 
-液体の初期量・味・香味などを供給する中身のプリセット。
-
-Contents presets defining stock liquids, amounts and flavours.
+器・瓶・ディスペンサーに使う飲み物の設定です。上・中・下層の色や味、香味の成分、粘度、初期温度・量を保持します。炭酸水・生ビールなど設定した材料によって、同じサーバーでも吐出する飲み物が変わります。
 
 **_Parts/Flavor/**　`DrinkFlavorAgave` · `DrinkFlavorAlcohol` · `DrinkFlavorAlmond` · `DrinkFlavorApple` · `DrinkFlavorBerry` · `DrinkFlavorBitterOrange` · `DrinkFlavorBlackTea` · `DrinkFlavorCaffeine` · `DrinkFlavorCarawaySeed` · `DrinkFlavorCherry` · `DrinkFlavorCider` · `DrinkFlavorCinnamon` · `DrinkFlavorCitrusPeel` · `DrinkFlavorCocoa` · `DrinkFlavorCoconut` · `DrinkFlavorCoffee` · `DrinkFlavorCoriander` · `DrinkFlavorCranberry` · `DrinkFlavorCream` · `DrinkFlavorEgg` · `DrinkFlavorGinger` · `DrinkFlavorGrape` · `DrinkFlavorGrapefruit` · `DrinkFlavorGrapefruitPeel` · `DrinkFlavorGreenTea` · `DrinkFlavorHerb` · `DrinkFlavorHoney` · `DrinkFlavorHop` · `DrinkFlavorJuniper` · `DrinkFlavorLemon` · `DrinkFlavorLemonPeel` · `DrinkFlavorLime` · `DrinkFlavorLimePeel` · `DrinkFlavorLove` · `DrinkFlavorLychee` · `DrinkFlavorMalt` · `DrinkFlavorMellow` · `DrinkFlavorMelon` · `DrinkFlavorMilk` · `DrinkFlavorMint` · `DrinkFlavorNutmeg` · `DrinkFlavorOak` · `DrinkFlavorOrange` · `DrinkFlavorOrangeBlossom` · `DrinkFlavorOrangePeel` · `DrinkFlavorPassionFruit` · `DrinkFlavorPeach` · `DrinkFlavorPineapple` · `DrinkFlavorPomegranate` · `DrinkFlavorPulp` · `DrinkFlavorRaspberry` · `DrinkFlavorRoasted` · `DrinkFlavorRose` · `DrinkFlavorSakura` · `DrinkFlavorSloe` · `DrinkFlavorSparkling` · `DrinkFlavorSpice` · `DrinkFlavorStrawberry` · `DrinkFlavorSugarcane` · `DrinkFlavorWine` · `DrinkFlavorWormwood`
 
-味・香りを構成するフレーバー成分。
-
-Individual flavour components for drink recipes.
+中身に組み込む香味成分です。果実や香草の成分は香りを表し、甘味・酸味・苦味などは中身側の値で調整します。Alcohol は度数と揮発、Sparkling は炭酸の泡、Pulp は潰した果物の粒、Mellow はシェイクで増える口当たりにも関わります。
 
 **_Parts/SurfacePatterns/**　`PatternCream` · `PatternGlass` · `PatternSpray0` · `PatternSpray1` · `PatternSpray10` · `PatternSpray2` · `PatternSpray3` · `PatternSpray4` · `PatternSpray5` · `PatternSpray6` · `PatternSpray7` · `PatternSpray8` · `PatternSpray9`
 
-クリーム・グラス・スプレー用の表面模様。
-
-Surface decoration presets for cream, glass and sprays.
+液体や器の表面に表示する模様のプリセットです。作者が用意した模様スプレーを対応する器へ40 cm以内から向けて使うと、霧と音とともに模様が付きます。固定ボタンに割り当てた場合はボタンで付けられます。器は模様を最大4個まで保持します。
 
 **_Parts/PowderSystem/GeneratedGlasses/**　`PowderCocktailGlass` · `PowderCoupeGlass` · `PowderFluteGlass` · `PowderRocksGlass` · `PowderSakeDish` · `PowderTumblerGlass` · `PowderWineGlass`
 
-縁の粉表現を持つ器の構成用モデル。
-
-Vessel components used for powder rim effects.
+飲み口の形に合わせた縁取り用の器です。縁のどこが粉の山・液・口に触れたかを判定し、付いた範囲に合わせて粒を表示します。来場者に提供するときは Glasses 内から使いたい形の完成品を選べます。
 
 **_Parts/PowderSystem/**　`PowderEmitEffecter`
 
-粉を振り出したときの粒の表示。
-
-Particle effect for dispensed powder.
+振り出し容器から粉が落ちるときに粒を表示する部品です。何の粉がどの量だけ入るかは、振り出した容器と受ける器で決まります。
 
 **BarTools/PowderShakers/**　`PowderDispenserBase`
 
-粉の振り出し容器の共通ベース。完成品は素材名で選びます。
-
-Common powder shaker base. Choose the ingredient-named pickup for service.
+粉穴の向きと振る動きを判定する共通の容器です。ワールドに塩・砂糖・香辛料を置くときは、同じフォルダーにある素材名の付いた完成品を選びます。
 
 **_Parts/**　`FloatingIce` · `FloatingIceCubes` · `FloatingCrushedIce`
 
-丸氷・角氷・クラッシュアイスのバケツ内の個別部品。
-
-Round ice, ice cubes and crushed ice portions used in the buckets.
+各バケツに入る丸氷・角氷・クラッシュアイスです。グラスへ移すと液面に浮き、飲み物の温度に応じて溶け、体積が小さくなります。
 
 **_Parts/**　`GlassOnTheRock`
 
-ロックグラスの器部品。客用には Glasses/GlassRocks を配置します。
-
-Rocks glass component. Place Glasses/GlassRocks for guests.
+背の低い広口グラスを構成する器部品です。ワールドに飲み物を受ける完成品を置くときは Glasses/GlassRocks を使います。
 
 **_Parts/BasicPrefab/**　`DrinkPickup` · `DrinkController` · `DrinkFixing`
 
-持つ器、液体操作、固定サーバーの制御。
-
-Pickup, liquid handling and fixed dispenser controllers.
+DrinkPickup は持つ・使う・放す操作と状態、DrinkController は飲む・注ぐ・混合などの液体処理、DrinkFixing は固定サーバーの時間式・定量式の吐出を担当します。これらは完成品の中に設定されています。
 
 **_Parts/BasicPrefab/**　`DesktopPourGuide` · `FloatingItemDesktopGuide`
 
-注ぐ・飾る際のデスクトップ用照準表示。
-
-Desktop aiming prompts for pouring and positioning items.
+DesktopPourGuide は注ぐ器の開口部や操作内容を表示します。FloatingItemDesktopGuide は氷や飾りを置ける場所を示し、器内と縁を目印で区別します。対象の道具をデスクトップで持つと使用されます。
 
 **_Parts/BasicPrefab/**　`EmitDirectionPlacer` · `LiquidVolumePlacer`
 
-注ぎ口の位置・向きと液体の配置に使う設定部品。
-
-Authoring helpers for the outlet pose and liquid volume.
+EmitDirectionPlacer は注ぎ口から出る位置・向き、LiquidVolumePlacer は器の内部に表示する液体の位置・大きさを合わせるための制作部品です。
 
 **_Parts/BasicPrefab/**　`OralTasteEffecter`
 
-飲食時に味・香りを見せる演出。
-
-Taste effects for eating and drinking.
+飲み物や食用の飾りを口へ運んだとき、その人に味・香りを表示する部品です。対応する器内で使われ、個人の口に残った味は味センサーでも確認できます。
 
 **_Parts/BasicPrefab/**　`RespawnButton` · `RespawnFeature` · `RespawnIndicator` · `RespawnTrashBox`
 
-返却の操作部、制御、予告表示、ゴミ箱の回収部。
-
-Return switch, respawn controller, warning indicator and bin mechanism.
+RespawnButton は手動返却の予告開始・取り消し、RespawnFeature は返却の待ち時間と初期位置への移動、RespawnIndicator は返却前の予告を受け持ちます。RespawnTrashBox は品が投入口に届いたときの音と回収演出に使われます。これらは缶やゴミ箱などに組み込まれています。
 
 **_Parts/BasicPrefab/**　`TowerNode`
 
-タワーの各段を構成する器。
-
-Cup node used to assemble the champagne tower.
+シャンパンタワーの一つ一つの器です。上段の器からあふれた飲み物が下段の対応する器へ渡るよう、タワー配置ツールが器を並べて組み合わせます。
 
 **_Parts/BasicPrefab/**　`GourmetSticker` · `GourmetSticker Mono`
 
-製品ラベル用ステッカーの通常・単色表示。
-
-Standard and monochrome product stickers.
+瓶・タップなどに貼る製品ステッカーです。GourmetSticker はカラー、GourmetSticker Mono は単色で表示します。
 
 **Assets/IriseGourmetPrefabs/Model/**　`IGP_IceTongsTemp`
 
-Assets/IriseGourmetPrefabs/Model/ にあるトングのモデル部品。使用時は Ice/IceTongs を選びます。
+アイストングの外観を作るモデルです。氷をつかむ判定と操作を備えた完成品は Ice/IceTongs です。
 
-Tongs model in Assets/IriseGourmetPrefabs/Model/. Place Ice/IceTongs for the working pickup.
+## ファイル名が違う場合
 
-## ファイル名が違う場合 / Filename changes
+左は配布済みβ1、右は同じアセットの整理後の名前です。使用中の Project にある方を選びます。
 
-左は配布済みβ1、右は同じアセットの整理後の名前です。使用中の Project にある方を選びます。 / The left column is the packaged beta 1 name. Use the right column if your Project shows the renamed asset.
-
-| β1 | 整理後 / Renamed |
-|---|---|
+| β1 | 整理後 |
+| --- | --- |
 | `BarTools/Jigger` | `BarTools/Jigger30_60` |
 | `BarTools/PowderShakers/CinnamonDispenser` | `BarTools/PowderShakers/PowderShakerCinnamon` |
 | `BarTools/PowderShakers/CocoaDispenser` | `BarTools/PowderShakers/PowderShakerCocoa` |

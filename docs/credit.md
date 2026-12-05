@@ -15,8 +15,3 @@ SIL Open Font License 1.1で配布されています。ライセンスの全文�
 ## 使用しているツール
 - UdonSharp
 - VRChat SDK
-
-
-## English credits
-
-Kagerou (Irise) created the assets using the VRChat SDK and UdonSharp. Recipe credits list the historical and other sources for individual cocktails. The product uses BIZ UDPGothic under the SIL Open Font License 1.1, copyright 2022 The BIZ UDGothic Project Authors. The licence is included in Prefab/Extras/TasteSensor/OFL.txt and Editor/DrinkLabel/Fonts/OFL.txt. [Recipe sources](CocktailRecipeSources.md) · [Cocktail data terms](license.md#cocktail-data)

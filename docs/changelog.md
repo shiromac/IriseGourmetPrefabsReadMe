@@ -2,41 +2,41 @@
 
 ## β1 (2026/12)
 
-!!! warning
-    β1はα版と互換性がありません。Assets/IriseGourmetPrefabsを削除してからインポートしてください
+**液体の描画を、上層・中層・下層を描き分ける3層シェーダーに変更しました。** 異なる色の飲み物をそっと注ぎ重ねると、グラスの側面から層の境目が見えます。バースプーンで混ぜると境目が薄れ、色がなじみます。
+
+!!! warning "α v1〜v7から移行する方へ"
+    β1はα v1〜v7と互換性がありません。[プロジェクトのコピーで移行する手順](gettingstart.md#install)を確認してください。
 
 - ワールドの用途ごとのセットプレハブを追加（バー、カフェ、パーティー会場、居酒屋・ビアガーデン、自宅、集会会場）
 - フォルダを容器や道具の種類ごとに整理
 - プレハブの名前を「容器の形 + 中身」に統一
 - グラス、瓶、ピッチャー、缶、バーの道具、果物、ディスペンサーを大幅に追加
 - カクテルの名前の判定（1124種類）、レシピブック、ドリンクカードを追加
-- ALLInOneを全種類1つずつの見本に変更
-- 果物のバットの果物を1枚10個に変更
+- ALLInOneに各種プレハブの見本を配置
+- 果物のバットの果物をトレーあたり10個に変更
 - テーブルコライダー自動設定を追加。配布時期により従来の長方形・円形の当たり判定も同梱
 - 味と香り、温度、炭酸、アルコール、炎、粉、模様などの飲み物の表現を追加
 - Read MeをWebページに変更
 
-Beta 1 adds six service stations, the sample collection, a reorganised prefab library, the recipe book, drink cards, cocktail matching, tabletop setup and an offline HTML manual. Back up alpha projects before migrating.
-
-## alpha v7
+## α v7
 
 - 自動リスポーン機能追加
 
-## alpha v6
+## α v6
 
 - 他人に飲ませる機能を追加
 - 乾杯の音を改良、乾杯の音の高さが水面の高さに依存する機能を追加
 - 大幅に処理を軽量化
 - その他細かい調整、バグ修正
 
-## alpha v5
+## α v5
 
 - ビール瓶のデザインを変更
 - ガラスコップが白い背景でも見えるように新しいマテリアルを追加
 - 暗いところで液体が明るすぎないように調整
 - その他細かい調整、バグ修正
 
-## alpha v4
+## α v4
 
 - 液体の見た目を専用シェーダーに変更
 - 泡の見た目を専用シェーダーに変更
@@ -46,7 +46,7 @@ Beta 1 adds six service stations, the sample collection, a reorganised prefab li
 - 机の当たり判定プレハブを追加
 - 机にコップを置くことができるように
 
-## alpha v3
+## α v3
 
 - オンザロックグラスのタワー追加
 - ピッチャー3種追加
@@ -55,11 +55,11 @@ Beta 1 adds six service stations, the sample collection, a reorganised prefab li
 - 色、見た目を修正
 - 振動対応
 
-## alpha v2
+## α v2
 
 - 同期の問題を修正
 - 音の出方を調整
 
-## alpha v1
+## α v1
 
 - リリース
