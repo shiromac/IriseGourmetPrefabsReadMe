@@ -37,7 +37,7 @@ Unity に Irise メニューがまだない方は、初めての導入・α v1�
 1. Unity の Play を止め、Prefab モードを閉じます。Hierarchy でシーン上の有効な机本体を選びます。複数のカウンターはまとめて選べます。引き出し式の天板には、天板と一緒に動く子オブジェクトを選んでください。
 2. Irise > ワールド配置 > テーブルコライダー自動設定 を開き、選択した机を設定（N 台） を押します。棚板などで高さの候補が複数あるときは、Scene ビューでグラスを置く面を確認し、その面の高さ（ワールド座標、m）と面積（m²）に合う行を選びます。ほかの高さにも物を置く場合は、その面にも同じ設定をします。
 3. 「設定済み。既存の面に置けます。」または「不足していた範囲にコライダーを追加しました。」を確認します。追加した場合、机の子に Table Surface Collider ができます。シーンを保存します。
-4. Project の Assets/IriseGourmetPrefabs/Prefab/Glasses/GlassRocks.prefab を天板に立てます。Play してグラスを拾い、中央、端、天板の継ぎ目で手放します。底が見た目の天板に接し、沈んだり浮いたりしなければ次へ進みます。
+4. Project の Assets/IriseGourmetPrefabs/Prefab/Glasses/IGP_GlassRocks.prefab を天板に立てます。Play してグラスを拾い、中央、端、天板の継ぎ目で手放します。底が見た目の天板に接し、沈んだり浮いたりしなければ次へ進みます。
 
 手動で四角い天板を設定する場合　固定の机の子に Box Collider を付け、Is Trigger をオフにします。Edit Collider で上面と外周を天板に合わせます。製品の接地判定は Default（0）と PickupNoEnvironment（14）の面を見ます。Default は通常のワールドの当たり判定、ツールが生成する14番の面は Pickup 用です。既存の歩行用Colliderは用途に合わせて残せます。VRChat のレイヤーが見つからないときは SDK の Builder でレイヤーと Collision Matrix を設定します。VRChat のレイヤー（https://creators.vrchat.com/worlds/layers/）
 
@@ -45,8 +45,8 @@ Unity に Irise メニューがまだない方は、初めての導入・α v1�
 
 ■ 2　レシピ本とバーマットを置く
 
-1. Project の Assets/IriseGourmetPrefabs/Prefab/ を開きます。Extras/RecipeBook はページが見える位置へ、CocktailTools/BarMat は客の手が届く天板に水平に置きます。マットの標準サイズは60 × 30 cm。手前と上を空け、瓶を並べる場所を確保します。Sets/SetBar を使う場合は本とマットが入っています。Sets/SetHome は本入りで、マットを足せます。
-2. 作りたいレシピの瓶、ピッチャー、飾り、道具をシーンに置き、空の提供グラスを添えます。設置テストには「スクリュードライバー」を使えます。DrinkSupply/SpiritBottle/BottleVodka、DrinkSupply/Pitcher/PitcherOrangeJuice、CocktailTools/BarSpoon を棚へ、Glasses/GlassTumbler を作業台へ置きます。配置した位置が返却先です。本・マット・材料の参照は Play またはビルド時に設定されます。
+1. Project の Assets/IriseGourmetPrefabs/Prefab/ を開きます。Extras/IGP_RecipeBook はページが見える位置へ、CocktailTools/IGP_BarMat は客の手が届く天板に水平に置きます。マットの標準サイズは60 × 30 cm。手前と上を空け、瓶を並べる場所を確保します。Sets/IGP_SetBar を使う場合は本とマットが入っています。Sets/IGP_SetHome は本入りで、マットを足せます。
+2. 作りたいレシピの瓶、ピッチャー、飾り、道具をシーンに置き、空の提供グラスを添えます。設置テストには「スクリュードライバー」を使えます。DrinkSupply/SpiritBottle/IGP_BottleVodka、DrinkSupply/Pitcher/IGP_PitcherOrangeJuice、CocktailTools/IGP_BarSpoon を棚へ、Glasses/IGP_GlassTumbler を作業台へ置きます。配置した位置が返却先です。本・マット・材料の参照は Play またはビルド時に設定されます。
 3. Play を開始してカウンターの前に立ちます。本の左ページで名前または材料からレシピを選び、右ページで分量と手順を読みます。スクリュードライバーなら、ウォッカ45 mLとオレンジジュース105 mLをステアする処方です。材料を呼ぶ を押すと、棚の瓶・ピッチャー・バースプーンがマットに並びます。材料がシーンにない場合はメッセージが出ます。誰かが使っている品は点線で位置が分かります。
 4. 本の 片付ける を押すと、その本から呼んだ品が棚に戻ります。マットの片付けボタンを押すと、誰が呼んだかにかかわらず、マットに載っている回収対象の品が初期状態に戻ります。シェーカーの中身も元に戻るので、残したい飲み物は先にグラスへ注ぎます。使用中の道具は手放してから試します。標準のマットは固定されています。運べる配膳マットにするには、BarMatGrip の プレイヤーが移動できる をオンにして端の取っ手を持ちます。
 
@@ -57,7 +57,7 @@ Unity に Irise メニューがまだない方は、初めての導入・α v1�
 
 ■ 3　缶とゴミ箱を置き、戻り先を試す
 
-1. Cans/CanBeerNama を未使用の缶が並ぶ場所に立てます。客の手が届く所に Cans/TrashBoxPlastic、TrashBoxSteel、TrashBoxWood のいずれかを置き、投入口の上を空けます。個別の缶とゴミ箱を Inspector で結び付ける作業はありません。
+1. Cans/IGP_CanBeerNama を未使用の缶が並ぶ場所に立てます。客の手が届く所に Cans/IGP_TrashBoxPlastic、IGP_TrashBoxSteel、IGP_TrashBoxWood のいずれかを置き、投入口の上を空けます。個別の缶とゴミ箱を Inspector で結び付ける作業はありません。
 2. 缶を棚から取り、次の表で注ぐ操作と回収を確認します。ここで使う缶は容量350 mL、初期量320 mLです。
 
 確認項目＝缶を開ける　VRでの操作＝缶を持って Use　デスクトップでの操作＝左クリックで持ち、ボタンを離して E　缶とグラスの状態＝タブが開き、回収されるまで開いたままになる。
@@ -69,7 +69,7 @@ Unity に Irise メニューがまだない方は、初めての導入・α v1�
 
 Irise > シーン配置物の管理 > リスポーン設定 を開き、Hierarchy の名前や場所で絞ります。個別の行で リスポーン、持ち主が近い間は延長、待ち時間（秒） を確認します。複数に適用する場合は表示件数を確認してから一括適用し、シーンを保存します。標準の単品缶は60秒。スタッフ用セットは1800秒、セルフサービス用セットは60秒が対象の器に設定されています。
 
-試し方 缶を棚から移し、ゴミ箱から離れた机に置いてその場を離れます。自動リスポーンが有効なら、待ち時間の終盤に約12秒の予告が出て返却されます。予告中につかむと中断します。「持ち主が近い間は延長」がオンの場合、持ち主の近くで視線の前にある物は延長されます。ゴミ箱経由を有効にした物は最寄りの箱へ向かい、箱のないワールドでは直接戻ります。逆さでの返却に対応する器は、初期位置から動かし、逆さで手放すと予告が始まります。ALLInOne の一括返却ボタンは、対象の品の返却予告を開始します。使い続けたい品は予告中につかみます。
+試し方 缶を棚から移し、ゴミ箱から離れた机に置いてその場を離れます。自動リスポーンが有効なら、待ち時間の終盤に約12秒の予告が出て返却されます。予告中につかむと中断します。「持ち主が近い間は延長」がオンの場合、持ち主の近くで視線の前にある物は延長されます。ゴミ箱経由を有効にした物は最寄りの箱へ向かい、箱のないワールドでは直接戻ります。逆さでの返却に対応する器は、初期位置から動かし、逆さで手放すと予告が始まります。IGP_ALLInOne の一括返却ボタンは、対象の品の返却予告を開始します。使い続けたい品は予告中につかみます。
 
 ワールドの場外落下は別設定です。VRC Scene Descriptor の Respawn Height – Y と Object Behaviour At Respawn を確認し、落ちた Pickup を初期位置へ戻したい場合は Respawn を選びます。 VRC Scene Descriptor（https://creators.vrchat.com/worlds/components/vrc_scenedescriptor/）
 
@@ -385,7 +385,7 @@ VRChat 公式のキーボード・マウス操作（https://docs.vrchat.com/docs
 対象・条件＝自動返却が有効な道具　操作方法＝移動した道具を机で手放す　回収・返却時の動作＝設定時間の終盤に約12秒の予告が出る。対応する品は最寄りの箱を経由し、箱がなければ直接戻る。
 対象・条件＝返却予告中の道具　操作方法＝Grab　回収・返却時の動作＝予告が中断し、道具を使い続けられる。
 対象・条件＝逆さ返却に対応する器　操作方法＝初期位置から移し、逆さにして手放す　回収・返却時の動作＝返却予告が始まる。
-対象・条件＝ALLInOne のタワー用・全体用返却ボタン　操作方法＝ボタンを Interact　回収・返却時の動作＝ボタンの対象範囲で返却予告が始まる。使い続けたい品は予告中につかむ。
+対象・条件＝IGP_ALLInOne のタワー用・全体用返却ボタン　操作方法＝ボタンを Interact　回収・返却時の動作＝ボタンの対象範囲で返却予告が始まる。使い続けたい品は予告中につかむ。
 対象・条件＝配布タワーの頂上のグラス　操作方法＝持ち上げて0.5秒を超えてから、机やほかの面に載せず、逆さにして空中で手放す　回収・返却時の動作＝タワーの返却可能なグラスに予告が出て、元の段に戻る。
 対象・条件＝ゴミ箱へ飛んでいる缶　操作方法＝投入口に着く前に、軌道上で Grab　回収・返却時の動作＝回収を中断し、開封状態と残量を保った缶を受け取る。投入口の直前ではつかめない。
 
@@ -397,7 +397,7 @@ VRChat 公式のキーボード・マウス操作（https://docs.vrchat.com/docs
 対象・条件＝自動返却が有効な道具　操作方法＝移動した道具を右クリックで置く　回収・返却時の動作＝設定時間の終盤に約12秒の予告が出る。対応する品は最寄りの箱を経由し、箱がなければ直接戻る。
 対象・条件＝返却予告中の道具　操作方法＝道具を狙って左クリック　回収・返却時の動作＝予告が中断し、道具を使い続けられる。
 対象・条件＝逆さ返却に対応する器　操作方法＝器を初期位置から移し、逆さで右クリックして放す　回収・返却時の動作＝返却予告が始まる。
-対象・条件＝ALLInOne のタワー用・全体用返却ボタン　操作方法＝ボタンを左クリック　回収・返却時の動作＝ボタンの対象範囲で返却予告が始まる。使い続けたい品は予告中につかむ。
+対象・条件＝IGP_ALLInOne のタワー用・全体用返却ボタン　操作方法＝ボタンを左クリック　回収・返却時の動作＝ボタンの対象範囲で返却予告が始まる。使い続けたい品は予告中につかむ。
 対象・条件＝ゴミ箱へ飛んでいる缶　操作方法＝手の届く位置に来た缶を狙い、投入口に着く前に左クリック　回収・返却時の動作＝回収を中断して受け取る。投入口の直前ではつかめない。
 
 自動返却の待ち時間はワールドの設定によります。「持ち主が近い間は延長」が有効だと、置いた品を近くで見ている間は予告が遅れることがあります。
@@ -707,7 +707,7 @@ Target or condition＝A used can or card at a bin opening　Button or motion＝R
 Target or condition＝A pickup with timed return enabled　Button or motion＝Move it and release it on the table　Result＝A warning begins roughly 12 seconds before return. Eligible items travel via the nearest bin, or directly home if there is no bin.
 Target or condition＝A pickup showing its return warning　Button or motion＝Grab　Result＝Cancels the warning so you can keep using the pickup.
 Target or condition＝A vessel configured for upside-down return　Button or motion＝Move it from home, invert it and release　Result＝Starts the return warning.
-Target or condition＝The tower or whole-display return button on ALLInOne　Button or motion＝Interact with the button　Result＝Starts return warnings for that group. Pick up an item during its warning to keep using it.
+Target or condition＝The tower or whole-display return button on IGP_ALLInOne　Button or motion＝Interact with the button　Result＝Starts return warnings for that group. Pick up an item during its warning to keep using it.
 Target or condition＝Top glass of the supplied champagne tower　Button or motion＝Hold it for more than half a second, turn it upside down and release it clear of any supporting surface.　Result＝Eligible tower glasses show a return warning and go back to their places in the tower.
 Target or condition＝A can flying towards a bin　Button or motion＝Grab it along its flight path before it reaches the bin.　Result＝Catching it cancels the return and preserves the tab and contents. The final part of the flight cannot be caught.
 
@@ -719,14 +719,14 @@ Target or condition＝A used can or card at a bin opening　Button or motion＝C
 Target or condition＝A pickup with timed return enabled　Button or motion＝Move it, then right-click to set it down　Result＝A warning begins roughly 12 seconds before return. Eligible items travel via the nearest bin, or directly home if there is no bin.
 Target or condition＝A pickup showing its return warning　Button or motion＝Aim at the item and left-click　Result＝Cancels the warning so you can keep using the pickup.
 Target or condition＝A vessel configured for upside-down return　Button or motion＝Move it away from home, turn it upside down and right-click to drop　Result＝Starts the return warning.
-Target or condition＝The tower or whole-display return button on ALLInOne　Button or motion＝Left-click the button　Result＝Starts return warnings for that group. Pick up an item during its warning to keep using it.
+Target or condition＝The tower or whole-display return button on IGP_ALLInOne　Button or motion＝Left-click the button　Result＝Starts return warnings for that group. Pick up an item during its warning to keep using it.
 Target or condition＝A can in flight towards a bin　Button or motion＝Aim at the can within reach and left-click before it reaches the opening.　Result＝Catching it cancels the return. The can cannot be picked up just before it lands.
 
 The world sets the delay. When the near-owner extension is enabled, remaining close to the item and facing it can postpone the warning.
 
 【04】 プレハブ仕様
 
-以下のプレハブ名は、Unity の Project ウィンドウにある Assets/IriseGourmetPrefabs/Prefab/ からの相対パスです。拡張子は .prefab です。ALLInOne だけは一つ上のフォルダーにあります。初めて設置する方は標準の設置手順を参照してください。
+以下のプレハブ名は、Unity の Project ウィンドウにある Assets/IriseGourmetPrefabs/Prefab/ からの相対パスです。拡張子は .prefab です。IGP_ALLInOne だけは一つ上のフォルダーにあります。初めて設置する方は標準の設置手順を参照してください。
 
 ■ 作業台と片付け
 
@@ -740,7 +740,7 @@ The world sets the delay. When the near-owner extension is enabled, remaining cl
 
 ■ レシピ本
 
-Extras/　RecipeBook
+Extras/　IGP_RecipeBook
 
 レシピ本は、開いたページを読める高さに置きます。材料を呼び出すには、瓶・ピッチャー・飾り・道具を棚に置き、手の届く天板にバーマットを敷きます。本と材料とマットは Play またはビルド時に自動で関連付けられます。レシピを読むだけなら、本を単体で置いても使えます。
 
@@ -769,7 +769,7 @@ VR
 
 ■ バーマット
 
-CocktailTools/　BarMat
+CocktailTools/　IGP_BarMat
 
 標準サイズは幅60 cm、奥行き30 cmです。コライダーを設定した机に水平に置き、マット上を空けます。レシピ本はプレイヤーからの水平距離が身長の0.8倍以内にある最寄りのマットへ、材料・道具の実物を運びます。マットが複数あっても本との手動の関連付けは不要です。
 
@@ -777,7 +777,7 @@ CocktailTools/　BarMat
 
 片付けボタンは誰が呼んだ品でも、マット上の対象物を元の場所・初期状態へ戻し、片付けた個数を表示します。シェーカーの中身も戻るので、調製中の飲み物を残したいときはシェーカーをマットから移します。
 
-マットは標準で固定です。BarMatGrip > プレイヤーが移動できるをオンにすると、端の取っ手が有効になります。取っ手で持ち上げると、載っていた対応の器・飾りも一緒に運べます。人が手に持っている品は各人の手元に残ります。SetBar は本とマット入り、SetHome は本入りです。
+マットは標準で固定です。BarMatGrip > プレイヤーが移動できるをオンにすると、端の取っ手が有効になります。取っ手で持ち上げると、載っていた対応の器・飾りも一緒に運べます。人が手に持っている品は各人の手元に残ります。IGP_SetBar は本とマット入り、IGP_SetHome は本入りです。
 
 移動できるマットは、取っ手を放すと水平に戻ります。すぐ下に対応する平らな面があればそこに着地します。運んでいる途中でも、ほかの人がマット上の器や飾りを取れます。マットを空にして「片付け」を押すと「マットの上に片付ける物はありません」と表示します。
 
@@ -796,7 +796,7 @@ VR
 
 ■ ゴミ箱
 
-Cans/　TrashBoxPlastic · TrashBoxSteel · TrashBoxWood
+Cans/　IGP_TrashBoxPlastic · IGP_TrashBoxSteel · IGP_TrashBoxWood
 
 樹脂、金属、木の箱は外観違いです。投入口を手の届く高さに置き、上を空けます。缶やカードとは自動で関連付けられるため、棚と箱の組を手で指定する必要はありません。
 
@@ -841,22 +841,22 @@ VR
 容器の状態＝飲む操作が優先されるグラス・缶　操作方法＝別の器の口を狙い、「Q 長押しで注ぐ」が出たら Q を長押しする　栓・泡・残量の変化＝手に持ったグラスや缶から、狙った器に液が入る。
 容器の状態＝飲み物の入ったグラス・開封した缶を持つ　操作方法＝「飲む」の表示で左クリック　栓・泡・残量の変化＝飲んだ分だけ残量が減る。
 
-中身とプレハブ名＝ドライビール　CanBeerDry　初期温度＝0 °C　アルコール度数＝5.5%　香味・成分の特徴＝炭酸、ホップ、麦芽。ビール4種で炭酸が最も強く、苦味は最も弱い
-中身とプレハブ名＝IPA　CanBeerIPA　初期温度＝0 °C　アルコール度数＝6.5%　香味・成分の特徴＝炭酸、ホップ、麦芽。ビール4種でホップの香りと苦味が最も強い
-中身とプレハブ名＝黒ビール　CanBeerKuro　初期温度＝0 °C　アルコール度数＝8%　香味・成分の特徴＝炭酸、ホップ、麦芽。ビール4種で麦芽の香りが最も強く、炭酸は最も弱い
-中身とプレハブ名＝生ビール　CanBeerNama　初期温度＝0 °C　アルコール度数＝5%　香味・成分の特徴＝炭酸、ホップ、麦芽。ホップと麦芽の香りが同じ強さ
-中身とプレハブ名＝コーラ　CanCola　初期温度＝8 °C　アルコール度数＝0%　香味・成分の特徴＝スパイス、カフェイン、炭酸
-中身とプレハブ名＝エナジードリンク　CanEnergyDrink　初期温度＝8 °C　アルコール度数＝0%　香味・成分の特徴＝パイナップル、さくらんぼ、カフェイン、炭酸
-中身とプレハブ名＝シードル　CanAppleCider　初期温度＝20 °C　アルコール度数＝5.5%　香味・成分の特徴＝りんご、炭酸
-中身とプレハブ名＝ジンジャーエール　CanGingerAle　初期温度＝8 °C　アルコール度数＝0%　香味・成分の特徴＝しょうが、炭酸
-中身とプレハブ名＝炭酸水　CanSparklingWater　初期温度＝10 °C　アルコール度数＝0%　香味・成分の特徴＝炭酸
+中身とプレハブ名＝ドライビール　IGP_CanBeerDry　初期温度＝0 °C　アルコール度数＝5.5%　香味・成分の特徴＝炭酸、ホップ、麦芽。ビール4種で炭酸が最も強く、苦味は最も弱い
+中身とプレハブ名＝IPA　IGP_CanBeerIPA　初期温度＝0 °C　アルコール度数＝6.5%　香味・成分の特徴＝炭酸、ホップ、麦芽。ビール4種でホップの香りと苦味が最も強い
+中身とプレハブ名＝黒ビール　IGP_CanBeerKuro　初期温度＝0 °C　アルコール度数＝8%　香味・成分の特徴＝炭酸、ホップ、麦芽。ビール4種で麦芽の香りが最も強く、炭酸は最も弱い
+中身とプレハブ名＝生ビール　IGP_CanBeerNama　初期温度＝0 °C　アルコール度数＝5%　香味・成分の特徴＝炭酸、ホップ、麦芽。ホップと麦芽の香りが同じ強さ
+中身とプレハブ名＝コーラ　IGP_CanCola　初期温度＝8 °C　アルコール度数＝0%　香味・成分の特徴＝スパイス、カフェイン、炭酸
+中身とプレハブ名＝エナジードリンク　IGP_CanEnergyDrink　初期温度＝8 °C　アルコール度数＝0%　香味・成分の特徴＝パイナップル、さくらんぼ、カフェイン、炭酸
+中身とプレハブ名＝シードル　IGP_CanAppleCider　初期温度＝20 °C　アルコール度数＝5.5%　香味・成分の特徴＝りんご、炭酸
+中身とプレハブ名＝ジンジャーエール　IGP_CanGingerAle　初期温度＝8 °C　アルコール度数＝0%　香味・成分の特徴＝しょうが、炭酸
+中身とプレハブ名＝炭酸水　IGP_CanSparklingWater　初期温度＝10 °C　アルコール度数＝0%　香味・成分の特徴＝炭酸
 
 ■ リスポーンの設定と予告
 
 缶や器が戻る位置はシーンに最初に置いた位置です。Unity の Irise > シーン配置物の管理 > リスポーン設定 で名前または Hierarchy の場所を絞り、対象の行で有効・無効、待ち時間（秒）、持ち主が近い間の延長を選びます。まとめて適用すると、表示中の対象すべてにこの3項目が書き込まれます。
 
-初期設定の対象＝単品の缶、SetHome・SetIzakaya・SetGathering の自動返却対象　棚へ戻るまで＝60秒
-初期設定の対象＝SetBar・SetCafe・SetParty の自動返却対象　棚へ戻るまで＝1800秒（30分）
+初期設定の対象＝単品の缶、IGP_SetHome・IGP_SetIzakaya・IGP_SetGathering の自動返却対象　棚へ戻るまで＝60秒
+初期設定の対象＝IGP_SetBar・IGP_SetCafe・IGP_SetParty の自動返却対象　棚へ戻るまで＝1800秒（30分）
 
 缶を別の机に置き、持ち主がその場を離れると、待ち時間の最後の約12秒に予告が出ます。予告中につかむと返却を中断できます。ゴミ箱に直接入れたときはこの待ち時間を待たずに回収されます。逆さでの返却・返却ボタンの操作
 
@@ -864,17 +864,17 @@ VR
 
 ■ グラスと器
 
-プレハブ＝Glasses/GlassBeerMug　形＝ジョッキ　容量＝320 mL
-プレハブ＝Glasses/GlassCocktail　形＝逆三角形　容量＝90 mL
-プレハブ＝Glasses/GlassCoupe　形＝浅い丸杯　容量＝120 mL
-プレハブ＝Glasses/GlassCup　形＝コップ　容量＝200 mL
-プレハブ＝Glasses/GlassFlute　形＝細長い脚付き　容量＝180 mL
-プレハブ＝Glasses/GlassRocks　形＝背の低い広口　容量＝200 mL
-プレハブ＝Glasses/GlassSake　形＝酒器　容量＝91 mL
-プレハブ＝Glasses/GlassShot　形＝ショット　容量＝30 mL
-プレハブ＝Glasses/GlassTumbler　形＝背の高いグラス　容量＝365 mL
-プレハブ＝Glasses/GlassWine　形＝ワイングラス　容量＝475 mL
-プレハブ＝Glasses/PlateWhite　形＝白い浅皿　容量＝304 mL
+プレハブ＝Glasses/IGP_GlassBeerMug　形＝ジョッキ　容量＝320 mL
+プレハブ＝Glasses/IGP_GlassCocktail　形＝逆三角形　容量＝90 mL
+プレハブ＝Glasses/IGP_GlassCoupe　形＝浅い丸杯　容量＝120 mL
+プレハブ＝Glasses/IGP_GlassCup　形＝コップ　容量＝200 mL
+プレハブ＝Glasses/IGP_GlassFlute　形＝細長い脚付き　容量＝180 mL
+プレハブ＝Glasses/IGP_GlassRocks　形＝背の低い広口　容量＝200 mL
+プレハブ＝Glasses/IGP_GlassSake　形＝酒器　容量＝91 mL
+プレハブ＝Glasses/IGP_GlassShot　形＝ショット　容量＝30 mL
+プレハブ＝Glasses/IGP_GlassTumbler　形＝背の高いグラス　容量＝365 mL
+プレハブ＝Glasses/IGP_GlassWine　形＝ワイングラス　容量＝475 mL
+プレハブ＝Glasses/IGP_PlateWhite　形＝白い浅皿　容量＝304 mL
 
 表の容量は満杯までの液量です。平らな天板に底を合わせ、飲み口の上に瓶を傾けられる空間を空けます。飲み物を注ぐと液面が上がり、別の器に注ぐか口に運ぶと減ります。異なる材料を重ねると上層・中層・下層に色の違いが見え、スプーンでかき混ぜると境目がなじみます。対応する器では氷や果物を中に入れ、飾りを縁に掛けられます。浅皿も液体を受けられます。
 
@@ -902,7 +902,7 @@ VR
 
 ■ シャンパンタワー
 
-Glasses/　ChampagneTower
+Glasses/　IGP_ChampagneTower
 
 五段のタワーでは上から順に、各段にグラスが1個、4個、9個、16個、25個あります。水平な台に底を合わせ、最上段より上に瓶の口を運べる高さを確保します。頂上に注いだ飲み物が満杯になると下の器に流れ、順に液面が上がります。別の大きさで組むときは Irise > ワールド配置 > シャンパンタワー で元のグラスと段数を選びます。
 
@@ -939,12 +939,12 @@ VR
 
 ビール4種と赤ワイン、スパークリングワインの供給瓶です。瓶を持ち、閉じた栓を開けてから、瓶口をグラスの開口部の上へ運びます。傾けて注いでも供給は尽きません。泡の出る飲み物は注ぎ方によって泡立ちが変わります。
 
-中身とプレハブ名＝ドライビール　BottleBeerDry　初期温度＝0 °C　アルコール度数＝5.5%　香味・成分の特徴＝炭酸、ホップ、麦芽。ビール4種で炭酸が最も強く、苦味は最も弱い
-中身とプレハブ名＝IPA　BottleBeerIPA　初期温度＝0 °C　アルコール度数＝6.5%　香味・成分の特徴＝炭酸、ホップ、麦芽。ビール4種でホップの香りと苦味が最も強い
-中身とプレハブ名＝黒ビール　BottleBeerKuro　初期温度＝0 °C　アルコール度数＝8%　香味・成分の特徴＝炭酸、ホップ、麦芽。ビール4種で麦芽の香りが最も強く、炭酸は最も弱い
-中身とプレハブ名＝生ビール　BottleBeerNama　初期温度＝0 °C　アルコール度数＝5%　香味・成分の特徴＝炭酸、ホップ、麦芽。ホップと麦芽の香りが同じ強さ
-中身とプレハブ名＝赤ワイン　BottleRedWine　初期温度＝17 °C　アルコール度数＝12.5%　香味・成分の特徴＝ブドウ、ミックスベリー、樽
-中身とプレハブ名＝スパークリングワイン　BottleSparklingWine　初期温度＝5 °C　アルコール度数＝12%　香味・成分の特徴＝ブドウ、炭酸
+中身とプレハブ名＝ドライビール　IGP_BottleBeerDry　初期温度＝0 °C　アルコール度数＝5.5%　香味・成分の特徴＝炭酸、ホップ、麦芽。ビール4種で炭酸が最も強く、苦味は最も弱い
+中身とプレハブ名＝IPA　IGP_BottleBeerIPA　初期温度＝0 °C　アルコール度数＝6.5%　香味・成分の特徴＝炭酸、ホップ、麦芽。ビール4種でホップの香りと苦味が最も強い
+中身とプレハブ名＝黒ビール　IGP_BottleBeerKuro　初期温度＝0 °C　アルコール度数＝8%　香味・成分の特徴＝炭酸、ホップ、麦芽。ビール4種で麦芽の香りが最も強く、炭酸は最も弱い
+中身とプレハブ名＝生ビール　IGP_BottleBeerNama　初期温度＝0 °C　アルコール度数＝5%　香味・成分の特徴＝炭酸、ホップ、麦芽。ホップと麦芽の香りが同じ強さ
+中身とプレハブ名＝赤ワイン　IGP_BottleRedWine　初期温度＝17 °C　アルコール度数＝12.5%　香味・成分の特徴＝ブドウ、ミックスベリー、樽
+中身とプレハブ名＝スパークリングワイン　IGP_BottleSparklingWine　初期温度＝5 °C　アルコール度数＝12%　香味・成分の特徴＝ブドウ、炭酸
 
 ■ 蒸留酒
 
@@ -952,13 +952,13 @@ VR
 
 アブサン、ブランデー、ジン、テキーラ、ウォッカ、ウイスキー、ホワイトラムの供給瓶です。注ぎ口は初めから開いており、傾けてジガーやグラスに注げます。ジガーに量ってから移せば、受ける器へ加えた分量が分かります。
 
-中身とプレハブ名＝アブサン　BottleAbsinthe　初期温度＝20 °C　アルコール度数＝65%　香味・成分の特徴＝ニガヨモギ、スパイス
-中身とプレハブ名＝ブランデー　BottleBrandy　初期温度＝20 °C　アルコール度数＝40%　香味・成分の特徴＝ブドウ
-中身とプレハブ名＝ジン　BottleGin　初期温度＝20 °C　アルコール度数＝40%　香味・成分の特徴＝ジュニパー
-中身とプレハブ名＝テキーラ　BottleTequila　初期温度＝20 °C　アルコール度数＝40%　香味・成分の特徴＝アガベ
-中身とプレハブ名＝ウォッカ　BottleVodka　初期温度＝20 °C　アルコール度数＝40%　香味・成分の特徴＝アルコール。基本味には苦味と甘味を含む
-中身とプレハブ名＝ウイスキー　BottleWhiskey　初期温度＝20 °C　アルコール度数＝40%　香味・成分の特徴＝樽
-中身とプレハブ名＝ホワイトラム　BottleWhiteRum　初期温度＝20 °C　アルコール度数＝40%　香味・成分の特徴＝サトウキビ
+中身とプレハブ名＝アブサン　IGP_BottleAbsinthe　初期温度＝20 °C　アルコール度数＝65%　香味・成分の特徴＝ニガヨモギ、スパイス
+中身とプレハブ名＝ブランデー　IGP_BottleBrandy　初期温度＝20 °C　アルコール度数＝40%　香味・成分の特徴＝ブドウ
+中身とプレハブ名＝ジン　IGP_BottleGin　初期温度＝20 °C　アルコール度数＝40%　香味・成分の特徴＝ジュニパー
+中身とプレハブ名＝テキーラ　IGP_BottleTequila　初期温度＝20 °C　アルコール度数＝40%　香味・成分の特徴＝アガベ
+中身とプレハブ名＝ウォッカ　IGP_BottleVodka　初期温度＝20 °C　アルコール度数＝40%　香味・成分の特徴＝アルコール。基本味には苦味と甘味を含む
+中身とプレハブ名＝ウイスキー　IGP_BottleWhiskey　初期温度＝20 °C　アルコール度数＝40%　香味・成分の特徴＝樽
+中身とプレハブ名＝ホワイトラム　IGP_BottleWhiteRum　初期温度＝20 °C　アルコール度数＝40%　香味・成分の特徴＝サトウキビ
 
 ■ リキュール
 
@@ -966,21 +966,21 @@ VR
 
 材料に色と香味を加える供給瓶です。瓶名の Blue はブルーキュラソー、Green はメロン、Red はビター系の赤いリキュールを表します。棚に置いた実物を本から呼び出し、ジガーやグラスで受けられます。
 
-中身とプレハブ名＝アマーロ　BottleAmaro　初期温度＝20 °C　アルコール度数＝26%　香味・成分の特徴＝ハーブ、オレンジピール
-中身とプレハブ名＝ベリーリキュール　BottleBerryLiqueur　初期温度＝20 °C　アルコール度数＝17%　香味・成分の特徴＝ミックスベリー
-中身とプレハブ名＝ビターアペリティフ　BottleBitterAperitif　初期温度＝20 °C　アルコール度数＝25%　香味・成分の特徴＝オレンジ
-中身とプレハブ名＝コーヒーリキュール　BottleCoffeeLiqueur　初期温度＝20 °C　アルコール度数＝20%　香味・成分の特徴＝コーヒー、カフェイン
-中身とプレハブ名＝クリームリキュール　BottleCreamLiqueur　初期温度＝8 °C　アルコール度数＝17%　香味・成分の特徴＝ミルク、ココア
-中身とプレハブ名＝ファレルナム　BottleFalernum　初期温度＝20 °C　アルコール度数＝11%　香味・成分の特徴＝ライムピール、アーモンド、しょうが、スパイス
-中身とプレハブ名＝ハーブリキュール　BottleHerbalLiqueur　初期温度＝20 °C　アルコール度数＝40%　香味・成分の特徴＝ハーブ
-中身とプレハブ名＝ブルーキュラソー　BottleLiqueurBlue　初期温度＝0 °C　アルコール度数＝21%　香味・成分の特徴＝オレンジ
-中身とプレハブ名＝メロンリキュール　BottleLiqueurGreen　初期温度＝0 °C　アルコール度数＝25%　香味・成分の特徴＝メロン
-中身とプレハブ名＝赤いビターリキュール　BottleLiqueurRed　初期温度＝0 °C　アルコール度数＝20%　香味・成分の特徴＝コリアンダー、キャラウェイシード
-中身とプレハブ名＝ライチリキュール　BottleLycheeLiqueur　初期温度＝20 °C　アルコール度数＝18%　香味・成分の特徴＝ライチ
-中身とプレハブ名＝マラスキーノリキュール　BottleMaraschinoLiqueur　初期温度＝20 °C　アルコール度数＝30%　香味・成分の特徴＝さくらんぼ、アーモンド
-中身とプレハブ名＝オレンジリキュール　BottleOrangeLiqueur　初期温度＝20 °C　アルコール度数＝40%　香味・成分の特徴＝オレンジ
-中身とプレハブ名＝ピーチリキュール　BottlePeachLiqueur　初期温度＝20 °C　アルコール度数＝18%　香味・成分の特徴＝桃
-中身とプレハブ名＝スローリキュール　BottleSloeLiqueur　初期温度＝20 °C　アルコール度数＝25%　香味・成分の特徴＝スローベリー
+中身とプレハブ名＝アマーロ　IGP_BottleAmaro　初期温度＝20 °C　アルコール度数＝26%　香味・成分の特徴＝ハーブ、オレンジピール
+中身とプレハブ名＝ベリーリキュール　IGP_BottleBerryLiqueur　初期温度＝20 °C　アルコール度数＝17%　香味・成分の特徴＝ミックスベリー
+中身とプレハブ名＝ビターアペリティフ　IGP_BottleBitterAperitif　初期温度＝20 °C　アルコール度数＝25%　香味・成分の特徴＝オレンジ
+中身とプレハブ名＝コーヒーリキュール　IGP_BottleCoffeeLiqueur　初期温度＝20 °C　アルコール度数＝20%　香味・成分の特徴＝コーヒー、カフェイン
+中身とプレハブ名＝クリームリキュール　IGP_BottleCreamLiqueur　初期温度＝8 °C　アルコール度数＝17%　香味・成分の特徴＝ミルク、ココア
+中身とプレハブ名＝ファレルナム　IGP_BottleFalernum　初期温度＝20 °C　アルコール度数＝11%　香味・成分の特徴＝ライムピール、アーモンド、しょうが、スパイス
+中身とプレハブ名＝ハーブリキュール　IGP_BottleHerbalLiqueur　初期温度＝20 °C　アルコール度数＝40%　香味・成分の特徴＝ハーブ
+中身とプレハブ名＝ブルーキュラソー　IGP_BottleLiqueurBlue　初期温度＝0 °C　アルコール度数＝21%　香味・成分の特徴＝オレンジ
+中身とプレハブ名＝メロンリキュール　IGP_BottleLiqueurGreen　初期温度＝0 °C　アルコール度数＝25%　香味・成分の特徴＝メロン
+中身とプレハブ名＝赤いビターリキュール　IGP_BottleLiqueurRed　初期温度＝0 °C　アルコール度数＝20%　香味・成分の特徴＝コリアンダー、キャラウェイシード
+中身とプレハブ名＝ライチリキュール　IGP_BottleLycheeLiqueur　初期温度＝20 °C　アルコール度数＝18%　香味・成分の特徴＝ライチ
+中身とプレハブ名＝マラスキーノリキュール　IGP_BottleMaraschinoLiqueur　初期温度＝20 °C　アルコール度数＝30%　香味・成分の特徴＝さくらんぼ、アーモンド
+中身とプレハブ名＝オレンジリキュール　IGP_BottleOrangeLiqueur　初期温度＝20 °C　アルコール度数＝40%　香味・成分の特徴＝オレンジ
+中身とプレハブ名＝ピーチリキュール　IGP_BottlePeachLiqueur　初期温度＝20 °C　アルコール度数＝18%　香味・成分の特徴＝桃
+中身とプレハブ名＝スローリキュール　IGP_BottleSloeLiqueur　初期温度＝20 °C　アルコール度数＝25%　香味・成分の特徴＝スローベリー
 
 ■ 酒精強化ワイン・ベルモット
 
@@ -988,10 +988,10 @@ VR
 
 酒精強化ワインの白・赤とベルモットの辛口・甘口は、それぞれ別の材料としてレシピ本から呼び出せます。中身は尽きず、注ぐごとに受ける器へその材料の色・香味が加わります。
 
-中身とプレハブ名＝辛口の酒精強化白ワイン　BottleDryFortifiedWhiteWine　初期温度＝20 °C　アルコール度数＝15%　香味・成分の特徴＝ブドウ、樽
-中身とプレハブ名＝甘口の酒精強化赤ワイン　BottleSweetFortifiedRedWine　初期温度＝20 °C　アルコール度数＝20%　香味・成分の特徴＝ブドウ、樽
-中身とプレハブ名＝ドライベルモット　BottleDryVermouth　初期温度＝5 °C　アルコール度数＝18%　香味・成分の特徴＝ニガヨモギ
-中身とプレハブ名＝スイートベルモット　BottleSweetVermouth　初期温度＝5 °C　アルコール度数＝16%　香味・成分の特徴＝ニガヨモギ
+中身とプレハブ名＝辛口の酒精強化白ワイン　IGP_BottleDryFortifiedWhiteWine　初期温度＝20 °C　アルコール度数＝15%　香味・成分の特徴＝ブドウ、樽
+中身とプレハブ名＝甘口の酒精強化赤ワイン　IGP_BottleSweetFortifiedRedWine　初期温度＝20 °C　アルコール度数＝20%　香味・成分の特徴＝ブドウ、樽
+中身とプレハブ名＝ドライベルモット　IGP_BottleDryVermouth　初期温度＝5 °C　アルコール度数＝18%　香味・成分の特徴＝ニガヨモギ
+中身とプレハブ名＝スイートベルモット　IGP_BottleSweetVermouth　初期温度＝5 °C　アルコール度数＝16%　香味・成分の特徴＝ニガヨモギ
 
 ■ 割り材・果汁
 
@@ -999,13 +999,13 @@ VR
 
 サイダーとジンジャーエールは炭酸、果汁は各果実の香味を加える供給瓶です。レモン・ライム果汁は酸味のある液体です。ピールのエッセンスは果皮の香りを少しずつ加える別の道具です。
 
-中身とプレハブ名＝シードル　BottleAppleCider　初期温度＝20 °C　アルコール度数＝5.5%　香味・成分の特徴＝りんご、炭酸
-中身とプレハブ名＝りんごジュース　BottleAppleJuice　初期温度＝20 °C　アルコール度数＝0%　香味・成分の特徴＝りんご
-中身とプレハブ名＝クランベリージュース　BottleCranberryJuice　初期温度＝20 °C　アルコール度数＝0%　香味・成分の特徴＝クランベリー
-中身とプレハブ名＝ジンジャーエール　BottleGingerAle　初期温度＝8 °C　アルコール度数＝0%　香味・成分の特徴＝しょうが、炭酸
-中身とプレハブ名＝レモン果汁　BottleLemonJuice　初期温度＝25 °C　アルコール度数＝0%　香味・成分の特徴＝レモン
-中身とプレハブ名＝ライム果汁　BottleLimeJuice　初期温度＝5 °C　アルコール度数＝0%　香味・成分の特徴＝ライム
-中身とプレハブ名＝パイナップルジュース　BottlePineappleJuice　初期温度＝5 °C　アルコール度数＝0%　香味・成分の特徴＝パイナップル
+中身とプレハブ名＝シードル　IGP_BottleAppleCider　初期温度＝20 °C　アルコール度数＝5.5%　香味・成分の特徴＝りんご、炭酸
+中身とプレハブ名＝りんごジュース　IGP_BottleAppleJuice　初期温度＝20 °C　アルコール度数＝0%　香味・成分の特徴＝りんご
+中身とプレハブ名＝クランベリージュース　IGP_BottleCranberryJuice　初期温度＝20 °C　アルコール度数＝0%　香味・成分の特徴＝クランベリー
+中身とプレハブ名＝ジンジャーエール　IGP_BottleGingerAle　初期温度＝8 °C　アルコール度数＝0%　香味・成分の特徴＝しょうが、炭酸
+中身とプレハブ名＝レモン果汁　IGP_BottleLemonJuice　初期温度＝25 °C　アルコール度数＝0%　香味・成分の特徴＝レモン
+中身とプレハブ名＝ライム果汁　IGP_BottleLimeJuice　初期温度＝5 °C　アルコール度数＝0%　香味・成分の特徴＝ライム
+中身とプレハブ名＝パイナップルジュース　IGP_BottlePineappleJuice　初期温度＝5 °C　アルコール度数＝0%　香味・成分の特徴＝パイナップル
 
 ■ ビターズ・シロップ
 
@@ -1013,14 +1013,14 @@ VR
 
 香り・苦味を加えるビターズと、甘味を加えるシロップです。グレナデンはザクロ、オルジャーはアーモンドの材料として収録しています。エッセンスの振り出し容器とは操作が異なり、瓶を傾けてジガーやグラスへ注げます。
 
-中身とプレハブ名＝アロマチックビターズ　BottleAromaticBitters　初期温度＝20 °C　アルコール度数＝45%　香味・成分の特徴＝スパイス
-中身とプレハブ名＝オレンジビターズ　BottleOrangeBitters　初期温度＝20 °C　アルコール度数＝45%　香味・成分の特徴＝オレンジピール
-中身とプレハブ名＝グレナデンシロップ　BottleGrenadine　初期温度＝20 °C　アルコール度数＝0%　香味・成分の特徴＝ザクロ
-中身とプレハブ名＝はちみつシロップ　BottleHoneySyrup　初期温度＝20 °C　アルコール度数＝0%　香味・成分の特徴＝はちみつ
-中身とプレハブ名＝オルジャーシロップ　BottleOrgeat　初期温度＝20 °C　アルコール度数＝0%　香味・成分の特徴＝アーモンド
-中身とプレハブ名＝パッションフルーツシロップ　BottlePassionFruitSyrup　初期温度＝20 °C　アルコール度数＝0%　香味・成分の特徴＝パッションフルーツ
-中身とプレハブ名＝ラズベリーシロップ　BottleRaspberrySyrup　初期温度＝20 °C　アルコール度数＝0%　香味・成分の特徴＝ミックスベリー
-中身とプレハブ名＝シュガーシロップ　BottleSimpleSyrup　初期温度＝20 °C　アルコール度数＝0%　香味・成分の特徴＝砂糖の甘味
+中身とプレハブ名＝アロマチックビターズ　IGP_BottleAromaticBitters　初期温度＝20 °C　アルコール度数＝45%　香味・成分の特徴＝スパイス
+中身とプレハブ名＝オレンジビターズ　IGP_BottleOrangeBitters　初期温度＝20 °C　アルコール度数＝45%　香味・成分の特徴＝オレンジピール
+中身とプレハブ名＝グレナデンシロップ　IGP_BottleGrenadine　初期温度＝20 °C　アルコール度数＝0%　香味・成分の特徴＝ザクロ
+中身とプレハブ名＝はちみつシロップ　IGP_BottleHoneySyrup　初期温度＝20 °C　アルコール度数＝0%　香味・成分の特徴＝はちみつ
+中身とプレハブ名＝オルジャーシロップ　IGP_BottleOrgeat　初期温度＝20 °C　アルコール度数＝0%　香味・成分の特徴＝アーモンド
+中身とプレハブ名＝パッションフルーツシロップ　IGP_BottlePassionFruitSyrup　初期温度＝20 °C　アルコール度数＝0%　香味・成分の特徴＝パッションフルーツ
+中身とプレハブ名＝ラズベリーシロップ　IGP_BottleRaspberrySyrup　初期温度＝20 °C　アルコール度数＝0%　香味・成分の特徴＝ミックスベリー
+中身とプレハブ名＝シュガーシロップ　IGP_BottleSimpleSyrup　初期温度＝20 °C　アルコール度数＝0%　香味・成分の特徴＝砂糖の甘味
 
 ■ 香りを加える瓶
 
@@ -1036,14 +1036,14 @@ VR
 
 瓶と器＝エッセンス瓶・ラブポーションと開いた器　操作方法＝器の口を狙って左クリックする　加わる香味＝香味液が少量入る。クリックするたびに追加できる。
 
-中身とプレハブ名＝グレープフルーツピール　BottleGrapefruitPeelEssence　初期温度＝20 °C　アルコール度数＝0%　香味・成分の特徴＝グレープフルーツピール
-中身とプレハブ名＝レモンピール　BottleLemonPeelEssence　初期温度＝20 °C　アルコール度数＝0%　香味・成分の特徴＝レモンピール
-中身とプレハブ名＝ライムピール　BottleLimePeelEssence　初期温度＝20 °C　アルコール度数＝0%　香味・成分の特徴＝ライムピール
-中身とプレハブ名＝オレンジの花のエッセンス　BottleOrangeBlossomEssence　初期温度＝20 °C　アルコール度数＝0%　香味・成分の特徴＝オレンジピール
-中身とプレハブ名＝オレンジピール　BottleOrangePeelEssence　初期温度＝20 °C　アルコール度数＝0%　香味・成分の特徴＝オレンジピール
-中身とプレハブ名＝バラのエッセンス　BottleRoseEssence　初期温度＝20 °C　アルコール度数＝0%　香味・成分の特徴＝バラ
-中身とプレハブ名＝スパイスのエッセンス　BottleSpiceEssence　初期温度＝20 °C　アルコール度数＝0%　香味・成分の特徴＝スパイス
-中身とプレハブ名＝ラブポーション　BottleLovePotion　初期温度＝20 °C　アルコール度数＝0%　香味・成分の特徴＝ラブ
+中身とプレハブ名＝グレープフルーツピール　IGP_BottleGrapefruitPeelEssence　初期温度＝20 °C　アルコール度数＝0%　香味・成分の特徴＝グレープフルーツピール
+中身とプレハブ名＝レモンピール　IGP_BottleLemonPeelEssence　初期温度＝20 °C　アルコール度数＝0%　香味・成分の特徴＝レモンピール
+中身とプレハブ名＝ライムピール　IGP_BottleLimePeelEssence　初期温度＝20 °C　アルコール度数＝0%　香味・成分の特徴＝ライムピール
+中身とプレハブ名＝オレンジの花のエッセンス　IGP_BottleOrangeBlossomEssence　初期温度＝20 °C　アルコール度数＝0%　香味・成分の特徴＝オレンジピール
+中身とプレハブ名＝オレンジピール　IGP_BottleOrangePeelEssence　初期温度＝20 °C　アルコール度数＝0%　香味・成分の特徴＝オレンジピール
+中身とプレハブ名＝バラのエッセンス　IGP_BottleRoseEssence　初期温度＝20 °C　アルコール度数＝0%　香味・成分の特徴＝バラ
+中身とプレハブ名＝スパイスのエッセンス　IGP_BottleSpiceEssence　初期温度＝20 °C　アルコール度数＝0%　香味・成分の特徴＝スパイス
+中身とプレハブ名＝ラブポーション　IGP_BottleLovePotion　初期温度＝20 °C　アルコール度数＝0%　香味・成分の特徴＝ラブ
 
 ■ ワインの瓶モデル
 
@@ -1051,14 +1051,14 @@ VR
 
 白ワインと赤ワインを繰り返し供給できる完成品です。閉じた栓を開け、ワイングラスなどの開口部で受けます。外観だけを配置する果汁瓶・エッセンス瓶のモデルとは異なり、棚から手に取って使用できます。
 
-中身とプレハブ名＝白ワイン　WhiteWineBottle　初期温度＝10 °C　アルコール度数＝12.5%　香味・成分の特徴＝ブドウ、りんご
-中身とプレハブ名＝赤ワイン　WineBottle　初期温度＝17 °C　アルコール度数＝12.5%　香味・成分の特徴＝ブドウ、ミックスベリー、樽
+中身とプレハブ名＝白ワイン　IGP_WhiteWineBottle　初期温度＝10 °C　アルコール度数＝12.5%　香味・成分の特徴＝ブドウ、りんご
+中身とプレハブ名＝赤ワイン　IGP_WineBottle　初期温度＝17 °C　アルコール度数＝12.5%　香味・成分の特徴＝ブドウ、ミックスベリー、樽
 
 ■ エッセンス・果汁の瓶モデル
 
-_Parts/GeneratedBottles/　EssenceBottle · FruitsJuiceBottle
+_Parts/GeneratedBottles/　IGP_EssenceBottle · IGP_FruitsJuiceBottle
 
-外観を作るためのモデルです。成分や操作を含む供給瓶をシーンに置くには、材料名の付いた完成品（例：BottleLemonJuice、BottleRoseEssence）を選びます。
+外観を作るためのモデルです。成分や操作を含む供給瓶をシーンに置くには、材料名の付いた完成品（例：IGP_BottleLemonJuice、IGP_BottleRoseEssence）を選びます。
 
 ■ ピッチャー
 
@@ -1066,28 +1066,28 @@ _Parts/GeneratedBottles/　EssenceBottle · FruitsJuiceBottle
 
 口が初めから開いた供給用ピッチャーです。注ぎ口のある側に傾けてグラスやジガーへ注ぎ、起こすと止まります。液体の供給は尽きません。全卵・卵黄・卵白は個別の材料で、レシピ本からも区別して呼び出せます。
 
-中身とプレハブ名＝紅茶　PitcherBlackTea　初期温度＝60 °C　アルコール度数＝0%　香味・成分の特徴＝紅茶
-中身とプレハブ名＝ココナッツミルク　PitcherCoconutMilk　初期温度＝8 °C　アルコール度数＝0%　香味・成分の特徴＝ココナッツ
-中身とプレハブ名＝コーヒー　PitcherCoffee　初期温度＝20 °C　アルコール度数＝0%　香味・成分の特徴＝コーヒー、カフェイン
-中身とプレハブ名＝クリーム　PitcherCream　初期温度＝8 °C　アルコール度数＝0%　香味・成分の特徴＝ミルク
-中身とプレハブ名＝卵白　PitcherEggWhite　初期温度＝8 °C　アルコール度数＝0%　香味・成分の特徴＝卵
-中身とプレハブ名＝卵黄　PitcherEggYolk　初期温度＝8 °C　アルコール度数＝0%　香味・成分の特徴＝卵
-中身とプレハブ名＝しょうが汁　PitcherGingerJuice　初期温度＝20 °C　アルコール度数＝0%　香味・成分の特徴＝しょうが
-中身とプレハブ名＝緑茶　PitcherGreenTea　初期温度＝60 °C　アルコール度数＝0%　香味・成分の特徴＝緑茶
-中身とプレハブ名＝牛乳　PitcherMilk　初期温度＝10 °C　アルコール度数＝0%　香味・成分の特徴＝ミルク
-中身とプレハブ名＝オレンジジュース　PitcherOrangeJuice　初期温度＝10 °C　アルコール度数＝0%　香味・成分の特徴＝オレンジ
-中身とプレハブ名＝炭酸水　PitcherSparklingWater　初期温度＝10 °C　アルコール度数＝0%　香味・成分の特徴＝炭酸
-中身とプレハブ名＝全卵　PitcherWholeEgg　初期温度＝8 °C　アルコール度数＝0%　香味・成分の特徴＝卵
+中身とプレハブ名＝紅茶　IGP_PitcherBlackTea　初期温度＝60 °C　アルコール度数＝0%　香味・成分の特徴＝紅茶
+中身とプレハブ名＝ココナッツミルク　IGP_PitcherCoconutMilk　初期温度＝8 °C　アルコール度数＝0%　香味・成分の特徴＝ココナッツ
+中身とプレハブ名＝コーヒー　IGP_PitcherCoffee　初期温度＝20 °C　アルコール度数＝0%　香味・成分の特徴＝コーヒー、カフェイン
+中身とプレハブ名＝クリーム　IGP_PitcherCream　初期温度＝8 °C　アルコール度数＝0%　香味・成分の特徴＝ミルク
+中身とプレハブ名＝卵白　IGP_PitcherEggWhite　初期温度＝8 °C　アルコール度数＝0%　香味・成分の特徴＝卵
+中身とプレハブ名＝卵黄　IGP_PitcherEggYolk　初期温度＝8 °C　アルコール度数＝0%　香味・成分の特徴＝卵
+中身とプレハブ名＝しょうが汁　IGP_PitcherGingerJuice　初期温度＝20 °C　アルコール度数＝0%　香味・成分の特徴＝しょうが
+中身とプレハブ名＝緑茶　IGP_PitcherGreenTea　初期温度＝60 °C　アルコール度数＝0%　香味・成分の特徴＝緑茶
+中身とプレハブ名＝牛乳　IGP_PitcherMilk　初期温度＝10 °C　アルコール度数＝0%　香味・成分の特徴＝ミルク
+中身とプレハブ名＝オレンジジュース　IGP_PitcherOrangeJuice　初期温度＝10 °C　アルコール度数＝0%　香味・成分の特徴＝オレンジ
+中身とプレハブ名＝炭酸水　IGP_PitcherSparklingWater　初期温度＝10 °C　アルコール度数＝0%　香味・成分の特徴＝炭酸
+中身とプレハブ名＝全卵　IGP_PitcherWholeEgg　初期温度＝8 °C　アルコール度数＝0%　香味・成分の特徴＝卵
 
 ■ ディスペンサー
 
 ■ ビアタップ
 
-Dispensers/　BeerTap · BeerBarrelTap
+Dispensers/　IGP_BeerTap · IGP_BeerBarrelTap
 
 卓上のサーバーと樽型のサーバーはどちらも、単品の初期設定では生ビールを出します。注ぎ口の下にグラスが入る高さで固定します。何も持たずにレバーを操作すると約5秒流れ、流れている間にもう一度操作すると止まります。標準設定では、手持ちのグラスの開口部を注ぎ口の真下に入れると空き容量分を注いで自動停止します。セット内で供給する飲み物は、単品と異なる場合があります。
 
-空き容量に合わせて出す場合、VR では注ぎ終わるまで器を流れの真下に保ちます。デスクトップでは受ける器を持ってレバーをクリックすると、持った器に直接注がれます。ジガーを持つ場合は上向きのカップが対象です。SetBar の卓上タップは炭酸水、SetParty の樽付きタップと SetIzakaya・SetGathering の卓上タップは生ビールです。
+空き容量に合わせて出す場合、VR では注ぎ終わるまで器を流れの真下に保ちます。デスクトップでは受ける器を持ってレバーをクリックすると、持った器に直接注がれます。ジガーを持つ場合は上向きのカップが対象です。IGP_SetBar の卓上タップは炭酸水、IGP_SetParty の樽付きタップと IGP_SetIzakaya・IGP_SetGathering の卓上タップは生ビールです。
 
 VR
 
@@ -1101,13 +1101,13 @@ VR
 
 ■ 壁付けディスペンサー
 
-Dispensers/　LiquorDispenser
+Dispensers/　IGP_LiquorDispenser
 
 ジンを毎回30 mLずつ量って注げます。 定量が出ると自動で止まり、注ぎ終えるまで次の操作を重ねても量は増えません。
 
 グラスを置いたまま受ける場合は注ぎ口の直下に置いてレバーを操作します。グラスを手に持っている場合も、標準の単品は30 mLで止まります。Irise > ワールド配置 > ディスペンサーで中身・定量を選べます。満杯までに設定すると、手持ちの対応グラスの空き容量に合わせて吐出量が変わります。設置時は壁または天井に固定し、使うグラスを注ぎ口の下へ差し込める高さにします。
 
-定量を選ぶと、器の空き容量にかかわらず指定量を吐出します。標準の流量は毎秒12 mLです。満杯設定では手持ちの器の空きが1 mL未満なら注ぎ口の接触では作動しません。器を手に持たずレバーを押したときは、満杯設定の装置も登録された定量を出します。SetGathering のソフトドリンク用はこの場合30 mLです。
+定量を選ぶと、器の空き容量にかかわらず指定量を吐出します。標準の流量は毎秒12 mLです。満杯設定では手持ちの器の空きが1 mL未満なら注ぎ口の接触では作動しません。器を手に持たずレバーを押したときは、満杯設定の装置も登録された定量を出します。IGP_SetGathering のソフトドリンク用はこの場合30 mLです。
 
 配置ツールでは壁付けと天井吊りを選び、各台の中身、吐出量、列の順を設定できます。シーンビューで単独の装置は設置面をクリックし、複数の装置は列の両端をドラッグします。天井吊りでは床から注ぎ口までの高さも指定できます。配置済みの装置を選ぶと、中身・吐出量の変更、左右の入れ替え、列への追加ができます。
 
@@ -1125,7 +1125,7 @@ VR
 
 ■ 丸氷のバケツ
 
-CocktailTools/Ice/　IceBucketRound
+CocktailTools/Ice/　IGP_IceBucketRound
 
 丸氷の直径は5.8 cmで、バケツには丸氷が13個入っています。広口のグラスなら氷をそのまま入れられます。氷が通らないときは口の広い器を選ぶか、アイスピックで削って小さくできます。グラスの中では液に浮き、飲み物が4 °Cより温かいと徐々に溶け、溶けた水が飲み物に加わります。
 
@@ -1133,7 +1133,7 @@ CocktailTools/Ice/　IceBucketRound
 
 ■ 角氷・クラッシュアイス・空のバケツ
 
-CocktailTools/Ice/　IceBucketCube · IceBucketCrushed · IceBucketEmpty
+CocktailTools/Ice/　IGP_IceBucketCube · IGP_IceBucketCrushed · IGP_IceBucketEmpty
 
 角氷のバケツには氷が13個、クラッシュアイスのバケツにはトングで取れる氷が16すくい分入っています。氷を手やアイストングで移すと、受けたグラスでは液面が上がり、氷が占めた分だけ飲み物の入る空間が減ります。クラッシュアイスが多いと、飲み物を揺らしたときの動きも鈍くなります。空のバケツには氷が入っていないため、別のバケツから移した氷をまとめるのに使えます。
 
@@ -1141,7 +1141,7 @@ CocktailTools/Ice/　IceBucketCube · IceBucketCrushed · IceBucketEmpty
 
 ■ アイストング
 
-CocktailTools/Ice/　IceTongs
+CocktailTools/Ice/　IGP_IceTongs
 
 丸氷、角氷、クラッシュアイスをバケツからグラスへ移せます。つかんだ氷はトングの先に付いてきます。
 
@@ -1159,7 +1159,7 @@ VR
 
 ■ アイスピック
 
-CocktailTools/Ice/　IcePick
+CocktailTools/Ice/　IGP_IcePick
 
 氷の直径を少しずつ削る道具です。ひと突きごとにその時点の直径が1%減り、最小サイズに達すると削れなくなります。
 
@@ -1175,7 +1175,7 @@ VR
 
 ■ 果物のトレー
 
-Garnish/Trays/　FruitTrayCherry · FruitTrayLemonHalfSlice · FruitTrayLemonSlice · FruitTrayLimeHalfSlice · FruitTrayLimeSlice · FruitTrayMintSprig · FruitTrayOrangeHalfSlice · FruitTrayOrangeSlice · FruitTrayPineappleSlice · FruitTrayPinkGrapefruitHalfSlice · FruitTrayPinkGrapefruitSlice · FruitTrayStrawberry · FruitTrayStrawberryHalf
+Garnish/Trays/　IGP_FruitTrayCherry · IGP_FruitTrayLemonHalfSlice · IGP_FruitTrayLemonSlice · IGP_FruitTrayLimeHalfSlice · IGP_FruitTrayLimeSlice · IGP_FruitTrayMintSprig · IGP_FruitTrayOrangeHalfSlice · IGP_FruitTrayOrangeSlice · IGP_FruitTrayPineappleSlice · IGP_FruitTrayPinkGrapefruitHalfSlice · IGP_FruitTrayPinkGrapefruitSlice · IGP_FruitTrayStrawberry · IGP_FruitTrayStrawberryHalf
 
 単体で置くと空のトレーです。作成ツールでトレーに並べる果物の初期個数は10個で、1〜200個の範囲で選べます。最初から果物を並べておくには Irise > ワールド配置 > 果物のバット で果物の種類・個数・大きさ・並べ方を選び、バットを作って配置を押します。果物の山、リング、らせんなどを選ぶとトレー上の配置が変わります。来場者は果物を個別に取り出し、手やピンセットでグラスへ移せます。
 
@@ -1183,9 +1183,9 @@ Garnish/Trays/　FruitTrayCherry · FruitTrayLemonHalfSlice · FruitTrayLemonSli
 
 ■ 果物とミント
 
-Garnish/　Cherry · LemonHalfSlice · LemonSlice · LimeHalfSlice · LimeSlice · MintSprig · OrangeHalfSlice · OrangeSlice · PineappleSlice · PinkGrapefruitHalfSlice · PinkGrapefruitSlice · Strawberry · StrawberryHalf
+Garnish/　IGP_Cherry · IGP_LemonHalfSlice · IGP_LemonSlice · IGP_LimeHalfSlice · IGP_LimeSlice · IGP_MintSprig · IGP_OrangeHalfSlice · IGP_OrangeSlice · IGP_PineappleSlice · IGP_PinkGrapefruitHalfSlice · IGP_PinkGrapefruitSlice · IGP_Strawberry · IGP_StrawberryHalf
 
-Slice は輪切り、HalfSlice は半月形、StrawberryHalf は半分のいちごです。手やピンセットでグラスの中へ放すか、縁の目印に合わせると飾りとして付き、グラスと一緒に移動します。器の中でペストルを押し付けると、対応する果物は果汁、ミントはミント液に変わります。食用の飾りを持って口に運ぶと姿が消えて味が口に残り、設定時間が経つと戻ります。
+Slice は輪切り、HalfSlice は半月形、IGP_StrawberryHalf は半分のいちごです。手やピンセットでグラスの中へ放すか、縁の目印に合わせると飾りとして付き、グラスと一緒に移動します。器の中でペストルを押し付けると、対応する果物は果汁、ミントはミント液に変わります。食用の飾りを持って口に運ぶと姿が消えて味が口に残り、設定時間が経つと戻ります。
 
 手に持った果物や、持ち上げたグラスの縁に付けた果物を、ほかの人の口元に運ぶこともできます。食べた人の口に素材の味が残り、素材は標準で5秒後に元の位置に戻ります。デスクトップで自分が持つグラスの飾りを食べるには、果物を縁から取って手に持ちます。
 
@@ -1213,7 +1213,7 @@ VR
 
 ■ ソフトクリームとアイス
 
-Garnish/　SoftServe · VanillaIceCream
+Garnish/　IGP_SoftServe · IGP_VanillaIceCream
 
 ソフトクリームとバニラアイスは手に取れる食用の飾りです。グラスに載せると液面に浮き、皿にも飾れます。自分で持って口に運ぶと食べられ、甘味が残ります。デスクトップでは置き先の目印が出ていない所で左クリックを長押しします。
 
@@ -1229,7 +1229,7 @@ VR
 
 ■ 飾りの表示モデル
 
-_Parts/Garnish/　Cherry_Visual · LemonHalfSlice_Visual · LemonSlice_Visual · MintSprig_Visual · OrangeHalfSlice_Visual · OrangeSlice_Visual · PineappleSlice_Visual · PinkGrapefruitHalfSlice_Visual · PinkGrapefruitSlice_Visual · SoftServe_Visual · StrawberryHalf_Visual · Strawberry_Visual · VanillaIceCream_Visual
+_Parts/Garnish/　IGP_Cherry_Visual · IGP_LemonHalfSlice_Visual · IGP_LemonSlice_Visual · IGP_MintSprig_Visual · IGP_OrangeHalfSlice_Visual · IGP_OrangeSlice_Visual · IGP_PineappleSlice_Visual · IGP_PinkGrapefruitHalfSlice_Visual · IGP_PinkGrapefruitSlice_Visual · IGP_SoftServe_Visual · IGP_StrawberryHalf_Visual · IGP_Strawberry_Visual · IGP_VanillaIceCream_Visual
 
 名前の末尾が _Visual のファイルは、形と色だけを表示する部品です。手に取る、食べる、グラスに取り付ける動作を使う場合は、同じ素材名で _Visual の付かないプレハブを配置します。
 
@@ -1237,9 +1237,9 @@ _Parts/Garnish/　Cherry_Visual · LemonHalfSlice_Visual · LemonSlice_Visual ·
 
 ■ ジガー
 
-CocktailTools/　Jigger30_60 · Jigger30_45
+CocktailTools/　IGP_Jigger30_60 · IGP_Jigger30_45
 
-上下が独立した計量カップです。標準の Jigger30_60 は30 mL側と60 mL側、Jigger30_45 は30 mL側と45 mL側を備えます。内側の目盛りは、30 mL側が10・20 mL、45 mL側が15・30 mL、60 mL側が15・30・45 mLです。縁まで入れるとその側の容量になります。使う側が上を向くように置き、液面が目盛りに達したら注ぐのを止め、ジガーを傾けてグラスやシェーカーへ移します。デスクトップではジガーを持って E を押すと上下を反転できます。
+上下が独立した計量カップです。標準の IGP_Jigger30_60 は30 mL側と60 mL側、IGP_Jigger30_45 は30 mL側と45 mL側を備えます。内側の目盛りは、30 mL側が10・20 mL、45 mL側が15・30 mL、60 mL側が15・30・45 mLです。縁まで入れるとその側の容量になります。使う側が上を向くように置き、液面が目盛りに達したら注ぐのを止め、ジガーを傾けてグラスやシェーカーへ移します。デスクトップではジガーを持って E を押すと上下を反転できます。
 
 VR
 
@@ -1255,7 +1255,7 @@ VR
 
 ■ 2ピースシェーカー
 
-CocktailTools/　Shaker
+CocktailTools/　IGP_Shaker
 
 本体と小さいふたを対にしたプレハブです。本体へ材料を入れ、ふたを逆さにして口どうしを合わせて放すと接合し、振ると中の層が混ざります。VRでは左右の手で部品を持って引き離すと開きます。デスクトップではふたが近くにあるとき本体を持って E で開閉し、密閉中は Q 長押しで振れます。開けてから本体を傾けると混ぜた飲み物をグラスへ移せます。
 
@@ -1277,13 +1277,13 @@ VR
 
 ■ 2ピースの本体とふた
 
-CocktailTools/　ShakerTin · ShakerLid
+CocktailTools/　IGP_ShakerTin · IGP_ShakerLid
 
-ShakerTin は容量728 mLの本体、ShakerLid は容量424 mLの小さい器です。両方とも初期状態は空で、開いた器として液を受けられます。本体とふたを接合して振る動作を使う標準配置には、部品の組み合わせが設定された CocktailTools/Shaker を選びます。
+IGP_ShakerTin は容量728 mLの本体、IGP_ShakerLid は容量424 mLの小さい器です。両方とも初期状態は空で、開いた器として液を受けられます。本体とふたを接合して振る動作を使う標準配置には、部品の組み合わせが設定された CocktailTools/IGP_Shaker を選びます。
 
 ■ 3ピースシェーカー
 
-CocktailTools/　ShakerCobbler
+CocktailTools/　IGP_ShakerCobbler
 
 本体、穴あきのストレーナー、キャップの組です。初めは組み上がっており、飲み物は容量500 mLの本体に入ります。ストレーナーを外すと本体の広い口から材料や氷を入れられます。ストレーナーとキャップを戻して密閉すると振って混ぜられます。キャップだけを外すと、ストレーナーが氷を止め、細い注ぎ口から液を移せます。
 
@@ -1307,13 +1307,13 @@ VR
 
 ■ 3ピースの本体
 
-_Parts/ShakerCobbler/　Body
+_Parts/ShakerCobbler/　IGP_Body
 
-容量500 mL、初期状態は空の本体です。組としてのふたの接合・ストレーナー越しの注ぎ・密閉中のシェイクは、3部品とその接合が設定された ShakerCobbler で使えます。
+容量500 mL、初期状態は空の本体です。組としてのふたの接合・ストレーナー越しの注ぎ・密閉中のシェイクは、3部品とその接合が設定された IGP_ShakerCobbler で使えます。
 
 ■ バースプーン
 
-CocktailTools/　BarSpoon
+CocktailTools/　IGP_BarSpoon
 
 液に入れてグラスの内壁に沿って回すと、層が混ざります。立てたスプーンに沿わせて別の液を注ぐと、混ざり方や泡立ちを抑えられます。VRでは液面をすくって空いた手の甲に滴を移し、その手を口元へ運ぶと味見できます。デスクトップでは開いたグラスを狙って左クリックを長押しするとステア、Q でスプーンをグラスに残し、味見の表示で E を押すと液面付近の味と香りが分かります。味見では器の液量は減りません。
 
@@ -1336,7 +1336,7 @@ VR
 
 ■ カクテルストレーナー
 
-CocktailTools/　CocktailStrainer
+CocktailTools/　IGP_CocktailStrainer
 
 注ぐ側のシェーカーやグラスの口に穴あき板を掛けてから傾けます。液は通り、氷や果物は注ぐ側に残ります。果肉を含む液はこされ、果肉に由来する粘りも減ります。
 
@@ -1352,7 +1352,7 @@ VR
 
 ■ 茶こし
 
-CocktailTools/　TeaStrainer
+CocktailTools/　IGP_TeaStrainer
 
 受ける側のグラスの開口部に網を載せるか、その少し上に持って注ぎます。果肉の入った果汁が網を通ると、受けた液の果肉とそれに由来するとろみが減ります。グラスも網も立てて、網をグラスの口付近で放すと上に載り、グラスと一緒に動かせます。
 
@@ -1370,7 +1370,7 @@ VR
 
 ■ ペストル
 
-CocktailTools/　CocktailPestle
+CocktailTools/　IGP_CocktailPestle
 
 適した果物やミントを先に開いた器の中に入れます。ペストルの平らな先端で器の底や内壁に押し付けると、押された素材が果汁またはミント液に変わり、器に加わります。先端を持ち上げて次の素材を押すと、順に加工できます。
 
@@ -1387,7 +1387,7 @@ VR
 
 ■ ピンセット
 
-CocktailTools/　CocktailTweezers
+CocktailTools/　IGP_CocktailTweezers
 
 手の代わりに先端で果物やミントをつかみ、飾りの向きと位置を決められます。
 
@@ -1405,7 +1405,7 @@ VR
 
 ■ ストロー
 
-CocktailTools/Straw · CocktailTools/Straws/StrawCharcoal · CocktailTools/Straws/StrawCoralSpiral · CocktailTools/Straws/StrawGrapeSpiral · CocktailTools/Straws/StrawIvory · CocktailTools/Straws/StrawJade · CocktailTools/Straws/StrawLightBlue · CocktailTools/Straws/StrawMintPinstripe · CocktailTools/Straws/StrawPink · CocktailTools/Straws/StrawRaspberrySpiral · CocktailTools/Straws/StrawSodaSpiral · CocktailTools/Straws/StrawWhite · CocktailTools/Straws/StrawYellow
+CocktailTools/IGP_Straw · CocktailTools/Straws/IGP_StrawCharcoal · CocktailTools/Straws/IGP_StrawCoralSpiral · CocktailTools/Straws/IGP_StrawGrapeSpiral · CocktailTools/Straws/IGP_StrawIvory · CocktailTools/Straws/IGP_StrawJade · CocktailTools/Straws/IGP_StrawLightBlue · CocktailTools/Straws/IGP_StrawMintPinstripe · CocktailTools/Straws/IGP_StrawPink · CocktailTools/Straws/IGP_StrawRaspberrySpiral · CocktailTools/Straws/IGP_StrawSodaSpiral · CocktailTools/Straws/IGP_StrawWhite · CocktailTools/Straws/IGP_StrawYellow
 
 色やしま模様が違うストローは、飲み方が共通です。下端が液に浸かる深さでグラスに挿し、上端へ口を近づけると、グラスを傾けずに飲めます。下端が液面から出ると吸えなくなります。粉を付けたグラスでも口が縁に触れないため、ストローを使った分だけ液量が減り、縁取りは残ります。
 
@@ -1423,7 +1423,7 @@ VR
 
 ■ バーナー
 
-CocktailTools/　FireBurner
+CocktailTools/　IGP_FireBurner
 
 手に持って Use を押している間だけ先端に炎が出ます。開いた器の表面に近づけると、上層のアルコール度数が20%以上の飲み物に着火できます。ボタンを離すとバーナーの火は消えます。着火した飲み物は表面のアルコールを消費し、度数が10%まで下がるか、対応するふたを閉じると消えます。
 
@@ -1448,7 +1448,7 @@ VR
 
 ■ 粉の振り出し容器
 
-CocktailTools/PowderShakers/　PowderShakerCinnamon · PowderShakerCocoa · PowderShakerNutmeg · PowderShakerSalt · PowderShakerSugar
+CocktailTools/PowderShakers/　IGP_PowderShakerCinnamon · IGP_PowderShakerCocoa · IGP_PowderShakerNutmeg · IGP_PowderShakerSalt · IGP_PowderShakerSugar
 
 穴から塩・砂糖・ココア・シナモン・ナツメグを少しずつ振り出す道具です。飲み物へ加えると中身の味・香りが変わります。塩や砂糖でグラスの縁を飾るときは、粉の入った皿を使います。
 
@@ -1466,7 +1466,7 @@ VR
 
 ■ 塩皿・砂糖皿
 
-CocktailTools/　DishSalt · DishSugar
+CocktailTools/　IGP_DishSalt · IGP_DishSugar
 
 塩皿・砂糖皿には約14.7 mLの粉が入っています。机に水平に置き、上を空け、隣に空の対応グラスを置きます。VRではグラスを逆さにし、縁を粉に当てます。少し傾けて片側だけ触れさせると、その側だけに粒が付きます。接触した状態でグラスを回すと、粉が付く範囲が広がります。
 
@@ -1490,7 +1490,7 @@ VR
 
 ■ カクテルの名前札
 
-Extras/　CocktailNamePlate
+Extras/　IGP_CocktailNamePlate
 
 対応するグラスには名前札が組み込まれています。飲み物を入れ、グラスを立てて手放すと、材料の比率や飾りに合うカクテル名と星が底の周囲に現れ、約10秒で消えます。候補を区別できない飲み物では複数の名前が表示され、どの処方にも合わないときは文字が出ません。標準ではグラスから4 m以内で読めます。
 
@@ -1506,7 +1506,7 @@ VR
 
 ■ ドリンクカード
 
-Extras/DrinkCard/　DrinkCard
+Extras/DrinkCard/　IGP_DrinkCard
 
 白紙のカードを飲み物の入ったグラスに使うと、その飲み物の層や飾りを記録できます。レシピ本に使うと、表示中の処方を写せます。記録済みカードは上書きされません。ゴミ箱で回収すると、白紙のカードが元の位置に戻ります。
 
@@ -1548,9 +1548,9 @@ VR
 
 ■ 記入済みカード
 
-Extras/DrinkCard/DrinkCardAuthor · Extras/DrinkCard/Authored/DrinkCardMojito · Extras/DrinkCard/Authored/DrinkCardShandy · Extras/DrinkCard/Authored/DrinkCardVodkaCollins
+Extras/DrinkCard/IGP_DrinkCardAuthor · Extras/DrinkCard/Authored/IGP_DrinkCardMojito · Extras/DrinkCard/Authored/IGP_DrinkCardShandy · Extras/DrinkCard/Authored/IGP_DrinkCardVodkaCollins
 
-DrinkCardAuthor はワールド作者が内容を設定する読取専用カードの元です。Authored のモヒート、シャンディ、ウォッカコリンズには飲み物があらかじめ記録されています。口の開いた空のグラスと一緒に置くと、すぐに作成または再現できます。回収後も作者が設定した内容で元の位置に戻り、来場者が書き換えることはできません。
+IGP_DrinkCardAuthor はワールド作者が内容を設定する読取専用カードの元です。Authored のモヒート、シャンディ、ウォッカコリンズには飲み物があらかじめ記録されています。口の開いた空のグラスと一緒に置くと、すぐに作成または再現できます。回収後も作者が設定した内容で元の位置に戻り、来場者が書き換えることはできません。
 
 自作の飲み物を記入済みカードとして配布するには、Unity の Irise > 器と小物 > 作者のドリンクカードを開きます。ドリンクのパスワードを貼り付けるか、中身のあるグラスを Hierarchy で選んで「グラスから読み込む」を押します。日本語名または英語名を入力し、「カードを作成」から「シーンに置く」を選びます。同じ名前のカードを選んだ場合は「カードを上書き…」で内容を確認してから置き換えます。
 
@@ -1568,9 +1568,9 @@ VR
 
 ■ 温冷プレート
 
-Extras/TemperaturePlate/　PlateHeat · PlateCool
+Extras/TemperaturePlate/　IGP_PlateHeat · IGP_PlateCool
 
-PlateHeat は60 °C、PlateCool は4 °Cに向けて、プレートに置いた器の飲み物の温度を徐々に変えます。器を載せたまま味センサーで測ると経過を読めます。途中で温冷台から器を移すこともできます。
+IGP_PlateHeat は60 °C、IGP_PlateCool は4 °Cに向けて、プレートに置いた器の飲み物の温度を徐々に変えます。器を載せたまま味センサーで測ると経過を読めます。途中で温冷台から器を移すこともできます。
 
 温度が変化する設定の飲み物は、台から降ろすと室温の25 °Cに徐々に近づきます。中身が50 °Cを超えると湯気、20 °C未満では冷気が見えます。温度は感じる味にも影響します。
 
@@ -1584,7 +1584,7 @@ VR
 
 ■ 味センサー
 
-Extras/TasteSensor/　TasteSensor
+Extras/TasteSensor/　IGP_TasteSensor
 
 持ったセンサーの上端を、測りたい液の層・グラスの縁・自分の口元へ近づけます。液では先端位置の味や香りのほか、器内の量、温度、粘度などを表示します。縁ではその位置に付いた粉、口元では直前に飲食して口に残った味・香りを読めます。時間が経つと口の中に残る味は薄れます。Use（デスクトップでは左クリック）で HOLD にすると測定値を固定でき、もう一度押すと LIVE に戻ります。取得できない値は「—」です。
 
@@ -1604,15 +1604,15 @@ VR
 
 ■ まとめて置く
 
-ALLInOne
+IGP_ALLInOne
 
-ALLInOne は製品の見本を広い場所に並べた配置です。試用する机の高さに底を合わせます。サービス用のセットは必要な品が初期配置済みで、棚の位置が各品の戻り先になります。SetBar はレシピ本とバーマット、SetHome はレシピ本と缶・木のゴミ箱、SetGathering は壁付けの定量ディスペンサーと金属のゴミ箱を含みます。SetCafe はデザート用の器と温冷台、SetParty はシャンパンタワー、SetIzakaya はビールサーバーと樹脂のゴミ箱を備えます。自動返却は SetBar・SetCafe・SetParty の対象品が1800秒、その他のセットの対象品が60秒です。
+IGP_ALLInOne は製品の見本を広い場所に並べた配置です。試用する机の高さに底を合わせます。サービス用のセットは必要な品が初期配置済みで、棚の位置が各品の戻り先になります。IGP_SetBar はレシピ本とバーマット、IGP_SetHome はレシピ本と缶・木のゴミ箱、IGP_SetGathering は壁付けの定量ディスペンサーと金属のゴミ箱を含みます。IGP_SetCafe はデザート用の器と温冷台、IGP_SetParty はシャンパンタワー、IGP_SetIzakaya はビールサーバーと樹脂のゴミ箱を備えます。自動返却は IGP_SetBar・IGP_SetCafe・IGP_SetParty の対象品が1800秒、その他のセットの対象品が60秒です。
 
-Sets/　SetBar · SetCafe · SetGathering · SetHome · SetIzakaya · SetParty
+Assets/IriseGourmetPrefabs/　IGP_SetBar · IGP_SetCafe · IGP_SetGathering · IGP_SetHome · IGP_SetIzakaya · IGP_SetParty
 
 用途別に器や材料を並べたセットです。内容、回収時間、本・マット・箱の有無はセット別の一覧で確認できます。
 
-ALLInOne には、シャンパンタワーの対応品をまとめて戻す RespawnButtonTower と、見本全体の対応品を戻す RespawnButtonAll が入っています。ボタンを操作すると手に持たれていない対象に約12秒の予告が出ます。缶などを使い続けたい人は、予告中にその品をつかめます。
+IGP_ALLInOne には、シャンパンタワーの対応品をまとめて戻す RespawnButtonTower と、見本全体の対応品を戻す RespawnButtonAll が入っています。ボタンを操作すると手に持たれていない対象に約12秒の予告が出ます。缶などを使い続けたい人は、予告中にその品をつかめます。
 
 ■ 組み込み部品と制作見本
 
@@ -1624,85 +1624,85 @@ _Parts/Property/
 
 器・瓶・ディスペンサーに使う飲み物の設定です。上・中・下層の色や味、香味の成分、粘度、初期温度・量を保持します。炭酸水・生ビールなど設定した材料によって、同じサーバーでも吐出する飲み物が変わります。
 
-下表は中身のプレハブ自体の初期値です。ワールドにそのまま置く瓶・缶・ピッチャーの設定は、各完成品の表にまとめています。たとえば PropertyBlackTea と PropertyGreenTea はカフェインを含みますが、β1の標準の紅茶・緑茶ピッチャーに入っている香味成分はそれぞれ紅茶・緑茶です。
+下表は中身のプレハブ自体の初期値です。ワールドにそのまま置く瓶・缶・ピッチャーの設定は、各完成品の表にまとめています。たとえば IGP_PropertyBlackTea と IGP_PropertyGreenTea はカフェインを含みますが、β1の標準の紅茶・緑茶ピッチャーに入っている香味成分はそれぞれ紅茶・緑茶です。
 
-中身のプレハブ＝アブサン　PropertyAbsinthe　初期温度・液量＝20 °C・320 mL　香味・成分＝ニガヨモギ、スパイス（アルコール65%）
-中身のプレハブ＝アマーロ　PropertyAmaro　初期温度・液量＝20 °C・320 mL　香味・成分＝ハーブ、オレンジピール（アルコール26%）
-中身のプレハブ＝シードル　PropertyAppleCider　初期温度・液量＝20 °C・320 mL　香味・成分＝りんご、炭酸（アルコール5.5%）
-中身のプレハブ＝りんごジュース　PropertyAppleJuice　初期温度・液量＝20 °C・320 mL　香味・成分＝りんご
-中身のプレハブ＝アロマチックビターズ　PropertyAromaticBitters　初期温度・液量＝20 °C・200 mL　香味・成分＝スパイス（アルコール45%）
-中身のプレハブ＝ドライビール　PropertyBeerDry　初期温度・液量＝0 °C・320 mL　香味・成分＝炭酸、ホップ、麦芽（アルコール5.5%）
-中身のプレハブ＝IPA　PropertyBeerIPA　初期温度・液量＝0 °C・320 mL　香味・成分＝炭酸、ホップ、麦芽（アルコール6.5%）
-中身のプレハブ＝黒ビール　PropertyBeerKuro　初期温度・液量＝0 °C・320 mL　香味・成分＝炭酸、ホップ、麦芽（アルコール8%）
-中身のプレハブ＝生ビール　PropertyBeerNama　初期温度・液量＝0 °C・320 mL　香味・成分＝炭酸、ホップ、麦芽（アルコール5%）
-中身のプレハブ＝ベリーリキュール　PropertyBerryLiqueur　初期温度・液量＝20 °C・320 mL　香味・成分＝ミックスベリー（アルコール17%）
-中身のプレハブ＝ビターアペリティフ　PropertyBitterAperitif　初期温度・液量＝20 °C・200 mL　香味・成分＝オレンジ（アルコール25%）
-中身のプレハブ＝紅茶　PropertyBlackTea　初期温度・液量＝60 °C・320 mL　香味・成分＝紅茶、カフェイン
-中身のプレハブ＝ブルーキュラソー　PropertyBlueCuracao　初期温度・液量＝0 °C・320 mL　香味・成分＝オレンジ（アルコール21%）
-中身のプレハブ＝ブランデー　PropertyBrandy　初期温度・液量＝20 °C・200 mL　香味・成分＝ブドウ（アルコール40%）
-中身のプレハブ＝チェリー果汁　PropertyCherryJuice　初期温度・液量＝20 °C・200 mL　香味・成分＝さくらんぼ、果肉
-中身のプレハブ＝ココナッツミルク　PropertyCoconutMilk　初期温度・液量＝8 °C・320 mL　香味・成分＝ココナッツ
-中身のプレハブ＝コーヒー　PropertyCoffee　初期温度・液量＝20 °C・200 mL　香味・成分＝コーヒー、カフェイン
-中身のプレハブ＝コーヒーリキュール　PropertyCoffeeLiqueur　初期温度・液量＝20 °C・200 mL　香味・成分＝コーヒー、カフェイン（アルコール20%）
-中身のプレハブ＝コーラ　PropertyCola　初期温度・液量＝8 °C・320 mL　香味・成分＝スパイス、カフェイン、炭酸
-中身のプレハブ＝クランベリージュース　PropertyCranberryJuice　初期温度・液量＝20 °C・320 mL　香味・成分＝クランベリー
-中身のプレハブ＝クリーム　PropertyCream　初期温度・液量＝8 °C・320 mL　香味・成分＝ミルク
-中身のプレハブ＝クリームリキュール　PropertyCreamLiqueur　初期温度・液量＝8 °C・320 mL　香味・成分＝ミルク、ココア（アルコール17%）
-中身のプレハブ＝辛口の酒精強化白ワイン　PropertyDryFortifiedWhiteWine　初期温度・液量＝20 °C・320 mL　香味・成分＝ブドウ、樽（アルコール15%）
-中身のプレハブ＝ドライベルモット　PropertyDryVermouth　初期温度・液量＝5 °C・200 mL　香味・成分＝ニガヨモギ（アルコール18%）
-中身のプレハブ＝卵白　PropertyEggWhite　初期温度・液量＝8 °C・320 mL　香味・成分＝卵
-中身のプレハブ＝卵黄　PropertyEggYolk　初期温度・液量＝8 °C・320 mL　香味・成分＝卵
-中身のプレハブ＝エナジードリンク　PropertyEnergyDrink　初期温度・液量＝8 °C・320 mL　香味・成分＝パイナップル、さくらんぼ、カフェイン、炭酸
-中身のプレハブ＝ファレルナム　PropertyFalernum　初期温度・液量＝20 °C・320 mL　香味・成分＝ライムピール、アーモンド、しょうが、スパイス（アルコール11%）
-中身のプレハブ＝ジン　PropertyGin　初期温度・液量＝20 °C・200 mL　香味・成分＝ジュニパー（アルコール40%）
-中身のプレハブ＝ジンジャーエール　PropertyGingerAle　初期温度・液量＝8 °C・160 mL　香味・成分＝しょうが、炭酸
-中身のプレハブ＝しょうが汁　PropertyGingerJuice　初期温度・液量＝20 °C・320 mL　香味・成分＝しょうが
-中身のプレハブ＝グレープフルーツピール　PropertyGrapefruitPeelEssence　初期温度・液量＝20 °C・320 mL　香味・成分＝グレープフルーツピール
-中身のプレハブ＝緑茶　PropertyGreenTea　初期温度・液量＝60 °C・320 mL　香味・成分＝緑茶、カフェイン
-中身のプレハブ＝グレナデンシロップ　PropertyGrenadine　初期温度・液量＝20 °C・200 mL　香味・成分＝ザクロ
-中身のプレハブ＝ハーブリキュール　PropertyHerbalLiqueur　初期温度・液量＝20 °C・200 mL　香味・成分＝ハーブ（アルコール40%）
-中身のプレハブ＝はちみつシロップ　PropertyHoneySyrup　初期温度・液量＝20 °C・200 mL　香味・成分＝はちみつ
-中身のプレハブ＝レモン果汁　PropertyLemon　初期温度・液量＝25 °C・200 mL　香味・成分＝レモン
-中身のプレハブ＝レモンピール　PropertyLemonPeelEssence　初期温度・液量＝20 °C・320 mL　香味・成分＝レモンピール
-中身のプレハブ＝果肉入りレモン果汁　PropertyLemonPulpJuice　初期温度・液量＝20 °C・200 mL　香味・成分＝レモン、果肉
-中身のプレハブ＝ライム果汁　PropertyLimeJuice　初期温度・液量＝5 °C・200 mL　香味・成分＝ライム
-中身のプレハブ＝ライムピール　PropertyLimePeelEssence　初期温度・液量＝20 °C・320 mL　香味・成分＝ライムピール
-中身のプレハブ＝ラブポーション　PropertyLovePotion　初期温度・液量＝20 °C・320 mL　香味・成分＝ラブ
-中身のプレハブ＝ライチリキュール　PropertyLycheeLiqueur　初期温度・液量＝20 °C・320 mL　香味・成分＝ライチ（アルコール18%）
-中身のプレハブ＝マラスキーノリキュール　PropertyMaraschinoLiqueur　初期温度・液量＝20 °C・320 mL　香味・成分＝さくらんぼ、アーモンド（アルコール30%）
-中身のプレハブ＝メロンリキュール　PropertyMelonLiqueur　初期温度・液量＝0 °C・320 mL　香味・成分＝メロン（アルコール25%）
-中身のプレハブ＝牛乳　PropertyMilk　初期温度・液量＝10 °C・170 mL　香味・成分＝ミルク
-中身のプレハブ＝ミント液　PropertyMintJuice　初期温度・液量＝20 °C・200 mL　香味・成分＝ミント
-中身のプレハブ＝オレンジビターズ　PropertyOrangeBitters　初期温度・液量＝20 °C・200 mL　香味・成分＝オレンジピール（アルコール45%）
-中身のプレハブ＝オレンジの花のエッセンス　PropertyOrangeBlossomEssence　初期温度・液量＝20 °C・320 mL　香味・成分＝オレンジピール
-中身のプレハブ＝オレンジジュース　PropertyOrangeJuice　初期温度・液量＝10 °C・160 mL　香味・成分＝オレンジ
-中身のプレハブ＝オレンジリキュール　PropertyOrangeLiqueur　初期温度・液量＝20 °C・200 mL　香味・成分＝オレンジ（アルコール40%）
-中身のプレハブ＝オレンジピール　PropertyOrangePeelEssence　初期温度・液量＝20 °C・320 mL　香味・成分＝オレンジピール
-中身のプレハブ＝果肉入りオレンジ果汁　PropertyOrangePulpJuice　初期温度・液量＝20 °C・200 mL　香味・成分＝オレンジ、果肉
-中身のプレハブ＝オルジャーシロップ　PropertyOrgeat　初期温度・液量＝20 °C・320 mL　香味・成分＝アーモンド
-中身のプレハブ＝パッションフルーツシロップ　PropertyPassionFruitSyrup　初期温度・液量＝20 °C・320 mL　香味・成分＝パッションフルーツ
-中身のプレハブ＝ピーチリキュール　PropertyPeachLiqueur　初期温度・液量＝20 °C・320 mL　香味・成分＝桃（アルコール18%）
-中身のプレハブ＝パイナップルジュース　PropertyPineappleJuice　初期温度・液量＝5 °C・200 mL　香味・成分＝パイナップル
-中身のプレハブ＝ピンクグレープフルーツ果汁　PropertyPinkGrapefruitJuice　初期温度・液量＝20 °C・200 mL　香味・成分＝グレープフルーツ、果肉
-中身のプレハブ＝ラズベリーシロップ　PropertyRaspberrySyrup　初期温度・液量＝20 °C・320 mL　香味・成分＝ミックスベリー
-中身のプレハブ＝赤いビターリキュール　PropertyRedBitterLiqueur　初期温度・液量＝0 °C・320 mL　香味・成分＝コリアンダー、キャラウェイシード（アルコール20%）
-中身のプレハブ＝赤ワイン　PropertyRedWine　初期温度・液量＝17 °C・320 mL　香味・成分＝ブドウ、ミックスベリー、樽（アルコール12.5%）
-中身のプレハブ＝バラのエッセンス　PropertyRoseEssence　初期温度・液量＝20 °C・320 mL　香味・成分＝バラ
-中身のプレハブ＝シュガーシロップ　PropertySimpleSyrup　初期温度・液量＝20 °C・200 mL　香味・成分＝砂糖の甘味
-中身のプレハブ＝スローリキュール　PropertySloeLiqueur　初期温度・液量＝20 °C・320 mL　香味・成分＝スローベリー（アルコール25%）
-中身のプレハブ＝炭酸水　PropertySparklingWater　初期温度・液量＝10 °C・160 mL　香味・成分＝炭酸
-中身のプレハブ＝スパークリングワイン　PropertySparklingWine　初期温度・液量＝5 °C・200 mL　香味・成分＝ブドウ、炭酸（アルコール12%）
-中身のプレハブ＝スパイスのエッセンス　PropertySpiceEssence　初期温度・液量＝20 °C・320 mL　香味・成分＝スパイス
-中身のプレハブ＝いちご果汁　PropertyStrawberryJuice　初期温度・液量＝20 °C・200 mL　香味・成分＝いちご、果肉
-中身のプレハブ＝甘口の酒精強化赤ワイン　PropertySweetFortifiedRedWine　初期温度・液量＝20 °C・320 mL　香味・成分＝ブドウ、樽（アルコール20%）
-中身のプレハブ＝スイートベルモット　PropertySweetVermouth　初期温度・液量＝5 °C・200 mL　香味・成分＝ニガヨモギ（アルコール16%）
-中身のプレハブ＝テキーラ　PropertyTequila　初期温度・液量＝20 °C・200 mL　香味・成分＝アガベ（アルコール40%）
-中身のプレハブ＝ウォッカ　PropertyVodka　初期温度・液量＝20 °C・200 mL　香味・成分＝アルコール（アルコール40%）
-中身のプレハブ＝水　PropertyWater　初期温度・液量＝0 °C・1000 mL　香味・成分＝味や香りを加えずに冷やし、薄める
-中身のプレハブ＝ウイスキー　PropertyWhiskey　初期温度・液量＝20 °C・200 mL　香味・成分＝樽（アルコール40%）
-中身のプレハブ＝ホワイトラム　PropertyWhiteRum　初期温度・液量＝20 °C・200 mL　香味・成分＝サトウキビ（アルコール40%）
-中身のプレハブ＝白ワイン　PropertyWhiteWine　初期温度・液量＝10 °C・320 mL　香味・成分＝ブドウ、りんご（アルコール12.5%）
-中身のプレハブ＝全卵　PropertyWholeEgg　初期温度・液量＝8 °C・320 mL　香味・成分＝卵
+中身のプレハブ＝アブサン　IGP_PropertyAbsinthe　初期温度・液量＝20 °C・320 mL　香味・成分＝ニガヨモギ、スパイス（アルコール65%）
+中身のプレハブ＝アマーロ　IGP_PropertyAmaro　初期温度・液量＝20 °C・320 mL　香味・成分＝ハーブ、オレンジピール（アルコール26%）
+中身のプレハブ＝シードル　IGP_PropertyAppleCider　初期温度・液量＝20 °C・320 mL　香味・成分＝りんご、炭酸（アルコール5.5%）
+中身のプレハブ＝りんごジュース　IGP_PropertyAppleJuice　初期温度・液量＝20 °C・320 mL　香味・成分＝りんご
+中身のプレハブ＝アロマチックビターズ　IGP_PropertyAromaticBitters　初期温度・液量＝20 °C・200 mL　香味・成分＝スパイス（アルコール45%）
+中身のプレハブ＝ドライビール　IGP_PropertyBeerDry　初期温度・液量＝0 °C・320 mL　香味・成分＝炭酸、ホップ、麦芽（アルコール5.5%）
+中身のプレハブ＝IPA　IGP_PropertyBeerIPA　初期温度・液量＝0 °C・320 mL　香味・成分＝炭酸、ホップ、麦芽（アルコール6.5%）
+中身のプレハブ＝黒ビール　IGP_PropertyBeerKuro　初期温度・液量＝0 °C・320 mL　香味・成分＝炭酸、ホップ、麦芽（アルコール8%）
+中身のプレハブ＝生ビール　IGP_PropertyBeerNama　初期温度・液量＝0 °C・320 mL　香味・成分＝炭酸、ホップ、麦芽（アルコール5%）
+中身のプレハブ＝ベリーリキュール　IGP_PropertyBerryLiqueur　初期温度・液量＝20 °C・320 mL　香味・成分＝ミックスベリー（アルコール17%）
+中身のプレハブ＝ビターアペリティフ　IGP_PropertyBitterAperitif　初期温度・液量＝20 °C・200 mL　香味・成分＝オレンジ（アルコール25%）
+中身のプレハブ＝紅茶　IGP_PropertyBlackTea　初期温度・液量＝60 °C・320 mL　香味・成分＝紅茶、カフェイン
+中身のプレハブ＝ブルーキュラソー　IGP_PropertyBlueCuracao　初期温度・液量＝0 °C・320 mL　香味・成分＝オレンジ（アルコール21%）
+中身のプレハブ＝ブランデー　IGP_PropertyBrandy　初期温度・液量＝20 °C・200 mL　香味・成分＝ブドウ（アルコール40%）
+中身のプレハブ＝チェリー果汁　IGP_PropertyCherryJuice　初期温度・液量＝20 °C・200 mL　香味・成分＝さくらんぼ、果肉
+中身のプレハブ＝ココナッツミルク　IGP_PropertyCoconutMilk　初期温度・液量＝8 °C・320 mL　香味・成分＝ココナッツ
+中身のプレハブ＝コーヒー　IGP_PropertyCoffee　初期温度・液量＝20 °C・200 mL　香味・成分＝コーヒー、カフェイン
+中身のプレハブ＝コーヒーリキュール　IGP_PropertyCoffeeLiqueur　初期温度・液量＝20 °C・200 mL　香味・成分＝コーヒー、カフェイン（アルコール20%）
+中身のプレハブ＝コーラ　IGP_PropertyCola　初期温度・液量＝8 °C・320 mL　香味・成分＝スパイス、カフェイン、炭酸
+中身のプレハブ＝クランベリージュース　IGP_PropertyCranberryJuice　初期温度・液量＝20 °C・320 mL　香味・成分＝クランベリー
+中身のプレハブ＝クリーム　IGP_PropertyCream　初期温度・液量＝8 °C・320 mL　香味・成分＝ミルク
+中身のプレハブ＝クリームリキュール　IGP_PropertyCreamLiqueur　初期温度・液量＝8 °C・320 mL　香味・成分＝ミルク、ココア（アルコール17%）
+中身のプレハブ＝辛口の酒精強化白ワイン　IGP_PropertyDryFortifiedWhiteWine　初期温度・液量＝20 °C・320 mL　香味・成分＝ブドウ、樽（アルコール15%）
+中身のプレハブ＝ドライベルモット　IGP_PropertyDryVermouth　初期温度・液量＝5 °C・200 mL　香味・成分＝ニガヨモギ（アルコール18%）
+中身のプレハブ＝卵白　IGP_PropertyEggWhite　初期温度・液量＝8 °C・320 mL　香味・成分＝卵
+中身のプレハブ＝卵黄　IGP_PropertyEggYolk　初期温度・液量＝8 °C・320 mL　香味・成分＝卵
+中身のプレハブ＝エナジードリンク　IGP_PropertyEnergyDrink　初期温度・液量＝8 °C・320 mL　香味・成分＝パイナップル、さくらんぼ、カフェイン、炭酸
+中身のプレハブ＝ファレルナム　IGP_PropertyFalernum　初期温度・液量＝20 °C・320 mL　香味・成分＝ライムピール、アーモンド、しょうが、スパイス（アルコール11%）
+中身のプレハブ＝ジン　IGP_PropertyGin　初期温度・液量＝20 °C・200 mL　香味・成分＝ジュニパー（アルコール40%）
+中身のプレハブ＝ジンジャーエール　IGP_PropertyGingerAle　初期温度・液量＝8 °C・160 mL　香味・成分＝しょうが、炭酸
+中身のプレハブ＝しょうが汁　IGP_PropertyGingerJuice　初期温度・液量＝20 °C・320 mL　香味・成分＝しょうが
+中身のプレハブ＝グレープフルーツピール　IGP_PropertyGrapefruitPeelEssence　初期温度・液量＝20 °C・320 mL　香味・成分＝グレープフルーツピール
+中身のプレハブ＝緑茶　IGP_PropertyGreenTea　初期温度・液量＝60 °C・320 mL　香味・成分＝緑茶、カフェイン
+中身のプレハブ＝グレナデンシロップ　IGP_PropertyGrenadine　初期温度・液量＝20 °C・200 mL　香味・成分＝ザクロ
+中身のプレハブ＝ハーブリキュール　IGP_PropertyHerbalLiqueur　初期温度・液量＝20 °C・200 mL　香味・成分＝ハーブ（アルコール40%）
+中身のプレハブ＝はちみつシロップ　IGP_PropertyHoneySyrup　初期温度・液量＝20 °C・200 mL　香味・成分＝はちみつ
+中身のプレハブ＝レモン果汁　IGP_PropertyLemon　初期温度・液量＝25 °C・200 mL　香味・成分＝レモン
+中身のプレハブ＝レモンピール　IGP_PropertyLemonPeelEssence　初期温度・液量＝20 °C・320 mL　香味・成分＝レモンピール
+中身のプレハブ＝果肉入りレモン果汁　IGP_PropertyLemonPulpJuice　初期温度・液量＝20 °C・200 mL　香味・成分＝レモン、果肉
+中身のプレハブ＝ライム果汁　IGP_PropertyLimeJuice　初期温度・液量＝5 °C・200 mL　香味・成分＝ライム
+中身のプレハブ＝ライムピール　IGP_PropertyLimePeelEssence　初期温度・液量＝20 °C・320 mL　香味・成分＝ライムピール
+中身のプレハブ＝ラブポーション　IGP_PropertyLovePotion　初期温度・液量＝20 °C・320 mL　香味・成分＝ラブ
+中身のプレハブ＝ライチリキュール　IGP_PropertyLycheeLiqueur　初期温度・液量＝20 °C・320 mL　香味・成分＝ライチ（アルコール18%）
+中身のプレハブ＝マラスキーノリキュール　IGP_PropertyMaraschinoLiqueur　初期温度・液量＝20 °C・320 mL　香味・成分＝さくらんぼ、アーモンド（アルコール30%）
+中身のプレハブ＝メロンリキュール　IGP_PropertyMelonLiqueur　初期温度・液量＝0 °C・320 mL　香味・成分＝メロン（アルコール25%）
+中身のプレハブ＝牛乳　IGP_PropertyMilk　初期温度・液量＝10 °C・170 mL　香味・成分＝ミルク
+中身のプレハブ＝ミント液　IGP_PropertyMintJuice　初期温度・液量＝20 °C・200 mL　香味・成分＝ミント
+中身のプレハブ＝オレンジビターズ　IGP_PropertyOrangeBitters　初期温度・液量＝20 °C・200 mL　香味・成分＝オレンジピール（アルコール45%）
+中身のプレハブ＝オレンジの花のエッセンス　IGP_PropertyOrangeBlossomEssence　初期温度・液量＝20 °C・320 mL　香味・成分＝オレンジピール
+中身のプレハブ＝オレンジジュース　IGP_PropertyOrangeJuice　初期温度・液量＝10 °C・160 mL　香味・成分＝オレンジ
+中身のプレハブ＝オレンジリキュール　IGP_PropertyOrangeLiqueur　初期温度・液量＝20 °C・200 mL　香味・成分＝オレンジ（アルコール40%）
+中身のプレハブ＝オレンジピール　IGP_PropertyOrangePeelEssence　初期温度・液量＝20 °C・320 mL　香味・成分＝オレンジピール
+中身のプレハブ＝果肉入りオレンジ果汁　IGP_PropertyOrangePulpJuice　初期温度・液量＝20 °C・200 mL　香味・成分＝オレンジ、果肉
+中身のプレハブ＝オルジャーシロップ　IGP_PropertyOrgeat　初期温度・液量＝20 °C・320 mL　香味・成分＝アーモンド
+中身のプレハブ＝パッションフルーツシロップ　IGP_PropertyPassionFruitSyrup　初期温度・液量＝20 °C・320 mL　香味・成分＝パッションフルーツ
+中身のプレハブ＝ピーチリキュール　IGP_PropertyPeachLiqueur　初期温度・液量＝20 °C・320 mL　香味・成分＝桃（アルコール18%）
+中身のプレハブ＝パイナップルジュース　IGP_PropertyPineappleJuice　初期温度・液量＝5 °C・200 mL　香味・成分＝パイナップル
+中身のプレハブ＝ピンクグレープフルーツ果汁　IGP_PropertyPinkGrapefruitJuice　初期温度・液量＝20 °C・200 mL　香味・成分＝グレープフルーツ、果肉
+中身のプレハブ＝ラズベリーシロップ　IGP_PropertyRaspberrySyrup　初期温度・液量＝20 °C・320 mL　香味・成分＝ミックスベリー
+中身のプレハブ＝赤いビターリキュール　IGP_PropertyRedBitterLiqueur　初期温度・液量＝0 °C・320 mL　香味・成分＝コリアンダー、キャラウェイシード（アルコール20%）
+中身のプレハブ＝赤ワイン　IGP_PropertyRedWine　初期温度・液量＝17 °C・320 mL　香味・成分＝ブドウ、ミックスベリー、樽（アルコール12.5%）
+中身のプレハブ＝バラのエッセンス　IGP_PropertyRoseEssence　初期温度・液量＝20 °C・320 mL　香味・成分＝バラ
+中身のプレハブ＝シュガーシロップ　IGP_PropertySimpleSyrup　初期温度・液量＝20 °C・200 mL　香味・成分＝砂糖の甘味
+中身のプレハブ＝スローリキュール　IGP_PropertySloeLiqueur　初期温度・液量＝20 °C・320 mL　香味・成分＝スローベリー（アルコール25%）
+中身のプレハブ＝炭酸水　IGP_PropertySparklingWater　初期温度・液量＝10 °C・160 mL　香味・成分＝炭酸
+中身のプレハブ＝スパークリングワイン　IGP_PropertySparklingWine　初期温度・液量＝5 °C・200 mL　香味・成分＝ブドウ、炭酸（アルコール12%）
+中身のプレハブ＝スパイスのエッセンス　IGP_PropertySpiceEssence　初期温度・液量＝20 °C・320 mL　香味・成分＝スパイス
+中身のプレハブ＝いちご果汁　IGP_PropertyStrawberryJuice　初期温度・液量＝20 °C・200 mL　香味・成分＝いちご、果肉
+中身のプレハブ＝甘口の酒精強化赤ワイン　IGP_PropertySweetFortifiedRedWine　初期温度・液量＝20 °C・320 mL　香味・成分＝ブドウ、樽（アルコール20%）
+中身のプレハブ＝スイートベルモット　IGP_PropertySweetVermouth　初期温度・液量＝5 °C・200 mL　香味・成分＝ニガヨモギ（アルコール16%）
+中身のプレハブ＝テキーラ　IGP_PropertyTequila　初期温度・液量＝20 °C・200 mL　香味・成分＝アガベ（アルコール40%）
+中身のプレハブ＝ウォッカ　IGP_PropertyVodka　初期温度・液量＝20 °C・200 mL　香味・成分＝アルコール（アルコール40%）
+中身のプレハブ＝水　IGP_PropertyWater　初期温度・液量＝0 °C・1000 mL　香味・成分＝味や香りを加えずに冷やし、薄める
+中身のプレハブ＝ウイスキー　IGP_PropertyWhiskey　初期温度・液量＝20 °C・200 mL　香味・成分＝樽（アルコール40%）
+中身のプレハブ＝ホワイトラム　IGP_PropertyWhiteRum　初期温度・液量＝20 °C・200 mL　香味・成分＝サトウキビ（アルコール40%）
+中身のプレハブ＝白ワイン　IGP_PropertyWhiteWine　初期温度・液量＝10 °C・320 mL　香味・成分＝ブドウ、りんご（アルコール12.5%）
+中身のプレハブ＝全卵　IGP_PropertyWholeEgg　初期温度・液量＝8 °C・320 mL　香味・成分＝卵
 
 液量と注ぎ足し　ビール用の中身4種は使った分だけ液量が減り、ほかの飲み物を受けて味が変わります。コーラ・エナジードリンクの中身は液量が減り、味は固定です。チェリー・ピンクグレープフルーツ・いちご・果肉入りレモン・果肉入りオレンジ・ミントは、ペストルで素材をつぶしたときに移す液の設定です。移る量は素材ごとに決まり、表の初期量とは別です。
 
@@ -1710,16 +1710,16 @@ _Parts/Property/
 
 _Parts/Flavor/
 
-分類＝口当たり・演出　プレハブと、配布時に設定されている成分＝DrinkFlavorAlcohol（アルコール）　DrinkFlavorCaffeine（カフェイン）　DrinkFlavorSparkling（炭酸）　DrinkFlavorPulp（果肉）　DrinkFlavorMellow（まろやかさ）
-分類＝柑橘　プレハブと、配布時に設定されている成分＝DrinkFlavorLemon（レモン）　DrinkFlavorLime（ライム）　DrinkFlavorOrange（オレンジ）　DrinkFlavorGrapefruit（グレープフルーツ）　DrinkFlavorBitterOrange（ビターオレンジ）
-分類＝皮・花　プレハブと、配布時に設定されている成分＝DrinkFlavorCitrusPeel（シトラスピール）　DrinkFlavorLemonPeel（レモンピール）　DrinkFlavorLimePeel（ライムピール）　DrinkFlavorOrangePeel（オレンジピール）　DrinkFlavorGrapefruitPeel（グレープフルーツ皮）　DrinkFlavorOrangeBlossom（オレンジピール）　DrinkFlavorSakura（桜）　DrinkFlavorRose（バラ）
-分類＝果物　プレハブと、配布時に設定されている成分＝DrinkFlavorApple（りんご）　DrinkFlavorCider（りんご）　DrinkFlavorGrape（ブドウ）　DrinkFlavorWine（ワイン）　DrinkFlavorPeach（桃）　DrinkFlavorCherry（さくらんぼ）　DrinkFlavorMelon（メロン）
-分類＝ベリー類　プレハブと、配布時に設定されている成分＝DrinkFlavorBerry（ミックスベリー）　DrinkFlavorCranberry（クランベリー）　DrinkFlavorRaspberry（ミックスベリー）　DrinkFlavorSloe（スローベリー）　DrinkFlavorStrawberry（いちご）
-分類＝熱帯果実など　プレハブと、配布時に設定されている成分＝DrinkFlavorLychee（ライチ）　DrinkFlavorPassionFruit（パッションフルーツ）　DrinkFlavorPineapple（パイナップル）　DrinkFlavorPomegranate（ザクロ）　DrinkFlavorCoconut（ココナッツ）
-分類＝茶・乳製品など　プレハブと、配布時に設定されている成分＝DrinkFlavorBlackTea（紅茶）　DrinkFlavorGreenTea（緑茶）　DrinkFlavorCoffee（コーヒー）　DrinkFlavorCocoa（ココア）　DrinkFlavorMilk（ミルク）　DrinkFlavorCream（ミルク）　DrinkFlavorEgg（卵）
-分類＝香草・スパイス　プレハブと、配布時に設定されている成分＝DrinkFlavorHerb（ハーブ）　DrinkFlavorMint（ミント）　DrinkFlavorJuniper（ジュニパー）　DrinkFlavorWormwood（ニガヨモギ）　DrinkFlavorGinger（しょうが）　DrinkFlavorCinnamon（シナモン）　DrinkFlavorSpice（スパイス）　DrinkFlavorNutmeg（ナツメグ）　DrinkFlavorCoriander（コリアンダー）　DrinkFlavorCarawaySeed（キャラウェイシード）
-分類＝酒の原料・樽など　プレハブと、配布時に設定されている成分＝DrinkFlavorMalt（麦芽）　DrinkFlavorHop（ホップ）　DrinkFlavorAgave（アガベ）　DrinkFlavorSugarcane（サトウキビ）　DrinkFlavorOak（樽）
-分類＝その他の香味　プレハブと、配布時に設定されている成分＝DrinkFlavorAlmond（アーモンド）　DrinkFlavorHoney（はちみつ）　DrinkFlavorRoasted（香ばしさ）　DrinkFlavorLove（ラブ）
+分類＝口当たり・演出　プレハブと、配布時に設定されている成分＝IGP_DrinkFlavorAlcohol（アルコール）　IGP_DrinkFlavorCaffeine（カフェイン）　IGP_DrinkFlavorSparkling（炭酸）　IGP_DrinkFlavorPulp（果肉）　IGP_DrinkFlavorMellow（まろやかさ）
+分類＝柑橘　プレハブと、配布時に設定されている成分＝IGP_DrinkFlavorLemon（レモン）　IGP_DrinkFlavorLime（ライム）　IGP_DrinkFlavorOrange（オレンジ）　IGP_DrinkFlavorGrapefruit（グレープフルーツ）　IGP_DrinkFlavorBitterOrange（ビターオレンジ）
+分類＝皮・花　プレハブと、配布時に設定されている成分＝IGP_DrinkFlavorCitrusPeel（シトラスピール）　IGP_DrinkFlavorLemonPeel（レモンピール）　IGP_DrinkFlavorLimePeel（ライムピール）　IGP_DrinkFlavorOrangePeel（オレンジピール）　IGP_DrinkFlavorGrapefruitPeel（グレープフルーツ皮）　IGP_DrinkFlavorOrangeBlossom（オレンジピール）　IGP_DrinkFlavorSakura（桜）　IGP_DrinkFlavorRose（バラ）
+分類＝果物　プレハブと、配布時に設定されている成分＝IGP_DrinkFlavorApple（りんご）　IGP_DrinkFlavorCider（りんご）　IGP_DrinkFlavorGrape（ブドウ）　IGP_DrinkFlavorWine（ワイン）　IGP_DrinkFlavorPeach（桃）　IGP_DrinkFlavorCherry（さくらんぼ）　IGP_DrinkFlavorMelon（メロン）
+分類＝ベリー類　プレハブと、配布時に設定されている成分＝IGP_DrinkFlavorBerry（ミックスベリー）　IGP_DrinkFlavorCranberry（クランベリー）　IGP_DrinkFlavorRaspberry（ミックスベリー）　IGP_DrinkFlavorSloe（スローベリー）　IGP_DrinkFlavorStrawberry（いちご）
+分類＝熱帯果実など　プレハブと、配布時に設定されている成分＝IGP_DrinkFlavorLychee（ライチ）　IGP_DrinkFlavorPassionFruit（パッションフルーツ）　IGP_DrinkFlavorPineapple（パイナップル）　IGP_DrinkFlavorPomegranate（ザクロ）　IGP_DrinkFlavorCoconut（ココナッツ）
+分類＝茶・乳製品など　プレハブと、配布時に設定されている成分＝IGP_DrinkFlavorBlackTea（紅茶）　IGP_DrinkFlavorGreenTea（緑茶）　IGP_DrinkFlavorCoffee（コーヒー）　IGP_DrinkFlavorCocoa（ココア）　IGP_DrinkFlavorMilk（ミルク）　IGP_DrinkFlavorCream（ミルク）　IGP_DrinkFlavorEgg（卵）
+分類＝香草・スパイス　プレハブと、配布時に設定されている成分＝IGP_DrinkFlavorHerb（ハーブ）　IGP_DrinkFlavorMint（ミント）　IGP_DrinkFlavorJuniper（ジュニパー）　IGP_DrinkFlavorWormwood（ニガヨモギ）　IGP_DrinkFlavorGinger（しょうが）　IGP_DrinkFlavorCinnamon（シナモン）　IGP_DrinkFlavorSpice（スパイス）　IGP_DrinkFlavorNutmeg（ナツメグ）　IGP_DrinkFlavorCoriander（コリアンダー）　IGP_DrinkFlavorCarawaySeed（キャラウェイシード）
+分類＝酒の原料・樽など　プレハブと、配布時に設定されている成分＝IGP_DrinkFlavorMalt（麦芽）　IGP_DrinkFlavorHop（ホップ）　IGP_DrinkFlavorAgave（アガベ）　IGP_DrinkFlavorSugarcane（サトウキビ）　IGP_DrinkFlavorOak（樽）
+分類＝その他の香味　プレハブと、配布時に設定されている成分＝IGP_DrinkFlavorAlmond（アーモンド）　IGP_DrinkFlavorHoney（はちみつ）　IGP_DrinkFlavorRoasted（香ばしさ）　IGP_DrinkFlavorLove（ラブ）
 
 中身に組み込む香味成分です。果実や香草の成分は香りを表し、甘味・酸味・苦味などは中身側の値で調整します。Alcohol は度数と揮発、Sparkling は炭酸の泡、Pulp は潰した果物の粒、Mellow はシェイクで増える口当たりにも関わります。
 
@@ -1736,19 +1736,19 @@ _Parts/SurfacePatterns/
 
 液体や器の表面に表示する模様のプリセットです。作者が用意した模様スプレーを対応する器へ40 cm以内から向けて使うと、霧と音とともに模様が付きます。固定ボタンに割り当てた場合はボタンで付けられます。器は模様を最大4個まで保持します。
 
-模様を試すには PatternGlass と好きな柄のスプレーをシーンに置きます。PatternGlass は容量200 mLで、最初からコーヒー色の液が140 mL入っています。PatternCream は手に取ってグラスに浮かべるクリームです。温かい飲み物に入れても溶けず、液面と一緒にクリームの上にも柄が映ります。
+模様を試すには IGP_PatternGlass と好きな柄のスプレーをシーンに置きます。IGP_PatternGlass は容量200 mLで、最初からコーヒー色の液が140 mL入っています。IGP_PatternCream は手に取ってグラスに浮かべるクリームです。温かい飲み物に入れても溶けず、液面と一緒にクリームの上にも柄が映ります。
 
-プレハブ＝PatternSpray0　噴き付ける模様＝ラテアートのハート　模様が加える味＝甘味
-プレハブ＝PatternSpray1　噴き付ける模様＝フルーツソース　模様が加える味＝甘味・酸味
-プレハブ＝PatternSpray2　噴き付ける模様＝チョコソース　模様が加える味＝甘味・苦味
-プレハブ＝PatternSpray3　噴き付ける模様＝ビターズの星　模様が加える味＝苦味・甘味
-プレハブ＝PatternSpray4　噴き付ける模様＝コーヒーの三日月　模様が加える味＝苦味
-プレハブ＝PatternSpray5　噴き付ける模様＝バタフライピーの雪の結晶　模様が加える味＝追加の味なし
-プレハブ＝PatternSpray6　噴き付ける模様＝ビターズのコウモリ　模様が加える味＝苦味・甘味
-プレハブ＝PatternSpray7　噴き付ける模様＝ビターズの Cheers　模様が加える味＝苦味・甘味
-プレハブ＝PatternSpray8　噴き付ける模様＝コーヒーの音符　模様が加える味＝苦味
-プレハブ＝PatternSpray9　噴き付ける模様＝カラーチョコスプレー　模様が加える味＝甘味
-プレハブ＝PatternSpray10　噴き付ける模様＝食用ラメ　模様が加える味＝追加の味なし
+プレハブ＝IGP_PatternSpray0　噴き付ける模様＝ラテアートのハート　模様が加える味＝甘味
+プレハブ＝IGP_PatternSpray1　噴き付ける模様＝フルーツソース　模様が加える味＝甘味・酸味
+プレハブ＝IGP_PatternSpray2　噴き付ける模様＝チョコソース　模様が加える味＝甘味・苦味
+プレハブ＝IGP_PatternSpray3　噴き付ける模様＝ビターズの星　模様が加える味＝苦味・甘味
+プレハブ＝IGP_PatternSpray4　噴き付ける模様＝コーヒーの三日月　模様が加える味＝苦味
+プレハブ＝IGP_PatternSpray5　噴き付ける模様＝バタフライピーの雪の結晶　模様が加える味＝追加の味なし
+プレハブ＝IGP_PatternSpray6　噴き付ける模様＝ビターズのコウモリ　模様が加える味＝苦味・甘味
+プレハブ＝IGP_PatternSpray7　噴き付ける模様＝ビターズの Cheers　模様が加える味＝苦味・甘味
+プレハブ＝IGP_PatternSpray8　噴き付ける模様＝コーヒーの音符　模様が加える味＝苦味
+プレハブ＝IGP_PatternSpray9　噴き付ける模様＝カラーチョコスプレー　模様が加える味＝甘味
+プレハブ＝IGP_PatternSpray10　噴き付ける模様＝食用ラメ　模様が加える味＝追加の味なし
 
 標準のスプレーは、正面の範囲内で最も近い対応器の中央に、使った人から読める向きで柄を付けます。ふたを閉じた器はふたを開けて使います。すでに柄が4個あるところへ吹き付けると、最も古い柄が消えて新しい柄が加わります。飲むと、そのとき表面にあった柄が消え、柄に設定した味が飲み物と一緒に口に残ります。ストローを使っても表面の柄を取り込みます。器をリスポーンさせると、模様はワールド作者が器に設定した初期状態に戻ります。
 
@@ -1762,171 +1762,172 @@ _Parts/PowderSystem/GeneratedGlasses/
 
 どの器も初めは空です。下表はこのフォルダーの器の容量です。Glasses フォルダーにある同じ形の完成品とは容量が異なります。
 
-縁取り用プレハブ＝PowderCocktailGlass　形＝カクテルグラス　容量＝157 mL
-縁取り用プレハブ＝PowderCoupeGlass　形＝クープ　容量＝160 mL
-縁取り用プレハブ＝PowderFluteGlass　形＝フルート　容量＝208 mL
-縁取り用プレハブ＝PowderRocksGlass　形＝ロックグラス　容量＝302 mL
-縁取り用プレハブ＝PowderSakeDish　形＝平盃　容量＝64 mL
-縁取り用プレハブ＝PowderTumblerGlass　形＝タンブラー　容量＝387 mL
-縁取り用プレハブ＝PowderWineGlass　形＝ワイングラス　容量＝433 mL
+縁取り用プレハブ＝IGP_PowderCocktailGlass　形＝カクテルグラス　容量＝157 mL
+縁取り用プレハブ＝IGP_PowderCoupeGlass　形＝クープ　容量＝160 mL
+縁取り用プレハブ＝IGP_PowderFluteGlass　形＝フルート　容量＝208 mL
+縁取り用プレハブ＝IGP_PowderRocksGlass　形＝ロックグラス　容量＝302 mL
+縁取り用プレハブ＝IGP_PowderSakeDish　形＝平盃　容量＝64 mL
+縁取り用プレハブ＝IGP_PowderTumblerGlass　形＝タンブラー　容量＝387 mL
+縁取り用プレハブ＝IGP_PowderWineGlass　形＝ワイングラス　容量＝433 mL
 
 ■ 器に組み込む演出・操作・返却用の部品
 
-_Parts/PowderSystem/　PowderEmitEffecter
+_Parts/PowderSystem/　IGP_PowderEmitEffecter
 
 振り出し容器から粉が落ちるときに粒を表示する部品です。何の粉がどの量だけ入るかは、振り出した容器と受ける器で決まります。
 
-_Parts/　PowderShakerBase
+_Parts/　IGP_PowderShakerBase
 
 粉穴の向きと振る動きを判定する共通の容器です。ワールドに塩・砂糖・香辛料を置くときは、同じフォルダーにある素材名の付いた完成品を選びます。
 
-_Parts/　FloatingIce · FloatingIceCubes · FloatingCrushedIce
+_Parts/　IGP_FloatingIce · IGP_FloatingIceCubes · IGP_FloatingCrushedIce
 
 各バケツに入る丸氷・角氷・クラッシュアイスです。グラスへ移すと液面に浮き、飲み物の温度に応じて溶け、体積が小さくなります。
 
-_Parts/　GlassOnTheRock
+_Parts/　IGP_GlassOnTheRock
 
-背の低い広口グラスを構成する器部品です。ワールドに飲み物を受ける完成品を置くときは Glasses/GlassRocks を使います。
+背の低い広口グラスを構成する器部品です。ワールドに飲み物を受ける完成品を置くときは Glasses/IGP_GlassRocks を使います。
 
-_Parts/BasicPrefab/　DrinkPickup · DrinkController · DrinkFixing
+_Parts/BasicPrefab/　IGP_DrinkPickup · IGP_DrinkController · IGP_DrinkFixing
 
-DrinkPickup は持つ・使う・放す操作と状態、DrinkController は飲む・注ぐ・混合などの液体処理、DrinkFixing は固定サーバーの時間式・定量式の吐出を担当します。これらは完成品の中に設定されています。
+IGP_DrinkPickup は持つ・使う・放す操作と状態、IGP_DrinkController は飲む・注ぐ・混合などの液体処理、IGP_DrinkFixing は固定サーバーの時間式・定量式の吐出を担当します。これらは完成品の中に設定されています。
 
-_Parts/BasicPrefab/　DesktopPourGuide · FloatingItemDesktopGuide
+_Parts/BasicPrefab/　IGP_DesktopPourGuide · IGP_FloatingItemDesktopGuide
 
-DesktopPourGuide は注ぐ器の開口部や操作内容を表示します。FloatingItemDesktopGuide は氷や飾りを置ける場所を示し、器内と縁を目印で区別します。対象の道具をデスクトップで持つと使用されます。
+IGP_DesktopPourGuide は注ぐ器の開口部や操作内容を表示します。IGP_FloatingItemDesktopGuide は氷や飾りを置ける場所を示し、器内と縁を目印で区別します。対象の道具をデスクトップで持つと使用されます。
 
-_Parts/BasicPrefab/　EmitDirectionPlacer · LiquidVolumePlacer
+_Parts/BasicPrefab/　IGP_EmitDirectionPlacer · IGP_LiquidVolumePlacer
 
-EmitDirectionPlacer は Unity の編集時に注ぎ口の位置と向きを合わせます。固定式では噴出の強さと太さも設定できます。LiquidVolumePlacer は旧プレハブとの互換用です。現在の器の寸法はコンテナ作成ツールで指定します。
+IGP_EmitDirectionPlacer は Unity の編集時に注ぎ口の位置と向きを合わせます。固定式では噴出の強さと太さも設定できます。IGP_LiquidVolumePlacer は旧プレハブとの互換用です。現在の器の寸法はコンテナ作成ツールで指定します。
 
-_Parts/BasicPrefab/　OralTasteEffecter
+_Parts/BasicPrefab/　IGP_OralTasteEffecter
 
 飲み物や食用の飾りを口へ運んだとき、その人に味・香りを表示する部品です。対応する器内で使われ、個人の口に残った味は味センサーでも確認できます。
 
-_Parts/BasicPrefab/　RespawnButton · RespawnFeature · RespawnIndicator · RespawnTrashBox
+_Parts/BasicPrefab/　IGP_RespawnButton · IGP_RespawnFeature · IGP_RespawnIndicator · IGP_RespawnTrashBox
 
-RespawnButton は対象の返却予告の開始、RespawnFeature は返却の待ち時間と初期位置への移動、RespawnIndicator は返却前の予告を受け持ちます。RespawnTrashBox は品が投入口に届いたときの音と回収演出に使われます。これらは缶やゴミ箱などに組み込まれています。
+IGP_RespawnButton は対象の返却予告の開始、IGP_RespawnFeature は返却の待ち時間と初期位置への移動、IGP_RespawnIndicator は返却前の予告を受け持ちます。IGP_RespawnTrashBox は品が投入口に届いたときの音と回収演出に使われます。これらは缶やゴミ箱などに組み込まれています。
 
-_Parts/BasicPrefab/　TowerNode
+_Parts/BasicPrefab/　IGP_TowerNode
 
 シャンパンタワーの一つ一つの器です。上段の器からあふれた飲み物が下段の対応する器へ渡るよう、タワー配置ツールが器を並べて組み合わせます。
 
-_Parts/BasicPrefab/　GourmetSticker · GourmetSticker Mono
+_Parts/BasicPrefab/　IGP_GourmetSticker · IGP_GourmetSticker Mono
 
-瓶・タップなどに貼る製品ステッカーです。GourmetSticker はカラー、GourmetSticker Mono は単色で表示します。
+瓶・タップなどに貼る製品ステッカーです。IGP_GourmetSticker はカラー、IGP_GourmetSticker Mono は単色で表示します。
 
 Assets/IriseGourmetPrefabs/Model/　IGP_IceTongsTemp
 
-アイストングの外観を作るモデルです。氷をつかむ判定と操作を備えた完成品は CocktailTools/Ice/IceTongs です。
+アイストングの外観を作るモデルです。氷をつかむ判定と操作を備えた完成品は CocktailTools/Ice/IGP_IceTongs です。
 
 ■ ファイル名が違う場合
 
 左は配布済みβ1、右は同じアセットの整理後の名前です。使用中の Project にある方を選びます。
 
-β1＝BarTools/Jigger　整理後＝CocktailTools/Jigger30_60
-β1＝BarTools/PowderShakers/CinnamonDispenser　整理後＝CocktailTools/PowderShakers/PowderShakerCinnamon
-β1＝BarTools/PowderShakers/CocoaDispenser　整理後＝CocktailTools/PowderShakers/PowderShakerCocoa
-β1＝BarTools/PowderShakers/NutmegDispenser　整理後＝CocktailTools/PowderShakers/PowderShakerNutmeg
-β1＝BarTools/PowderShakers/PowderDispenserBase　整理後＝_Parts/PowderShakerBase
-β1＝BarTools/PowderShakers/SaltDispenser　整理後＝CocktailTools/PowderShakers/PowderShakerSalt
-β1＝BarTools/PowderShakers/SugarDispenser　整理後＝CocktailTools/PowderShakers/PowderShakerSugar
-β1＝BarTools/SaltDish　整理後＝CocktailTools/DishSalt
-β1＝BarTools/SugarDish　整理後＝CocktailTools/DishSugar
-β1＝BarTools/ThreePieceShaker/Body　整理後＝_Parts/ShakerCobbler/Body
-β1＝BarTools/ThreePieceShaker/ThreePieceShaker　整理後＝CocktailTools/ShakerCobbler
-β1＝Extras/DrinkCard/Authored/DrinkCard_Mojito　整理後＝Extras/DrinkCard/Authored/DrinkCardMojito
-β1＝Extras/DrinkCard/Authored/DrinkCard_Shandy　整理後＝Extras/DrinkCard/Authored/DrinkCardShandy
-β1＝Extras/DrinkCard/Authored/DrinkCard_Vodka_Collins　整理後＝Extras/DrinkCard/Authored/DrinkCardVodkaCollins
-β1＝Extras/TemperaturePlate/CoolPlate　整理後＝Extras/TemperaturePlate/PlateCool
-β1＝Extras/TemperaturePlate/HeatPlate　整理後＝Extras/TemperaturePlate/PlateHeat
-β1＝Fruits/Garnish/Cherry_Visual　整理後＝_Parts/Garnish/Cherry_Visual
-β1＝Fruits/Garnish/LemonHalfSlice_Visual　整理後＝_Parts/Garnish/LemonHalfSlice_Visual
-β1＝Fruits/Garnish/LemonSlice_Visual　整理後＝_Parts/Garnish/LemonSlice_Visual
-β1＝Fruits/Garnish/MintSprig_Visual　整理後＝_Parts/Garnish/MintSprig_Visual
-β1＝Fruits/Garnish/OrangeHalfSlice_Visual　整理後＝_Parts/Garnish/OrangeHalfSlice_Visual
-β1＝Fruits/Garnish/OrangeSlice_Visual　整理後＝_Parts/Garnish/OrangeSlice_Visual
-β1＝Fruits/Garnish/PineappleSlice_Visual　整理後＝_Parts/Garnish/PineappleSlice_Visual
-β1＝Fruits/Garnish/PinkGrapefruitHalfSlice_Visual　整理後＝_Parts/Garnish/PinkGrapefruitHalfSlice_Visual
-β1＝Fruits/Garnish/PinkGrapefruitSlice_Visual　整理後＝_Parts/Garnish/PinkGrapefruitSlice_Visual
-β1＝Fruits/Garnish/SoftServe_Visual　整理後＝_Parts/Garnish/SoftServe_Visual
-β1＝Fruits/Garnish/StrawberryHalf_Visual　整理後＝_Parts/Garnish/StrawberryHalf_Visual
-β1＝Fruits/Garnish/Strawberry_Visual　整理後＝_Parts/Garnish/Strawberry_Visual
-β1＝Fruits/Garnish/VanillaIceCream_Visual　整理後＝_Parts/Garnish/VanillaIceCream_Visual
-β1＝Ice/CrushedIceBucket　整理後＝CocktailTools/Ice/IceBucketCrushed
-β1＝Ice/IceCubeBucket　整理後＝CocktailTools/Ice/IceBucketCube
+β1＝BarTools/Jigger　整理後＝CocktailTools/IGP_Jigger30_60
+β1＝BarTools/PowderShakers/CinnamonDispenser　整理後＝CocktailTools/PowderShakers/IGP_PowderShakerCinnamon
+β1＝BarTools/PowderShakers/CocoaDispenser　整理後＝CocktailTools/PowderShakers/IGP_PowderShakerCocoa
+β1＝BarTools/PowderShakers/NutmegDispenser　整理後＝CocktailTools/PowderShakers/IGP_PowderShakerNutmeg
+β1＝BarTools/PowderShakers/PowderDispenserBase　整理後＝_Parts/IGP_PowderShakerBase
+β1＝BarTools/PowderShakers/SaltDispenser　整理後＝CocktailTools/PowderShakers/IGP_PowderShakerSalt
+β1＝BarTools/PowderShakers/SugarDispenser　整理後＝CocktailTools/PowderShakers/IGP_PowderShakerSugar
+β1＝BarTools/SaltDish　整理後＝CocktailTools/IGP_DishSalt
+β1＝BarTools/SugarDish　整理後＝CocktailTools/IGP_DishSugar
+β1＝BarTools/ThreePieceShaker/IGP_Body　整理後＝_Parts/ShakerCobbler/IGP_Body
+β1＝BarTools/ThreePieceShaker/ThreePieceShaker　整理後＝CocktailTools/IGP_ShakerCobbler
+β1＝Extras/DrinkCard/Authored/DrinkCard_Mojito　整理後＝Extras/DrinkCard/Authored/IGP_DrinkCardMojito
+β1＝Extras/DrinkCard/Authored/DrinkCard_Shandy　整理後＝Extras/DrinkCard/Authored/IGP_DrinkCardShandy
+β1＝Extras/DrinkCard/Authored/DrinkCard_Vodka_Collins　整理後＝Extras/DrinkCard/Authored/IGP_DrinkCardVodkaCollins
+β1＝Extras/TemperaturePlate/CoolPlate　整理後＝Extras/TemperaturePlate/IGP_PlateCool
+β1＝Extras/TemperaturePlate/HeatPlate　整理後＝Extras/TemperaturePlate/IGP_PlateHeat
+β1＝Fruits/Garnish/IGP_Cherry_Visual　整理後＝_Parts/Garnish/IGP_Cherry_Visual
+β1＝Fruits/Garnish/IGP_LemonHalfSlice_Visual　整理後＝_Parts/Garnish/IGP_LemonHalfSlice_Visual
+β1＝Fruits/Garnish/IGP_LemonSlice_Visual　整理後＝_Parts/Garnish/IGP_LemonSlice_Visual
+β1＝Fruits/Garnish/IGP_MintSprig_Visual　整理後＝_Parts/Garnish/IGP_MintSprig_Visual
+β1＝Fruits/Garnish/IGP_OrangeHalfSlice_Visual　整理後＝_Parts/Garnish/IGP_OrangeHalfSlice_Visual
+β1＝Fruits/Garnish/IGP_OrangeSlice_Visual　整理後＝_Parts/Garnish/IGP_OrangeSlice_Visual
+β1＝Fruits/Garnish/IGP_PineappleSlice_Visual　整理後＝_Parts/Garnish/IGP_PineappleSlice_Visual
+β1＝Fruits/Garnish/IGP_PinkGrapefruitHalfSlice_Visual　整理後＝_Parts/Garnish/IGP_PinkGrapefruitHalfSlice_Visual
+β1＝Fruits/Garnish/IGP_PinkGrapefruitSlice_Visual　整理後＝_Parts/Garnish/IGP_PinkGrapefruitSlice_Visual
+β1＝Fruits/Garnish/IGP_SoftServe_Visual　整理後＝_Parts/Garnish/IGP_SoftServe_Visual
+β1＝Fruits/Garnish/IGP_StrawberryHalf_Visual　整理後＝_Parts/Garnish/IGP_StrawberryHalf_Visual
+β1＝Fruits/Garnish/IGP_Strawberry_Visual　整理後＝_Parts/Garnish/IGP_Strawberry_Visual
+β1＝Fruits/Garnish/IGP_VanillaIceCream_Visual　整理後＝_Parts/Garnish/IGP_VanillaIceCream_Visual
+β1＝Ice/CrushedIceBucket　整理後＝CocktailTools/Ice/IGP_IceBucketCrushed
+β1＝Ice/IceCubeBucket　整理後＝CocktailTools/Ice/IGP_IceBucketCube
 
 【05】 セットの内訳
 
 まず机の天板にコライダーを設定し、セットの底を天板に合わせます。配置した位置がそれぞれの品の戻り先です。壁掛けディスペンサーは背面を壁に合わせます。レシピ本、マット、缶、ゴミ箱は単品でも追加できます。 標準の設置手順
 
-内訳にある FruitTray… には果物が10個ずつ盛ってあります(トレーの隣の「… Items」がその果物です。トレーと一緒に動かしてください)。トレーを単品で置いたときに果物を盛る方法は果物のトレーを参照してください。SetCafe にはトレーとは別にソフトクリームとバニラアイスが配置されており、そのまま使えます。
+内訳にある IGP_FruitTray… には果物が10個ずつ盛ってあります(トレーの隣の「… Items」がその果物です。トレーと一緒に動かしてください)。トレーを単品で置いたときに果物を盛る方法は果物のトレーを参照してください。IGP_SetCafe にはトレーとは別にソフトクリームとバニラアイスが配置されており、そのまま使えます。
 
-セット＝SetBar　用途＝バー　自動返却＝1800秒　本＝1　マット＝1　ゴミ箱＝—
-セット＝SetCafe　用途＝カフェ　自動返却＝1800秒　本＝—　マット＝—　ゴミ箱＝—
-セット＝SetParty　用途＝パーティー　自動返却＝1800秒　本＝—　マット＝—　ゴミ箱＝—
-セット＝SetIzakaya　用途＝居酒屋　自動返却＝60秒　本＝—　マット＝—　ゴミ箱＝樹脂
-セット＝SetHome　用途＝自宅　自動返却＝60秒　本＝1　マット＝—　ゴミ箱＝木製
-セット＝SetGathering　用途＝集会　自動返却＝60秒　本＝—　マット＝—　ゴミ箱＝金属
+セット＝IGP_SetBar　用途＝バー　自動返却＝1800秒　本＝1　マット＝1　ゴミ箱＝—
+セット＝IGP_SetCafe　用途＝カフェ　自動返却＝1800秒　本＝—　マット＝—　ゴミ箱＝—
+セット＝IGP_SetParty　用途＝パーティー　自動返却＝1800秒　本＝—　マット＝—　ゴミ箱＝—
+セット＝IGP_SetIzakaya　用途＝居酒屋　自動返却＝60秒　本＝—　マット＝—　ゴミ箱＝樹脂
+セット＝IGP_SetHome　用途＝自宅　自動返却＝60秒　本＝1　マット＝—　ゴミ箱＝木製
+セット＝IGP_SetGathering　用途＝集会　自動返却＝60秒　本＝—　マット＝—　ゴミ箱＝金属
 
 以下は配布済みβ1の各セットに組み込まれたプレハブです。個数はセット1つ分です。
 
-■ SetBar — バー
+■ IGP_SetBar — バー
 
 炭酸水のタップ、シェーカー2種、材料棚を使う本格的な調製台。
 
-- CocktailTools　BarMat · BarSpoon · CocktailPestle · CocktailStrainer · CocktailTweezers · FireBurner · IceBucketCrushed · IceBucketCube · IceBucketRound · IcePick · IceTongs · Jigger30_45 · Jigger30_60 · PowderShakerSalt · PowderShakerSugar · Shaker · ShakerCobbler · StrawCharcoal · StrawJade · StrawPink · StrawWhite · TeaStrainer
-- Dispensers　TapSparklingWater
-- DrinkSupply　BottleAbsinthe · BottleAmaro · BottleAppleCider · BottleAppleJuice · BottleAromaticBitters · BottleBerryLiqueur · BottleBitterAperitif · BottleBrandy · BottleCoffeeLiqueur · BottleCranberryJuice · BottleCreamLiqueur · BottleDryFortifiedWhiteWine · BottleDryVermouth · BottleFalernum · BottleGin · BottleGingerAle · BottleGrapefruitPeelEssence · BottleGrenadine · BottleHerbalLiqueur · BottleHoneySyrup · BottleLemonPeelEssence · BottleLimeJuice · BottleLimePeelEssence · BottleLovePotion · BottleLycheeLiqueur · BottleMaraschinoLiqueur · BottleOrangeBitters · BottleOrangeBlossomEssence · BottleOrangeLiqueur · BottleOrangePeelEssence · BottleOrgeat · BottlePassionFruitSyrup · BottlePeachLiqueur · BottlePineappleJuice · BottleRaspberrySyrup · BottleRedWine · BottleRoseEssence · BottleSimpleSyrup · BottleSloeLiqueur · BottleSparklingWine · BottleSpiceEssence · BottleSweetFortifiedRedWine · BottleSweetVermouth · BottleTequila · BottleVodka · BottleWhiskey · BottleWhiteRum · PitcherBlackTea · PitcherCoconutMilk · PitcherCoffee · PitcherCream · PitcherEggWhite · PitcherEggYolk · PitcherGingerJuice · PitcherGreenTea · PitcherMilk · PitcherWholeEgg
-- Extras　CocktailNamePlate · DrinkCard × 3 · RecipeBook
-- Garnish　FruitTrayCherry · FruitTrayLemonSlice · FruitTrayLimeSlice · FruitTrayMintSprig · FruitTrayOrangeSlice
-- Glasses　GlassCocktail · GlassCoupe · GlassFlute · GlassRocks × 3 · GlassShot × 2 · GlassTumbler · GlassWine
+- CocktailTools　IGP_BarMat · IGP_BarSpoon · IGP_CocktailPestle · IGP_CocktailStrainer · IGP_CocktailTweezers · IGP_FireBurner · IGP_IceBucketCrushed · IGP_IceBucketCube · IGP_IceBucketRound · IGP_IcePick · IGP_IceTongs · IGP_Jigger30_45 · IGP_Jigger30_60 · IGP_PowderShakerSalt · IGP_PowderShakerSugar · IGP_Shaker · IGP_ShakerCobbler · IGP_StrawCharcoal · IGP_StrawJade · IGP_StrawPink · IGP_StrawWhite · IGP_TeaStrainer
+- Dispensers　IGP_TapSparklingWater
+- DrinkSupply　IGP_BottleAbsinthe · IGP_BottleAmaro · IGP_BottleAppleCider · IGP_BottleAppleJuice · IGP_BottleAromaticBitters · IGP_BottleBerryLiqueur · IGP_BottleBitterAperitif · IGP_BottleBrandy · IGP_BottleCoffeeLiqueur · IGP_BottleCranberryJuice · IGP_BottleCreamLiqueur · IGP_BottleDryFortifiedWhiteWine · IGP_BottleDryVermouth · IGP_BottleFalernum · IGP_BottleGin · IGP_BottleGingerAle · IGP_BottleGrapefruitPeelEssence · IGP_BottleGrenadine · IGP_BottleHerbalLiqueur · IGP_BottleHoneySyrup · IGP_BottleLemonPeelEssence · IGP_BottleLimeJuice · IGP_BottleLimePeelEssence · IGP_BottleLovePotion · IGP_BottleLycheeLiqueur · IGP_BottleMaraschinoLiqueur · IGP_BottleOrangeBitters · IGP_BottleOrangeBlossomEssence · IGP_BottleOrangeLiqueur · IGP_BottleOrangePeelEssence · IGP_BottleOrgeat · IGP_BottlePassionFruitSyrup · IGP_BottlePeachLiqueur · IGP_BottlePineappleJuice · IGP_BottleRaspberrySyrup · IGP_BottleRedWine · IGP_BottleRoseEssence · IGP_BottleSimpleSyrup · IGP_BottleSloeLiqueur · IGP_BottleSparklingWine · IGP_BottleSpiceEssence · IGP_BottleSweetFortifiedRedWine · IGP_BottleSweetVermouth · IGP_BottleTequila · IGP_BottleVodka · IGP_BottleWhiskey · IGP_BottleWhiteRum · IGP_PitcherBlackTea · IGP_PitcherCoconutMilk · IGP_PitcherCoffee · IGP_PitcherCream · IGP_PitcherEggWhite · IGP_PitcherEggYolk · IGP_PitcherGingerJuice · IGP_PitcherGreenTea · IGP_PitcherMilk · IGP_PitcherWholeEgg
+- Extras　IGP_CocktailNamePlate · IGP_DrinkCard × 3 · IGP_RecipeBook
+- Garnish　IGP_FruitTrayCherry · IGP_FruitTrayLemonSlice · IGP_FruitTrayLimeSlice · IGP_FruitTrayMintSprig · IGP_FruitTrayOrangeSlice
+- Glasses　IGP_GlassCocktail · IGP_GlassCoupe · IGP_GlassFlute · IGP_GlassRocks × 3 · IGP_GlassShot × 2 · IGP_GlassTumbler · IGP_GlassWine
 
-■ SetCafe — カフェ
+■ IGP_SetCafe — カフェ
 
-コーヒーなどのピッチャー、果物、アイス、温冷台を使うデザート向け。
+コーヒーなどのピッチャー、果物、アイス、温冷台、ラテアートなどの模様のスプレーを使うデザート向け。
 
-- CocktailTools　IceBucketCube · IceTongs · PowderShakerCinnamon · PowderShakerCocoa · PowderShakerNutmeg · PowderShakerSalt · PowderShakerSugar · StrawCharcoal · StrawCoralSpiral · StrawGrapeSpiral · StrawIvory · StrawJade · StrawLightBlue · StrawMintPinstripe · StrawPink · StrawRaspberrySpiral · StrawSodaSpiral · StrawWhite · StrawYellow
-- DrinkSupply　BottleAppleJuice · BottleCoffeeLiqueur · BottleCranberryJuice · BottleCreamLiqueur · BottleHoneySyrup · BottlePassionFruitSyrup · BottlePeachLiqueur · BottlePineappleJuice · BottleRaspberrySyrup · BottleRedWine · BottleSimpleSyrup · BottleWhiskey · BottleWhiteWine · PitcherBlackTea · PitcherCoffee · PitcherCream · PitcherGreenTea · PitcherMilk · PitcherOrangeJuice · PitcherSparklingWater
-- Extras　DrinkCard × 3 · PlateCool · PlateHeat
-- Garnish　FruitTrayMintSprig · FruitTrayOrangeSlice · FruitTrayStrawberry · SoftServe × 3 · VanillaIceCream × 3
-- Glasses　GlassCup × 3 · GlassTumbler × 3 · GlassWine × 2
+- CocktailTools　IGP_IceBucketCube · IGP_IceTongs · IGP_PowderShakerCinnamon · IGP_PowderShakerCocoa · IGP_PowderShakerNutmeg · IGP_PowderShakerSalt · IGP_PowderShakerSugar · IGP_StrawCharcoal · IGP_StrawCoralSpiral · IGP_StrawGrapeSpiral · IGP_StrawIvory · IGP_StrawJade · IGP_StrawLightBlue · IGP_StrawMintPinstripe · IGP_StrawPink · IGP_StrawRaspberrySpiral · IGP_StrawSodaSpiral · IGP_StrawWhite · IGP_StrawYellow
+- DrinkSupply　IGP_BottleAppleJuice · IGP_BottleCoffeeLiqueur · IGP_BottleCranberryJuice · IGP_BottleCreamLiqueur · IGP_BottleHoneySyrup · IGP_BottlePassionFruitSyrup · IGP_BottlePeachLiqueur · IGP_BottlePineappleJuice · IGP_BottleRaspberrySyrup · IGP_BottleRedWine · IGP_BottleSimpleSyrup · IGP_BottleWhiskey · IGP_BottleWhiteWine · IGP_PitcherBlackTea · IGP_PitcherCoffee · IGP_PitcherCream · IGP_PitcherGreenTea · IGP_PitcherMilk · IGP_PitcherOrangeJuice · IGP_PitcherSparklingWater
+- Extras　IGP_DrinkCard × 3 · IGP_PlateCool · IGP_PlateHeat
+- Garnish　IGP_FruitTrayMintSprig · IGP_FruitTrayOrangeSlice · IGP_FruitTrayStrawberry · IGP_SoftServe × 3 · IGP_VanillaIceCream × 3
+- Glasses　IGP_GlassCup × 3 · IGP_GlassTumbler × 3 · IGP_GlassWine × 2
+- _Parts/IGP_SurfacePatterns　IGP_PatternSpray0 · IGP_PatternSpray2 · IGP_PatternSpray4 · IGP_PatternSpray8 · IGP_PatternSpray9
 
-■ SetParty — パーティー
+■ IGP_SetParty — パーティー
 
 タワーの頂上へ注げる高さと、周囲にグラスを受け渡す空間を確保。
 
-- CocktailTools　IceBucketCube · IceTongs
-- Dispensers　BeerBarrelTap
-- DrinkSupply　BottleAppleJuice · BottleGingerAle · BottleRedWine × 2 · BottleSparklingWine × 2 · BottleWhiteWine × 2 · PitcherOrangeJuice · PitcherSparklingWater
-- Extras　DrinkCard × 3
-- Garnish　FruitTrayCherry · FruitTrayOrangeSlice · FruitTrayPineappleSlice · FruitTrayStrawberry
-- Glasses　ChampagneTower · GlassBeerMug × 6 · GlassTumbler × 6 · GlassWine × 6
+- CocktailTools　IGP_IceBucketCube · IGP_IceTongs
+- Dispensers　IGP_BeerBarrelTap
+- DrinkSupply　IGP_BottleAppleJuice · IGP_BottleGingerAle · IGP_BottleRedWine × 2 · IGP_BottleSparklingWine × 2 · IGP_BottleWhiteWine × 2 · IGP_PitcherOrangeJuice · IGP_PitcherSparklingWater
+- Extras　IGP_DrinkCard × 3
+- Garnish　IGP_FruitTrayCherry · IGP_FruitTrayOrangeSlice · IGP_FruitTrayPineappleSlice · IGP_FruitTrayStrawberry
+- Glasses　IGP_ChampagneTower · IGP_GlassBeerMug × 6 · IGP_GlassTumbler × 6 · IGP_GlassWine × 6
 
-■ SetIzakaya — 居酒屋
+■ IGP_SetIzakaya — 居酒屋
 
 1卓4人分。ビールやハイボールを自分で注ぎ、缶は樹脂の箱へ。
 
-- Cans　CanCola × 2 · CanGingerAle × 2 · CanSparklingWater × 2 · TrashBoxPlastic
-- CocktailTools　IceBucketCube · IceTongs
-- Dispensers　BeerTap
-- DrinkSupply　BottleBeerDry · BottleBeerIPA · BottleBeerKuro · BottleBeerNama · BottleWhiskey · PitcherGreenTea · PitcherOrangeJuice
-- Extras　DrinkCard × 3
-- Garnish　FruitTrayLemonSlice
-- Glasses　GlassBeerMug × 4 · GlassTumbler × 4
+- Cans　IGP_CanCola × 2 · IGP_CanGingerAle × 2 · IGP_CanSparklingWater × 2 · IGP_TrashBoxPlastic
+- CocktailTools　IGP_IceBucketCube · IGP_IceTongs
+- Dispensers　IGP_BeerTap
+- DrinkSupply　IGP_BottleBeerDry · IGP_BottleBeerIPA · IGP_BottleBeerKuro · IGP_BottleBeerNama · IGP_BottleWhiskey · IGP_PitcherGreenTea · IGP_PitcherOrangeJuice
+- Extras　IGP_DrinkCard × 3
+- Garnish　IGP_FruitTrayLemonSlice
+- Glasses　IGP_GlassBeerMug × 4 · IGP_GlassTumbler × 4
 
-■ SetHome — 自宅
+■ IGP_SetHome — 自宅
 
 缶9種、レシピ本、木のゴミ箱があります。材料を並べるならマットを追加。
 
-- Cans　CanAppleCider · CanBeerDry · CanBeerIPA · CanBeerKuro · CanBeerNama × 2 · CanCola × 2 · CanEnergyDrink · CanGingerAle · CanSparklingWater · TrashBoxWood
-- CocktailTools　BarSpoon · IceBucketCube · IceTongs · Jigger30_60 · PowderShakerSalt · PowderShakerSugar · Shaker · StrawCharcoal · StrawJade · StrawPink · StrawWhite
-- DrinkSupply　BottleAppleJuice · BottleBeerDry · BottleBeerIPA · BottleBeerKuro · BottleBeerNama · BottleCranberryJuice · BottleGin · BottleLemonJuice · BottleLiqueurBlue · BottleLiqueurGreen · BottleLiqueurRed · BottlePineappleJuice · BottleRedWine · BottleSimpleSyrup · BottleSparklingWine · BottleTequila · BottleVodka · BottleWhiskey · BottleWhiteRum · BottleWhiteWine · PitcherBlackTea · PitcherCoffee · PitcherGreenTea · PitcherMilk · PitcherOrangeJuice · PitcherSparklingWater
-- Extras　DrinkCard × 3 · PlateCool · PlateHeat · RecipeBook
-- Garnish　FruitTrayLemonSlice · FruitTrayStrawberry
-- Glasses　GlassBeerMug × 4 · GlassCup × 4 · GlassRocks × 2 · GlassTumbler × 4 · GlassWine × 4
+- Cans　IGP_CanAppleCider · IGP_CanBeerDry · IGP_CanBeerIPA · IGP_CanBeerKuro · IGP_CanBeerNama × 2 · IGP_CanCola × 2 · IGP_CanEnergyDrink · IGP_CanGingerAle · IGP_CanSparklingWater · IGP_TrashBoxWood
+- CocktailTools　IGP_BarSpoon · IGP_IceBucketCube · IGP_IceTongs · IGP_Jigger30_60 · IGP_PowderShakerSalt · IGP_PowderShakerSugar · IGP_Shaker · IGP_StrawCharcoal · IGP_StrawJade · IGP_StrawPink · IGP_StrawWhite
+- DrinkSupply　IGP_BottleAppleJuice · IGP_BottleBeerDry · IGP_BottleBeerIPA · IGP_BottleBeerKuro · IGP_BottleBeerNama · IGP_BottleCranberryJuice · IGP_BottleGin · IGP_BottleLemonJuice · IGP_BottleLiqueurBlue · IGP_BottleLiqueurGreen · IGP_BottleLiqueurRed · IGP_BottlePineappleJuice · IGP_BottleRedWine · IGP_BottleSimpleSyrup · IGP_BottleSparklingWine · IGP_BottleTequila · IGP_BottleVodka · IGP_BottleWhiskey · IGP_BottleWhiteRum · IGP_BottleWhiteWine · IGP_PitcherBlackTea · IGP_PitcherCoffee · IGP_PitcherGreenTea · IGP_PitcherMilk · IGP_PitcherOrangeJuice · IGP_PitcherSparklingWater
+- Extras　IGP_DrinkCard × 3 · IGP_PlateCool · IGP_PlateHeat · IGP_RecipeBook
+- Garnish　IGP_FruitTrayLemonSlice · IGP_FruitTrayStrawberry
+- Glasses　IGP_GlassBeerMug × 4 · IGP_GlassCup × 4 · IGP_GlassRocks × 2 · IGP_GlassTumbler × 4 · IGP_GlassWine × 4
 
-■ SetGathering — 集会
+■ IGP_SetGathering — 集会
 
 壁付けディスペンサー8台の内訳は次のとおりです。
 
@@ -1934,11 +1935,11 @@ Assets/IriseGourmetPrefabs/Model/　IGP_IceTongsTemp
 中身＝ウイスキー　手に持ったグラスで受ける量＝45 mL　グラスを置き、手ぶらでレバーを操作したときの吐出量＝45 mL
 中身＝赤ワイン・白ワイン　手に持ったグラスで受ける量＝各120 mL　グラスを置き、手ぶらでレバーを操作したときの吐出量＝各120 mL
 
-- Cans　TrashBoxSteel
-- CocktailTools　IceBucketCube · IceTongs · StrawCharcoal · StrawJade · StrawPink · StrawWhite
-- Dispensers　BeerTap · LiquorDispenser × 8
-- Extras　DrinkCard × 3
-- Glasses　GlassBeerMug × 4 · GlassTumbler × 10 · GlassWine × 4
+- Cans　IGP_TrashBoxSteel
+- CocktailTools　IGP_IceBucketCube · IGP_IceTongs · IGP_StrawCharcoal · IGP_StrawJade · IGP_StrawPink · IGP_StrawWhite
+- Dispensers　IGP_BeerTap · IGP_LiquorDispenser × 8
+- Extras　IGP_DrinkCard × 3
+- Glasses　IGP_GlassBeerMug × 4 · IGP_GlassTumbler × 10 · IGP_GlassWine × 4
 
 【06】 Unity の設定ツール
 
@@ -1950,7 +1951,7 @@ Hierarchy で机を選び、Irise > ワールド配置 > テーブルコライ�
 
 ■ リスポーン設定
 
-Irise > シーン配置物の管理 > リスポーン設定。対象の名前・場所・待ち秒数で一覧を絞ります。行の名前を押すとシーン内の実物を選択できます。缶だけを変更する例では CanCola を検索し、場所が目的の棚か確認してその行の秒数を変えます。行単位の下限は20秒。一括設定のスライダーは20～1800秒で、適用時に表示中の対象の有効・延長・秒数をすべて書き込みます。
+Irise > シーン配置物の管理 > リスポーン設定。対象の名前・場所・待ち秒数で一覧を絞ります。行の名前を押すとシーン内の実物を選択できます。缶だけを変更する例では IGP_CanCola を検索し、場所が目的の棚か確認してその行の秒数を変えます。行単位の下限は20秒。一括設定のスライダーは20～1800秒で、適用時に表示中の対象の有効・延長・秒数をすべて書き込みます。
 
 ■ ワールド配置
 
@@ -2025,7 +2026,7 @@ OKです。詳しくはカクテルデータの利用条件をご覧ください
 
 【08】 配置数・互換性・用語
 
-器や道具の配置数　グラスや道具はそれぞれ Udon で動作します。トレーに果物を並べた場合も、果物ごとに処理されます。ALLInOne で使いたい品を選び、実際のワールドではセットの用途と人数に合わせてグラス・果物・氷の数を決めてください。セットから品を外すときは、完成品ごとに外します。材料を外した分だけ、レシピ本で呼び出せる在庫も減ります。
+器や道具の配置数　グラスや道具はそれぞれ Udon で動作します。トレーに果物を並べた場合も、果物ごとに処理されます。IGP_ALLInOne で使いたい品を選び、実際のワールドではセットの用途と人数に合わせてグラス・果物・氷の数を決めてください。セットから品を外すときは、完成品ごとに外します。材料を外した分だけ、レシピ本で呼び出せる在庫も減ります。
 
 PC と Quest での動作確認　ClientSim で設置を確認したら、Windows の VRChat で2人分の操作と返却を試してください。Quest 単体では Android ビルドを使い、本の文字と液面が両眼で見えるか、道具に手が届くかを確かめます。複数の器や炎が同時に見える場面では描画負荷も確認します。すべての道具を同時に操作したときの動作と実機での負荷は未確認です。標準の設置手順
 
@@ -2119,13 +2120,13 @@ https://uv-license.com/ja/license?utf8=%E2%9C%93&pcu=true&ccu=true&ddw=true&dmd=
 - プレハブの名前を「容器の形 + 中身」に統一
 - グラス、瓶、ピッチャー、缶、バーの道具、果物、ディスペンサーを大幅に追加
 - カクテルの名前の判定（1124種類）、レシピブック、ドリンクカードを追加
-- ALLInOneに各種プレハブの見本を配置
+- IGP_ALLInOneに各種プレハブの見本を配置
 - 果物のバットの果物をトレーあたり10個に変更
 - テーブルコライダー自動設定を追加
 - 机の当たり判定のプレハブ（長方形・円形）を削除。テーブルコライダー自動設定を使ってください
 - 味と香り、温度、炭酸、アルコール、炎、粉、模様などの飲み物の表現を追加
 - Read MeをWebページに変更
-- セットとALLInOneの果物のバットに果物を盛った状態で配置
+- セットとIGP_ALLInOneの果物のバットに果物を盛った状態で配置
 
 ■ α v7
 

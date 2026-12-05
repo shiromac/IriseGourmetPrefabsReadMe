@@ -15,7 +15,7 @@ Unity に **Irise** メニューがまだない方は、[初めての導入・α
 1. Unity の Play を止め、Prefab モードを閉じます。Hierarchy でシーン上の有効な机本体を選びます。複数のカウンターはまとめて選べます。引き出し式の天板には、天板と一緒に動く子オブジェクトを選んでください。
 2. **Irise > ワールド配置 > テーブルコライダー自動設定** を開き、**選択した机を設定（N 台）** を押します。棚板などで高さの候補が複数あるときは、Scene ビューでグラスを置く面を確認し、その面の高さ（ワールド座標、m）と面積（m²）に合う行を選びます。ほかの高さにも物を置く場合は、その面にも同じ設定をします。
 3. 「設定済み。既存の面に置けます。」または「不足していた範囲にコライダーを追加しました。」を確認します。追加した場合、机の子に **Table Surface Collider** ができます。シーンを保存します。
-4. Project の **Assets/IriseGourmetPrefabs/Prefab/Glasses/GlassRocks.prefab** を天板に立てます。Play してグラスを拾い、中央、端、天板の継ぎ目で手放します。底が見た目の天板に接し、沈んだり浮いたりしなければ次へ進みます。
+4. Project の **Assets/IriseGourmetPrefabs/Prefab/Glasses/IGP_GlassRocks.prefab** を天板に立てます。Play してグラスを拾い、中央、端、天板の継ぎ目で手放します。底が見た目の天板に接し、沈んだり浮いたりしなければ次へ進みます。
 
 ![Hierarchy で机を1台選んだ状態。選択数を確認して設定ボタンを押します。](photos/table-tool.webp)
 
@@ -31,8 +31,8 @@ Unity に **Irise** メニューがまだない方は、[初めての導入・α
 
 ## 2　レシピ本とバーマットを置く { #recipe-station }
 
-1. Project の **Assets/IriseGourmetPrefabs/Prefab/** を開きます。**Extras/IGP_RecipeBook** はページが見える位置へ、**CocktailTools/IGP_BarMat** は客の手が届く天板に水平に置きます。マットの標準サイズは60 × 30 cm。手前と上を空け、瓶を並べる場所を確保します。**Sets/IGP_SetBar** を使う場合は本とマットが入っています。**Sets/IGP_SetHome** は本入りで、マットを足せます。
-2. 作りたいレシピの瓶、ピッチャー、飾り、道具をシーンに置き、空の提供グラスを添えます。設置テストには「スクリュードライバー」を使えます。DrinkSupply/SpiritBottle/BottleVodka、DrinkSupply/Pitcher/PitcherOrangeJuice、CocktailTools/BarSpoon を棚へ、Glasses/GlassTumbler を作業台へ置きます。配置した位置が返却先です。本・マット・材料の参照は Play またはビルド時に設定されます。
+1. Project の **Assets/IriseGourmetPrefabs/Prefab/** を開きます。**Extras/IGP_RecipeBook** はページが見える位置へ、**CocktailTools/IGP_BarMat** は客の手が届く天板に水平に置きます。マットの標準サイズは60 × 30 cm。手前と上を空け、瓶を並べる場所を確保します。**IGP_SetBar** を使う場合は本とマットが入っています。**IGP_SetHome** は本入りで、マットを足せます。
+2. 作りたいレシピの瓶、ピッチャー、飾り、道具をシーンに置き、空の提供グラスを添えます。設置テストには「スクリュードライバー」を使えます。DrinkSupply/SpiritBottle/IGP_BottleVodka、DrinkSupply/Pitcher/IGP_PitcherOrangeJuice、CocktailTools/IGP_BarSpoon を棚へ、Glasses/IGP_GlassTumbler を作業台へ置きます。配置した位置が返却先です。本・マット・材料の参照は Play またはビルド時に設定されます。
 3. Play を開始してカウンターの前に立ちます。本の左ページで名前または材料からレシピを選び、右ページで分量と手順を読みます。スクリュードライバーなら、ウォッカ45 mLとオレンジジュース105 mLをステアする処方です。**材料を呼ぶ** を押すと、棚の瓶・ピッチャー・バースプーンがマットに並びます。材料がシーンにない場合はメッセージが出ます。誰かが使っている品は点線で位置が分かります。
 4. 本の **片付ける** を押すと、その本から呼んだ品が棚に戻ります。マットの片付けボタンを押すと、誰が呼んだかにかかわらず、マットに載っている回収対象の品が初期状態に戻ります。シェーカーの中身も元に戻るので、残したい飲み物は先にグラスへ注ぎます。使用中の道具は手放してから試します。標準のマットは固定されています。運べる配膳マットにするには、BarMatGrip の **プレイヤーが移動できる** をオンにして端の取っ手を持ちます。
 
