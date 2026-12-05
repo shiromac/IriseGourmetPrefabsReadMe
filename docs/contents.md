@@ -1372,7 +1372,7 @@ RespawnButton は対象の返却予告の開始、RespawnFeature は返却の待
 
 瓶・タップなどに貼る製品ステッカーです。GourmetSticker はカラー、GourmetSticker Mono は単色で表示します。
 
-**Assets/IriseGourmetPrefabs/Model/**　`IGP_IceTongsTemp`
+**Assets/IriseGourmetPrefabs/Model/Ice/**　`IGP_IceTongsTemp`
 
 アイストングの外観を作るモデルです。氷をつかむ判定と操作を備えた完成品は CocktailTools/Ice/IceTongs です。
 
