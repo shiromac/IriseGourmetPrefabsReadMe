@@ -1342,7 +1342,7 @@ Unity の **Irise > 器と小物 > 模様のスプレー** で柄を選び、プ
 
 **_Parts/**　`IGP_GlassOnTheRock`
 
-背の低い広口グラスを構成する器部品です。ワールドに飲み物を受ける完成品を置くときは Glasses/GlassRocks を使います。
+背の低い広口グラスを構成する器部品です。ワールドに飲み物を受ける完成品を置くときは Glasses/IGP_GlassRocks を使います。
 
 **_Parts/BasicPrefab/**　`IGP_DrinkPickup` · `IGP_DrinkController` · `IGP_DrinkFixing`
 
@@ -1374,7 +1374,7 @@ RespawnButton は対象の返却予告の開始、RespawnFeature は返却の待
 
 **Assets/IriseGourmetPrefabs/Model/Ice/**　`IGP_IceTongsTemp`
 
-アイストングの外観を作るモデルです。氷をつかむ判定と操作を備えた完成品は CocktailTools/Ice/IceTongs です。
+アイストングの外観を作るモデルです。氷をつかむ判定と操作を備えた完成品は CocktailTools/Ice/IGP_IceTongs です。
 
 ## ファイル名が違う場合
 
