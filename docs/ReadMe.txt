@@ -263,7 +263,7 @@ VRChat 公式のキーボード・マウス操作（https://docs.vrchat.com/docs
 
 道具・条件＝塩・砂糖・ココア・シナモン・ナツメグの振り出し容器　操作方法＝穴を水平より下に向け、受ける器の上で振る　見た目と味の変化＝粉が器に入り、中身に素材の味や香りが加わる。
 道具・条件＝粉を止める・別の器に移る　操作方法＝振るのをやめる　見た目と味の変化＝粉の放出が止まる。
-道具・条件＝縁に粉を付けられる空のグラスと塩皿・砂糖皿　操作方法＝グラスを逆さにし、縁を粉に当てて回す　見た目と味の変化＝皿に当てた部分にだけ粉が付く。味センサーで粉の付いた位置を確認できる。
+道具・条件＝縁に粉を付けられる空のグラスと粉を入れたシャーレ　操作方法＝グラスを逆さにし、縁を粉に当てて回す　見た目と味の変化＝皿に当てた部分にだけ粉が付く。味センサーで粉の付いた位置を確認できる。
 道具・条件＝粉が付いたグラスの縁　操作方法＝粉の付いた側を自分の口元に当てる　見た目と味の変化＝口に触れた位置の粉が減り、塩なら塩味、砂糖なら甘味が口に残る。触れていない側の粉は残る。
 道具・条件＝縁に粉が付いたグラスとストロー　操作方法＝ストローの下端を液に浸し、上端に口を近づける　見た目と味の変化＝ストローから飲むと液が減る。縁に口を付けないので、縁の粉は残る。
 道具・条件＝模様スプレーがあるワールド　操作方法＝対応する器の表面から40 cm以内でノズルを向け、持ったスプレーを Use　見た目と味の変化＝霧と音が出て、器の表面に設定された模様が付く。
@@ -272,7 +272,7 @@ VRChat 公式のキーボード・マウス操作（https://docs.vrchat.com/docs
 
 道具・条件＝塩・砂糖・ココア・シナモン・ナツメグの振り出し容器　操作方法＝器の口を狙い、左クリックで0.5 mL振り入れる。連続で振るには長押し　見た目と味の変化＝粉が器に入り、中身に素材の味や香りが加わる。
 道具・条件＝粉を止める・別の器に移る　操作方法＝左ボタンを離して狙い直す　見た目と味の変化＝粉の放出が止まる。
-道具・条件＝縁に粉を付けられる空のグラスと塩皿・砂糖皿　操作方法＝空のグラスを持って皿を狙い、左クリックする。グラスを回すには長押しする　見た目と味の変化＝皿に当てた部分にだけ粉が付く。味センサーで粉の付いた位置を確認できる。
+道具・条件＝縁に粉を付けられる空のグラスと粉を入れたシャーレ　操作方法＝空のグラスを持って皿を狙い、左クリックする。グラスを回すには長押しする　見た目と味の変化＝皿に当てた部分にだけ粉が付く。味センサーで粉の付いた位置を確認できる。
 道具・条件＝粉が付いたグラスの縁　操作方法＝グラスを持ち「飲む」で左クリック　見た目と味の変化＝口に触れた位置の粉が減り、塩なら塩味、砂糖なら甘味が口に残る。触れていない側の粉は残る。
 道具・条件＝縁に粉が付いたグラスとストロー　操作方法＝ストローの下端を液に浸し、上端に口を近づける　見た目と味の変化＝ストローから飲むと液が減る。縁に口を付けないので、縁の粉は残る。
 道具・条件＝模様スプレーがあるワールド　操作方法＝対応する器の表面から40 cm以内でノズルを向け、左クリック　見た目と味の変化＝霧と音が出て、器の表面に設定された模様が付く。
@@ -585,7 +585,7 @@ Powder on the rim is visible as grains where the glass touched the dish. Sprinkl
 
 Target or condition＝A salt, sugar, cocoa, cinnamon or nutmeg shaker　Button or motion＝Point the holes down and shake over the receiving vessel　Result＝Adds powder to the vessel. Each desktop sprinkle adds 0.5 mL.
 Target or condition＝Stop or switch vessels　Button or motion＝Stop shaking　Result＝Stops dispensing powder.
-Target or condition＝An eligible empty glass and a salt or sugar dish　Button or motion＝Invert the glass and roll its rim through the powder　Result＝Coats the part of the rim that touches the powder. The taste sensor can read the coating.
+Target or condition＝An eligible empty glass and a dish filled with salt or sugar. For sugar, empty the dish and refill from IGP_PowderShakerSugar　Button or motion＝Invert the glass and roll its rim through the powder　Result＝Coats the part of the rim that touches the powder. The taste sensor can read the coating.
 Target or condition＝A coated rim　Button or motion＝Touch the coated side to your mouth　Result＝Powder is consumed where the rim meets the mouth. Salt tastes salty and sugar tastes sweet. Untouched areas keep their coating.
 Target or condition＝A straw in a rimmed glass　Button or motion＝Submerge the lower tip and bring your mouth near the upper end　Result＝Drinking through the straw lowers the liquid level and leaves the rim coating in place.
 Target or condition＝A world with a pattern spray　Button or motion＝Point the held nozzle at a compatible surface within 40 cm and press Use　Result＝The spray emits a mist and sound, and applies its pattern to the vessel.
@@ -594,7 +594,7 @@ Target or condition＝A world with a pattern spray　Button or motion＝Point th
 
 Target or condition＝A salt, sugar, cocoa, cinnamon or nutmeg shaker　Button or motion＝Aim at the opening and left-click once or hold to repeat　Result＝Adds powder to the vessel. Each desktop sprinkle adds 0.5 mL.
 Target or condition＝Stop or switch vessels　Button or motion＝Release the left button and aim again　Result＝Stops dispensing powder.
-Target or condition＝An eligible empty glass and a salt or sugar dish　Button or motion＝Aim the empty glass at the dish. Left-click to coat or hold to roll　Result＝Coats the part of the rim that touches the powder. The taste sensor can read the coating.
+Target or condition＝An eligible empty glass and a dish filled with salt or sugar　Button or motion＝Aim the empty glass at the dish. Left-click to coat or hold to roll　Result＝Coats the part of the rim that touches the powder. The taste sensor can read the coating.
 Target or condition＝A coated rim　Button or motion＝Hold the glass and left-click at “drink”　Result＝Powder is consumed where the rim meets the mouth. Salt tastes salty and sugar tastes sweet. Untouched areas keep their coating.
 Target or condition＝A straw in a rimmed glass　Button or motion＝Submerge the lower tip and bring your mouth near the upper end　Result＝Drinking through the straw lowers the liquid level and leaves the rim coating in place.
 Target or condition＝A world with a pattern spray　Button or motion＝Hold the spray, aim its nozzle at a compatible surface within 40 cm and left-click　Result＝The spray emits a mist and sound, and applies its pattern to the vessel.
@@ -1464,11 +1464,11 @@ VR
 道具・条件＝塩・砂糖・ココア・シナモン・ナツメグの振り出し容器　操作方法＝器の口を狙い、左クリックで0.5 mL振り入れる。連続で振るには長押し　粉の出方＝粉が器に入り、中身に素材の味や香りが加わる。
 道具・条件＝粉を止める・別の器に移る　操作方法＝左ボタンを離して狙い直す　粉の出方＝粉の放出が止まる。
 
-■ 塩皿・砂糖皿
+■ 粉を入れたシャーレ
 
-CocktailTools/　IGP_DishSalt · IGP_DishSugar
+CocktailTools/　IGP_DishSalt
 
-塩皿・砂糖皿には約14.7 mLの粉が入っています。机に水平に置き、上を空け、隣に空の対応グラスを置きます。VRではグラスを逆さにし、縁を粉に当てます。少し傾けて片側だけ触れさせると、その側だけに粒が付きます。接触した状態でグラスを回すと、粉が付く範囲が広がります。
+シャーレには最初に約14.7 mLの塩が入っています。砂糖を使うときは皿を空にし、砂糖の振り出し容器（IGP_PowderShakerSugar）から補充します。机に水平に置き、上を空け、隣に空の対応グラスを置きます。VRではグラスを逆さにし、縁を粉に当てます。少し傾けて片側だけ触れさせると、その側だけに粒が付きます。接触した状態でグラスを回すと、粉が付く範囲が広がります。
 
 起こしたグラスには粉が付いた箇所に粒が残ります。その側を口に当てると、触れたところの粉が減り、塩なら塩味、砂糖なら甘味が口に残ります。口に付けなかった側の粉は残り、味センサーを近づけると位置ごとの違いを読めます。ストローで飲むと縁取りは残ります。粉の付いた縁を別の器の液に浸すと、粉が溶けて液に味が移ります。
 
@@ -1476,13 +1476,13 @@ CocktailTools/　IGP_DishSalt · IGP_DishSugar
 
 VR
 
-グラスの状態＝縁に粉を付けられる空のグラスと塩皿・砂糖皿　操作方法＝グラスを逆さにし、縁を粉に当てて回す　縁の粉と味の変化＝皿に当てた部分にだけ粉が付く。味センサーで粉の付いた位置を確認できる。
+グラスの状態＝縁に粉を付けられる空のグラスと粉を入れたシャーレ　操作方法＝グラスを逆さにし、縁を粉に当てて回す　縁の粉と味の変化＝皿に当てた部分にだけ粉が付く。味センサーで粉の付いた位置を確認できる。
 グラスの状態＝粉が付いたグラスの縁　操作方法＝粉の付いた側を自分の口元に当てる　縁の粉と味の変化＝口に触れた位置の粉が減り、塩なら塩味、砂糖なら甘味が口に残る。触れていない側の粉は残る。
 グラスの状態＝縁に粉が付いたグラスとストロー　操作方法＝ストローの下端を液に浸し、上端に口を近づける　縁の粉と味の変化＝ストローから飲むと液が減る。縁に口を付けないので、縁の粉は残る。
 
 デスクトップ
 
-グラスの状態＝縁に粉を付けられる空のグラスと塩皿・砂糖皿　操作方法＝空のグラスを持って皿を狙い、左クリックする。グラスを回すには長押しする　縁の粉と味の変化＝皿に当てた部分にだけ粉が付く。味センサーで粉の付いた位置を確認できる。
+グラスの状態＝縁に粉を付けられる空のグラスと粉を入れたシャーレ　操作方法＝空のグラスを持って皿を狙い、左クリックする。グラスを回すには長押しする　縁の粉と味の変化＝皿に当てた部分にだけ粉が付く。味センサーで粉の付いた位置を確認できる。
 グラスの状態＝粉が付いたグラスの縁　操作方法＝グラスを持ち「飲む」で左クリック　縁の粉と味の変化＝口に触れた位置の粉が減り、塩なら塩味、砂糖なら甘味が口に残る。触れていない側の粉は残る。
 グラスの状態＝縁に粉が付いたグラスとストロー　操作方法＝ストローの下端を液に浸し、上端に口を近づける　縁の粉と味の変化＝ストローから飲むと液が減る。縁に口を付けないので、縁の粉は残る。
 
@@ -1832,7 +1832,7 @@ Assets/IriseGourmetPrefabs/Model/　IGP_IceTongsTemp
 β1＝BarTools/PowderShakers/SaltDispenser　整理後＝CocktailTools/PowderShakers/IGP_PowderShakerSalt
 β1＝BarTools/PowderShakers/SugarDispenser　整理後＝CocktailTools/PowderShakers/IGP_PowderShakerSugar
 β1＝BarTools/SaltDish　整理後＝CocktailTools/IGP_DishSalt
-β1＝BarTools/SugarDish　整理後＝CocktailTools/IGP_DishSugar
+β1＝BarTools/SugarDish　整理後＝CocktailTools/IGP_DishSalt
 β1＝BarTools/ThreePieceShaker/IGP_Body　整理後＝_Parts/ShakerCobbler/IGP_Body
 β1＝BarTools/ThreePieceShaker/ThreePieceShaker　整理後＝CocktailTools/IGP_ShakerCobbler
 β1＝Extras/DrinkCard/Authored/DrinkCard_Mojito　整理後＝Extras/DrinkCard/Authored/IGP_DrinkCardMojito

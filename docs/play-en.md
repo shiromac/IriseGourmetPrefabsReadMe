@@ -289,7 +289,7 @@ Powder on the rim is visible as grains where the glass touched the dish. Sprinkl
 |---|---|---|
 | A salt, sugar, cocoa, cinnamon or nutmeg shaker | Point the holes down and shake over the receiving vessel | Adds powder to the vessel. Each desktop sprinkle adds 0.5 mL. |
 | Stop or switch vessels | Stop shaking | Stops dispensing powder. |
-| An eligible empty glass and a salt or sugar dish | Invert the glass and roll its rim through the powder | Coats the part of the rim that touches the powder. The taste sensor can read the coating. |
+| An eligible empty glass and a dish filled with salt or sugar. For sugar, empty the dish and refill from IGP_PowderShakerSugar | Invert the glass and roll its rim through the powder | Coats the part of the rim that touches the powder. The taste sensor can read the coating. |
 | A coated rim | Touch the coated side to your mouth | Powder is consumed where the rim meets the mouth. Salt tastes salty and sugar tastes sweet. Untouched areas keep their coating. |
 | A straw in a rimmed glass | Submerge the lower tip and bring your mouth near the upper end | Drinking through the straw lowers the liquid level and leaves the rim coating in place. |
 | A world with a pattern spray | Point the held nozzle at a compatible surface within 40 cm and press Use | The spray emits a mist and sound, and applies its pattern to the vessel. |
@@ -300,7 +300,7 @@ Powder on the rim is visible as grains where the glass touched the dish. Sprinkl
 |---|---|---|
 | A salt, sugar, cocoa, cinnamon or nutmeg shaker | Aim at the opening and left-click once or hold to repeat | Adds powder to the vessel. Each desktop sprinkle adds 0.5 mL. |
 | Stop or switch vessels | Release the left button and aim again | Stops dispensing powder. |
-| An eligible empty glass and a salt or sugar dish | Aim the empty glass at the dish. Left-click to coat or hold to roll | Coats the part of the rim that touches the powder. The taste sensor can read the coating. |
+| An eligible empty glass and a dish filled with salt or sugar | Aim the empty glass at the dish. Left-click to coat or hold to roll | Coats the part of the rim that touches the powder. The taste sensor can read the coating. |
 | A coated rim | Hold the glass and left-click at “drink” | Powder is consumed where the rim meets the mouth. Salt tastes salty and sugar tastes sweet. Untouched areas keep their coating. |
 | A straw in a rimmed glass | Submerge the lower tip and bring your mouth near the upper end | Drinking through the straw lowers the liquid level and leaves the rim coating in place. |
 | A world with a pattern spray | Hold the spray, aim its nozzle at a compatible surface within 40 cm and left-click | The spray emits a mist and sound, and applies its pattern to the vessel. |
