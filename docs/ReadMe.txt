@@ -484,6 +484,8 @@ Target or condition＝The top cup of a champagne tower　Button or motion＝Aim 
 
 ■ Measure a pour
 
+For a recipe calling for whole egg, use five parts egg white to three parts yolk by volume. For 50 mL, pour 31.25 mL of egg white and 18.75 mL of yolk.
+
 ■ VR
 
 Target or condition＝The two ends of a jigger　Button or motion＝Turn the desired end upwards and set it down　Result＝The upper cup is ready to measure. Each end holds its own contents.
@@ -1064,7 +1066,7 @@ _Parts/GeneratedBottles/　IGP_EssenceBottle · IGP_FruitsJuiceBottle
 
 フォルダーは DrinkSupply/Pitcher/ です。
 
-口が初めから開いた供給用ピッチャーです。注ぎ口のある側に傾けてグラスやジガーへ注ぎ、起こすと止まります。液体の供給は尽きません。全卵・卵黄・卵白は個別の材料で、レシピ本からも区別して呼び出せます。
+口が初めから開いた供給用ピッチャーです。注ぎ口のある側に傾けてグラスやジガーへ注ぎ、起こすと止まります。液体の供給は尽きません。レシピで全卵を使うときは、指定量を卵白5：卵黄3に分けます。全卵50 mLなら、卵白31.25 mLと卵黄18.75 mLです。
 
 中身とプレハブ名＝紅茶　IGP_PitcherBlackTea　初期温度＝60 °C　アルコール度数＝0%　香味・成分の特徴＝紅茶
 中身とプレハブ名＝ココナッツミルク　IGP_PitcherCoconutMilk　初期温度＝8 °C　アルコール度数＝0%　香味・成分の特徴＝ココナッツ

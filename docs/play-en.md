@@ -118,6 +118,8 @@ Prefab reference　[Beer and soda taps](contents.md#taps) · [Wall-mounted dispe
 
 ## Measure a pour { #measure }
 
+For a recipe calling for whole egg, use five parts egg white to three parts yolk by volume. For 50 mL, pour 31.25 mL of egg white and 18.75 mL of yolk.
+
 [VR](#measure-vr) · [Desktop](#measure-desktop)
 
 ### VR { #measure-vr }
