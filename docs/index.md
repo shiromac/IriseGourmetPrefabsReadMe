@@ -1,4 +1,4 @@
-# Irise Gourmet Prefabs β1
+# Irise Gourmet Prefabs β2
 
 Irise Gourmet Prefabs は、PC と Quest 単体の VRChat ワールドで使える飲み物とバーの道具のプレハブ集です。グラスを立てて瓶から注ぐと液面が上がり、別の飲み物を注ぎ重ねると層ができます。混ぜると色と味が変わり、氷を入れると飲み物が冷えていきます。
 
@@ -22,7 +22,7 @@ Irise Gourmet Prefabs は、PC と Quest 単体の VRChat ワールドで使え�
 
 [![注ぐ側に載せたストレーナーと受ける側に載せた茶こし](photos/strainers.webp)](gallery.md)
 
-β1のレシピ本には1,124件の処方があります。呼び出せる材料や道具はワールドの在庫で決まります。
+レシピ本には1,124件の処方があります。呼び出せる材料や道具はワールドの在庫で決まります。
 
 [設定ツール](editor.md) · [困ったとき](faq.md) · [テキスト形式の説明書](ReadMe.txt) · [利用条件](license.md)
 
