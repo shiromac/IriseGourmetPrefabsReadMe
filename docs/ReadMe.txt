@@ -45,15 +45,15 @@ Unity に Irise メニューがまだない方は、初めての導入・α v1�
 
 ■ 2　レシピ本とバーマットを置く
 
-1. Project の Assets/IriseGourmetPrefabs/Prefab/ を開きます。Extras/IGP_RecipeBook はページが見える位置へ、CocktailTools/IGP_BarMat は客の手が届く天板に水平に置きます。マットの標準サイズは60 × 30 cm。手前と上を空け、瓶を並べる場所を確保します。Sets/IGP_SetBar を使う場合は本とマットが入っています。Sets/IGP_SetHome は本入りで、マットを足せます。
-2. 作りたいレシピの瓶、ピッチャー、飾り、道具をシーンに置き、空の提供グラスを添えます。設置テストには「スクリュードライバー」を使えます。DrinkSupply/SpiritBottle/IGP_BottleVodka、DrinkSupply/Pitcher/IGP_PitcherOrangeJuice、CocktailTools/IGP_BarSpoon を棚へ、Glasses/IGP_GlassTumbler を作業台へ置きます。配置した位置が返却先です。本・マット・材料の参照は Play またはビルド時に設定されます。
-3. Play を開始してカウンターの前に立ちます。本の左ページで名前または材料からレシピを選び、右ページで分量と手順を読みます。スクリュードライバーなら、ウォッカ45 mLとオレンジジュース105 mLをステアする処方です。材料を呼ぶ を押すと、棚の瓶・ピッチャー・バースプーンがマットに並びます。材料がシーンにない場合はメッセージが出ます。誰かが使っている品は点線で位置が分かります。
+1. Project の Assets/IriseGourmetPrefabs/Prefab/ を開きます。Extras/IGP_RecipeBook はページが見える位置へ、CocktailTools/IGP_BarMat は客の手が届く天板に水平に置きます。マットの標準サイズは60 × 30 cm。手前と上を空け、瓶を並べる場所を確保します。セットは Assets/IriseGourmetPrefabs/ 直下にあります。IGP_SetBar を使う場合は本とマットが入っています。IGP_SetHome は本入りで、マットを足せます。
+2. 作りたいレシピの瓶、ピッチャー、飾り、道具をシーンに置き、空の提供グラスを添えます。設置テストには「スクリュードライバー」を使えます。DrinkSupply/SpiritBottle/IGP_BottleVodka、DrinkSupply/Pitcher/IGP_PitcherOrangeJuice、CocktailTools/IGP_BarSpoon を棚へ、Glasses/IGP_GlassTumbler を作業台へ置きます。配置した位置が返却先です。Play 開始時またはビルド時に、シーンの材料で作れるレシピが本に載ります。飾りは処方に必要な個数を置き、シェイクする処方にはシェーカーも置きます。果物とペストルがあれば、その果汁を使う処方と搾り方も載ります。ブレンダーを使う処方は掲載されません。
+3. Play を開始してカウンターの前に立ちます。本の左ページで名前または材料からレシピを選び、右ページで分量と手順を読みます。スクリュードライバーなら、ウォッカ45 mLとオレンジジュース105 mLをステアする処方です。材料を呼ぶ を押すと、棚の瓶・ピッチャー・バースプーンがマットに並びます。探している処方が一覧にないときは、材料と飾りの個数、必要な道具を確認してから Play を開始し直します。誰かが使っている品は点線で位置が分かります。
 4. 本の 片付ける を押すと、その本から呼んだ品が棚に戻ります。マットの片付けボタンを押すと、誰が呼んだかにかかわらず、マットに載っている回収対象の品が初期状態に戻ります。シェーカーの中身も元に戻るので、残したい飲み物は先にグラスへ注ぎます。使用中の道具は手放してから試します。標準のマットは固定されています。運べる配膳マットにするには、BarMatGrip の プレイヤーが移動できる をオンにして端の取っ手を持ちます。
 
 操作環境＝VR　レシピの選択と材料の呼び出し＝ページ上の項目を選び、「材料を呼ぶ」を押す。　本の表示・材料の位置＝選んだ処方で使う実物がマットに並ぶ。
 操作環境＝デスクトップ　レシピの選択と材料の呼び出し＝本をページが見える向きで右クリックして置き、項目と「材料を呼ぶ」を順に左クリックする。　本の表示・材料の位置＝右ページの処方が切り替わり、棚の材料がマットに移る。
 
-マットを置かない場合 最寄りのマットがプレイヤーの身長の0.8倍以内（水平距離）にないと、本は前方約半身長の位置で、ほぼ水平な Default または Environment の非Trigger面を探します。手順1の自動生成面だけではこの机検索の対象外です。「近くに置く所がありません」と出たら、マットに近づくか、Default の天板を向いて押し直します。
+マットを置かない場合 最寄りのマットがプレイヤーの身長の0.8倍以内（水平距離）にないと、本は目の前の机（足元より0.2 m以上高い、ほぼ水平な非Trigger面。手順1の面も含みます）を探し、材料をその上に並べます。床には置きません。「近くに置く所がありません」と出たら、マットに近づくか、机の前に立って押し直します。 / Without a mat within reach, the book places the ingredients on the table in front of you (a level, non-trigger surface at least 0.2 m above your feet, including the step 1 surface), never on the floor. If it says there is nowhere to put them, move closer to a mat or stand at a table and press again.
 
 ■ 3　缶とゴミ箱を置き、戻り先を試す
 
@@ -132,7 +132,7 @@ VRChat 公式のキーボード・マウス操作（https://docs.vrchat.com/docs
 道具・条件＝注ぎ終える、または「こぼす」が出たとき　操作方法＝押している左ボタンまたは Q を離す　操作結果＝注ぐ動作が止まり、別の開口部を狙い直せる。
 道具・条件＝飲み物の入ったグラス・開封した缶を持つ　操作方法＝「飲む」の表示で左クリック　操作結果＝飲んだ分だけ残量が減る。
 道具・条件＝「Q で飲む」が表示された注ぐ道具　操作方法＝Q を押す　操作結果＝道具の中の飲み物を飲む。
-道具・条件＝ストローを飲み物入りのグラスへ入れる　操作方法＝器の口を狙い、置き先の表示で左クリック　操作結果＝ストローが器に残る。下端が液面より上なら深く入れ直す。
+道具・条件＝ストローを飲み物入りのグラスへ入れる　操作方法＝器の口を狙い、「Q で置く」の表示で Q を押す　操作結果＝ストローが器に残る。下端が液面より上なら深く入れ直す。
 道具・条件＝液に浸かったストロー　操作方法＝上端までアバターの頭を近づける　操作結果＝グラスを立てたまま少しずつ飲める。
 道具・条件＝エッセンス瓶・ラブポーションと開いた器　操作方法＝器の口を狙って左クリックする　操作結果＝香味液が少量入る。クリックするたびに追加できる。
 道具・条件＝乾杯の音が設定された器　操作方法＝持った器を別の器に近づけて触れ合わせる　操作結果＝器が触れた音が鳴る。中の液量で音の高さが変わる。
@@ -142,7 +142,7 @@ VRChat 公式のキーボード・マウス操作（https://docs.vrchat.com/docs
 
 ■ サーバーから注ぐ・タワーに注ぐ
 
-壁付けディスペンサーを使うと、瓶を持って分量を量る手間が省けます。定量設定では毎回決まった量を注いで止まります。「8割まで」の設定では手に持ったグラスの8割まで注ぎます。
+単品の壁付けディスペンサーには炭酸水が入っています。グラスを手に持って受けるとグラスの8割まで注ぎます。グラスを注ぎ口の下に置き、手ぶらでレバーを操作すると30 mLで止まります。ワールド作者は中身と吐出量を変更できます。
 
 ■ VR
 
@@ -180,7 +180,7 @@ VRChat 公式のキーボード・マウス操作（https://docs.vrchat.com/docs
 
 ■ VR
 
-道具・条件＝バースプーンと開いたグラス　操作方法＝スプーンの先を液に入れ、内壁に沿って円を描く　器と中身の変化＝液の層の境目が薄れ、色と味が混ざる。
+道具・条件＝バースプーンまたはストローと、開いたグラス　操作方法＝道具の先を液に入れ、内壁に沿って円を描く　器と中身の変化＝液の層の境目が薄れ、色と味が混ざる。
 道具・条件＝バースプーンを器内に残す　操作方法＝器の中で手放す　器と中身の変化＝スプーンが器内に残る。静止したスプーンはかき混ぜる動作をしない。
 道具・条件＝2ピース式の本体とふた　操作方法＝逆さにしたふたの口を本体の口に合わせて放す　器と中身の変化＝部品がつながり、密閉して振れる。
 道具・条件＝密閉したシェーカー　操作方法＝手に持って振る　器と中身の変化＝中の材料が混ざる。
@@ -191,7 +191,7 @@ VRChat 公式のキーボード・マウス操作（https://docs.vrchat.com/docs
 
 ■ デスクトップ
 
-道具・条件＝バースプーンと開いたグラス　操作方法＝スプーンで器の口を狙い、左クリック長押し　器と中身の変化＝液の層の境目が薄れ、色と味が混ざる。
+道具・条件＝バースプーンまたはストローと、開いたグラス　操作方法＝道具で器の口を狙い、左クリック長押し　器と中身の変化＝液の層の境目が薄れ、色と味が混ざる。
 道具・条件＝バースプーンを器内に残す　操作方法＝「Q で置く」で Q　器と中身の変化＝スプーンが器内に残る。静止したスプーンはかき混ぜる動作をしない。
 道具・条件＝2ピース式の本体とふた　操作方法＝本体を持ち、ふたを近くに置き、開閉表示で E　器と中身の変化＝部品がつながり、密閉して振れる。
 道具・条件＝密閉したシェーカー　操作方法＝「Q 長押しで振る」で Q 長押し。離すと停止　器と中身の変化＝中の材料が混ざる。
@@ -257,6 +257,8 @@ VRChat 公式のキーボード・マウス操作（https://docs.vrchat.com/docs
 
 ■ 粉を振る・グラスの縁に粉を付ける
 
+模様スプレーを使った飲み物では、飲むたびに模様とその味を最上層の液と一緒に取り込み、最上層を飲み切ると模様が消えます。縁に掛けた飾りにも、器の内側に張り出した上向きの面に柄が付きます。
+
 飲み物に粉を振り入れると、素材の味や香りが加わります。グラスの縁に付ける場合は、粉皿に触れた部分に粒が残ります。その部分を飲み物に浸すと、粉が溶けた分だけ味が飲み物に移ります。
 
 ■ VR
@@ -278,6 +280,8 @@ VRChat 公式のキーボード・マウス操作（https://docs.vrchat.com/docs
 道具・条件＝模様スプレーがあるワールド　操作方法＝対応する器の表面から40 cm以内でノズルを向け、左クリック　見た目と味の変化＝霧と音が出て、器の表面に設定された模様が付く。
 
 ■ 味見する・味を測る
+
+LIVE で液や縁に向けると、自分にだけ見える金色の点が測定位置を示します。HOLD にするか、手放すか、口内を測ると点は消えます。
 
 ■ VR
 
@@ -331,7 +335,9 @@ VRChat 公式のキーボード・マウス操作（https://docs.vrchat.com/docs
 道具・条件＝選んだレシピの「材料を呼ぶ」　操作方法＝置いた本のボタンを左クリック　操作結果＝空いている実物の材料と道具が近くのマットに届く。使用中の品は点線、未配置の品はメッセージで分かる。
 道具・条件＝移動が許可されたマットの端の取っ手　操作方法＝取っ手を左クリックして運ぶ　操作結果＝対応する器や小物がマットに載ったまま移動する。標準のマットは固定。
 
-本は材料やマットがなくても読めます。呼び出しでは、シェイク用にシェーカーとジガー、ステア用にバースプーンが対象になります。マット上にある材料はその場で使えます。マットが遠いときは目の前の机を探します。
+Play 開始時またはビルド時に、シーンの材料で作れるレシピが本に載ります。飾りは処方に必要な個数を置き、シェイクする処方にはシェーカーも置きます。果物とペストルがあれば、その果汁を使う処方と搾り方も載ります。ブレンダーを使う処方は掲載されません。 作れる処方がないときは、本に「このワールドの材料で作れるレシピはありません」と表示されます。閲覧にマットは不要です。
+
+呼び出しでは、シェイク用にシェーカーとジガー、ステア用にバースプーンが対象になります。マット上にある材料はその場で使えます。マットが遠いときは目の前の机を探します。
 
 ■ カクテル名を表示する・飲み物をカードに記録する・再現する
 
@@ -454,7 +460,7 @@ Target or condition＝Aim a glass or can at another opening until the Q pour pro
 Target or condition＝Finish pouring or correct a spill　Button or motion＝Release the left button or Q　Result＝Stops the flow so you can aim again.
 Target or condition＝Hold a filled glass or an open can　Button or motion＝Left-click at “drink”　Result＝Each sip reduces the amount left.
 Target or condition＝A pour-first pickup showing “Press Q to drink”　Button or motion＝Press Q　Result＝Takes a sip from that pickup.
-Target or condition＝A straw and a filled glass　Button or motion＝Aim at the opening and left-click at the placement prompt　Result＝The straw stays in the vessel. Lower it if the tip sits above the liquid.
+Target or condition＝A straw and a filled glass　Button or motion＝Aim at the opening and press Q at the placement prompt　Result＝The straw stays in the vessel. Lower it if the tip sits above the liquid.
 Target or condition＝A straw with its lower tip submerged　Button or motion＝Move your avatar’s head near the upper end　Result＝You sip gradually with the glass upright.
 Target or condition＝An essence bottle or Love Potion over an open vessel　Button or motion＝Aim at the opening and left-click　Result＝Adds a small dose of flavoured liquid. Repeat the shake or click for another dose.
 Target or condition＝Vessels with a clink sound　Button or motion＝Move the held vessel into contact with another　Result＝The vessels clink. The pitch depends on the amount of liquid in the vessel.
@@ -464,14 +470,14 @@ Beer bottles and pitchers can supply repeated pours. Every can loses liquid when
 
 ■ Use a tap, dispenser or champagne tower
 
-The wall dispenser delivers a preset measure without picking up a bottle or measuring by hand. A fixed measure gives the same dose each time. Fill mode fills the held glass to 80%.
+The stock wall dispenser fills a held glass to 80% with sparkling water. To dispense 30 mL, set the glass under the spout and operate the lever with empty hands. The world author can change the drink and dose.
 
 ■ VR
 
-Target or condition＝A wall dispenser and a held glass　Button or motion＝Move the opening into the spout’s detection area　Result＝A fixed measure stops automatically after the preset dose. Fill mode fills the glass to 80%.
+Target or condition＝A wall dispenser and a held glass　Button or motion＝Move the opening directly below the spout　Result＝A fixed measure stops automatically after the preset dose. Fill mode fills the glass to 80%.
 Target or condition＝A glass below a wall dispenser, with your hands free　Button or motion＝Interact with the dispenser　Result＝With no held receiver, the stock unit dispenses 30 mL and stops. Worlds can change the dose.
 Target or condition＝A glass resting below a fixed tap　Button or motion＝Interact with the lever　Result＝The stock tap runs for five seconds. Operate the lever again to stop it early.
-Target or condition＝A beer tap and a held glass　Button or motion＝Move the opening into the spout’s detection area　Result＝The stock tap fills the glass to 80%.
+Target or condition＝A beer tap and a held glass　Button or motion＝Move the opening directly below the spout　Result＝The stock tap fills the glass to 80%.
 Target or condition＝The top cup of a champagne tower　Button or motion＝Tilt the bottle over the cup　Result＝Once the top cup fills, the overflow runs into the tier below.
 
 ■ Desktop
@@ -504,7 +510,7 @@ The two models pair 30 mL with 45 or 60 mL. Intermediate marks are 10 and 20 on 
 
 ■ VR
 
-Target or condition＝A bar spoon and an open glass　Button or motion＝Immerse the bowl and trace circles along the inside wall　Result＝The boundaries between layers fade as colour and flavour mix.
+Target or condition＝A bar spoon or straw and an open glass　Button or motion＝Immerse the tip and trace circles along the inside wall　Result＝The boundaries between layers fade as colour and flavour mix.
 Target or condition＝Leave the bar spoon in the vessel　Button or motion＝Release it inside the vessel　Result＝Leaves the spoon in the vessel. Stirring requires movement.
 Target or condition＝The body and lid of a two-piece shaker　Button or motion＝Invert the lid, align the two openings and release　Result＝Joins the two pieces for shaking.
 Target or condition＝A sealed shaker　Button or motion＝Shake by hand　Result＝Mixes the ingredients.
@@ -515,7 +521,7 @@ Target or condition＝The cap or strainer of a three-piece shaker　Button or mo
 
 ■ Desktop
 
-Target or condition＝A bar spoon and an open glass　Button or motion＝Aim the spoon at the opening and hold left-click　Result＝The boundaries between layers fade as colour and flavour mix.
+Target or condition＝A bar spoon or straw and an open glass　Button or motion＝Aim the tool at the opening and hold left-click　Result＝The boundaries between layers fade as colour and flavour mix.
 Target or condition＝Leave the bar spoon in the vessel　Button or motion＝Press Q at the placement prompt　Result＝Leaves the spoon in the vessel. Stirring requires movement.
 Target or condition＝The body and lid of a two-piece shaker　Button or motion＝Hold the body near its matching lid and press E at the lid prompt　Result＝Joins the two pieces for shaking.
 Target or condition＝A sealed shaker　Button or motion＝Hold Q at the shake prompt. Release to stop　Result＝Mixes the ingredients.
@@ -581,6 +587,8 @@ Target or condition＝Fruit another player is holding or serving on the rim of a
 
 ■ Sprinkle powder or coat a rim
 
+When you sip a drink decorated with a pattern spray, you take in some of the pattern and its flavour. The pattern disappears when you finish the top layer. On a rim garnish, the spray coats the upward-facing part that extends into the glass.
+
 Powder on the rim is visible as grains where the glass touched the dish. Sprinkling adds powder to the drink. Dipping a coated rim into liquid transfers the dissolved portion’s flavour to the liquid.
 
 ■ VR
@@ -602,6 +610,8 @@ Target or condition＝A straw in a rimmed glass　Button or motion＝Submerge th
 Target or condition＝A world with a pattern spray　Button or motion＝Hold the spray, aim its nozzle at a compatible surface within 40 cm and left-click　Result＝The spray emits a mist and sound, and applies its pattern to the vessel.
 
 ■ Taste a sample or inspect a flavour
+
+In LIVE mode, a gold dot shows you where the probe hits the drink or rim. The dot disappears when you switch to HOLD, put the sensor down or sample your mouth.
 
 ■ VR
 
@@ -655,7 +665,9 @@ Target or condition＝The book’s search field, ingredient filters and page con
 Target or condition＝Bring Ingredients on the selected recipe　Button or motion＝Left-click the button on the resting book　Result＝Free stock and tools move to the nearby mat. A dotted line marks items in use. A message identifies missing stock.
 Target or condition＝The edge grip of a movable mat　Button or motion＝Left-click the grip and carry the mat　Result＝Carries eligible items resting on the mat. The stock mat is fixed.
 
-You can read the book without stock or a mat. A shake can call a shaker and jigger. A stir can call a bar spoon. Stock already on the mat stays there. If the mat is out of reach, the book looks for a tabletop in front of you.
+When the author enters Play Mode or builds the world, the book lists the recipes that can be made with the ingredients in the scene. Each garnish needs the quantity the recipe calls for, and shaken recipes need a shaker. Fruit and a pestle can supply juice. The book shows how to prepare it. Recipes that require a blender are omitted. If no recipe can be made, the book displays “No recipes can be made in this world”. You can browse available recipes without a mat.
+
+A shake can call a shaker and jigger. A stir can call a bar spoon. Stock already on the mat stays there. If the mat is out of reach, the book looks for a tabletop in front of you.
 
 ■ Identify, record or reproduce a drink
 
@@ -744,7 +756,9 @@ The world sets the delay. When the near-owner extension is enabled, remaining cl
 
 Extras/　IGP_RecipeBook
 
-レシピ本は、開いたページを読める高さに置きます。材料を呼び出すには、瓶・ピッチャー・飾り・道具を棚に置き、手の届く天板にバーマットを敷きます。本と材料とマットは Play またはビルド時に自動で関連付けられます。レシピを読むだけなら、本を単体で置いても使えます。
+レシピ本は、開いたページを読める高さに置きます。材料を呼び出すには、瓶・ピッチャー・飾り・道具を棚に置き、手の届く天板にバーマットを敷きます。本と材料とマットは自動で関連付けられます。
+
+Play 開始時またはビルド時に、シーンの材料で作れるレシピが本に載ります。飾りは処方に必要な個数を置き、シェイクする処方にはシェーカーも置きます。果物とペストルがあれば、その果汁を使う処方と搾り方も載ります。ブレンダーを使う処方は掲載されません。 本だけを置いた場合、掲載件数は0件です。
 
 左ページで名前を入力するか、索引や材料から候補を選びます。右ページには材料名、分量、調製方法、飾り、収録されている別処方などが表示されます。出典は紙面に収まる場合に読めます。誰かが別のレシピを開いても、自分の閲覧ページは切り替わりません。
 
@@ -775,11 +789,11 @@ CocktailTools/　IGP_BarMat
 
 標準サイズは幅60 cm、奥行き30 cmです。コライダーを設定した机に水平に置き、マット上を空けます。レシピ本はプレイヤーからの水平距離が身長の0.8倍以内にある最寄りのマットへ、材料・道具の実物を運びます。マットが複数あっても本との手動の関連付けは不要です。
 
-範囲内にマットがない場合は、プレイヤーの正面、身長のおよそ半分先にある Default または Environment のほぼ水平な非 Trigger 面を探します。机の自動設定で作られる PickupNoEnvironment の面だけがある机では、この呼び出し用の面を検出できません。「近くに置く所がありません」と表示されたら、マットに近づくか Default の机に向き直して呼びます。
+近くにマットがないときは、正面にあるほぼ水平な天板を探します。足元より0.2 m以上高く、Default（0）、Environment（11）、PickupNoEnvironment（14）のいずれかにある非トリガーの面が対象です。テーブルコライダー自動設定で作った天板も使えます。「近くに置く所がありません」と出たら、机の前に立って呼び直します。
 
 片付けボタンは誰が呼んだ品でも、マット上の対象物を元の場所・初期状態へ戻し、片付けた個数を表示します。シェーカーの中身も戻るので、調製中の飲み物を残したいときはシェーカーをマットから移します。
 
-マットは標準で固定です。BarMatGrip > プレイヤーが移動できるをオンにすると、端の取っ手が有効になります。取っ手で持ち上げると、載っていた対応の器・飾りも一緒に運べます。人が手に持っている品は各人の手元に残ります。IGP_SetBar は本とマット入り、IGP_SetHome は本入りです。
+マットは標準で固定です。IGP_SetBar と IGP_ALLInOne には、固定のマットと持って運べるマットが1枚ずつ入っています。BarMatGrip > プレイヤーが移動できるをオンにすると、端の取っ手が有効になります。取っ手で持ち上げると、載っていた対応の器・飾りも一緒に運べます。人が手に持っている品は各人の手元に残ります。IGP_SetBar は本とマット入り、IGP_SetHome は本入りです。
 
 移動できるマットは、取っ手を放すと水平に戻ります。すぐ下に対応する平らな面があればそこに着地します。運んでいる途中でも、ほかの人がマット上の器や飾りを取れます。マットを空にして「片付け」を押すと「マットの上に片付ける物はありません」と表示します。
 
@@ -886,7 +900,7 @@ VR
 
 表にあるグラス10種と白い浅皿には、縁に粉を付けたり、液面に模様を付けたり、カードに記録した飲み物を再現したりできます。氷や果物を液と一緒に移せるのは、注ぐ器と受ける器の両方の口を通る大きさのものです。注ぐ器にストレーナーを付けるか、受ける器で茶こしを通すと、氷や果物は注いだ側に残ります。
 
-表面の模様は開いた器に重ねられます。模様を4個重ねた後にさらに付けると、最初の模様が消えます。飲むと、そのときに付いていた模様は消え、味が設定された模様は飲み物と一緒に口に入ります。
+表面の模様は開いた器に重ねられます。模様を4個重ねた後にさらに付けると、最初の模様が消えます。飲むたびに模様とその味を最上層の液と一緒に取り込み、最上層を飲み切ると模様が消えます。
 
 開いた器の飲み口を口元に近づけ、液が流れてこない向きで待つと、飲み物を減らさずに香りの演出を見られます。香る範囲は温度によって変わります。
 
@@ -1105,9 +1119,9 @@ VR
 
 Dispensers/　IGP_LiquorDispenser
 
-ジンを毎回30 mLずつ量って注げます。 定量が出ると自動で止まり、注ぎ終えるまで次の操作を重ねても量は増えません。
+単品の壁付けディスペンサーには炭酸水が入っています。グラスを手に持って受けるとグラスの8割まで注ぎます。グラスを注ぎ口の下に置き、手ぶらでレバーを操作すると30 mLで止まります。
 
-グラスを置いたまま受ける場合は注ぎ口の直下に置いてレバーを操作します。グラスを手に持っている場合も、標準の単品は30 mLで止まります。Irise > ワールド配置 > ディスペンサーで中身・定量を選べます。「8割まで」に設定すると、手持ちの対応グラスの8割まで注ぎます。設置時は壁または天井に固定し、使うグラスを注ぎ口の下へ差し込める高さにします。
+Irise > ワールド配置 > ディスペンサーで中身・定量を選べます。「8割まで」に設定すると、手持ちの対応グラスの8割まで注ぎます。設置時は壁または天井に固定し、使うグラスを注ぎ口の下へ差し込める高さにします。
 
 定量を選ぶと、器の空き容量にかかわらず指定量を吐出します。どちらの設定でも2秒以内に注ぎ終わります。「8割まで」の設定では、手持ちの器にすでに8割入っていると注ぎ口の接触では作動しません。器を手に持たずレバーを押したときは、「8割まで」の装置も登録された定量を出します。IGP_SetGathering のソフトドリンク用はこの場合30 mLです。
 
@@ -1409,7 +1423,7 @@ VR
 
 CocktailTools/IGP_Straw · CocktailTools/Straws/IGP_StrawCharcoal · CocktailTools/Straws/IGP_StrawCoralSpiral · CocktailTools/Straws/IGP_StrawGrapeSpiral · CocktailTools/Straws/IGP_StrawIvory · CocktailTools/Straws/IGP_StrawJade · CocktailTools/Straws/IGP_StrawLightBlue · CocktailTools/Straws/IGP_StrawMintPinstripe · CocktailTools/Straws/IGP_StrawPink · CocktailTools/Straws/IGP_StrawRaspberrySpiral · CocktailTools/Straws/IGP_StrawSodaSpiral · CocktailTools/Straws/IGP_StrawWhite · CocktailTools/Straws/IGP_StrawYellow
 
-色やしま模様が違うストローは、飲み方が共通です。下端が液に浸かる深さでグラスに挿し、上端へ口を近づけると、グラスを傾けずに飲めます。下端が液面から出ると吸えなくなります。粉を付けたグラスでも口が縁に触れないため、ストローを使った分だけ液量が減り、縁取りは残ります。
+どのストローでも飲んだり混ぜたりできます。VRでは先を液に入れ、器の内壁に沿って円を描きます。デスクトップではグラスの口を狙い、左クリック長押しで混ぜ、Q で挿します。下端が液に浸かる深さでグラスに挿し、上端へ口を近づけると、グラスを傾けずに飲めます。下端が液面から出ると吸えなくなります。粉を付けたグラスでも口が縁に触れないため、ストローを使った分だけ液量が減り、縁取りは残ります。
 
 VRでは手に持ったままストローの下端を液中に保っても飲めます。グラスに挿した場合も手に持った場合も、上端に口を当て続けると約1.2秒ごとに飲み物が減ります。口を離すか、下端を液から上げると止まります。
 
@@ -1420,7 +1434,7 @@ VR
 
 デスクトップ
 
-ストローの位置＝ストローを飲み物入りのグラスへ入れる　操作方法＝器の口を狙い、置き先の表示で左クリック　操作結果＝ストローが器に残る。下端が液面より上なら深く入れ直す。
+ストローの位置＝ストローを飲み物入りのグラスへ入れる　操作方法＝器の口を狙い、「Q で置く」の表示で Q を押す　操作結果＝ストローが器に残る。下端が液面より上なら深く入れ直す。
 ストローの位置＝液に浸かったストロー　操作方法＝上端までアバターの頭を近づける　操作結果＝グラスを立てたまま少しずつ飲める。
 
 ■ バーナー
@@ -1590,7 +1604,7 @@ Extras/TasteSensor/　IGP_TasteSensor
 
 持ったセンサーの上端を、測りたい液の層・グラスの縁・自分の口元へ近づけます。液では先端位置の味や香りのほか、器内の量、温度、粘度などを表示します。縁ではその位置に付いた粉、口元では直前に飲食して口に残った味・香りを読めます。時間が経つと口の中に残る味は薄れます。Use（デスクトップでは左クリック）で HOLD にすると測定値を固定でき、もう一度押すと LIVE に戻ります。取得できない値は「—」です。
 
-センサーは先端が向いた先を約50 cmまで測ります。自分の口元から約10 cm以内では口内を優先します。粉の入った対応容器へ向けると「粉」、グラスの縁へ向けると「縁」を測定します。液を測ったときは味のグラフ、香り、炭酸、アルコール度数のほか、量・温度・屈折率・粘度も読めます。口内では量や温度などが「—」になります。測定と表示の固定は持っている本人の画面に反映され、センサーを置くと次に測るまで直前の表示が残ります。
+センサーは先端が向いた先を約50 cmまで測ります。LIVE で液や縁に向けると、自分にだけ見える金色の点が測定位置を示します。HOLD にするか、手放すか、口内を測ると点は消えます。自分の口元から約10 cm以内では口内を優先します。粉の入った対応容器へ向けると「粉」、グラスの縁へ向けると「縁」を測定します。液を測ったときは味のグラフ、香り、炭酸、アルコール度数のほか、量・温度・屈折率・粘度も読めます。口内では量や温度などが「—」になります。測定と表示の固定は持っている本人の画面に反映され、センサーを置くと次に測るまで直前の表示が残ります。
 
 VR
 
@@ -1752,7 +1766,7 @@ _Parts/SurfacePatterns/
 プレハブ＝IGP_PatternSpray9　噴き付ける模様＝カラーチョコスプレー　模様が加える味＝甘味
 プレハブ＝IGP_PatternSpray10　噴き付ける模様＝食用ラメ　模様が加える味＝追加の味なし
 
-標準のスプレーは、正面の範囲内で最も近い対応器の中央に、使った人から読める向きで柄を付けます。ふたを閉じた器はふたを開けて使います。すでに柄が4個あるところへ吹き付けると、最も古い柄が消えて新しい柄が加わります。飲むと、そのとき表面にあった柄が消え、柄に設定した味が飲み物と一緒に口に残ります。ストローを使っても表面の柄を取り込みます。器をリスポーンさせると、模様はワールド作者が器に設定した初期状態に戻ります。
+標準のスプレーは、正面の範囲内で最も近い対応器の中央に、使った人から読める向きで柄を付けます。ふたを閉じた器はふたを開けて使います。すでに柄が4個あるところへ吹き付けると、最も古い柄が消えて新しい柄が加わります。飲むたびに模様とその味を最上層の液と一緒に取り込み、最上層を飲み切ると模様が消えます。縁に掛けた飾りにも、器の内側に張り出した上向きの面に柄が付きます。ストローを使っても表面の柄を取り込みます。器をリスポーンさせると、模様はワールド作者が器に設定した初期状態に戻ります。
 
 Unity の Irise > 器と小物 > 模様のスプレー で柄を選び、プレビューの絵と味を確認して シーンに置く を押すと、その柄のスプレーを追加できます。
 
@@ -1864,7 +1878,7 @@ Assets/IriseGourmetPrefabs/Model/　IGP_IceTongsTemp
 
 内訳にある IGP_FruitTray… には果物が10個ずつ盛ってあります(トレーの隣の「… Items」がその果物です。トレーと一緒に動かしてください)。トレーを単品で置いたときに果物を盛る方法は果物のトレーを参照してください。IGP_SetCafe にはトレーとは別にソフトクリームとバニラアイスが配置されており、そのまま使えます。
 
-セット＝IGP_SetBar　用途＝バー　自動返却＝1800秒　本＝1　マット＝1　ゴミ箱＝—
+セット＝IGP_SetBar　用途＝バー　自動返却＝1800秒　本＝1　マット＝2（固定・持ち運び用）　ゴミ箱＝—
 セット＝IGP_SetCafe　用途＝カフェ　自動返却＝1800秒　本＝—　マット＝—　ゴミ箱＝—
 セット＝IGP_SetParty　用途＝パーティー　自動返却＝1800秒　本＝—　マット＝—　ゴミ箱＝—
 セット＝IGP_SetIzakaya　用途＝居酒屋　自動返却＝60秒　本＝—　マット＝—　ゴミ箱＝樹脂
@@ -1877,7 +1891,7 @@ Assets/IriseGourmetPrefabs/Model/　IGP_IceTongsTemp
 
 炭酸水のタップ、シェーカー2種、材料棚を使う本格的な調製台。
 
-- CocktailTools　IGP_BarMat · IGP_BarSpoon · IGP_CocktailPestle · IGP_CocktailStrainer · IGP_CocktailTweezers · IGP_FireBurner · IGP_IceBucketCrushed · IGP_IceBucketCube · IGP_IceBucketRound · IGP_IcePick · IGP_IceTongs · IGP_Jigger30_45 · IGP_Jigger30_60 · IGP_PowderShakerSalt · IGP_PowderShakerSugar · IGP_Shaker · IGP_ShakerCobbler · IGP_StrawCharcoal · IGP_StrawJade · IGP_StrawPink · IGP_StrawWhite · IGP_TeaStrainer
+- CocktailTools　IGP_BarMat × 2 · IGP_BarSpoon · IGP_CocktailPestle · IGP_CocktailStrainer · IGP_CocktailTweezers · IGP_FireBurner · IGP_IceBucketCrushed · IGP_IceBucketCube · IGP_IceBucketRound · IGP_IcePick · IGP_IceTongs · IGP_Jigger30_45 · IGP_Jigger30_60 · IGP_PowderShakerSalt · IGP_PowderShakerSugar · IGP_Shaker · IGP_ShakerCobbler · IGP_StrawCharcoal · IGP_StrawJade · IGP_StrawPink · IGP_StrawWhite · IGP_TeaStrainer
 - Dispensers　IGP_TapSparklingWater
 - DrinkSupply　IGP_BottleAbsinthe · IGP_BottleAmaro · IGP_BottleAppleCider · IGP_BottleAppleJuice · IGP_BottleAromaticBitters · IGP_BottleBerryLiqueur · IGP_BottleBitterAperitif · IGP_BottleBrandy · IGP_BottleCoffeeLiqueur · IGP_BottleCranberryJuice · IGP_BottleCreamLiqueur · IGP_BottleDryFortifiedWhiteWine · IGP_BottleDryVermouth · IGP_BottleFalernum · IGP_BottleGin · IGP_BottleGingerAle · IGP_BottleGrapefruitPeelEssence · IGP_BottleGrenadine · IGP_BottleHerbalLiqueur · IGP_BottleHoneySyrup · IGP_BottleLemonPeelEssence · IGP_BottleLimeJuice · IGP_BottleLimePeelEssence · IGP_BottleLovePotion · IGP_BottleLycheeLiqueur · IGP_BottleMaraschinoLiqueur · IGP_BottleOrangeBitters · IGP_BottleOrangeBlossomEssence · IGP_BottleOrangeLiqueur · IGP_BottleOrangePeelEssence · IGP_BottleOrgeat · IGP_BottlePassionFruitSyrup · IGP_BottlePeachLiqueur · IGP_BottlePineappleJuice · IGP_BottleRaspberrySyrup · IGP_BottleRedWine · IGP_BottleRoseEssence · IGP_BottleSimpleSyrup · IGP_BottleSloeLiqueur · IGP_BottleSparklingWine · IGP_BottleSpiceEssence · IGP_BottleSweetFortifiedRedWine · IGP_BottleSweetVermouth · IGP_BottleTequila · IGP_BottleTomatoJuice · IGP_BottleUmeshu · IGP_BottleVodka · IGP_BottleWhiskey · IGP_BottleWhiteRum · IGP_PitcherBlackTea · IGP_PitcherCoconutMilk · IGP_PitcherCoffee · IGP_PitcherCream · IGP_PitcherEggWhite · IGP_PitcherEggYolk · IGP_PitcherGingerJuice · IGP_PitcherGreenTea · IGP_PitcherMilk · IGP_PitcherOolongTea · IGP_PitcherWater · IGP_PitcherWholeEgg
 - Extras　IGP_CocktailNamePlate · IGP_DrinkCard × 3 · IGP_RecipeBook
@@ -1989,7 +2003,7 @@ Hierarchy の 右クリック > Irise > 瓶の口 はポアラーまたは開い
 【07】 困ったとき・利用と配布
 
 症状＝グラスが沈む、浮く、天板の端でだけ落ちる　確認方法・対処方法＝シーンの机を選んで自動設定をやり直し、選んだ面の高さが天板と合っているか確かめます。手動で設定した場合は Collider が有効か、Is Trigger がオフか、コライダーの上面が天板と合っているかを確認します。
-症状＝マットの代わりに机を使うと「近くに置く所がありません」　確認方法・対処方法＝手の届く位置にマットを置くか、前方の水平な Default または Environment レイヤーの面を確認。グラスが置けても本の机検索が当たらない場合があります。
+症状＝マットの代わりに机を使うと「近くに置く所がありません」　確認方法・対処方法＝手の届く位置にマットを置くか、足元より0.2 m以上高い天板の前に立って呼び直します。天板の非トリガーのコライダーには Default、Environment、PickupNoEnvironment が使えます。
 症状＝「材料を呼ぶ」で一部だけ来る　確認方法・対処方法＝レシピに対応する実物をシーンに配置したか確認。使用中なら点線をたどり、元の棚に返したあと再試行します。Play 中に在庫を編集した場合は Play を開始し直します。
 症状＝クリックしても本を操作できない　確認方法・対処方法＝デスクトップでは本を読みやすい角度で手放し、左ページの項目をクリックします。
 症状＝「こぼす」と表示される　確認方法・対処方法＝ボタンを放し、受ける器の側面から口へ照準を移し、「注ぐ」が出てから押します。デスクトップで注ぐ操作
@@ -2122,6 +2136,41 @@ https://uv-license.com/ja/license?utf8=%E2%9C%93&pcu=true&ccu=true&ddw=true&dmd=
 - トマトジュースの瓶と、トマトジュースを使うレシピを追加
 - 梅酒と烏龍茶をセットに追加し、それを使うレシピを追加
 - バー、自宅、居酒屋・ビアガーデンのセットに水のピッチャーを追加
+- バースプーンで5 mLを量れるように変更。満杯が近づくと振動と音で知らせます
+- レシピブックの分量を量りやすい量で表示し、原典の分量にも切り替えられるように変更
+- 全卵を使うレシピを、卵白と卵黄の分量で表示
+- カクテルの星の数に、指定どおりステア・シェイクしたかを反映
+- ドリンクカードを手元で白紙に戻せるように変更。グラスの縁の飾りもカードで再現されます
+- 模様のスプレーの霧を丸く広がる形にし、霧の色を模様に合わせて自動で決めるように変更
+- IGP_ALLInOneに模様のスプレーを全種類配置
+- 果肉、まろやかさ、トマトの味の表示を追加
+- 天井に吊るすリカーディスペンサーの支えの形を変更
+- ディスペンサーとビールサーバーの「満杯まで」を「器の8割まで」に変更し、2秒以内に注ぎ終わるように変更
+- 炭酸水のタップに生ビールのラベルが表示される不具合を修正
+- 泡があふれたとき、ほかの人には10秒かけて変化して見える不具合を修正
+- 揺らしたワイングラスで、液体の下側が抜けて見える不具合を修正
+- 口の広い丸い器が、VRで口を近づけても飲めないことがある不具合を修正
+- デスクトップで小さな器へ注げない、なみなみのピッチャーから注げない不具合を修正
+- デスクトップで氷を置く位置の表示とトングの位置がずれる不具合を修正
+- デスクトップで底のすぼまったグラスに、ペストルの狙いの印が出ない不具合を修正
+- 照明のないワールドで、グラスの縁に付けた粉が見えない不具合を修正
+- つぶしたライムから果汁と果肉が入らない不具合を修正
+- 両面メジャーカップの上向きの口に注げない不具合を修正
+- レシピブックに、メロンリキュールや水を使うレシピが載らない不具合を修正
+- その他の修正
+
+■ β2 (2026/12)
+
+パッケージの容量と、ワールドのアップロード量を減らしました。
+
+β1から更新する方へ
+- シャンパンタワーのグラスの作りを変えたため、β1でタワーのグラスに個別に変えた設定は引き継がれません。設定し直してください。
+- 砂糖の粉皿（IGP_DishSugar）を削除しました。塩の粉皿（IGP_DishSalt）を空にして、砂糖の振り出し容器（IGP_PowderShakerSugar）から補充して使ってください。
+
+- トマトジュースの瓶と、トマトジュースを使うレシピを追加
+- 梅酒と烏龍茶をセットに追加し、それを使うレシピを追加
+- バー、自宅、居酒屋・ビアガーデンのセットに水のピッチャーを追加
+- IGP_ALLInOneとバーのセットに、持って運べるバーマットを追加
 - バースプーンで5 mLを量れるように変更。満杯が近づくと振動と音で知らせます
 - レシピブックの分量を量りやすい量で表示し、原典の分量にも切り替えられるように変更
 - 全卵を使うレシピを、卵白と卵黄の分量で表示

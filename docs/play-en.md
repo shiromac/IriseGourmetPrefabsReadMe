@@ -70,7 +70,7 @@ In-world text follows your VRChat language setting. It uses Japanese when Japane
 | Finish pouring or correct a spill | Release the left button or Q | Stops the flow so you can aim again. |
 | Hold a filled glass or an open can | Left-click at “drink” | Each sip reduces the amount left. |
 | A pour-first pickup showing “Press Q to drink” | Press Q | Takes a sip from that pickup. |
-| A straw and a filled glass | Aim at the opening and left-click at the placement prompt | The straw stays in the vessel. Lower it if the tip sits above the liquid. |
+| A straw and a filled glass | Aim at the opening and press Q at the placement prompt | The straw stays in the vessel. Lower it if the tip sits above the liquid. |
 | A straw with its lower tip submerged | Move your avatar’s head near the upper end | You sip gradually with the glass upright. |
 | An essence bottle or Love Potion over an open vessel | Aim at the opening and left-click | Adds a small dose of flavoured liquid. Repeat the shake or click for another dose. |
 | Vessels with a clink sound | Move the held vessel into contact with another | The vessels clink. The pitch depends on the amount of liquid in the vessel. |
@@ -88,16 +88,16 @@ Prefab reference　[Glasses](contents.md#glasses) · [Beer and wine](contents.md
 
 [VR](#dispense-vr) · [Desktop](#dispense-desktop)
 
-The wall dispenser delivers a preset measure without picking up a bottle or measuring by hand. A fixed measure gives the same dose each time. Fill mode fills the held glass to 80%.
+The stock wall dispenser fills a held glass to 80% with sparkling water. To dispense 30 mL, set the glass under the spout and operate the lever with empty hands. The world author can change the drink and dose.
 
 ### VR { #dispense-vr }
 
 | Target or condition | Button or motion | Result |
 |---|---|---|
-| A wall dispenser and a held glass | Move the opening into the spout’s detection area | A fixed measure stops automatically after the preset dose. Fill mode fills the glass to 80%. |
+| A wall dispenser and a held glass | Move the opening directly below the spout | A fixed measure stops automatically after the preset dose. Fill mode fills the glass to 80%. |
 | A glass below a wall dispenser, with your hands free | Interact with the dispenser | With no held receiver, the stock unit dispenses 30 mL and stops. Worlds can change the dose. |
 | A glass resting below a fixed tap | Interact with the lever | The stock tap runs for five seconds. Operate the lever again to stop it early. |
-| A beer tap and a held glass | Move the opening into the spout’s detection area | The stock tap fills the glass to 80%. |
+| A beer tap and a held glass | Move the opening directly below the spout | The stock tap fills the glass to 80%. |
 | The top cup of a champagne tower | Tilt the bottle over the cup | Once the top cup fills, the overflow runs into the tier below. |
 
 ### Desktop { #dispense-desktop }
@@ -154,7 +154,7 @@ Prefab reference　[Measuring jiggers](contents.md#jigger)
 
 | Target or condition | Button or motion | Result |
 |---|---|---|
-| A bar spoon and an open glass | Immerse the bowl and trace circles along the inside wall | The boundaries between layers fade as colour and flavour mix. |
+| A bar spoon or straw and an open glass | Immerse the tip and trace circles along the inside wall | The boundaries between layers fade as colour and flavour mix. |
 | Leave the bar spoon in the vessel | Release it inside the vessel | Leaves the spoon in the vessel. Stirring requires movement. |
 | The body and lid of a two-piece shaker | Invert the lid, align the two openings and release | Joins the two pieces for shaking. |
 | A sealed shaker | Shake by hand | Mixes the ingredients. |
@@ -167,7 +167,7 @@ Prefab reference　[Measuring jiggers](contents.md#jigger)
 
 | Target or condition | Button or motion | Result |
 |---|---|---|
-| A bar spoon and an open glass | Aim the spoon at the opening and hold left-click | The boundaries between layers fade as colour and flavour mix. |
+| A bar spoon or straw and an open glass | Aim the tool at the opening and hold left-click | The boundaries between layers fade as colour and flavour mix. |
 | Leave the bar spoon in the vessel | Press Q at the placement prompt | Leaves the spoon in the vessel. Stirring requires movement. |
 | The body and lid of a two-piece shaker | Hold the body near its matching lid and press E at the lid prompt | Joins the two pieces for shaking. |
 | A sealed shaker | Hold Q at the shake prompt. Release to stop | Mixes the ingredients. |
@@ -271,6 +271,8 @@ Prefab reference　[Fruit and mint](contents.md#garnishes) · [Garnish tweezers]
 
 ## Sprinkle powder or coat a rim { #powder }
 
+When you sip a drink decorated with a pattern spray, you take in some of the pattern and its flavour. The pattern disappears when you finish the top layer. On a rim garnish, the spray coats the upward-facing part that extends into the glass.
+
 [VR](#powder-vr) · [Desktop](#powder-desktop)
 
 Powder on the rim is visible as grains where the glass touched the dish. Sprinkling adds powder to the drink. Dipping a coated rim into liquid transfers the dissolved portion’s flavour to the liquid.
@@ -310,6 +312,8 @@ Powder on the rim is visible as grains where the glass touched the dish. Sprinkl
 Prefab reference　[Powder shakers](contents.md#powders) · [Rimming dishes](contents.md#dishes)
 
 ## Taste a sample or inspect a flavour { #taste }
+
+In LIVE mode, a gold dot shows you where the probe hits the drink or rim. The dot disappears when you switch to HOLD, put the sensor down or sample your mouth.
 
 [VR](#taste-vr) · [Desktop](#taste-desktop)
 
@@ -389,7 +393,9 @@ Prefab reference　[Heating and cooling plates](contents.md#plates) · [Burner](
 | Bring Ingredients on the selected recipe | Left-click the button on the resting book | Free stock and tools move to the nearby mat. A dotted line marks items in use. A message identifies missing stock. |
 | The edge grip of a movable mat | Left-click the grip and carry the mat | Carries eligible items resting on the mat. The stock mat is fixed. |
 
-You can read the book without stock or a mat. A shake can call a shaker and jigger. A stir can call a bar spoon. Stock already on the mat stays there. If the mat is out of reach, the book looks for a tabletop in front of you.
+When the author enters Play Mode or builds the world, the book lists the recipes that can be made with the ingredients in the scene. Each garnish needs the quantity the recipe calls for, and shaken recipes need a shaker. Fruit and a pestle can supply juice. The book shows how to prepare it. Recipes that require a blender are omitted. If no recipe can be made, the book displays “No recipes can be made in this world”. You can browse available recipes without a mat.
+
+A shake can call a shaker and jigger. A stir can call a bar spoon. Stock already on the mat stays there. If the mat is out of reach, the book looks for a tabletop in front of you.
 
 ![Ingredient filtering on the left, with the selected recipe, quantities and controls on the right.](photos/recipe.webp)
 
