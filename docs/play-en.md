@@ -88,26 +88,26 @@ Prefab reference　[Glasses](contents.md#glasses) · [Beer and wine](contents.md
 
 [VR](#dispense-vr) · [Desktop](#dispense-desktop)
 
-The wall dispenser delivers a preset measure without picking up a bottle or measuring by hand. A fixed measure gives the same dose each time. Fill mode uses the free space in the held glass.
+The wall dispenser delivers a preset measure without picking up a bottle or measuring by hand. A fixed measure gives the same dose each time. Fill mode fills the held glass to 80%.
 
 ### VR { #dispense-vr }
 
 | Target or condition | Button or motion | Result |
 |---|---|---|
-| A wall dispenser and a held glass | Move the opening into the spout’s detection area | A fixed measure stops automatically after the preset dose. Fill mode dispenses the glass’s remaining capacity. |
+| A wall dispenser and a held glass | Move the opening into the spout’s detection area | A fixed measure stops automatically after the preset dose. Fill mode fills the glass to 80%. |
 | A glass below a wall dispenser, with your hands free | Interact with the dispenser | With no held receiver, the stock unit dispenses 30 mL and stops. Worlds can change the dose. |
 | A glass resting below a fixed tap | Interact with the lever | The stock tap runs for five seconds. Operate the lever again to stop it early. |
-| A beer tap and a held glass | Move the opening into the spout’s detection area | The stock tap dispenses the glass’s remaining capacity. |
+| A beer tap and a held glass | Move the opening into the spout’s detection area | The stock tap fills the glass to 80%. |
 | The top cup of a champagne tower | Tilt the bottle over the cup | Once the top cup fills, the overflow runs into the tier below. |
 
 ### Desktop { #dispense-desktop }
 
 | Target or condition | Button or motion | Result |
 |---|---|---|
-| A wall dispenser and a held glass | Hold the glass, aim at the spout and left-click | A fixed measure stops automatically after the preset dose. Fill mode dispenses the glass’s remaining capacity. |
+| A wall dispenser and a held glass | Hold the glass, aim at the spout and left-click | A fixed measure stops automatically after the preset dose. Fill mode fills the glass to 80%. |
 | A glass below a wall dispenser, with your hands free | Left-click the dispenser | With no held receiver, the stock unit dispenses 30 mL and stops. Worlds can change the dose. |
 | A glass resting below a fixed tap | Aim at the lever and left-click | The stock tap runs for five seconds. Operate the lever again to stop it early. |
-| A beer tap and a held glass | Hold the glass, aim at the spout and left-click | The stock tap dispenses the glass’s remaining capacity. |
+| A beer tap and a held glass | Hold the glass, aim at the spout and left-click | The stock tap fills the glass to 80%. |
 | The top cup of a champagne tower | Aim a bottle at the top opening and hold left-click | Once the top cup fills, the overflow runs into the tier below. |
 
 ![A measuring dispenser with the receiving glass beneath its outlet.](photos/dispenser-glass.webp)

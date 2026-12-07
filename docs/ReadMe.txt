@@ -1,4 +1,4 @@
-Irise Gourmet Prefabs β1
+Irise Gourmet Prefabs β2
 
 VRChat ワールド用の飲み物とバーの道具
 
@@ -142,22 +142,22 @@ VRChat 公式のキーボード・マウス操作（https://docs.vrchat.com/docs
 
 ■ サーバーから注ぐ・タワーに注ぐ
 
-壁付けディスペンサーを使うと、瓶を持って分量を量る手間が省けます。定量設定では毎回決まった量を注いで止まります。満杯設定では手に持ったグラスの空き容量に合わせて注ぎます。
+壁付けディスペンサーを使うと、瓶を持って分量を量る手間が省けます。定量設定では毎回決まった量を注いで止まります。「8割まで」の設定では手に持ったグラスの8割まで注ぎます。
 
 ■ VR
 
-グラスの位置＝壁付けディスペンサーと手に持ったグラス　操作方法＝器の口を注ぎ口の真下へ入れる　注がれる量・液の流れ＝定量設定では指定した分量を注いで自動停止。満杯設定ではグラスの空き容量分を注ぐ。
+グラスの位置＝壁付けディスペンサーと手に持ったグラス　操作方法＝器の口を注ぎ口の真下へ入れる　注がれる量・液の流れ＝定量設定では指定した分量を注いで自動停止。「8割まで」の設定ではグラスの8割まで注ぐ。
 グラスの位置＝注ぎ口の下にグラスを置き、手に器を持っていないとき　操作方法＝ディスペンサーを Interact　注がれる量・液の流れ＝単品の初期設定では30 mLで止まる。注ぐ量はワールドの設定によって変わる。
 グラスの位置＝固定タップの注ぎ口の下にグラスを置く　操作方法＝レバーを Interact　注がれる量・液の流れ＝標準で5秒間流れる。途中で同じレバーを操作すると止まる。
-グラスの位置＝ビアタップと手に持ったグラス　操作方法＝器の口を注ぎ口の真下へ入れる　注がれる量・液の流れ＝標準設定では空き容量分を注ぐ。
+グラスの位置＝ビアタップと手に持ったグラス　操作方法＝器の口を注ぎ口の真下へ入れる　注がれる量・液の流れ＝標準設定では器の8割まで注ぐ。
 グラスの位置＝シャンパンタワー最上段の杯　操作方法＝瓶の口を合わせて傾ける　注がれる量・液の流れ＝頂上の杯が満ちると、あふれた液が下の段へ流れる。
 
 ■ デスクトップ
 
-グラスの位置＝壁付けディスペンサーと手に持ったグラス　操作方法＝グラスを持って注ぎ口を狙い、左クリック　注がれる量・液の流れ＝定量設定では指定した分量を注いで自動停止。満杯設定ではグラスの空き容量分を注ぐ。
+グラスの位置＝壁付けディスペンサーと手に持ったグラス　操作方法＝グラスを持って注ぎ口を狙い、左クリック　注がれる量・液の流れ＝定量設定では指定した分量を注いで自動停止。「8割まで」の設定ではグラスの8割まで注ぐ。
 グラスの位置＝注ぎ口の下にグラスを置き、手に器を持っていないとき　操作方法＝ディスペンサーを左クリックする　注がれる量・液の流れ＝単品の初期設定では30 mLで止まる。注ぐ量はワールドの設定によって変わる。
 グラスの位置＝固定タップの注ぎ口の下にグラスを置く　操作方法＝レバーを狙って左クリック　注がれる量・液の流れ＝標準で5秒間流れる。途中で同じレバーを操作すると止まる。
-グラスの位置＝ビアタップと手に持ったグラス　操作方法＝グラスを持って注ぎ口を狙い、左クリック　注がれる量・液の流れ＝標準設定では空き容量分を注ぐ。
+グラスの位置＝ビアタップと手に持ったグラス　操作方法＝グラスを持って注ぎ口を狙い、左クリック　注がれる量・液の流れ＝標準設定では器の8割まで注ぐ。
 グラスの位置＝シャンパンタワー最上段の杯　操作方法＝瓶で杯の口を狙い、左クリック長押し　注がれる量・液の流れ＝頂上の杯が満ちると、あふれた液が下の段へ流れる。
 
 ■ 分量を量る
@@ -464,22 +464,22 @@ Beer bottles and pitchers can supply repeated pours. Every can loses liquid when
 
 ■ Use a tap, dispenser or champagne tower
 
-The wall dispenser delivers a preset measure without picking up a bottle or measuring by hand. A fixed measure gives the same dose each time. Fill mode uses the free space in the held glass.
+The wall dispenser delivers a preset measure without picking up a bottle or measuring by hand. A fixed measure gives the same dose each time. Fill mode fills the held glass to 80%.
 
 ■ VR
 
-Target or condition＝A wall dispenser and a held glass　Button or motion＝Move the opening into the spout’s detection area　Result＝A fixed measure stops automatically after the preset dose. Fill mode dispenses the glass’s remaining capacity.
+Target or condition＝A wall dispenser and a held glass　Button or motion＝Move the opening into the spout’s detection area　Result＝A fixed measure stops automatically after the preset dose. Fill mode fills the glass to 80%.
 Target or condition＝A glass below a wall dispenser, with your hands free　Button or motion＝Interact with the dispenser　Result＝With no held receiver, the stock unit dispenses 30 mL and stops. Worlds can change the dose.
 Target or condition＝A glass resting below a fixed tap　Button or motion＝Interact with the lever　Result＝The stock tap runs for five seconds. Operate the lever again to stop it early.
-Target or condition＝A beer tap and a held glass　Button or motion＝Move the opening into the spout’s detection area　Result＝The stock tap dispenses the glass’s remaining capacity.
+Target or condition＝A beer tap and a held glass　Button or motion＝Move the opening into the spout’s detection area　Result＝The stock tap fills the glass to 80%.
 Target or condition＝The top cup of a champagne tower　Button or motion＝Tilt the bottle over the cup　Result＝Once the top cup fills, the overflow runs into the tier below.
 
 ■ Desktop
 
-Target or condition＝A wall dispenser and a held glass　Button or motion＝Hold the glass, aim at the spout and left-click　Result＝A fixed measure stops automatically after the preset dose. Fill mode dispenses the glass’s remaining capacity.
+Target or condition＝A wall dispenser and a held glass　Button or motion＝Hold the glass, aim at the spout and left-click　Result＝A fixed measure stops automatically after the preset dose. Fill mode fills the glass to 80%.
 Target or condition＝A glass below a wall dispenser, with your hands free　Button or motion＝Left-click the dispenser　Result＝With no held receiver, the stock unit dispenses 30 mL and stops. Worlds can change the dose.
 Target or condition＝A glass resting below a fixed tap　Button or motion＝Aim at the lever and left-click　Result＝The stock tap runs for five seconds. Operate the lever again to stop it early.
-Target or condition＝A beer tap and a held glass　Button or motion＝Hold the glass, aim at the spout and left-click　Result＝The stock tap dispenses the glass’s remaining capacity.
+Target or condition＝A beer tap and a held glass　Button or motion＝Hold the glass, aim at the spout and left-click　Result＝The stock tap fills the glass to 80%.
 Target or condition＝The top cup of a champagne tower　Button or motion＝Aim a bottle at the top opening and hold left-click　Result＝Once the top cup fills, the overflow runs into the tier below.
 
 ■ Measure a pour
@@ -1087,19 +1087,19 @@ _Parts/GeneratedBottles/　IGP_EssenceBottle · IGP_FruitsJuiceBottle
 
 Dispensers/　IGP_BeerTap · IGP_BeerBarrelTap
 
-卓上のサーバーと樽型のサーバーはどちらも、単品の初期設定では生ビールを出します。注ぎ口の下にグラスが入る高さで固定します。何も持たずにレバーを操作すると約5秒流れ、流れている間にもう一度操作すると止まります。標準設定では、手持ちのグラスの開口部を注ぎ口の真下に入れると空き容量分を注いで自動停止します。セット内で供給する飲み物は、単品と異なる場合があります。
+卓上のサーバーと樽型のサーバーはどちらも、単品の初期設定では生ビールを出します。注ぎ口の下にグラスが入る高さで固定します。何も持たずにレバーを操作すると約5秒流れ、流れている間にもう一度操作すると止まります。標準設定では、手持ちのグラスの開口部を注ぎ口の真下に入れると器の8割まで注いで自動停止します。セット内で供給する飲み物は、単品と異なる場合があります。
 
-空き容量に合わせて出す場合、VR では注ぎ終わるまで器を流れの真下に保ちます。デスクトップでは受ける器を持ってレバーをクリックすると、持った器に直接注がれます。ジガーを持つ場合は上向きのカップが対象です。IGP_SetBar の卓上タップは炭酸水、IGP_SetParty の樽付きタップと IGP_SetIzakaya・IGP_SetGathering の卓上タップは生ビールです。
+器の8割まで注ぐ場合、VR では注ぎ終わるまで器を流れの真下に保ちます。デスクトップでは受ける器を持ってレバーをクリックすると、持った器に直接注がれます。ジガーを持つ場合は上向きのカップが対象です。IGP_SetBar の卓上タップは炭酸水、IGP_SetParty の樽付きタップと IGP_SetIzakaya・IGP_SetGathering の卓上タップは生ビールです。
 
 VR
 
 グラスの位置＝固定タップの注ぎ口の下にグラスを置く　操作方法＝レバーを Interact　注ぐ量・時間＝標準で5秒間流れる。途中で同じレバーを操作すると止まる。
-グラスの位置＝ビアタップと手に持ったグラス　操作方法＝器の口を注ぎ口の真下へ入れる　注ぐ量・時間＝標準設定では空き容量分を注ぐ。
+グラスの位置＝ビアタップと手に持ったグラス　操作方法＝器の口を注ぎ口の真下へ入れる　注ぐ量・時間＝標準設定では器の8割まで注ぐ。
 
 デスクトップ
 
 グラスの位置＝固定タップの注ぎ口の下にグラスを置く　操作方法＝レバーを狙って左クリック　注ぐ量・時間＝標準で5秒間流れる。途中で同じレバーを操作すると止まる。
-グラスの位置＝ビアタップと手に持ったグラス　操作方法＝グラスを持って注ぎ口を狙い、左クリック　注ぐ量・時間＝標準設定では空き容量分を注ぐ。
+グラスの位置＝ビアタップと手に持ったグラス　操作方法＝グラスを持って注ぎ口を狙い、左クリック　注ぐ量・時間＝標準設定では器の8割まで注ぐ。
 
 ■ 壁付けディスペンサー
 
@@ -1107,20 +1107,20 @@ Dispensers/　IGP_LiquorDispenser
 
 ジンを毎回30 mLずつ量って注げます。 定量が出ると自動で止まり、注ぎ終えるまで次の操作を重ねても量は増えません。
 
-グラスを置いたまま受ける場合は注ぎ口の直下に置いてレバーを操作します。グラスを手に持っている場合も、標準の単品は30 mLで止まります。Irise > ワールド配置 > ディスペンサーで中身・定量を選べます。満杯までに設定すると、手持ちの対応グラスの空き容量に合わせて吐出量が変わります。設置時は壁または天井に固定し、使うグラスを注ぎ口の下へ差し込める高さにします。
+グラスを置いたまま受ける場合は注ぎ口の直下に置いてレバーを操作します。グラスを手に持っている場合も、標準の単品は30 mLで止まります。Irise > ワールド配置 > ディスペンサーで中身・定量を選べます。「8割まで」に設定すると、手持ちの対応グラスの8割まで注ぎます。設置時は壁または天井に固定し、使うグラスを注ぎ口の下へ差し込める高さにします。
 
-定量を選ぶと、器の空き容量にかかわらず指定量を吐出します。標準の流量は毎秒12 mLです。満杯設定では手持ちの器の空きが1 mL未満なら注ぎ口の接触では作動しません。器を手に持たずレバーを押したときは、満杯設定の装置も登録された定量を出します。IGP_SetGathering のソフトドリンク用はこの場合30 mLです。
+定量を選ぶと、器の空き容量にかかわらず指定量を吐出します。どちらの設定でも2秒以内に注ぎ終わります。「8割まで」の設定では、手持ちの器にすでに8割入っていると注ぎ口の接触では作動しません。器を手に持たずレバーを押したときは、「8割まで」の装置も登録された定量を出します。IGP_SetGathering のソフトドリンク用はこの場合30 mLです。
 
 配置ツールでは壁付けと天井吊りを選び、各台の中身、吐出量、列の順を設定できます。シーンビューで単独の装置は設置面をクリックし、複数の装置は列の両端をドラッグします。天井吊りでは床から注ぎ口までの高さも指定できます。配置済みの装置を選ぶと、中身・吐出量の変更、左右の入れ替え、列への追加ができます。
 
 VR
 
-グラスの持ち方＝壁付けディスペンサーと手に持ったグラス　操作方法＝器の口を注ぎ口の真下へ入れる　注がれる量＝定量設定では指定した分量を注いで自動停止。満杯設定ではグラスの空き容量分を注ぐ。
+グラスの持ち方＝壁付けディスペンサーと手に持ったグラス　操作方法＝器の口を注ぎ口の真下へ入れる　注がれる量＝定量設定では指定した分量を注いで自動停止。「8割まで」の設定ではグラスの8割まで注ぐ。
 グラスの持ち方＝注ぎ口の下にグラスを置き、手に器を持っていないとき　操作方法＝ディスペンサーを Interact　注がれる量＝単品の初期設定では30 mLで止まる。注ぐ量はワールドの設定によって変わる。
 
 デスクトップ
 
-グラスの持ち方＝壁付けディスペンサーと手に持ったグラス　操作方法＝グラスを持って注ぎ口を狙い、左クリック　注がれる量＝定量設定では指定した分量を注いで自動停止。満杯設定ではグラスの空き容量分を注ぐ。
+グラスの持ち方＝壁付けディスペンサーと手に持ったグラス　操作方法＝グラスを持って注ぎ口を狙い、左クリック　注がれる量＝定量設定では指定した分量を注いで自動停止。「8割まで」の設定ではグラスの8割まで注ぐ。
 グラスの持ち方＝注ぎ口の下にグラスを置き、手に器を持っていないとき　操作方法＝ディスペンサーを左クリックする　注がれる量＝単品の初期設定では30 mLで止まる。注ぐ量はワールドの設定によって変わる。
 
 ■ 氷とガーニッシュ
@@ -1871,7 +1871,7 @@ Assets/IriseGourmetPrefabs/Model/　IGP_IceTongsTemp
 セット＝IGP_SetHome　用途＝自宅　自動返却＝60秒　本＝1　マット＝—　ゴミ箱＝木製
 セット＝IGP_SetGathering　用途＝集会　自動返却＝60秒　本＝—　マット＝—　ゴミ箱＝金属
 
-以下は配布済みβ1の各セットに組み込まれたプレハブです。個数はセット1つ分です。
+以下はβ2の各セットに組み込まれたプレハブです。個数はセット1つ分です。
 
 ■ IGP_SetBar — バー
 
@@ -1879,7 +1879,7 @@ Assets/IriseGourmetPrefabs/Model/　IGP_IceTongsTemp
 
 - CocktailTools　IGP_BarMat · IGP_BarSpoon · IGP_CocktailPestle · IGP_CocktailStrainer · IGP_CocktailTweezers · IGP_FireBurner · IGP_IceBucketCrushed · IGP_IceBucketCube · IGP_IceBucketRound · IGP_IcePick · IGP_IceTongs · IGP_Jigger30_45 · IGP_Jigger30_60 · IGP_PowderShakerSalt · IGP_PowderShakerSugar · IGP_Shaker · IGP_ShakerCobbler · IGP_StrawCharcoal · IGP_StrawJade · IGP_StrawPink · IGP_StrawWhite · IGP_TeaStrainer
 - Dispensers　IGP_TapSparklingWater
-- DrinkSupply　IGP_BottleAbsinthe · IGP_BottleAmaro · IGP_BottleAppleCider · IGP_BottleAppleJuice · IGP_BottleAromaticBitters · IGP_BottleBerryLiqueur · IGP_BottleBitterAperitif · IGP_BottleBrandy · IGP_BottleCoffeeLiqueur · IGP_BottleCranberryJuice · IGP_BottleCreamLiqueur · IGP_BottleDryFortifiedWhiteWine · IGP_BottleDryVermouth · IGP_BottleFalernum · IGP_BottleGin · IGP_BottleGingerAle · IGP_BottleGrapefruitPeelEssence · IGP_BottleGrenadine · IGP_BottleHerbalLiqueur · IGP_BottleHoneySyrup · IGP_BottleLemonPeelEssence · IGP_BottleLimeJuice · IGP_BottleLimePeelEssence · IGP_BottleLovePotion · IGP_BottleLycheeLiqueur · IGP_BottleMaraschinoLiqueur · IGP_BottleOrangeBitters · IGP_BottleOrangeBlossomEssence · IGP_BottleOrangeLiqueur · IGP_BottleOrangePeelEssence · IGP_BottleOrgeat · IGP_BottlePassionFruitSyrup · IGP_BottlePeachLiqueur · IGP_BottlePineappleJuice · IGP_BottleRaspberrySyrup · IGP_BottleRedWine · IGP_BottleRoseEssence · IGP_BottleSimpleSyrup · IGP_BottleSloeLiqueur · IGP_BottleSparklingWine · IGP_BottleSpiceEssence · IGP_BottleSweetFortifiedRedWine · IGP_BottleSweetVermouth · IGP_BottleTequila · IGP_BottleVodka · IGP_BottleWhiskey · IGP_BottleWhiteRum · IGP_PitcherBlackTea · IGP_PitcherCoconutMilk · IGP_PitcherCoffee · IGP_PitcherCream · IGP_PitcherEggWhite · IGP_PitcherEggYolk · IGP_PitcherGingerJuice · IGP_PitcherGreenTea · IGP_PitcherMilk · IGP_PitcherWholeEgg
+- DrinkSupply　IGP_BottleAbsinthe · IGP_BottleAmaro · IGP_BottleAppleCider · IGP_BottleAppleJuice · IGP_BottleAromaticBitters · IGP_BottleBerryLiqueur · IGP_BottleBitterAperitif · IGP_BottleBrandy · IGP_BottleCoffeeLiqueur · IGP_BottleCranberryJuice · IGP_BottleCreamLiqueur · IGP_BottleDryFortifiedWhiteWine · IGP_BottleDryVermouth · IGP_BottleFalernum · IGP_BottleGin · IGP_BottleGingerAle · IGP_BottleGrapefruitPeelEssence · IGP_BottleGrenadine · IGP_BottleHerbalLiqueur · IGP_BottleHoneySyrup · IGP_BottleLemonPeelEssence · IGP_BottleLimeJuice · IGP_BottleLimePeelEssence · IGP_BottleLovePotion · IGP_BottleLycheeLiqueur · IGP_BottleMaraschinoLiqueur · IGP_BottleOrangeBitters · IGP_BottleOrangeBlossomEssence · IGP_BottleOrangeLiqueur · IGP_BottleOrangePeelEssence · IGP_BottleOrgeat · IGP_BottlePassionFruitSyrup · IGP_BottlePeachLiqueur · IGP_BottlePineappleJuice · IGP_BottleRaspberrySyrup · IGP_BottleRedWine · IGP_BottleRoseEssence · IGP_BottleSimpleSyrup · IGP_BottleSloeLiqueur · IGP_BottleSparklingWine · IGP_BottleSpiceEssence · IGP_BottleSweetFortifiedRedWine · IGP_BottleSweetVermouth · IGP_BottleTequila · IGP_BottleTomatoJuice · IGP_BottleUmeshu · IGP_BottleVodka · IGP_BottleWhiskey · IGP_BottleWhiteRum · IGP_PitcherBlackTea · IGP_PitcherCoconutMilk · IGP_PitcherCoffee · IGP_PitcherCream · IGP_PitcherEggWhite · IGP_PitcherEggYolk · IGP_PitcherGingerJuice · IGP_PitcherGreenTea · IGP_PitcherMilk · IGP_PitcherOolongTea · IGP_PitcherWater · IGP_PitcherWholeEgg
 - Extras　IGP_CocktailNamePlate · IGP_DrinkCard × 3 · IGP_RecipeBook
 - Garnish　IGP_FruitTrayCherry · IGP_FruitTrayLemonSlice · IGP_FruitTrayLimeSlice · IGP_FruitTrayMintSprig · IGP_FruitTrayOrangeSlice
 - Glasses　IGP_GlassCocktail · IGP_GlassCoupe · IGP_GlassFlute · IGP_GlassRocks × 3 · IGP_GlassShot × 2 · IGP_GlassTumbler · IGP_GlassWine
@@ -1889,11 +1889,11 @@ Assets/IriseGourmetPrefabs/Model/　IGP_IceTongsTemp
 コーヒーなどのピッチャー、果物、アイス、温冷台、ラテアートなどの模様のスプレーを使うデザート向け。
 
 - CocktailTools　IGP_IceBucketCube · IGP_IceTongs · IGP_PowderShakerCinnamon · IGP_PowderShakerCocoa · IGP_PowderShakerNutmeg · IGP_PowderShakerSalt · IGP_PowderShakerSugar · IGP_StrawCharcoal · IGP_StrawCoralSpiral · IGP_StrawGrapeSpiral · IGP_StrawIvory · IGP_StrawJade · IGP_StrawLightBlue · IGP_StrawMintPinstripe · IGP_StrawPink · IGP_StrawRaspberrySpiral · IGP_StrawSodaSpiral · IGP_StrawWhite · IGP_StrawYellow
-- DrinkSupply　IGP_BottleAppleJuice · IGP_BottleCoffeeLiqueur · IGP_BottleCranberryJuice · IGP_BottleCreamLiqueur · IGP_BottleHoneySyrup · IGP_BottlePassionFruitSyrup · IGP_BottlePeachLiqueur · IGP_BottlePineappleJuice · IGP_BottleRaspberrySyrup · IGP_BottleRedWine · IGP_BottleSimpleSyrup · IGP_BottleWhiskey · IGP_BottleWhiteWine · IGP_PitcherBlackTea · IGP_PitcherCoffee · IGP_PitcherCream · IGP_PitcherGreenTea · IGP_PitcherMilk · IGP_PitcherOrangeJuice · IGP_PitcherSparklingWater
+- DrinkSupply　IGP_BottleAppleJuice · IGP_BottleCoffeeLiqueur · IGP_BottleCranberryJuice · IGP_BottleCreamLiqueur · IGP_BottleHoneySyrup · IGP_BottlePassionFruitSyrup · IGP_BottlePeachLiqueur · IGP_BottlePineappleJuice · IGP_BottleRaspberrySyrup · IGP_BottleRedWine · IGP_BottleSimpleSyrup · IGP_BottleUmeshu · IGP_BottleWhiskey · IGP_BottleWhiteWine · IGP_PitcherBlackTea · IGP_PitcherCoffee · IGP_PitcherCream · IGP_PitcherGreenTea · IGP_PitcherMilk · IGP_PitcherOolongTea · IGP_PitcherOrangeJuice · IGP_PitcherSparklingWater
 - Extras　IGP_DrinkCard × 3 · IGP_PlateCool · IGP_PlateHeat
 - Garnish　IGP_FruitTrayMintSprig · IGP_FruitTrayOrangeSlice · IGP_FruitTrayStrawberry · IGP_SoftServe × 3 · IGP_VanillaIceCream × 3
 - Glasses　IGP_GlassCup × 3 · IGP_GlassTumbler × 3 · IGP_GlassWine × 2
-- _Parts/IGP_SurfacePatterns　IGP_PatternSpray0 · IGP_PatternSpray2 · IGP_PatternSpray4 · IGP_PatternSpray8 · IGP_PatternSpray9
+- _Parts/SurfacePatterns　IGP_PatternSpray0 · IGP_PatternSpray2 · IGP_PatternSpray4 · IGP_PatternSpray8 · IGP_PatternSpray9
 
 ■ IGP_SetParty — パーティー
 
@@ -1901,7 +1901,7 @@ Assets/IriseGourmetPrefabs/Model/　IGP_IceTongsTemp
 
 - CocktailTools　IGP_IceBucketCube · IGP_IceTongs
 - Dispensers　IGP_BeerBarrelTap
-- DrinkSupply　IGP_BottleAppleJuice · IGP_BottleGingerAle · IGP_BottleRedWine × 2 · IGP_BottleSparklingWine × 2 · IGP_BottleWhiteWine × 2 · IGP_PitcherOrangeJuice · IGP_PitcherSparklingWater
+- DrinkSupply　IGP_BottleAppleJuice · IGP_BottleGingerAle · IGP_BottleRedWine × 2 · IGP_BottleSparklingWine × 2 · IGP_BottleUmeshu · IGP_BottleWhiteWine × 2 · IGP_PitcherOolongTea · IGP_PitcherOrangeJuice · IGP_PitcherSparklingWater
 - Extras　IGP_DrinkCard × 3
 - Garnish　IGP_FruitTrayCherry · IGP_FruitTrayOrangeSlice · IGP_FruitTrayPineappleSlice · IGP_FruitTrayStrawberry
 - Glasses　IGP_ChampagneTower · IGP_GlassBeerMug × 6 · IGP_GlassTumbler × 6 · IGP_GlassWine × 6
@@ -1913,7 +1913,7 @@ Assets/IriseGourmetPrefabs/Model/　IGP_IceTongsTemp
 - Cans　IGP_CanCola × 2 · IGP_CanGingerAle × 2 · IGP_CanSparklingWater × 2 · IGP_TrashBoxPlastic
 - CocktailTools　IGP_IceBucketCube · IGP_IceTongs
 - Dispensers　IGP_BeerTap
-- DrinkSupply　IGP_BottleBeerDry · IGP_BottleBeerIPA · IGP_BottleBeerKuro · IGP_BottleBeerNama · IGP_BottleWhiskey · IGP_PitcherGreenTea · IGP_PitcherOrangeJuice
+- DrinkSupply　IGP_BottleBeerDry · IGP_BottleBeerIPA · IGP_BottleBeerKuro · IGP_BottleBeerNama · IGP_BottleUmeshu · IGP_BottleWhiskey · IGP_PitcherGreenTea · IGP_PitcherOolongTea · IGP_PitcherOrangeJuice · IGP_PitcherWater
 - Extras　IGP_DrinkCard × 3
 - Garnish　IGP_FruitTrayLemonSlice
 - Glasses　IGP_GlassBeerMug × 4 · IGP_GlassTumbler × 4
@@ -1924,7 +1924,7 @@ Assets/IriseGourmetPrefabs/Model/　IGP_IceTongsTemp
 
 - Cans　IGP_CanAppleCider · IGP_CanBeerDry · IGP_CanBeerIPA · IGP_CanBeerKuro · IGP_CanBeerNama × 2 · IGP_CanCola × 2 · IGP_CanEnergyDrink · IGP_CanGingerAle · IGP_CanSparklingWater · IGP_TrashBoxWood
 - CocktailTools　IGP_BarSpoon · IGP_IceBucketCube · IGP_IceTongs · IGP_Jigger30_60 · IGP_PowderShakerSalt · IGP_PowderShakerSugar · IGP_Shaker · IGP_StrawCharcoal · IGP_StrawJade · IGP_StrawPink · IGP_StrawWhite
-- DrinkSupply　IGP_BottleAppleJuice · IGP_BottleBeerDry · IGP_BottleBeerIPA · IGP_BottleBeerKuro · IGP_BottleBeerNama · IGP_BottleCranberryJuice · IGP_BottleGin · IGP_BottleLemonJuice · IGP_BottleLiqueurBlue · IGP_BottleLiqueurGreen · IGP_BottleLiqueurRed · IGP_BottlePineappleJuice · IGP_BottleRedWine · IGP_BottleSimpleSyrup · IGP_BottleSparklingWine · IGP_BottleTequila · IGP_BottleVodka · IGP_BottleWhiskey · IGP_BottleWhiteRum · IGP_BottleWhiteWine · IGP_PitcherBlackTea · IGP_PitcherCoffee · IGP_PitcherGreenTea · IGP_PitcherMilk · IGP_PitcherOrangeJuice · IGP_PitcherSparklingWater
+- DrinkSupply　IGP_BottleAppleJuice · IGP_BottleBeerDry · IGP_BottleBeerIPA · IGP_BottleBeerKuro · IGP_BottleBeerNama · IGP_BottleCranberryJuice · IGP_BottleGin · IGP_BottleLemonJuice · IGP_BottleLiqueurBlue · IGP_BottleLiqueurGreen · IGP_BottleLiqueurRed · IGP_BottlePineappleJuice · IGP_BottleRedWine · IGP_BottleSimpleSyrup · IGP_BottleSparklingWine · IGP_BottleTequila · IGP_BottleUmeshu · IGP_BottleVodka · IGP_BottleWhiskey · IGP_BottleWhiteRum · IGP_BottleWhiteWine · IGP_PitcherBlackTea · IGP_PitcherCoffee · IGP_PitcherGreenTea · IGP_PitcherMilk · IGP_PitcherOolongTea · IGP_PitcherOrangeJuice · IGP_PitcherSparklingWater · IGP_PitcherWater
 - Extras　IGP_DrinkCard × 3 · IGP_PlateCool · IGP_PlateHeat · IGP_RecipeBook
 - Garnish　IGP_FruitTrayLemonSlice · IGP_FruitTrayStrawberry
 - Glasses　IGP_GlassBeerMug × 4 · IGP_GlassCup × 4 · IGP_GlassRocks × 2 · IGP_GlassTumbler × 4 · IGP_GlassWine × 4
@@ -1933,13 +1933,14 @@ Assets/IriseGourmetPrefabs/Model/　IGP_IceTongsTemp
 
 壁付けディスペンサー8台の内訳は次のとおりです。
 
-中身＝緑茶・炭酸水・ジンジャーエール・オレンジジュース・コーラ　手に持ったグラスで受ける量＝それぞれグラスの空き容量分　グラスを置き、手ぶらでレバーを操作したときの吐出量＝各30 mL
+中身＝緑茶・炭酸水・ジンジャーエール・オレンジジュース・コーラ　手に持ったグラスで受ける量＝それぞれグラスの8割まで　グラスを置き、手ぶらでレバーを操作したときの吐出量＝各30 mL
 中身＝ウイスキー　手に持ったグラスで受ける量＝45 mL　グラスを置き、手ぶらでレバーを操作したときの吐出量＝45 mL
 中身＝赤ワイン・白ワイン　手に持ったグラスで受ける量＝各120 mL　グラスを置き、手ぶらでレバーを操作したときの吐出量＝各120 mL
 
 - Cans　IGP_TrashBoxSteel
 - CocktailTools　IGP_IceBucketCube · IGP_IceTongs · IGP_StrawCharcoal · IGP_StrawJade · IGP_StrawPink · IGP_StrawWhite
 - Dispensers　IGP_BeerTap · IGP_LiquorDispenser × 8
+- DrinkSupply　IGP_BottleUmeshu · IGP_PitcherOolongTea
 - Extras　IGP_DrinkCard × 3
 - Glasses　IGP_GlassBeerMug × 4 · IGP_GlassTumbler × 10 · IGP_GlassWine × 4
 
@@ -1960,7 +1961,7 @@ Irise > シーン配置物の管理 > リスポーン設定。対象の名前・
 メニュー＝プレハブを配置　設定方法＝シーンに追加したい完成品を選ぶ。配置後は天板や棚に高さを合わせる。
 メニュー＝シャンパンタワー　設定方法＝元にするグラスと段数を選び「タワーをシーンに配置」。最上段に注いで確認。
 メニュー＝果物のバット　設定方法＝果物、個数、並べ方を選んでトレーを作成。
-メニュー＝ディスペンサー　設定方法＝飲み物と吐出量を選び、壁面をドラッグして配置。定量を選ぶと指定した分量で止まり、満杯を選ぶと手に持った器の空き容量に合わせて注ぐ。
+メニュー＝ディスペンサー　設定方法＝飲み物と吐出量を選び、壁面をドラッグして配置。定量を選ぶと指定した分量で止まり、「8割まで」を選ぶと手に持った器の8割まで注ぐ。
 
 ■ 器と小物
 
@@ -2110,11 +2111,45 @@ https://uv-license.com/ja/license?utf8=%E2%9C%93&pcu=true&ccu=true&ddw=true&dmd=
 
 【10】 更新履歴
 
+■ β2 (2026/12)
+
+パッケージの容量と、ワールドのアップロード量を減らしました。
+
+β1から更新する方へ
+- シャンパンタワーのグラスの作りを変えたため、β1でタワーのグラスに個別に変えた設定は引き継がれません。設定し直してください。
+- 砂糖の粉皿（IGP_DishSugar）を削除しました。塩の粉皿（IGP_DishSalt）を空にして、砂糖の振り出し容器（IGP_PowderShakerSugar）から補充して使ってください。
+
+- トマトジュースの瓶と、トマトジュースを使うレシピを追加
+- 梅酒と烏龍茶をセットに追加し、それを使うレシピを追加
+- バー、自宅、居酒屋・ビアガーデンのセットに水のピッチャーを追加
+- バースプーンで5 mLを量れるように変更。満杯が近づくと振動と音で知らせます
+- レシピブックの分量を量りやすい量で表示し、原典の分量にも切り替えられるように変更
+- 全卵を使うレシピを、卵白と卵黄の分量で表示
+- カクテルの星の数に、指定どおりステア・シェイクしたかを反映
+- ドリンクカードを手元で白紙に戻せるように変更。グラスの縁の飾りもカードで再現されます
+- 模様のスプレーの霧を丸く広がる形にし、霧の色を模様に合わせて自動で決めるように変更
+- IGP_ALLInOneに模様のスプレーを全種類配置
+- 果肉、まろやかさ、トマトの味の表示を追加
+- 天井に吊るすリカーディスペンサーの支えの形を変更
+- ディスペンサーとビールサーバーの「満杯まで」を「器の8割まで」に変更し、2秒以内に注ぎ終わるように変更
+- 炭酸水のタップに生ビールのラベルが表示される不具合を修正
+- 泡があふれたとき、ほかの人には10秒かけて変化して見える不具合を修正
+- 揺らしたワイングラスで、液体の下側が抜けて見える不具合を修正
+- 口の広い丸い器が、VRで口を近づけても飲めないことがある不具合を修正
+- デスクトップで小さな器へ注げない、なみなみのピッチャーから注げない不具合を修正
+- デスクトップで氷を置く位置の表示とトングの位置がずれる不具合を修正
+- デスクトップで底のすぼまったグラスに、ペストルの狙いの印が出ない不具合を修正
+- 照明のないワールドで、グラスの縁に付けた粉が見えない不具合を修正
+- つぶしたライムから果汁と果肉が入らない不具合を修正
+- 両面メジャーカップの上向きの口に注げない不具合を修正
+- レシピブックに、メロンリキュールや水を使うレシピが載らない不具合を修正
+- その他の修正
+
 ■ β1 (2026/12)
 
 液体の描画を、上層・中層・下層を描き分ける3層シェーダーに変更しました。 異なる色の飲み物をそっと注ぎ重ねると、グラスの側面から層の境目が見えます。バースプーンで混ぜると境目が薄れ、色がなじみます。
 
-移行時の注意
+α v1〜v7から移行する方へ
 β1はα v1〜v7と互換性がありません。プロジェクトのコピーで移行する手順を確認してください。
 
 - ワールドの用途ごとのセットプレハブを追加（バー、カフェ、パーティー会場、居酒屋・ビアガーデン、自宅、集会会場）
@@ -2129,6 +2164,10 @@ https://uv-license.com/ja/license?utf8=%E2%9C%93&pcu=true&ccu=true&ddw=true&dmd=
 - 味と香り、温度、炭酸、アルコール、炎、粉、模様などの飲み物の表現を追加
 - Read MeをWebページに変更
 - セットとIGP_ALLInOneの果物のバットに果物を盛った状態で配置
+- ファイル名の先頭に IGP_ を付け、ほかのアセットと区別しやすくした
+- セットを Assets/IriseGourmetPrefabs の直下に移し、並びを IGP_ALLInOne と同じ種類の列にそろえた
+- カフェのセットに模様のスプレーを追加
+- デスクトップで飲んだ缶を置くと、しばらくして泡が吹き出し続ける不具合を修正
 
 ■ α v7
 
