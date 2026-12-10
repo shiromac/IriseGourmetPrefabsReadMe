@@ -6,6 +6,10 @@
 
 VRChat Creator Companion（VCC）で Worlds プロジェクトを開きます。新規なら Worlds テンプレートで作成し、VRC Scene Descriptor とスポーン地点があるワールドシーンを開きます。VCC が指定する Unity を使ってください。β1の制作環境は Unity 2022.3.22f1。Worlds SDK に UdonSharp が含まれます。Unity の **Assets > Import Package > Custom Package…** で zip 内の IriseGourmetPrefabs.unitypackage を全項目インポートします。Console に赤いエラーがあれば、最初のエラーを解消してから進みます。[VRChat のワールド作成手順](https://creators.vrchat.com/worlds/creating-your-first-world/)
 
+**β2からの更新** Assets/IriseGourmetPrefabs フォルダーを削除してからβ3を読み込みます。自分で作った物の Assets/IriseGourmetUser は削除しません。削除したプレハブなどは[更新履歴](changelog.md)を確認してください。
+
+**別のフォルダー・別の PC で開くとき** IGP を入れたプロジェクトを別のフォルダーへ写したり別の PC で開いたりすると、初めて開いたときに VRChat SDK がプレハブの参照を 1 つずつつなぎ直すため、長いと数時間かかることがあります。途中で Unity を閉じると最初からやり直しになるので、終わるまでお待ちください。次のバージョンで直す予定です。IGP を入れたり更新したりしたあと、初めてワールドをビルドするときに、プレハブの取り込みが数分かかることがあります。2 回目からは起きません。
+
 **α v1〜v7からの移行** プロジェクトをバックアップし、そのコピーでα v1〜v7のシーン配置と Assets/IriseGourmetPrefabs を取り除いてからβ1を読み込みます。α v1〜v7の Variant はβ1で作り直してください。
 
 ## 1　机にグラスを置けるようにする { #table }

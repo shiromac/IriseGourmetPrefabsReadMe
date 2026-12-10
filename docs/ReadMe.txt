@@ -1,4 +1,4 @@
-Irise Gourmet Prefabs β2
+Irise Gourmet Prefabs β3
 
 VRChat ワールド用の飲み物とバーの道具
 
@@ -27,6 +27,10 @@ https://shiromac.github.io/IriseGourmetPrefabsReadMe/
 ■ 準備
 
 VRChat Creator Companion（VCC）で Worlds プロジェクトを開きます。新規なら Worlds テンプレートで作成し、VRC Scene Descriptor とスポーン地点があるワールドシーンを開きます。VCC が指定する Unity を使ってください。β1の制作環境は Unity 2022.3.22f1。Worlds SDK に UdonSharp が含まれます。Unity の Assets > Import Package > Custom Package… で zip 内の IriseGourmetPrefabs.unitypackage を全項目インポートします。Console に赤いエラーがあれば、最初のエラーを解消してから進みます。VRChat のワールド作成手順（https://creators.vrchat.com/worlds/creating-your-first-world/）
+
+β2からの更新 Assets/IriseGourmetPrefabs フォルダーを削除してからβ3を読み込みます。自分で作った物の Assets/IriseGourmetUser は削除しません。削除したプレハブなどは更新履歴を確認してください。
+
+別のフォルダー・別の PC で開くとき IGP を入れたプロジェクトを別のフォルダーへ写したり別の PC で開いたりすると、初めて開いたときに VRChat SDK がプレハブの参照を 1 つずつつなぎ直すため、長いと数時間かかることがあります。途中で Unity を閉じると最初からやり直しになるので、終わるまでお待ちください。次のバージョンで直す予定です。IGP を入れたり更新したりしたあと、初めてワールドをビルドするときに、プレハブの取り込みが数分かかることがあります。2 回目からは起きません。
 
 α v1〜v7からの移行 プロジェクトをバックアップし、そのコピーでα v1〜v7のシーン配置と Assets/IriseGourmetPrefabs を取り除いてからβ1を読み込みます。α v1〜v7の Variant はβ1で作り直してください。
 
@@ -1890,27 +1894,27 @@ Assets/IriseGourmetPrefabs/Model/　IGP_IceTongsTemp
 セット＝IGP_SetHome　用途＝自宅　自動返却＝60秒　本＝1　マット＝—　ゴミ箱＝木製
 セット＝IGP_SetGathering　用途＝集会　自動返却＝60秒　本＝—　マット＝—　ゴミ箱＝金属
 
-以下はβ2の各セットに組み込まれたプレハブです。個数はセット1つ分です。
+以下はβ3の各セットに組み込まれたプレハブです。個数はセット1つ分です。
 
 ■ IGP_SetBar — バー
 
 炭酸水のタップ、シェーカー2種、材料棚を使う本格的な調製台。
 
-- CocktailTools　IGP_BarMat × 2 · IGP_BarSpoon · IGP_CocktailPestle · IGP_CocktailStrainer · IGP_CocktailTweezers · IGP_FireBurner · IGP_IceBucketCrushed · IGP_IceBucketCube · IGP_IceBucketRound · IGP_IcePick · IGP_IceTongs · IGP_Jigger30_45 · IGP_Jigger30_60 · IGP_PowderShakerSalt · IGP_PowderShakerSugar · IGP_Shaker · IGP_ShakerCobbler · IGP_StrawCharcoal · IGP_StrawJade · IGP_StrawPink · IGP_StrawWhite · IGP_TeaStrainer
+- CocktailTools　IGP_BarMat × 2 · IGP_BarSpoon · IGP_Chopsticks · IGP_CocktailPestle · IGP_CocktailStrainer · IGP_CocktailTweezers · IGP_DessertFork · IGP_FireBurner · IGP_IceBucketCrushed · IGP_IceBucketCube · IGP_IceBucketRound · IGP_IcePick · IGP_IceTongs · IGP_Jigger30_45 · IGP_Jigger30_60 · IGP_MeasuringCup · IGP_PowderShakerMatcha · IGP_PowderShakerSalt · IGP_PowderShakerSugar · IGP_Shaker · IGP_ShakerCobbler · IGP_StrawCharcoal · IGP_StrawJade · IGP_StrawPink · IGP_StrawWhite · IGP_TeaStrainer
 - Dispensers　IGP_TapSparklingWater
-- DrinkSupply　IGP_BottleAbsinthe · IGP_BottleAmaro · IGP_BottleAppleCider · IGP_BottleAppleJuice · IGP_BottleAromaticBitters · IGP_BottleBerryLiqueur · IGP_BottleBitterAperitif · IGP_BottleBrandy · IGP_BottleCoffeeLiqueur · IGP_BottleCranberryJuice · IGP_BottleCreamLiqueur · IGP_BottleDryFortifiedWhiteWine · IGP_BottleDryVermouth · IGP_BottleFalernum · IGP_BottleGin · IGP_BottleGingerAle · IGP_BottleGrapefruitPeelEssence · IGP_BottleGrenadine · IGP_BottleHerbalLiqueur · IGP_BottleHoneySyrup · IGP_BottleLemonPeelEssence · IGP_BottleLimeJuice · IGP_BottleLimePeelEssence · IGP_BottleLovePotion · IGP_BottleLycheeLiqueur · IGP_BottleMaraschinoLiqueur · IGP_BottleOrangeBitters · IGP_BottleOrangeBlossomEssence · IGP_BottleOrangeLiqueur · IGP_BottleOrangePeelEssence · IGP_BottleOrgeat · IGP_BottlePassionFruitSyrup · IGP_BottlePeachLiqueur · IGP_BottlePineappleJuice · IGP_BottleRaspberrySyrup · IGP_BottleRedWine · IGP_BottleRoseEssence · IGP_BottleSake · IGP_BottleSimpleSyrup · IGP_BottleSloeLiqueur · IGP_BottleSparklingWine · IGP_BottleSpiceEssence · IGP_BottleSweetFortifiedRedWine · IGP_BottleSweetVermouth · IGP_BottleTequila · IGP_BottleTomatoJuice · IGP_BottleUmeshu · IGP_BottleVodka · IGP_BottleWhiskey · IGP_BottleWhiteRum · IGP_PitcherBarleyTea · IGP_PitcherBlackTea · IGP_PitcherCoconutMilk · IGP_PitcherCoffee · IGP_PitcherCream · IGP_PitcherEggWhite · IGP_PitcherEggYolk · IGP_PitcherGingerJuice · IGP_PitcherGreenTea · IGP_PitcherMilk · IGP_PitcherOolongTea · IGP_PitcherWater · IGP_PitcherWholeEgg
-- Extras　IGP_CocktailNamePlate · IGP_DrinkCard × 3 · IGP_RecipeBook
-- Garnish　IGP_FruitTrayCherry · IGP_FruitTrayLemonSlice · IGP_FruitTrayLimeSlice · IGP_FruitTrayMintSprig · IGP_FruitTrayOrangeSlice
+- DrinkSupply　IGP_BottleAbsinthe · IGP_BottleAppleJuice · IGP_BottleApricotLiqueur · IGP_BottleAromaticBitters · IGP_BottleBerryLiqueur · IGP_BottleBitterAperitif · IGP_BottleBrandy · IGP_BottleCidre · IGP_BottleCitrusPeelEssence · IGP_BottleCoffeeLiqueur · IGP_BottleCranberryJuice · IGP_BottleCreamLiqueur · IGP_BottleDryVermouth · IGP_BottleFalernum · IGP_BottleFlowerEssence · IGP_BottleGin · IGP_BottleGingerAle · IGP_BottleGrenadine · IGP_BottleHerbalLiqueur · IGP_BottleHoneySyrup · IGP_BottleLimeJuice · IGP_BottleLovePotion · IGP_BottleLycheeLiqueur · IGP_BottleMaraschinoLiqueur · IGP_BottleOrangeBitters · IGP_BottleOrangeLiqueur · IGP_BottleOrgeat · IGP_BottlePassionFruitSyrup · IGP_BottlePeachLiqueur · IGP_BottlePineappleJuice · IGP_BottleRaspberrySyrup · IGP_BottleRedWine · IGP_BottleRoseEssence · IGP_BottleSake · IGP_BottleSimpleSyrup · IGP_BottleSparklingWine · IGP_BottleSpiceEssence · IGP_BottleSweetVermouth · IGP_BottleTequila · IGP_BottleTomatoJuice · IGP_BottleUmeshu · IGP_BottleVodka · IGP_BottleWhiskey · IGP_BottleWhiteRum · IGP_PitcherBarleyTea · IGP_PitcherBlackTea · IGP_PitcherCoconutMilk · IGP_PitcherCoffee · IGP_PitcherCream · IGP_PitcherEggWhite · IGP_PitcherEggYolk · IGP_PitcherGingerJuice · IGP_PitcherGreenTea · IGP_PitcherMilk · IGP_PitcherOolongTea · IGP_PitcherWater · IGP_PitcherWholeEgg
+- Extras　IGP_CocktailNamePlate · IGP_DrinkCard × 3 · IGP_RecipeBook · IGP_StabilizedTray
+- Garnish　IGP_CucumberSlice · IGP_FruitTrayCherry · IGP_FruitTrayLemonHalfSlice · IGP_FruitTrayLemonSlice · IGP_FruitTrayLimeHalfSlice · IGP_FruitTrayLimeSlice · IGP_FruitTrayMintSprig · IGP_FruitTrayOrangeHalfSlice · IGP_FruitTrayOrangeSlice · IGP_FruitTrayPinkGrapefruitHalfSlice · IGP_FruitTrayPinkGrapefruitSlice · IGP_FruitTrayStrawberryHalf · IGP_GrapefruitPeel · IGP_LemonPeel · IGP_LimePeel · IGP_Olive · IGP_OrangePeel
 - Glasses　IGP_GlassCocktail · IGP_GlassCoupe · IGP_GlassFlute · IGP_GlassRocks × 3 · IGP_GlassShot × 2 · IGP_GlassTumbler · IGP_GlassWine
 
 ■ IGP_SetCafe — カフェ
 
 コーヒーなどのピッチャー、果物、アイス、温冷台、ラテアートなどの模様のスプレーを使うデザート向け。
 
-- CocktailTools　IGP_IceBucketCube · IGP_IceTongs · IGP_PowderShakerCinnamon · IGP_PowderShakerCocoa · IGP_PowderShakerNutmeg · IGP_PowderShakerSalt · IGP_PowderShakerSugar · IGP_StrawCharcoal · IGP_StrawCoralSpiral · IGP_StrawGrapeSpiral · IGP_StrawIvory · IGP_StrawJade · IGP_StrawLightBlue · IGP_StrawMintPinstripe · IGP_StrawPink · IGP_StrawRaspberrySpiral · IGP_StrawSodaSpiral · IGP_StrawWhite · IGP_StrawYellow
+- CocktailTools　IGP_Chopsticks · IGP_CoupleStraw · IGP_DessertFork · IGP_IceBucketCube · IGP_IceTongs · IGP_PowderShakerCinnamon · IGP_PowderShakerCocoa · IGP_PowderShakerMatcha · IGP_PowderShakerNutmeg · IGP_PowderShakerSalt · IGP_PowderShakerSugar · IGP_StrawCharcoal · IGP_StrawCoralSpiral · IGP_StrawGrapeSpiral · IGP_StrawIvory · IGP_StrawJade · IGP_StrawLightBlue · IGP_StrawMintPinstripe · IGP_StrawPink · IGP_StrawRaspberrySpiral · IGP_StrawSodaSpiral · IGP_StrawWhite · IGP_StrawYellow
 - DrinkSupply　IGP_BottleAppleJuice · IGP_BottleCoffeeLiqueur · IGP_BottleCranberryJuice · IGP_BottleCreamLiqueur · IGP_BottleHoneySyrup · IGP_BottlePassionFruitSyrup · IGP_BottlePeachLiqueur · IGP_BottlePineappleJuice · IGP_BottleRaspberrySyrup · IGP_BottleRedWine · IGP_BottleSake · IGP_BottleSimpleSyrup · IGP_BottleUmeshu · IGP_BottleWhiskey · IGP_BottleWhiteWine · IGP_PitcherBarleyTea · IGP_PitcherBlackTea · IGP_PitcherCoffee · IGP_PitcherCream · IGP_PitcherGreenTea · IGP_PitcherMilk · IGP_PitcherOolongTea · IGP_PitcherOrangeJuice · IGP_PitcherSparklingWater
-- Extras　IGP_DrinkCard × 3 · IGP_PlateCool · IGP_PlateHeat
-- Garnish　IGP_FruitTrayMintSprig · IGP_FruitTrayOrangeSlice · IGP_FruitTrayStrawberry · IGP_SoftServe × 3 · IGP_VanillaIceCream × 3
+- Extras　IGP_DrinkCard × 3 · IGP_PlateCool · IGP_PlateHeat · IGP_StabilizedTray
+- Garnish　IGP_FruitTrayLemonHalfSlice · IGP_FruitTrayMintSprig · IGP_FruitTrayOrangeSlice · IGP_FruitTrayStrawberry · IGP_FruitTrayStrawberryHalf · IGP_SoftServe × 3 · IGP_VanillaIceCream × 3
 - Glasses　IGP_GlassCup × 3 · IGP_GlassTumbler × 3 · IGP_GlassWine × 2
 - _Parts/SurfacePatterns　IGP_PatternSpray0 · IGP_PatternSpray2 · IGP_PatternSpray4 · IGP_PatternSpray8 · IGP_PatternSpray9
 
@@ -1921,8 +1925,8 @@ Assets/IriseGourmetPrefabs/Model/　IGP_IceTongsTemp
 - CocktailTools　IGP_IceBucketCube · IGP_IceTongs
 - Dispensers　IGP_BeerBarrelTap
 - DrinkSupply　IGP_BottleAppleJuice · IGP_BottleGingerAle · IGP_BottleRedWine × 2 · IGP_BottleSake · IGP_BottleSparklingWine × 2 · IGP_BottleUmeshu · IGP_BottleWhiteWine × 2 · IGP_PitcherBarleyTea · IGP_PitcherOolongTea · IGP_PitcherOrangeJuice · IGP_PitcherSparklingWater
-- Extras　IGP_DrinkCard × 3
-- Garnish　IGP_FruitTrayCherry · IGP_FruitTrayOrangeSlice · IGP_FruitTrayPineappleSlice · IGP_FruitTrayStrawberry
+- Extras　IGP_DrinkCard × 3 · IGP_StabilizedTray
+- Garnish　IGP_FruitTrayCherry · IGP_FruitTrayOrangeSlice · IGP_FruitTrayPineappleSlice · IGP_FruitTrayPinkGrapefruitSlice · IGP_FruitTrayStrawberry · IGP_FruitTrayStrawberryHalf
 - Glasses　IGP_ChampagneTower · IGP_GlassBeerMug × 6 · IGP_GlassTumbler × 6 · IGP_GlassWine × 6
 
 ■ IGP_SetIzakaya — 居酒屋
@@ -1933,19 +1937,19 @@ Assets/IriseGourmetPrefabs/Model/　IGP_IceTongsTemp
 - CocktailTools　IGP_IceBucketCube · IGP_IceTongs
 - Dispensers　IGP_BeerTap
 - DrinkSupply　IGP_BottleBeerDry · IGP_BottleBeerIPA · IGP_BottleBeerKuro · IGP_BottleBeerNama · IGP_BottleSake · IGP_BottleUmeshu · IGP_BottleWhiskey · IGP_PitcherBarleyTea · IGP_PitcherGreenTea · IGP_PitcherOolongTea · IGP_PitcherOrangeJuice · IGP_PitcherWater
-- Extras　IGP_DrinkCard × 3
-- Garnish　IGP_FruitTrayLemonSlice
+- Extras　IGP_DrinkCard × 3 · IGP_StabilizedTray
+- Garnish　IGP_FruitTrayLemonSlice · IGP_LemonPeel
 - Glasses　IGP_GlassBeerMug × 4 · IGP_GlassTumbler × 4
 
 ■ IGP_SetHome — 自宅
 
 缶9種、レシピ本、木のゴミ箱があります。材料を並べるならマットを追加。
 
-- Cans　IGP_CanAppleCider · IGP_CanBeerDry · IGP_CanBeerIPA · IGP_CanBeerKuro · IGP_CanBeerNama × 2 · IGP_CanCola × 2 · IGP_CanEnergyDrink · IGP_CanGingerAle · IGP_CanSparklingWater · IGP_TrashBoxWood
-- CocktailTools　IGP_BarSpoon · IGP_IceBucketCube · IGP_IceTongs · IGP_Jigger30_60 · IGP_PowderShakerSalt · IGP_PowderShakerSugar · IGP_Shaker · IGP_StrawCharcoal · IGP_StrawJade · IGP_StrawPink · IGP_StrawWhite
-- DrinkSupply　IGP_BottleAppleJuice · IGP_BottleBeerDry · IGP_BottleBeerIPA · IGP_BottleBeerKuro · IGP_BottleBeerNama · IGP_BottleCranberryJuice · IGP_BottleGin · IGP_BottleLemonJuice · IGP_BottleLiqueurBlue · IGP_BottleLiqueurGreen · IGP_BottleLiqueurRed · IGP_BottlePineappleJuice · IGP_BottleRedWine · IGP_BottleSake · IGP_BottleSimpleSyrup · IGP_BottleSparklingWine · IGP_BottleTequila · IGP_BottleUmeshu · IGP_BottleVodka · IGP_BottleWhiskey · IGP_BottleWhiteRum · IGP_BottleWhiteWine · IGP_PitcherBarleyTea · IGP_PitcherBlackTea · IGP_PitcherCoffee · IGP_PitcherGreenTea · IGP_PitcherMilk · IGP_PitcherOolongTea · IGP_PitcherOrangeJuice · IGP_PitcherSparklingWater · IGP_PitcherWater
-- Extras　IGP_DrinkCard × 3 · IGP_PlateCool · IGP_PlateHeat · IGP_RecipeBook
-- Garnish　IGP_FruitTrayLemonSlice · IGP_FruitTrayStrawberry
+- Cans　IGP_CanBeerDry · IGP_CanBeerIPA · IGP_CanBeerKuro · IGP_CanBeerNama × 2 · IGP_CanCola × 2 · IGP_CanEnergyDrink · IGP_CanGingerAle · IGP_CanSparklingWater · IGP_TrashBoxWood
+- CocktailTools　IGP_BarSpoon · IGP_Chopsticks · IGP_CoupleStraw · IGP_DessertFork · IGP_IceBucketCube · IGP_IceTongs · IGP_Jigger30_60 · IGP_MeasuringCup · IGP_PowderShakerMatcha · IGP_PowderShakerSalt · IGP_PowderShakerSugar · IGP_Shaker · IGP_StrawCharcoal · IGP_StrawJade · IGP_StrawPink · IGP_StrawWhite
+- DrinkSupply　IGP_BottleAppleJuice · IGP_BottleBeerDry · IGP_BottleBeerIPA · IGP_BottleBeerKuro · IGP_BottleBeerNama · IGP_BottleCidre · IGP_BottleCranberryJuice · IGP_BottleGin · IGP_BottleLemonJuice · IGP_BottleLiqueurBlue · IGP_BottleLiqueurGreen · IGP_BottleLiqueurRed · IGP_BottlePineappleJuice · IGP_BottleRedWine · IGP_BottleSake · IGP_BottleSimpleSyrup · IGP_BottleSparklingWine · IGP_BottleTequila · IGP_BottleUmeshu · IGP_BottleVodka · IGP_BottleWhiskey · IGP_BottleWhiteRum · IGP_BottleWhiteWine · IGP_PitcherBarleyTea · IGP_PitcherBlackTea · IGP_PitcherCoffee · IGP_PitcherGreenTea · IGP_PitcherMilk · IGP_PitcherOolongTea · IGP_PitcherOrangeJuice · IGP_PitcherSparklingWater · IGP_PitcherWater
+- Extras　IGP_DrinkCard × 3 · IGP_PlateCool · IGP_PlateHeat · IGP_RecipeBook · IGP_StabilizedTray
+- Garnish　IGP_FruitTrayLemonSlice · IGP_FruitTrayLimeHalfSlice · IGP_FruitTrayStrawberry · IGP_LemonPeel
 - Glasses　IGP_GlassBeerMug × 4 · IGP_GlassCup × 4 · IGP_GlassRocks × 2 · IGP_GlassTumbler × 4 · IGP_GlassWine × 4
 
 ■ IGP_SetGathering — 集会
@@ -1960,7 +1964,7 @@ Assets/IriseGourmetPrefabs/Model/　IGP_IceTongsTemp
 - CocktailTools　IGP_IceBucketCube · IGP_IceTongs · IGP_StrawCharcoal · IGP_StrawJade · IGP_StrawPink · IGP_StrawWhite
 - Dispensers　IGP_BeerTap · IGP_LiquorDispenser × 8
 - DrinkSupply　IGP_BottleSake · IGP_BottleUmeshu · IGP_PitcherBarleyTea · IGP_PitcherOolongTea
-- Extras　IGP_DrinkCard × 3
+- Extras　IGP_DrinkCard × 3 · IGP_StabilizedTray
 - Glasses　IGP_GlassBeerMug × 4 · IGP_GlassTumbler × 10 · IGP_GlassWine × 4
 
 【06】 Unity の設定ツール
@@ -2129,6 +2133,69 @@ https://uv-license.com/ja/license?utf8=%E2%9C%93&pcu=true&ccu=true&ddw=true&dmd=
 - 本モデルの購入者が特別許諾事項に違反した場合、あらゆる利用許諾は自動的に終了し、本著作権者はいつでも当該本モデル等及び二次創作物の利用を停止・削除させることができるものとする。
 
 【10】 更新履歴
+
+■ β3 (2026/12)
+
+Play を押してから動けるようになるまでの待ち時間を短くしました。 IGP_ALLInOne を置いたシーンでは約3分の1です(VRChat Worlds SDK 3.8.1〜3.10.x)。
+
+β2から更新する方へ
+- Assets/IriseGourmetPrefabs フォルダーを削除してから、β3を読み込んでください。 上書きで読み込むと、β3で使わなくなったスクリプトが残ってコンパイルエラーになります。自分で作った物(Assets/IriseGourmetUser)は削除しないでください。
+- 次のプレハブを削除しました。ご了承ください。シーンに置いていた物は「Missing Prefab」になります。代わりの物で同じレシピを作れます。
+    - レモン・ライム・オレンジ・グレープフルーツのピールエッセンス → シトラスピールエッセンス
+    - オレンジ花エッセンス → フラワーエッセンス
+    - アップルサイダー(瓶・缶) → シードル
+    - スローリキュール → ベリーリキュール(スローの入ったドリンクカードでは、スローが「足りない」と出ます)
+    - アマーロ → ハーブリキュール+シトラスピールエッセンス 1 mL
+    - 甘口酒精強化赤ワイン → 赤ワイン
+    - 辛口酒精強化白ワイン → 白ワイン
+- 削除したプレハブがシーンに残っていると、シーンを開いたときと、Play・アップロードの前に「削除したプレハブ」の案内が出ます。「シーンで選択」で選び、「まとめて削除…」でまとめて消せます(Ctrl+Z で戻せます)。
+- セット(IGP_SetBar・IGP_ALLInOne など)ごと置いた場合は、セットの中から消えるだけで、案内は出ません。
+- 上の瓶の中身(プリセット)を使って自分で作った瓶は、中身が Missing Prefab になります。案内の「◯◯のプレハブの中にあります」から、その瓶を作り直してください。
+- 削除した瓶のマテリアルを、ディスペンサーの瓶などに自分で設定していた場合は、その部分のマテリアルが空になります。代わりの瓶のマテリアルを設定し直してください。
+- β2 で作ったドリンクカードは、そのまま読めます。
+- IGP_ALLInOne のカンパリの瓶を置き直したため、この瓶に付けた変更(位置など)は外れます。
+- ドリンクカード(IGP_DrinkCard・IGP_DrinkCardAuthor)とレシピブック(IGP_RecipeBook)は中の部品を作り直したため、中の子に付けた変更は外れます。ルートに付けた変更(位置など)は残ります。
+
+既知の不具合
+- IGP を入れたプロジェクトを別のフォルダーへ写したり別の PC で開いたりすると、初めて開いたときに VRChat SDK がプレハブの参照を 1 つずつつなぎ直すため、長いと数時間かかることがあります。途中で Unity を閉じると最初からやり直しになるので、終わるまでお待ちください。次のバージョンで直す予定です。IGP を入れたり更新したりしたあと、初めてワールドをビルドするときに、プレハブの取り込みが数分かかることがあります。2 回目からは起きません。
+
+- ハート型のカップルストローを追加。2人で同時に飲めます。IGP_ALLInOne、カフェ、自宅のセットに配置
+- お箸とデザートフォークを追加。ピンセット・お箸・フォークでつまんだ物を口へ運ぶと食べられます。IGP_ALLInOne、バー、カフェ、自宅のセットに配置
+- スタビライザー付きのお盆を追加。手ぶれをならし、動きに合わせて傾くので、器を載せて運んでもこぼれにくくなります。すべてのセットに配置
+- 200 mLの計量カップを追加。IGP_ALLInOne、バー、自宅のセットに配置
+- ガーニッシュにライムピール、グレープフルーツピール、オリーブ、キュウリを追加。バーなどのセットに果物の半月切り、イチゴの半分、ピールのトレーを追加
+- 水を飲むと、口の中の味と風味が消えるように変更(チェイサー)
+- レシピブックの画面を新しくし、五十音のタブでレシピを探せるように変更
+- レシピブックの「呼び出し」で、レシピに合ったグラスと道具(ストレーナー、氷のバケツ、トング、ペストル、計量カップなど)も呼べるように変更
+- ドリンクカードをリバーシブルにし、裏返すと形が変わって、作るモードと再現モードが切り替わるように変更
+- ドリンクカードの見本を、液体の色と泡が見える球に変更
+- ドリンクカードの色をワールドでまとめて変えられる設定を追加(Irise メニュー)
+- 柑橘のピールエッセンス4本をシトラスピールエッセンス1本に、オレンジ花エッセンスをフラワーエッセンスにまとめた
+- ビターズ2本をダッシャー付きの瓶に変更し、1振りを1 mLちょうどに変更
+- 炭酸の飲み物は、ステアしたり氷をあとから入れたりすると泡立って炭酸が抜けるように変更。ハイボールは氷を先に入れ、1回ステアすると★5になります
+- 炭酸の抜けたカクテルは、難易度(星の色)が1段下がるように変更
+- グラスの縁に付けた塩を見やすくし、なめたときの味を変更
+- フレアで投げた物が近づくと、空いた手が振動で知らせるように変更(VR)
+- Scene ビューのクリックで、セットの中の瓶やグラスを1つずつ選べるように変更
+- カクテルを作る窓で、氷とガーニッシュの場所・向きを選べるように変更。ドリンクカードにも場所が残ります
+- グラスを作る窓で、グラスに取っ手を付けられるように変更
+- 持つ・放すが、ほかの人に届かないことがある不具合を修正
+- リキュール7本の注ぐ量が少なすぎる不具合を修正
+- ワインの瓶7本の注ぎ口が横を向いていた不具合を修正
+- 小さいピッチャー6本で、液体の形が器と合わない不具合を修正
+- 器によって、液体の下側が消えて見える不具合を修正
+- 液体の中の泡が、器の形によって丸く見えない不具合を修正
+- 炭酸を注ぐ音が大きすぎる不具合を修正
+- バースプーンで5 mLを超えて注げる、傾けてもこぼれない不具合を修正
+- VRでバーマットを机に平らに置けない不具合を修正
+- VRで、持ったドリンクカードの裏のボタンを押しにくい不具合を修正
+- デスクトップで床から拾った器を机に置くと、飛んだり回ったりする不具合を修正
+- 読み込んだプロジェクトで、ガーニッシュを食べても味が出ない不具合を修正
+- 他の人の口に運んだガーニッシュが食べにくい不具合を修正
+- 模様のスプレーの霧に触れていない器に模様が付く、ガーニッシュが黒くなる不具合を修正
+- レシピブックで、長い分量が材料名に重なる不具合を修正
+- シードルの瓶で、Play のたびにエラーが出る不具合を修正
+- その他の修正
 
 ■ β2 (2026/12)
 

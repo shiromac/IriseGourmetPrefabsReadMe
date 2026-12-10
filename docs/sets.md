@@ -13,27 +13,27 @@
 | IGP_SetHome | 自宅 | 60秒 | 1 | — | 木製 |
 | IGP_SetGathering | 集会 | 60秒 | — | — | 金属 |
 
-以下はβ2の各セットに組み込まれたプレハブです。個数はセット1つ分です。
+以下はβ3の各セットに組み込まれたプレハブです。個数はセット1つ分です。
 
 ## IGP_SetBar — バー
 
 炭酸水のタップ、シェーカー2種、材料棚を使う本格的な調製台。
 
-- **CocktailTools**　`IGP_BarMat` × 2 · `IGP_BarSpoon` · `IGP_CocktailPestle` · `IGP_CocktailStrainer` · `IGP_CocktailTweezers` · `IGP_FireBurner` · `IGP_IceBucketCrushed` · `IGP_IceBucketCube` · `IGP_IceBucketRound` · `IGP_IcePick` · `IGP_IceTongs` · `IGP_Jigger30_45` · `IGP_Jigger30_60` · `IGP_PowderShakerSalt` · `IGP_PowderShakerSugar` · `IGP_Shaker` · `IGP_ShakerCobbler` · `IGP_StrawCharcoal` · `IGP_StrawJade` · `IGP_StrawPink` · `IGP_StrawWhite` · `IGP_TeaStrainer`
+- **CocktailTools**　`IGP_BarMat` × 2 · `IGP_BarSpoon` · `IGP_Chopsticks` · `IGP_CocktailPestle` · `IGP_CocktailStrainer` · `IGP_CocktailTweezers` · `IGP_DessertFork` · `IGP_FireBurner` · `IGP_IceBucketCrushed` · `IGP_IceBucketCube` · `IGP_IceBucketRound` · `IGP_IcePick` · `IGP_IceTongs` · `IGP_Jigger30_45` · `IGP_Jigger30_60` · `IGP_MeasuringCup` · `IGP_PowderShakerMatcha` · `IGP_PowderShakerSalt` · `IGP_PowderShakerSugar` · `IGP_Shaker` · `IGP_ShakerCobbler` · `IGP_StrawCharcoal` · `IGP_StrawJade` · `IGP_StrawPink` · `IGP_StrawWhite` · `IGP_TeaStrainer`
 - **Dispensers**　`IGP_TapSparklingWater`
-- **DrinkSupply**　`IGP_BottleAbsinthe` · `IGP_BottleAmaro` · `IGP_BottleAppleCider` · `IGP_BottleAppleJuice` · `IGP_BottleAromaticBitters` · `IGP_BottleBerryLiqueur` · `IGP_BottleBitterAperitif` · `IGP_BottleBrandy` · `IGP_BottleCoffeeLiqueur` · `IGP_BottleCranberryJuice` · `IGP_BottleCreamLiqueur` · `IGP_BottleDryFortifiedWhiteWine` · `IGP_BottleDryVermouth` · `IGP_BottleFalernum` · `IGP_BottleGin` · `IGP_BottleGingerAle` · `IGP_BottleGrapefruitPeelEssence` · `IGP_BottleGrenadine` · `IGP_BottleHerbalLiqueur` · `IGP_BottleHoneySyrup` · `IGP_BottleLemonPeelEssence` · `IGP_BottleLimeJuice` · `IGP_BottleLimePeelEssence` · `IGP_BottleLovePotion` · `IGP_BottleLycheeLiqueur` · `IGP_BottleMaraschinoLiqueur` · `IGP_BottleOrangeBitters` · `IGP_BottleOrangeBlossomEssence` · `IGP_BottleOrangeLiqueur` · `IGP_BottleOrangePeelEssence` · `IGP_BottleOrgeat` · `IGP_BottlePassionFruitSyrup` · `IGP_BottlePeachLiqueur` · `IGP_BottlePineappleJuice` · `IGP_BottleRaspberrySyrup` · `IGP_BottleRedWine` · `IGP_BottleRoseEssence` · `IGP_BottleSake` · `IGP_BottleSimpleSyrup` · `IGP_BottleSloeLiqueur` · `IGP_BottleSparklingWine` · `IGP_BottleSpiceEssence` · `IGP_BottleSweetFortifiedRedWine` · `IGP_BottleSweetVermouth` · `IGP_BottleTequila` · `IGP_BottleTomatoJuice` · `IGP_BottleUmeshu` · `IGP_BottleVodka` · `IGP_BottleWhiskey` · `IGP_BottleWhiteRum` · `IGP_PitcherBarleyTea` · `IGP_PitcherBlackTea` · `IGP_PitcherCoconutMilk` · `IGP_PitcherCoffee` · `IGP_PitcherCream` · `IGP_PitcherEggWhite` · `IGP_PitcherEggYolk` · `IGP_PitcherGingerJuice` · `IGP_PitcherGreenTea` · `IGP_PitcherMilk` · `IGP_PitcherOolongTea` · `IGP_PitcherWater` · `IGP_PitcherWholeEgg`
-- **Extras**　`IGP_CocktailNamePlate` · `IGP_DrinkCard` × 3 · `IGP_RecipeBook`
-- **Garnish**　`IGP_FruitTrayCherry` · `IGP_FruitTrayLemonSlice` · `IGP_FruitTrayLimeSlice` · `IGP_FruitTrayMintSprig` · `IGP_FruitTrayOrangeSlice`
+- **DrinkSupply**　`IGP_BottleAbsinthe` · `IGP_BottleAppleJuice` · `IGP_BottleApricotLiqueur` · `IGP_BottleAromaticBitters` · `IGP_BottleBerryLiqueur` · `IGP_BottleBitterAperitif` · `IGP_BottleBrandy` · `IGP_BottleCidre` · `IGP_BottleCitrusPeelEssence` · `IGP_BottleCoffeeLiqueur` · `IGP_BottleCranberryJuice` · `IGP_BottleCreamLiqueur` · `IGP_BottleDryVermouth` · `IGP_BottleFalernum` · `IGP_BottleFlowerEssence` · `IGP_BottleGin` · `IGP_BottleGingerAle` · `IGP_BottleGrenadine` · `IGP_BottleHerbalLiqueur` · `IGP_BottleHoneySyrup` · `IGP_BottleLimeJuice` · `IGP_BottleLovePotion` · `IGP_BottleLycheeLiqueur` · `IGP_BottleMaraschinoLiqueur` · `IGP_BottleOrangeBitters` · `IGP_BottleOrangeLiqueur` · `IGP_BottleOrgeat` · `IGP_BottlePassionFruitSyrup` · `IGP_BottlePeachLiqueur` · `IGP_BottlePineappleJuice` · `IGP_BottleRaspberrySyrup` · `IGP_BottleRedWine` · `IGP_BottleRoseEssence` · `IGP_BottleSake` · `IGP_BottleSimpleSyrup` · `IGP_BottleSparklingWine` · `IGP_BottleSpiceEssence` · `IGP_BottleSweetVermouth` · `IGP_BottleTequila` · `IGP_BottleTomatoJuice` · `IGP_BottleUmeshu` · `IGP_BottleVodka` · `IGP_BottleWhiskey` · `IGP_BottleWhiteRum` · `IGP_PitcherBarleyTea` · `IGP_PitcherBlackTea` · `IGP_PitcherCoconutMilk` · `IGP_PitcherCoffee` · `IGP_PitcherCream` · `IGP_PitcherEggWhite` · `IGP_PitcherEggYolk` · `IGP_PitcherGingerJuice` · `IGP_PitcherGreenTea` · `IGP_PitcherMilk` · `IGP_PitcherOolongTea` · `IGP_PitcherWater` · `IGP_PitcherWholeEgg`
+- **Extras**　`IGP_CocktailNamePlate` · `IGP_DrinkCard` × 3 · `IGP_RecipeBook` · `IGP_StabilizedTray`
+- **Garnish**　`IGP_CucumberSlice` · `IGP_FruitTrayCherry` · `IGP_FruitTrayLemonHalfSlice` · `IGP_FruitTrayLemonSlice` · `IGP_FruitTrayLimeHalfSlice` · `IGP_FruitTrayLimeSlice` · `IGP_FruitTrayMintSprig` · `IGP_FruitTrayOrangeHalfSlice` · `IGP_FruitTrayOrangeSlice` · `IGP_FruitTrayPinkGrapefruitHalfSlice` · `IGP_FruitTrayPinkGrapefruitSlice` · `IGP_FruitTrayStrawberryHalf` · `IGP_GrapefruitPeel` · `IGP_LemonPeel` · `IGP_LimePeel` · `IGP_Olive` · `IGP_OrangePeel`
 - **Glasses**　`IGP_GlassCocktail` · `IGP_GlassCoupe` · `IGP_GlassFlute` · `IGP_GlassRocks` × 3 · `IGP_GlassShot` × 2 · `IGP_GlassTumbler` · `IGP_GlassWine`
 
 ## IGP_SetCafe — カフェ
 
 コーヒーなどのピッチャー、果物、アイス、温冷台、ラテアートなどの模様のスプレーを使うデザート向け。
 
-- **CocktailTools**　`IGP_IceBucketCube` · `IGP_IceTongs` · `IGP_PowderShakerCinnamon` · `IGP_PowderShakerCocoa` · `IGP_PowderShakerNutmeg` · `IGP_PowderShakerSalt` · `IGP_PowderShakerSugar` · `IGP_StrawCharcoal` · `IGP_StrawCoralSpiral` · `IGP_StrawGrapeSpiral` · `IGP_StrawIvory` · `IGP_StrawJade` · `IGP_StrawLightBlue` · `IGP_StrawMintPinstripe` · `IGP_StrawPink` · `IGP_StrawRaspberrySpiral` · `IGP_StrawSodaSpiral` · `IGP_StrawWhite` · `IGP_StrawYellow`
+- **CocktailTools**　`IGP_Chopsticks` · `IGP_CoupleStraw` · `IGP_DessertFork` · `IGP_IceBucketCube` · `IGP_IceTongs` · `IGP_PowderShakerCinnamon` · `IGP_PowderShakerCocoa` · `IGP_PowderShakerMatcha` · `IGP_PowderShakerNutmeg` · `IGP_PowderShakerSalt` · `IGP_PowderShakerSugar` · `IGP_StrawCharcoal` · `IGP_StrawCoralSpiral` · `IGP_StrawGrapeSpiral` · `IGP_StrawIvory` · `IGP_StrawJade` · `IGP_StrawLightBlue` · `IGP_StrawMintPinstripe` · `IGP_StrawPink` · `IGP_StrawRaspberrySpiral` · `IGP_StrawSodaSpiral` · `IGP_StrawWhite` · `IGP_StrawYellow`
 - **DrinkSupply**　`IGP_BottleAppleJuice` · `IGP_BottleCoffeeLiqueur` · `IGP_BottleCranberryJuice` · `IGP_BottleCreamLiqueur` · `IGP_BottleHoneySyrup` · `IGP_BottlePassionFruitSyrup` · `IGP_BottlePeachLiqueur` · `IGP_BottlePineappleJuice` · `IGP_BottleRaspberrySyrup` · `IGP_BottleRedWine` · `IGP_BottleSake` · `IGP_BottleSimpleSyrup` · `IGP_BottleUmeshu` · `IGP_BottleWhiskey` · `IGP_BottleWhiteWine` · `IGP_PitcherBarleyTea` · `IGP_PitcherBlackTea` · `IGP_PitcherCoffee` · `IGP_PitcherCream` · `IGP_PitcherGreenTea` · `IGP_PitcherMilk` · `IGP_PitcherOolongTea` · `IGP_PitcherOrangeJuice` · `IGP_PitcherSparklingWater`
-- **Extras**　`IGP_DrinkCard` × 3 · `IGP_PlateCool` · `IGP_PlateHeat`
-- **Garnish**　`IGP_FruitTrayMintSprig` · `IGP_FruitTrayOrangeSlice` · `IGP_FruitTrayStrawberry` · `IGP_SoftServe` × 3 · `IGP_VanillaIceCream` × 3
+- **Extras**　`IGP_DrinkCard` × 3 · `IGP_PlateCool` · `IGP_PlateHeat` · `IGP_StabilizedTray`
+- **Garnish**　`IGP_FruitTrayLemonHalfSlice` · `IGP_FruitTrayMintSprig` · `IGP_FruitTrayOrangeSlice` · `IGP_FruitTrayStrawberry` · `IGP_FruitTrayStrawberryHalf` · `IGP_SoftServe` × 3 · `IGP_VanillaIceCream` × 3
 - **Glasses**　`IGP_GlassCup` × 3 · `IGP_GlassTumbler` × 3 · `IGP_GlassWine` × 2
 - **_Parts/SurfacePatterns**　`IGP_PatternSpray0` · `IGP_PatternSpray2` · `IGP_PatternSpray4` · `IGP_PatternSpray8` · `IGP_PatternSpray9`
 
@@ -44,8 +44,8 @@
 - **CocktailTools**　`IGP_IceBucketCube` · `IGP_IceTongs`
 - **Dispensers**　`IGP_BeerBarrelTap`
 - **DrinkSupply**　`IGP_BottleAppleJuice` · `IGP_BottleGingerAle` · `IGP_BottleRedWine` × 2 · `IGP_BottleSake` · `IGP_BottleSparklingWine` × 2 · `IGP_BottleUmeshu` · `IGP_BottleWhiteWine` × 2 · `IGP_PitcherBarleyTea` · `IGP_PitcherOolongTea` · `IGP_PitcherOrangeJuice` · `IGP_PitcherSparklingWater`
-- **Extras**　`IGP_DrinkCard` × 3
-- **Garnish**　`IGP_FruitTrayCherry` · `IGP_FruitTrayOrangeSlice` · `IGP_FruitTrayPineappleSlice` · `IGP_FruitTrayStrawberry`
+- **Extras**　`IGP_DrinkCard` × 3 · `IGP_StabilizedTray`
+- **Garnish**　`IGP_FruitTrayCherry` · `IGP_FruitTrayOrangeSlice` · `IGP_FruitTrayPineappleSlice` · `IGP_FruitTrayPinkGrapefruitSlice` · `IGP_FruitTrayStrawberry` · `IGP_FruitTrayStrawberryHalf`
 - **Glasses**　`IGP_ChampagneTower` · `IGP_GlassBeerMug` × 6 · `IGP_GlassTumbler` × 6 · `IGP_GlassWine` × 6
 
 ## IGP_SetIzakaya — 居酒屋
@@ -56,19 +56,19 @@
 - **CocktailTools**　`IGP_IceBucketCube` · `IGP_IceTongs`
 - **Dispensers**　`IGP_BeerTap`
 - **DrinkSupply**　`IGP_BottleBeerDry` · `IGP_BottleBeerIPA` · `IGP_BottleBeerKuro` · `IGP_BottleBeerNama` · `IGP_BottleSake` · `IGP_BottleUmeshu` · `IGP_BottleWhiskey` · `IGP_PitcherBarleyTea` · `IGP_PitcherGreenTea` · `IGP_PitcherOolongTea` · `IGP_PitcherOrangeJuice` · `IGP_PitcherWater`
-- **Extras**　`IGP_DrinkCard` × 3
-- **Garnish**　`IGP_FruitTrayLemonSlice`
+- **Extras**　`IGP_DrinkCard` × 3 · `IGP_StabilizedTray`
+- **Garnish**　`IGP_FruitTrayLemonSlice` · `IGP_LemonPeel`
 - **Glasses**　`IGP_GlassBeerMug` × 4 · `IGP_GlassTumbler` × 4
 
 ## IGP_SetHome — 自宅
 
 缶9種、レシピ本、木のゴミ箱があります。材料を並べるならマットを追加。
 
-- **Cans**　`IGP_CanAppleCider` · `IGP_CanBeerDry` · `IGP_CanBeerIPA` · `IGP_CanBeerKuro` · `IGP_CanBeerNama` × 2 · `IGP_CanCola` × 2 · `IGP_CanEnergyDrink` · `IGP_CanGingerAle` · `IGP_CanSparklingWater` · `IGP_TrashBoxWood`
-- **CocktailTools**　`IGP_BarSpoon` · `IGP_IceBucketCube` · `IGP_IceTongs` · `IGP_Jigger30_60` · `IGP_PowderShakerSalt` · `IGP_PowderShakerSugar` · `IGP_Shaker` · `IGP_StrawCharcoal` · `IGP_StrawJade` · `IGP_StrawPink` · `IGP_StrawWhite`
-- **DrinkSupply**　`IGP_BottleAppleJuice` · `IGP_BottleBeerDry` · `IGP_BottleBeerIPA` · `IGP_BottleBeerKuro` · `IGP_BottleBeerNama` · `IGP_BottleCranberryJuice` · `IGP_BottleGin` · `IGP_BottleLemonJuice` · `IGP_BottleLiqueurBlue` · `IGP_BottleLiqueurGreen` · `IGP_BottleLiqueurRed` · `IGP_BottlePineappleJuice` · `IGP_BottleRedWine` · `IGP_BottleSake` · `IGP_BottleSimpleSyrup` · `IGP_BottleSparklingWine` · `IGP_BottleTequila` · `IGP_BottleUmeshu` · `IGP_BottleVodka` · `IGP_BottleWhiskey` · `IGP_BottleWhiteRum` · `IGP_BottleWhiteWine` · `IGP_PitcherBarleyTea` · `IGP_PitcherBlackTea` · `IGP_PitcherCoffee` · `IGP_PitcherGreenTea` · `IGP_PitcherMilk` · `IGP_PitcherOolongTea` · `IGP_PitcherOrangeJuice` · `IGP_PitcherSparklingWater` · `IGP_PitcherWater`
-- **Extras**　`IGP_DrinkCard` × 3 · `IGP_PlateCool` · `IGP_PlateHeat` · `IGP_RecipeBook`
-- **Garnish**　`IGP_FruitTrayLemonSlice` · `IGP_FruitTrayStrawberry`
+- **Cans**　`IGP_CanBeerDry` · `IGP_CanBeerIPA` · `IGP_CanBeerKuro` · `IGP_CanBeerNama` × 2 · `IGP_CanCola` × 2 · `IGP_CanEnergyDrink` · `IGP_CanGingerAle` · `IGP_CanSparklingWater` · `IGP_TrashBoxWood`
+- **CocktailTools**　`IGP_BarSpoon` · `IGP_Chopsticks` · `IGP_CoupleStraw` · `IGP_DessertFork` · `IGP_IceBucketCube` · `IGP_IceTongs` · `IGP_Jigger30_60` · `IGP_MeasuringCup` · `IGP_PowderShakerMatcha` · `IGP_PowderShakerSalt` · `IGP_PowderShakerSugar` · `IGP_Shaker` · `IGP_StrawCharcoal` · `IGP_StrawJade` · `IGP_StrawPink` · `IGP_StrawWhite`
+- **DrinkSupply**　`IGP_BottleAppleJuice` · `IGP_BottleBeerDry` · `IGP_BottleBeerIPA` · `IGP_BottleBeerKuro` · `IGP_BottleBeerNama` · `IGP_BottleCidre` · `IGP_BottleCranberryJuice` · `IGP_BottleGin` · `IGP_BottleLemonJuice` · `IGP_BottleLiqueurBlue` · `IGP_BottleLiqueurGreen` · `IGP_BottleLiqueurRed` · `IGP_BottlePineappleJuice` · `IGP_BottleRedWine` · `IGP_BottleSake` · `IGP_BottleSimpleSyrup` · `IGP_BottleSparklingWine` · `IGP_BottleTequila` · `IGP_BottleUmeshu` · `IGP_BottleVodka` · `IGP_BottleWhiskey` · `IGP_BottleWhiteRum` · `IGP_BottleWhiteWine` · `IGP_PitcherBarleyTea` · `IGP_PitcherBlackTea` · `IGP_PitcherCoffee` · `IGP_PitcherGreenTea` · `IGP_PitcherMilk` · `IGP_PitcherOolongTea` · `IGP_PitcherOrangeJuice` · `IGP_PitcherSparklingWater` · `IGP_PitcherWater`
+- **Extras**　`IGP_DrinkCard` × 3 · `IGP_PlateCool` · `IGP_PlateHeat` · `IGP_RecipeBook` · `IGP_StabilizedTray`
+- **Garnish**　`IGP_FruitTrayLemonSlice` · `IGP_FruitTrayLimeHalfSlice` · `IGP_FruitTrayStrawberry` · `IGP_LemonPeel`
 - **Glasses**　`IGP_GlassBeerMug` × 4 · `IGP_GlassCup` × 4 · `IGP_GlassRocks` × 2 · `IGP_GlassTumbler` × 4 · `IGP_GlassWine` × 4
 
 ## IGP_SetGathering — 集会
@@ -85,5 +85,5 @@
 - **CocktailTools**　`IGP_IceBucketCube` · `IGP_IceTongs` · `IGP_StrawCharcoal` · `IGP_StrawJade` · `IGP_StrawPink` · `IGP_StrawWhite`
 - **Dispensers**　`IGP_BeerTap` · `IGP_LiquorDispenser` × 8
 - **DrinkSupply**　`IGP_BottleSake` · `IGP_BottleUmeshu` · `IGP_PitcherBarleyTea` · `IGP_PitcherOolongTea`
-- **Extras**　`IGP_DrinkCard` × 3
+- **Extras**　`IGP_DrinkCard` × 3 · `IGP_StabilizedTray`
 - **Glasses**　`IGP_GlassBeerMug` × 4 · `IGP_GlassTumbler` × 10 · `IGP_GlassWine` × 4
