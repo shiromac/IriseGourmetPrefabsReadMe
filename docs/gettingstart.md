@@ -2,9 +2,9 @@
 
 まずグラスを置く机を決め、天板にコライダーを設定します。手放したグラスが天板に立つことを確かめてから、レシピ本で材料を呼び出して片付ける操作と、使った缶をゴミ箱から元の棚に戻す操作を順に試します。
 
-## β2からの更新 { #update }
+## β3以前からの更新 { #update }
 
-**元のプロジェクトを残し、コピーで作業してください。** β2の自作カードやバットは製品フォルダーの中にもあります。フォルダーを削除すると作品が失われ、上書きすると旧スクリプトが残ってコンパイルに失敗します。
+**元のプロジェクトを残し、コピーで作業してください。** 自作カードやバットは製品フォルダーの中にもあります。フォルダーを削除すると作品が失われ、上書きすると旧スクリプトが残ってコンパイルに失敗します。
 
 1. 作業を保存して空のシーンに切り替え、Unity を閉じます。プロジェクト全体を複製し、以後はコピーだけを使います。Assets/IriseGourmetUser はそのまま残します。
 2. コピーの Assets/IriseGourmetPrefabs と、その隣の IriseGourmetPrefabs.meta を一緒にプロジェクトの外へ退避します。下記の自作ファイルや編集した設定があるか確認します。
@@ -101,7 +101,7 @@ Unity に **Irise** メニューがまだない方は、[初めての導入・�
 
 ## Installation and updates (English) { #setup-en }
 
-### Updating from β2
+### Updating from β3 or earlier
 
 **Keep the original project intact. Work in a copy.** The product folder can contain your own cards and trays. Deleting it can destroy your work. Importing over it can leave obsolete scripts that prevent compilation.
 
