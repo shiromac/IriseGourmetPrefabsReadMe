@@ -163,7 +163,6 @@ Play 開始時またはビルド時に、シーンの材料で作れるレシピ
 | 生ビール<br>`IGP_CanBeerNama` | 0 °C | 5% | 炭酸、ホップ、麦芽。ホップと麦芽の風味が同じ強さ |
 | コーラ<br>`IGP_CanCola` | 8 °C | 0% | スパイス、カフェイン、炭酸 |
 | エナジードリンク<br>`IGP_CanEnergyDrink` | 8 °C | 0% | パイナップル、さくらんぼ、カフェイン、炭酸 |
-| シードル<br>`IGP_CanAppleCider` | 20 °C | 5.5% | りんご、炭酸 |
 | ジンジャーエール<br>`IGP_CanGingerAle` | 8 °C | 0% | しょうが、炭酸 |
 | 炭酸水<br>`IGP_CanSparklingWater` | 10 °C | 0% | 炭酸 |
 
@@ -275,7 +274,7 @@ Play 開始時またはビルド時に、シーンの材料で作れるレシピ
 
 フォルダーは `DrinkSupply/BeerBottle/` と `DrinkSupply/WineBottle/` です。
 
-ビール4種と赤ワイン、スパークリングワイン、梅酒、日本酒の供給瓶です。瓶を持ち、閉じた栓を開けてから、瓶口をグラスの開口部の上へ運びます。傾けて注いでも供給は尽きません。泡の出る飲み物は注ぎ方によって泡立ちが変わります。
+ビール4種とシードル、赤ワイン、スパークリングワイン、梅酒、日本酒の供給瓶です。瓶を持ち、閉じた栓を開けてから、瓶口をグラスの開口部の上へ運びます。傾けて注いでも供給は尽きません。泡の出る飲み物は注ぎ方によって泡立ちが変わります。
 
 | 中身とプレハブ名 | 初期温度 | アルコール度数 | 風味・成分の特徴 |
 |---|---:|---:|---|
@@ -283,6 +282,7 @@ Play 開始時またはビルド時に、シーンの材料で作れるレシピ
 | IPA<br>`IGP_BottleBeerIPA` | 0 °C | 6.5% | 炭酸、ホップ、麦芽。ビール4種でホップの風味と苦味が最も強い |
 | 黒ビール<br>`IGP_BottleBeerKuro` | 0 °C | 8% | 炭酸、ホップ、麦芽。ビール4種で麦芽の風味が最も強く、炭酸は最も弱い |
 | 生ビール<br>`IGP_BottleBeerNama` | 0 °C | 5% | 炭酸、ホップ、麦芽。ホップと麦芽の風味が同じ強さ |
+| シードル<br>`IGP_BottleCidre` | 20 °C | 5.5% | りんご、炭酸 |
 | 赤ワイン<br>`IGP_BottleRedWine` | 17 °C | 12.5% | ブドウ、ミックスベリー、樽 |
 | スパークリングワイン<br>`IGP_BottleSparklingWine` | 5 °C | 12% | ブドウ、炭酸 |
 | 梅酒<br>`IGP_BottleUmeshu` | 20 °C | 14% | アーモンド |
@@ -316,7 +316,6 @@ Play 開始時またはビルド時に、シーンの材料で作れるレシピ
 
 | 中身とプレハブ名 | 初期温度 | アルコール度数 | 風味・成分の特徴 |
 |---|---:|---:|---|
-| アマーロ<br>`IGP_BottleAmaro` | 20 °C | 26% | ハーブ、オレンジピール |
 | ベリーリキュール<br>`IGP_BottleBerryLiqueur` | 20 °C | 17% | ミックスベリー |
 | ビターアペリティフ<br>`IGP_BottleBitterAperitif` | 20 °C | 25% | オレンジ |
 | コーヒーリキュール<br>`IGP_BottleCoffeeLiqueur` | 20 °C | 20% | コーヒー、カフェイン |
@@ -330,20 +329,17 @@ Play 開始時またはビルド時に、シーンの材料で作れるレシピ
 | マラスキーノリキュール<br>`IGP_BottleMaraschinoLiqueur` | 20 °C | 30% | さくらんぼ、アーモンド |
 | オレンジリキュール<br>`IGP_BottleOrangeLiqueur` | 20 °C | 40% | オレンジ |
 | ピーチリキュール<br>`IGP_BottlePeachLiqueur` | 20 °C | 18% | 桃 |
-| スローリキュール<br>`IGP_BottleSloeLiqueur` | 20 °C | 25% | スローベリー |
 
 [ワールドでの操作](howtoplay.md#pour)
 
-### 酒精強化ワイン・ベルモット { #fortified }
+### ベルモット { #fortified }
 
 フォルダーは `DrinkSupply/LiqueurBottle/` です。
 
-酒精強化ワインの白・赤とベルモットの辛口・甘口は、それぞれ別の材料としてレシピ本から呼び出せます。中身は尽きず、注ぐごとに受ける器へその材料の色・風味が加わります。
+ベルモットの辛口・甘口は、それぞれ別の材料としてレシピ本から呼び出せます。中身は尽きず、注ぐごとに受ける器へその材料の色・風味が加わります。
 
 | 中身とプレハブ名 | 初期温度 | アルコール度数 | 風味・成分の特徴 |
 |---|---:|---:|---|
-| 辛口の酒精強化白ワイン<br>`IGP_BottleDryFortifiedWhiteWine` | 20 °C | 15% | ブドウ、樽 |
-| 甘口の酒精強化赤ワイン<br>`IGP_BottleSweetFortifiedRedWine` | 20 °C | 20% | ブドウ、樽 |
 | ドライベルモット<br>`IGP_BottleDryVermouth` | 5 °C | 18% | ニガヨモギ |
 | スイートベルモット<br>`IGP_BottleSweetVermouth` | 5 °C | 16% | ニガヨモギ |
 
@@ -357,7 +353,6 @@ Play 開始時またはビルド時に、シーンの材料で作れるレシピ
 
 | 中身とプレハブ名 | 初期温度 | アルコール度数 | 風味・成分の特徴 |
 |---|---:|---:|---|
-| シードル<br>`IGP_BottleAppleCider` | 20 °C | 5.5% | りんご、炭酸 |
 | りんごジュース<br>`IGP_BottleAppleJuice` | 20 °C | 0% | りんご |
 | クランベリージュース<br>`IGP_BottleCranberryJuice` | 20 °C | 0% | クランベリー |
 | ジンジャーエール<br>`IGP_BottleGingerAle` | 8 °C | 0% | しょうが、炭酸 |
@@ -407,11 +402,8 @@ Play 開始時またはビルド時に、シーンの材料で作れるレシピ
 
 | 中身とプレハブ名 | 初期温度 | アルコール度数 | 風味・成分の特徴 |
 |---|---:|---:|---|
-| グレープフルーツピール<br>`IGP_BottleGrapefruitPeelEssence` | 20 °C | 0% | グレープフルーツピール |
-| レモンピール<br>`IGP_BottleLemonPeelEssence` | 20 °C | 0% | レモンピール |
-| ライムピール<br>`IGP_BottleLimePeelEssence` | 20 °C | 0% | ライムピール |
-| オレンジの花のエッセンス<br>`IGP_BottleOrangeBlossomEssence` | 20 °C | 0% | オレンジピール |
-| オレンジピール<br>`IGP_BottleOrangePeelEssence` | 20 °C | 0% | オレンジピール |
+| シトラスピールエッセンス<br>`IGP_BottleCitrusPeelEssence` | 20 °C | 0% | シトラスピール |
+| フラワーエッセンス<br>`IGP_BottleFlowerEssence` | 20 °C | 0% | 花 |
 | バラのエッセンス<br>`IGP_BottleRoseEssence` | 20 °C | 0% | バラ |
 | スパイスのエッセンス<br>`IGP_BottleSpiceEssence` | 20 °C | 0% | スパイス |
 | ラブポーション<br>`IGP_BottleLovePotion` | 20 °C | 0% | ラブ |
@@ -1053,7 +1045,7 @@ VRではカードが本や器に触れていない場所で Use を押しても�
 |---|---|---|
 | 白紙のカードと飲み物入りの器 | カードを器に当てて Use | 器の飲み物をドリンクカードに記録する。 |
 | 白紙のカードとレシピ本 | 表示中の本にカードを当てて Use | 表示中の処方をカードに写す。 |
-| 記録済みカードのモード切り替え | カードのモード切替ボタンを押す | 作成と再現を切り替える。作者が用意した読取専用カードでも利用できる。 |
+| 記録済みカードのモード切り替え | グラスから離し、手に持ったカードを見ながら裏返す | 作成と再現を切り替える。作者が用意した読取専用カードでも利用できる。 |
 | 作成モードのカードと対応する空のグラス | カードをグラスに当てて Use | 記録した飲み物を作成する。容量や在庫が足りない場合は結果表示で確認できる。ふたを開け、液や縁の粉が残っていないグラスを使う。 |
 | 再現モードのカードとグラス | 対象のグラスに当てて Use | 再現の開始・終了を切り替える。材料を自分で加えると、ヒントの下に完成までの割合や不足する風味が表示される。 |
 | カードの「ドリンクのパスワード」 | 背面のボタンを押す | 記録済みなら飲み物を表す文字列を表示する。書き込み可能な白紙カードでは文字列を読み込める。 |
@@ -1093,7 +1085,7 @@ DrinkCardAuthor はワールド作者が内容を設定する読取専用カー�
 
 | カードの状態・対象 | 操作方法 | 操作結果 |
 |---|---|---|
-| 記録済みカードのモード切り替え | カードのモード切替ボタンを押す | 作成と再現を切り替える。作者が用意した読取専用カードでも利用できる。 |
+| 記録済みカードのモード切り替え | グラスから離し、手に持ったカードを見ながら裏返す | 作成と再現を切り替える。作者が用意した読取専用カードでも利用できる。 |
 | 作成モードのカードと対応する空のグラス | カードをグラスに当てて Use | 記録した飲み物を作成する。容量や在庫が足りない場合は結果表示で確認できる。ふたを開け、液や縁の粉が残っていないグラスを使う。 |
 | 再現モードのカードとグラス | 対象のグラスに当てて Use | 再現の開始・終了を切り替える。材料を自分で加えると、ヒントの下に完成までの割合や不足する風味が表示される。 |
 
@@ -1182,7 +1174,6 @@ IGP_ALLInOne は製品の見本を広い場所に並べた配置です。試用�
 | 中身のプレハブ | 初期温度・液量 | 風味・成分 |
 |---|---|---|
 | アブサン<br>`IGP_PropertyAbsinthe` | 20 °C・320 mL | ニガヨモギ、スパイス（アルコール65%） |
-| アマーロ<br>`IGP_PropertyAmaro` | 20 °C・320 mL | ハーブ、オレンジピール（アルコール26%） |
 | シードル<br>`IGP_PropertyAppleCider` | 20 °C・320 mL | りんご、炭酸（アルコール5.5%） |
 | りんごジュース<br>`IGP_PropertyAppleJuice` | 20 °C・320 mL | りんご |
 | アロマチックビターズ<br>`IGP_PropertyAromaticBitters` | 20 °C・200 mL | スパイス（アルコール45%） |
@@ -1203,7 +1194,6 @@ IGP_ALLInOne は製品の見本を広い場所に並べた配置です。試用�
 | クランベリージュース<br>`IGP_PropertyCranberryJuice` | 20 °C・320 mL | クランベリー |
 | クリーム<br>`IGP_PropertyCream` | 8 °C・320 mL | ミルク |
 | クリームリキュール<br>`IGP_PropertyCreamLiqueur` | 8 °C・320 mL | ミルク、ココア（アルコール17%） |
-| 辛口の酒精強化白ワイン<br>`IGP_PropertyDryFortifiedWhiteWine` | 20 °C・320 mL | ブドウ、樽（アルコール15%） |
 | ドライベルモット<br>`IGP_PropertyDryVermouth` | 5 °C・200 mL | ニガヨモギ（アルコール18%） |
 | 卵白<br>`IGP_PropertyEggWhite` | 8 °C・320 mL | 卵 |
 | 卵黄<br>`IGP_PropertyEggYolk` | 8 °C・320 mL | 卵 |
@@ -1212,16 +1202,14 @@ IGP_ALLInOne は製品の見本を広い場所に並べた配置です。試用�
 | ジン<br>`IGP_PropertyGin` | 20 °C・200 mL | ジュニパー（アルコール40%） |
 | ジンジャーエール<br>`IGP_PropertyGingerAle` | 8 °C・160 mL | しょうが、炭酸 |
 | しょうが汁<br>`IGP_PropertyGingerJuice` | 20 °C・320 mL | しょうが |
-| グレープフルーツピール<br>`IGP_PropertyGrapefruitPeelEssence` | 20 °C・320 mL | グレープフルーツピール |
+| シトラスピールエッセンス<br>`IGP_PropertyCitrusPeelEssence` | 20 °C・320 mL | シトラスピール |
 | 緑茶<br>`IGP_PropertyGreenTea` | 60 °C・320 mL | 緑茶、カフェイン |
 | グレナデンシロップ<br>`IGP_PropertyGrenadine` | 20 °C・200 mL | ザクロ |
 | ハーブリキュール<br>`IGP_PropertyHerbalLiqueur` | 20 °C・200 mL | ハーブ（アルコール40%） |
 | はちみつシロップ<br>`IGP_PropertyHoneySyrup` | 20 °C・200 mL | はちみつ |
 | レモン果汁<br>`IGP_PropertyLemon` | 25 °C・200 mL | レモン |
-| レモンピール<br>`IGP_PropertyLemonPeelEssence` | 20 °C・320 mL | レモンピール |
 | 果肉入りレモン果汁<br>`IGP_PropertyLemonPulpJuice` | 20 °C・200 mL | レモン、果肉 |
 | ライム果汁<br>`IGP_PropertyLimeJuice` | 5 °C・200 mL | ライム |
-| ライムピール<br>`IGP_PropertyLimePeelEssence` | 20 °C・320 mL | ライムピール |
 | ラブポーション<br>`IGP_PropertyLovePotion` | 20 °C・320 mL | ラブ |
 | ライチリキュール<br>`IGP_PropertyLycheeLiqueur` | 20 °C・320 mL | ライチ（アルコール18%） |
 | マラスキーノリキュール<br>`IGP_PropertyMaraschinoLiqueur` | 20 °C・320 mL | さくらんぼ、アーモンド（アルコール30%） |
@@ -1229,10 +1217,9 @@ IGP_ALLInOne は製品の見本を広い場所に並べた配置です。試用�
 | 牛乳<br>`IGP_PropertyMilk` | 10 °C・170 mL | ミルク |
 | ミント液<br>`IGP_PropertyMintJuice` | 20 °C・200 mL | ミント |
 | オレンジビターズ<br>`IGP_PropertyOrangeBitters` | 20 °C・200 mL | オレンジピール（アルコール45%） |
-| オレンジの花のエッセンス<br>`IGP_PropertyOrangeBlossomEssence` | 20 °C・320 mL | オレンジピール |
+| フラワーエッセンス<br>`IGP_PropertyFlowerEssence` | 20 °C・320 mL | 花 |
 | オレンジジュース<br>`IGP_PropertyOrangeJuice` | 10 °C・160 mL | オレンジ |
 | オレンジリキュール<br>`IGP_PropertyOrangeLiqueur` | 20 °C・200 mL | オレンジ（アルコール40%） |
-| オレンジピール<br>`IGP_PropertyOrangePeelEssence` | 20 °C・320 mL | オレンジピール |
 | 果肉入りオレンジ果汁<br>`IGP_PropertyOrangePulpJuice` | 20 °C・200 mL | オレンジ、果肉 |
 | オルジャーシロップ<br>`IGP_PropertyOrgeat` | 20 °C・320 mL | アーモンド |
 | パッションフルーツシロップ<br>`IGP_PropertyPassionFruitSyrup` | 20 °C・320 mL | パッションフルーツ |
@@ -1244,12 +1231,10 @@ IGP_ALLInOne は製品の見本を広い場所に並べた配置です。試用�
 | 赤ワイン<br>`IGP_PropertyRedWine` | 17 °C・320 mL | ブドウ、ミックスベリー、樽（アルコール12.5%） |
 | バラのエッセンス<br>`IGP_PropertyRoseEssence` | 20 °C・320 mL | バラ |
 | シュガーシロップ<br>`IGP_PropertySimpleSyrup` | 20 °C・200 mL | 砂糖の甘味 |
-| スローリキュール<br>`IGP_PropertySloeLiqueur` | 20 °C・320 mL | スローベリー（アルコール25%） |
 | 炭酸水<br>`IGP_PropertySparklingWater` | 10 °C・160 mL | 炭酸 |
 | スパークリングワイン<br>`IGP_PropertySparklingWine` | 5 °C・200 mL | ブドウ、炭酸（アルコール12%） |
 | スパイスのエッセンス<br>`IGP_PropertySpiceEssence` | 20 °C・320 mL | スパイス |
 | いちご果汁<br>`IGP_PropertyStrawberryJuice` | 20 °C・200 mL | いちご、果肉 |
-| 甘口の酒精強化赤ワイン<br>`IGP_PropertySweetFortifiedRedWine` | 20 °C・320 mL | ブドウ、樽（アルコール20%） |
 | スイートベルモット<br>`IGP_PropertySweetVermouth` | 5 °C・200 mL | ニガヨモギ（アルコール16%） |
 | テキーラ<br>`IGP_PropertyTequila` | 20 °C・200 mL | アガベ（アルコール40%） |
 | ウォッカ<br>`IGP_PropertyVodka` | 20 °C・200 mL | アルコール（アルコール40%） |
@@ -1271,7 +1256,7 @@ IGP_ALLInOne は製品の見本を広い場所に並べた配置です。試用�
 | 柑橘 | `IGP_DrinkFlavorLemon`（レモン）<br>`IGP_DrinkFlavorLime`（ライム）<br>`IGP_DrinkFlavorOrange`（オレンジ）<br>`IGP_DrinkFlavorGrapefruit`（グレープフルーツ）<br>`IGP_DrinkFlavorBitterOrange`（ビターオレンジ） |
 | 皮・花 | `IGP_DrinkFlavorCitrusPeel`（シトラスピール）<br>`IGP_DrinkFlavorLemonPeel`（レモンピール）<br>`IGP_DrinkFlavorLimePeel`（ライムピール）<br>`IGP_DrinkFlavorOrangePeel`（オレンジピール）<br>`IGP_DrinkFlavorGrapefruitPeel`（グレープフルーツ皮）<br>`IGP_DrinkFlavorOrangeBlossom`（オレンジピール）<br>`IGP_DrinkFlavorSakura`（桜）<br>`IGP_DrinkFlavorRose`（バラ） |
 | 果物 | `IGP_DrinkFlavorApple`（りんご）<br>`IGP_DrinkFlavorCider`（りんご）<br>`IGP_DrinkFlavorGrape`（ブドウ）<br>`IGP_DrinkFlavorWine`（ワイン）<br>`IGP_DrinkFlavorPeach`（桃）<br>`IGP_DrinkFlavorCherry`（さくらんぼ）<br>`IGP_DrinkFlavorMelon`（メロン） |
-| ベリー類 | `IGP_DrinkFlavorBerry`（ミックスベリー）<br>`IGP_DrinkFlavorCranberry`（クランベリー）<br>`IGP_DrinkFlavorRaspberry`（ミックスベリー）<br>`IGP_DrinkFlavorSloe`（スローベリー）<br>`IGP_DrinkFlavorStrawberry`（いちご） |
+| ベリー類 | `IGP_DrinkFlavorBerry`（ミックスベリー）<br>`IGP_DrinkFlavorCranberry`（クランベリー）<br>`IGP_DrinkFlavorRaspberry`（ミックスベリー）<br>`IGP_DrinkFlavorStrawberry`（いちご） |
 | 熱帯果実など | `IGP_DrinkFlavorLychee`（ライチ）<br>`IGP_DrinkFlavorPassionFruit`（パッションフルーツ）<br>`IGP_DrinkFlavorPineapple`（パイナップル）<br>`IGP_DrinkFlavorPomegranate`（ザクロ）<br>`IGP_DrinkFlavorCoconut`（ココナッツ） |
 | 茶・乳製品など | `IGP_DrinkFlavorBlackTea`（紅茶）<br>`IGP_DrinkFlavorGreenTea`（緑茶）<br>`IGP_DrinkFlavorCoffee`（コーヒー）<br>`IGP_DrinkFlavorCocoa`（ココア）<br>`IGP_DrinkFlavorMilk`（ミルク）<br>`IGP_DrinkFlavorCream`（ミルク）<br>`IGP_DrinkFlavorEgg`（卵） |
 | 香草・スパイス | `IGP_DrinkFlavorHerb`（ハーブ）<br>`IGP_DrinkFlavorMint`（ミント）<br>`IGP_DrinkFlavorJuniper`（ジュニパー）<br>`IGP_DrinkFlavorWormwood`（ニガヨモギ）<br>`IGP_DrinkFlavorGinger`（しょうが）<br>`IGP_DrinkFlavorCinnamon`（シナモン）<br>`IGP_DrinkFlavorSpice`（スパイス）<br>`IGP_DrinkFlavorNutmeg`（ナツメグ）<br>`IGP_DrinkFlavorCoriander`（コリアンダー）<br>`IGP_DrinkFlavorCarawaySeed`（キャラウェイシード） |
@@ -1362,10 +1347,6 @@ DesktopPourGuide は注ぐ器の開口部や操作内容を表示します。Flo
 **_Parts/BasicPrefab/**　`IGP_EmitDirectionPlacer` · `IGP_LiquidVolumePlacer`
 
 EmitDirectionPlacer は Unity の編集時に注ぎ口の位置と向きを合わせます。固定式では噴出の強さと太さも設定できます。LiquidVolumePlacer は旧プレハブとの互換用です。現在の器の寸法はコンテナ作成ツールで指定します。
-
-**_Parts/BasicPrefab/**　`IGP_OralTasteEffecter`
-
-飲み物や食用の飾りを口へ運んだとき、その人に味・風味を表示する部品です。対応する器内で使われ、個人の口に残った味は味センサーでも確認できます。
 
 **_Parts/BasicPrefab/**　`IGP_RespawnButton` · `IGP_RespawnFeature` · `IGP_RespawnIndicator` · `IGP_RespawnTrashBox`
 

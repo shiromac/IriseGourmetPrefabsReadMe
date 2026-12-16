@@ -2,6 +2,9 @@ Irise Gourmet Prefabs β3
 
 VRChat ワールド用の飲み物とバーの道具
 
+更新は「β2からの更新」、英語の導入・更新は「Installation and updates (English)」を目次の後で確認してください。
+For installation and safe updates, see section 01 below.
+
 写真付きの説明書は同梱の ReadMe/index.html で開けます。
 https://shiromac.github.io/IriseGourmetPrefabsReadMe/
 
@@ -22,25 +25,67 @@ https://shiromac.github.io/IriseGourmetPrefabsReadMe/
 
 【01】 標準の設置手順
 
+■ Installation and updates (English)
+
+■ Updating from β2
+
+Keep the original project intact. Work in a copy. The product folder can contain your own cards and trays. Deleting it can destroy your work. Importing over it can leave obsolete scripts that prevent compilation.
+
+1. Save your work, switch to an empty scene and close Unity. Duplicate the whole project. Use only the copy from now on. Keep Assets/IriseGourmetUser in place.
+2. In the copy, move Assets/IriseGourmetPrefabs and its adjacent IriseGourmetPrefabs.meta together to a safe place outside the project. Check for your own assets and edited settings as listed below.
+3. Open the copy. Use Assets > Import Package > Custom Package… to import all items from IriseGourmetPrefabs.unitypackage. Close Unity without opening or saving your world scene.
+4. Stop if a file would be overwritten, a .meta file is missing or you edited shared settings. In particular, Editor/IGP_FruitTraySpecs.asset also ships with the package. Keep your original settings, compare the changes and reapply them in the new tool.
+5. Copy your custom assets and their matching .meta files back to the same relative paths. Check Prefab/Extras/DrinkCard/Authored for card prefabs and Prefab/Garnish/Trays for each tray prefab and its matching _Mesh.asset. Include your custom dependencies. Do not restore the whole old folder or old scripts.
+6. Open the copy. Check the Console, Missing Prefab and Missing Script warnings, recorded card data, tray shapes, fruit and counts. If anything is missing or different, close without saving the scene and return to the original project.
+
+The four citrus peel essences now use Citrus Peel Essence. Use Flower Essence for orange blossom, Hard Cider for apple cider, Berry Liqueur for sloe, Herbal Liqueur plus 1 mL of Citrus Peel Essence for amaro, and red or white wine for the corresponding fortified wine.
+
+■ First installation
+
+1. Open a Worlds project in VRChat Creator Companion (VCC) using the Unity version it recommends. The Worlds SDK includes UdonSharp. Open a scene with a VRC Scene Descriptor and spawn point.
+2. Extract the ZIP. Use Assets > Import Package > Custom Package… and import all items in IriseGourmetPrefabs.unitypackage. Resolve the first red Console error before continuing.
+3. Choose Irise > Language／言語 > English and wait for recompilation. For α v1–v7 or older β1 projects, keep the original and recreate placements and variants in a fresh project. Do not import over the old version.
+
+■ Check the table
+
+1. Exit Play and Prefab mode. Select the table in the Hierarchy. Open Irise > World Placement > Set Up Table Colliders and click Add collider to selected tabletop. If several surfaces appear, check the height and area in Scene view first. Add collider here applies immediately.
+2. Check that the tool added a Table Surface Collider child or reported that the tabletop already supports glasses. Place Assets/IriseGourmetPrefabs/Prefab/Glasses/IGP_GlassRocks.prefab on the table. In Play mode, release the glass at the center, edges and seams. It should rest on the surface.
+3. Check your world in the VRChat SDK using Build & Test on Windows and Android for standalone Quest. Confirm the glass, pouring and pick-up interactions on each platform.
+
 まずグラスを置く机を決め、天板にコライダーを設定します。手放したグラスが天板に立つことを確かめてから、レシピ本で材料を呼び出して片付ける操作と、使った缶をゴミ箱から元の棚に戻す操作を順に試します。
+
+■ β2からの更新
+
+元のプロジェクトを残し、コピーで作業してください。 β2の自作カードやバットは製品フォルダーの中にもあります。フォルダーを削除すると作品が失われ、上書きすると旧スクリプトが残ってコンパイルに失敗します。
+
+1. 作業を保存して空のシーンに切り替え、Unity を閉じます。プロジェクト全体を複製し、以後はコピーだけを使います。Assets/IriseGourmetUser はそのまま残します。
+2. コピーの Assets/IriseGourmetPrefabs と、その隣の IriseGourmetPrefabs.meta を一緒にプロジェクトの外へ退避します。下記の自作ファイルや編集した設定があるか確認します。
+3. コピーを開き、Assets > Import Package > Custom Package… で同梱の IriseGourmetPrefabs.unitypackage を全項目読み込みます。元のワールドを開いたり保存したりせず、Unity を閉じます。
+4. 同名のファイルがある場合、.meta がない場合、変更した設定がある場合は、上書きせずに止めてください。 特にバットの設定 Editor/IGP_FruitTraySpecs.asset は配布ファイルと同じ場所です。旧版の内容を保管し、変更箇所を照合してから新しいツールで設定を引き継ぎます。
+5. 退避したフォルダーから、自作ファイルとそれぞれの .meta を元と同じ相対位置へコピーします。カードは Prefab/Extras/DrinkCard/Authored の .prefab、バットは Prefab/Garnish/Trays の .prefab と対応する _Mesh.asset が一組です。自作の素材や参照先も確認します。旧フォルダー全体や旧スクリプトは戻しません。
+6. コピーを開き、Console のエラー、Missing Prefab、Missing Script がないか確認します。カードの記録とバットの形・果物・個数を元の状態と比べます。欠落や違いがあれば、シーンを保存せずに閉じて元のプロジェクトに戻ります。
+
+更新履歴で、変更・統合された瓶も確認してください。
 
 ■ 準備
 
-VRChat Creator Companion（VCC）で Worlds プロジェクトを開きます。新規なら Worlds テンプレートで作成し、VRC Scene Descriptor とスポーン地点があるワールドシーンを開きます。VCC が指定する Unity を使ってください。β1の制作環境は Unity 2022.3.22f1。Worlds SDK に UdonSharp が含まれます。Unity の Assets > Import Package > Custom Package… で zip 内の IriseGourmetPrefabs.unitypackage を全項目インポートします。Console に赤いエラーがあれば、最初のエラーを解消してから進みます。VRChat のワールド作成手順（https://creators.vrchat.com/worlds/creating-your-first-world/）
+初めて導入する場合は、ZIP を展開して次の手順で読み込みます。
 
-β2からの更新 Assets/IriseGourmetPrefabs フォルダーを削除してからβ3を読み込みます。自分で作った物の Assets/IriseGourmetUser は削除しません。削除したプレハブなどは更新履歴を確認してください。
+VRChat Creator Companion（VCC）で Worlds プロジェクトを開きます。新規なら Worlds テンプレートで作成し、VRC Scene Descriptor とスポーン地点があるワールドシーンを開きます。VCC が指定する Unity を使ってください。Worlds SDK に UdonSharp が含まれます。Unity の Assets > Import Package > Custom Package… で zip 内の IriseGourmetPrefabs.unitypackage を全項目インポートします。Console に赤いエラーがあれば、最初のエラーを解消してから進みます。VRChat のワールド作成手順（https://creators.vrchat.com/worlds/creating-your-first-world/）
+
+Unity の Irise > Language／言語 で日本語と英語を切り替えられます。
 
 別のフォルダー・別の PC で開くとき IGP を入れたプロジェクトを別のフォルダーへ写したり別の PC で開いたりすると、初めて開いたときに VRChat SDK がプレハブの参照を 1 つずつつなぎ直すため、長いと数時間かかることがあります。途中で Unity を閉じると最初からやり直しになるので、終わるまでお待ちください。次のバージョンで直す予定です。IGP を入れたり更新したりしたあと、初めてワールドをビルドするときに、プレハブの取り込みが数分かかることがあります。2 回目からは起きません。
 
-α v1〜v7からの移行 プロジェクトをバックアップし、そのコピーでα v1〜v7のシーン配置と Assets/IriseGourmetPrefabs を取り除いてからβ1を読み込みます。α v1〜v7の Variant はβ1で作り直してください。
+α v1〜v7・旧β1からの移行　元のプロジェクトを保管し、新しい Worlds プロジェクトで設置と Variant を作り直してください。
 
 ■ 1　机にグラスを置けるようにする
 
-Unity に Irise メニューがまだない方は、初めての導入・α v1〜v7からの移行でパッケージを読み込んでから机を選んでください。
+Unity に Irise メニューがまだない方は、初めての導入・旧版からの移行でパッケージを読み込んでから机を選んでください。
 
 1. Unity の Play を止め、Prefab モードを閉じます。Hierarchy でシーン上の有効な机本体を選びます。複数のカウンターはまとめて選べます。引き出し式の天板には、天板と一緒に動く子オブジェクトを選んでください。
-2. Irise > ワールド配置 > テーブルコライダー自動設定 を開き、選択した机を設定（N 台） を押します。棚板などで高さの候補が複数あるときは、Scene ビューでグラスを置く面を確認し、その面の高さ（ワールド座標、m）と面積（m²）に合う行を選びます。ほかの高さにも物を置く場合は、その面にも同じ設定をします。
-3. 「設定済み。既存の面に置けます。」または「不足していた範囲にコライダーを追加しました。」を確認します。追加した場合、机の子に Table Surface Collider ができます。シーンを保存します。
+2. Irise > ワールド配置 > テーブルコライダー自動設定 で 選択した天板にコライダーを設置 を押します。複数台を選ぶと台数が表示されます。候補が複数ある場合は、Scene ビューで天板の高さ（m）と面積（m²）を確認します。目的の行の この面に設置 を押すと、その場で設置されます。
+3. 「天板にコライダーを設置しました。」と表示されたら、机の子に Table Surface Collider があることを確認します。「すでにグラスを置ける天板です。追加の必要はありません。」の場合はそのまま進みます。シーンを保存します。
 4. Project の Assets/IriseGourmetPrefabs/Prefab/Glasses/IGP_GlassRocks.prefab を天板に立てます。Play してグラスを拾い、中央、端、天板の継ぎ目で手放します。底が見た目の天板に接し、沈んだり浮いたりしなければ次へ進みます。
 
 手動で四角い天板を設定する場合　固定の机の子に Box Collider を付け、Is Trigger をオフにします。Edit Collider で上面と外周を天板に合わせます。製品の接地判定は Default（0）と PickupNoEnvironment（14）の面を見ます。Default は通常のワールドの当たり判定、ツールが生成する14番の面は Pickup 用です。既存の歩行用Colliderは用途に合わせて残せます。VRChat のレイヤーが見つからないときは SDK の Builder でレイヤーと Collision Matrix を設定します。VRChat のレイヤー（https://creators.vrchat.com/worlds/layers/）
@@ -350,7 +395,7 @@ Play 開始時またはビルド時に、シーンの材料で作れるレシピ
 道具・条件＝飲み物の入った対応グラス　操作方法＝グラスを立てて手放す　操作結果＝材料の比率と飾りが処方に合うと、足元にカクテル名と星が出る。合う候補がなければ表示は空欄。
 道具・条件＝白紙のカードと飲み物入りの器　操作方法＝カードを器に当てて Use　操作結果＝器の飲み物をドリンクカードに記録する。
 道具・条件＝白紙のカードとレシピ本　操作方法＝表示中の本にカードを当てて Use　操作結果＝表示中の処方をカードに写す。
-道具・条件＝記録済みカードのモード切り替え　操作方法＝カードのモード切替ボタンを押す　操作結果＝作成と再現を切り替える。作者が用意した読取専用カードでも利用できる。
+道具・条件＝記録済みカードのモード切り替え　操作方法＝グラスから離し、手に持ったカードを見ながら裏返す　操作結果＝作成と再現を切り替える。作者が用意した読取専用カードでも利用できる。
 道具・条件＝作成モードのカードと対応する空のグラス　操作方法＝カードをグラスに当てて Use　操作結果＝記録した飲み物を作成する。容量や在庫が足りない場合は結果表示で確認できる。ふたを開け、液や縁の粉が残っていないグラスを使う。
 道具・条件＝再現モードのカードとグラス　操作方法＝対象のグラスに当てて Use　操作結果＝再現の開始・終了を切り替える。材料を自分で加えると、ヒントの下に完成までの割合や不足する香味が表示される。
 道具・条件＝カードの「ドリンクのパスワード」　操作方法＝背面のボタンを押す　操作結果＝記録済みなら飲み物を表す文字列を表示する。書き込み可能な白紙カードでは文字列を読み込める。
@@ -680,7 +725,7 @@ A shake can call a shaker and jigger. A stir can call a bar spoon. Stock already
 Target or condition＝A filled serving glass that supports a nameplate　Button or motion＝Stand the glass upright and release　Result＝Shows the cocktail name and stars at its base when the proportions and garnish match a recipe. Otherwise the display stays blank.
 Target or condition＝A blank card and a filled vessel　Button or motion＝Touch the card to the vessel and press Use　Result＝Records the drink on the card.
 Target or condition＝A blank card and the recipe book　Button or motion＝Touch the card to the open book and press Use　Result＝Copies the displayed recipe to the card.
-Target or condition＝A recorded card’s mode switch　Button or motion＝Press the card’s mode button　Result＝Switches between Make and Reproduce. Authored read-only cards also support these modes.
+Target or condition＝A recorded card’s mode switch　Button or motion＝Hold the card away from the glass, look at it and flip it over　Result＝Switches between Make and Reproduce. Authored read-only cards also support these modes.
 Target or condition＝A card in Make mode and an eligible empty glass　Button or motion＝Touch the card to the glass and press Use　Result＝Makes the saved drink. The result reports limitations such as capacity or stock. Use an open glass free of liquid and rim coating.
 Target or condition＝A card in Reproduce mode and a glass　Button or motion＝Touch the target glass and press Use　Result＝Starts or ends reproduction. As you add ingredients yourself, the display below the hints shows how far you are from the target and which flavours are missing.
 Target or condition＝The card’s drink password　Button or motion＝Press the button on the back　Result＝Shows a recorded drink as text. A writable blank card can import this text.
@@ -867,7 +912,6 @@ VR
 中身とプレハブ名＝生ビール　IGP_CanBeerNama　初期温度＝0 °C　アルコール度数＝5%　香味・成分の特徴＝炭酸、ホップ、麦芽。ホップと麦芽の香りが同じ強さ
 中身とプレハブ名＝コーラ　IGP_CanCola　初期温度＝8 °C　アルコール度数＝0%　香味・成分の特徴＝スパイス、カフェイン、炭酸
 中身とプレハブ名＝エナジードリンク　IGP_CanEnergyDrink　初期温度＝8 °C　アルコール度数＝0%　香味・成分の特徴＝パイナップル、さくらんぼ、カフェイン、炭酸
-中身とプレハブ名＝シードル　IGP_CanAppleCider　初期温度＝20 °C　アルコール度数＝5.5%　香味・成分の特徴＝りんご、炭酸
 中身とプレハブ名＝ジンジャーエール　IGP_CanGingerAle　初期温度＝8 °C　アルコール度数＝0%　香味・成分の特徴＝しょうが、炭酸
 中身とプレハブ名＝炭酸水　IGP_CanSparklingWater　初期温度＝10 °C　アルコール度数＝0%　香味・成分の特徴＝炭酸
 
@@ -957,12 +1001,13 @@ VR
 
 フォルダーは DrinkSupply/BeerBottle/ と DrinkSupply/WineBottle/ です。
 
-ビール4種と赤ワイン、スパークリングワイン、梅酒、日本酒の供給瓶です。瓶を持ち、閉じた栓を開けてから、瓶口をグラスの開口部の上へ運びます。傾けて注いでも供給は尽きません。泡の出る飲み物は注ぎ方によって泡立ちが変わります。
+ビール4種とシードル、赤ワイン、スパークリングワイン、梅酒、日本酒の供給瓶です。瓶を持ち、閉じた栓を開けてから、瓶口をグラスの開口部の上へ運びます。傾けて注いでも供給は尽きません。泡の出る飲み物は注ぎ方によって泡立ちが変わります。
 
 中身とプレハブ名＝ドライビール　IGP_BottleBeerDry　初期温度＝0 °C　アルコール度数＝5.5%　香味・成分の特徴＝炭酸、ホップ、麦芽。ビール4種で炭酸が最も強く、苦味は最も弱い
 中身とプレハブ名＝IPA　IGP_BottleBeerIPA　初期温度＝0 °C　アルコール度数＝6.5%　香味・成分の特徴＝炭酸、ホップ、麦芽。ビール4種でホップの香りと苦味が最も強い
 中身とプレハブ名＝黒ビール　IGP_BottleBeerKuro　初期温度＝0 °C　アルコール度数＝8%　香味・成分の特徴＝炭酸、ホップ、麦芽。ビール4種で麦芽の香りが最も強く、炭酸は最も弱い
 中身とプレハブ名＝生ビール　IGP_BottleBeerNama　初期温度＝0 °C　アルコール度数＝5%　香味・成分の特徴＝炭酸、ホップ、麦芽。ホップと麦芽の香りが同じ強さ
+中身とプレハブ名＝シードル　IGP_BottleCidre　初期温度＝20 °C　アルコール度数＝5.5%　香味・成分の特徴＝りんご、炭酸
 中身とプレハブ名＝赤ワイン　IGP_BottleRedWine　初期温度＝17 °C　アルコール度数＝12.5%　香味・成分の特徴＝ブドウ、ミックスベリー、樽
 中身とプレハブ名＝スパークリングワイン　IGP_BottleSparklingWine　初期温度＝5 °C　アルコール度数＝12%　香味・成分の特徴＝ブドウ、炭酸
 中身とプレハブ名＝梅酒　IGP_BottleUmeshu　初期温度＝20 °C　アルコール度数＝14%　香味・成分の特徴＝アーモンド
@@ -988,7 +1033,6 @@ VR
 
 材料に色と香味を加える供給瓶です。瓶名の Blue はブルーキュラソー、Green はメロン、Red はビター系の赤いリキュールを表します。棚に置いた実物を本から呼び出し、ジガーやグラスで受けられます。
 
-中身とプレハブ名＝アマーロ　IGP_BottleAmaro　初期温度＝20 °C　アルコール度数＝26%　香味・成分の特徴＝ハーブ、オレンジピール
 中身とプレハブ名＝ベリーリキュール　IGP_BottleBerryLiqueur　初期温度＝20 °C　アルコール度数＝17%　香味・成分の特徴＝ミックスベリー
 中身とプレハブ名＝ビターアペリティフ　IGP_BottleBitterAperitif　初期温度＝20 °C　アルコール度数＝25%　香味・成分の特徴＝オレンジ
 中身とプレハブ名＝コーヒーリキュール　IGP_BottleCoffeeLiqueur　初期温度＝20 °C　アルコール度数＝20%　香味・成分の特徴＝コーヒー、カフェイン
@@ -1002,16 +1046,13 @@ VR
 中身とプレハブ名＝マラスキーノリキュール　IGP_BottleMaraschinoLiqueur　初期温度＝20 °C　アルコール度数＝30%　香味・成分の特徴＝さくらんぼ、アーモンド
 中身とプレハブ名＝オレンジリキュール　IGP_BottleOrangeLiqueur　初期温度＝20 °C　アルコール度数＝40%　香味・成分の特徴＝オレンジ
 中身とプレハブ名＝ピーチリキュール　IGP_BottlePeachLiqueur　初期温度＝20 °C　アルコール度数＝18%　香味・成分の特徴＝桃
-中身とプレハブ名＝スローリキュール　IGP_BottleSloeLiqueur　初期温度＝20 °C　アルコール度数＝25%　香味・成分の特徴＝スローベリー
 
-■ 酒精強化ワイン・ベルモット
+■ ベルモット
 
 フォルダーは DrinkSupply/LiqueurBottle/ です。
 
-酒精強化ワインの白・赤とベルモットの辛口・甘口は、それぞれ別の材料としてレシピ本から呼び出せます。中身は尽きず、注ぐごとに受ける器へその材料の色・香味が加わります。
+ベルモットの辛口・甘口は、それぞれ別の材料としてレシピ本から呼び出せます。中身は尽きず、注ぐごとに受ける器へその材料の色・香味が加わります。
 
-中身とプレハブ名＝辛口の酒精強化白ワイン　IGP_BottleDryFortifiedWhiteWine　初期温度＝20 °C　アルコール度数＝15%　香味・成分の特徴＝ブドウ、樽
-中身とプレハブ名＝甘口の酒精強化赤ワイン　IGP_BottleSweetFortifiedRedWine　初期温度＝20 °C　アルコール度数＝20%　香味・成分の特徴＝ブドウ、樽
 中身とプレハブ名＝ドライベルモット　IGP_BottleDryVermouth　初期温度＝5 °C　アルコール度数＝18%　香味・成分の特徴＝ニガヨモギ
 中身とプレハブ名＝スイートベルモット　IGP_BottleSweetVermouth　初期温度＝5 °C　アルコール度数＝16%　香味・成分の特徴＝ニガヨモギ
 
@@ -1021,7 +1062,6 @@ VR
 
 サイダーとジンジャーエールは炭酸、果汁は各果実の香味を加える供給瓶です。レモン・ライム果汁は酸味のある液体です。ピールのエッセンスは果皮の香りを少しずつ加える別の道具です。
 
-中身とプレハブ名＝シードル　IGP_BottleAppleCider　初期温度＝20 °C　アルコール度数＝5.5%　香味・成分の特徴＝りんご、炭酸
 中身とプレハブ名＝りんごジュース　IGP_BottleAppleJuice　初期温度＝20 °C　アルコール度数＝0%　香味・成分の特徴＝りんご
 中身とプレハブ名＝クランベリージュース　IGP_BottleCranberryJuice　初期温度＝20 °C　アルコール度数＝0%　香味・成分の特徴＝クランベリー
 中身とプレハブ名＝ジンジャーエール　IGP_BottleGingerAle　初期温度＝8 °C　アルコール度数＝0%　香味・成分の特徴＝しょうが、炭酸
@@ -1059,11 +1099,8 @@ VR
 
 瓶と器＝エッセンス瓶・ラブポーションと開いた器　操作方法＝器の口を狙って左クリックする　加わる香味＝香味液が少量入る。クリックするたびに追加できる。
 
-中身とプレハブ名＝グレープフルーツピール　IGP_BottleGrapefruitPeelEssence　初期温度＝20 °C　アルコール度数＝0%　香味・成分の特徴＝グレープフルーツピール
-中身とプレハブ名＝レモンピール　IGP_BottleLemonPeelEssence　初期温度＝20 °C　アルコール度数＝0%　香味・成分の特徴＝レモンピール
-中身とプレハブ名＝ライムピール　IGP_BottleLimePeelEssence　初期温度＝20 °C　アルコール度数＝0%　香味・成分の特徴＝ライムピール
-中身とプレハブ名＝オレンジの花のエッセンス　IGP_BottleOrangeBlossomEssence　初期温度＝20 °C　アルコール度数＝0%　香味・成分の特徴＝オレンジピール
-中身とプレハブ名＝オレンジピール　IGP_BottleOrangePeelEssence　初期温度＝20 °C　アルコール度数＝0%　香味・成分の特徴＝オレンジピール
+中身とプレハブ名＝シトラスピールエッセンス　IGP_BottleCitrusPeelEssence　初期温度＝20 °C　アルコール度数＝0%　香味・成分の特徴＝シトラスピール
+中身とプレハブ名＝フラワーエッセンス　IGP_BottleFlowerEssence　初期温度＝20 °C　アルコール度数＝0%　香味・成分の特徴＝花
 中身とプレハブ名＝バラのエッセンス　IGP_BottleRoseEssence　初期温度＝20 °C　アルコール度数＝0%　香味・成分の特徴＝バラ
 中身とプレハブ名＝スパイスのエッセンス　IGP_BottleSpiceEssence　初期温度＝20 °C　アルコール度数＝0%　香味・成分の特徴＝スパイス
 中身とプレハブ名＝ラブポーション　IGP_BottleLovePotion　初期温度＝20 °C　アルコール度数＝0%　香味・成分の特徴＝ラブ
@@ -1551,7 +1588,7 @@ VR
 
 カードの状態・対象＝白紙のカードと飲み物入りの器　操作方法＝カードを器に当てて Use　操作結果＝器の飲み物をドリンクカードに記録する。
 カードの状態・対象＝白紙のカードとレシピ本　操作方法＝表示中の本にカードを当てて Use　操作結果＝表示中の処方をカードに写す。
-カードの状態・対象＝記録済みカードのモード切り替え　操作方法＝カードのモード切替ボタンを押す　操作結果＝作成と再現を切り替える。作者が用意した読取専用カードでも利用できる。
+カードの状態・対象＝記録済みカードのモード切り替え　操作方法＝グラスから離し、手に持ったカードを見ながら裏返す　操作結果＝作成と再現を切り替える。作者が用意した読取専用カードでも利用できる。
 カードの状態・対象＝作成モードのカードと対応する空のグラス　操作方法＝カードをグラスに当てて Use　操作結果＝記録した飲み物を作成する。容量や在庫が足りない場合は結果表示で確認できる。ふたを開け、液や縁の粉が残っていないグラスを使う。
 カードの状態・対象＝再現モードのカードとグラス　操作方法＝対象のグラスに当てて Use　操作結果＝再現の開始・終了を切り替える。材料を自分で加えると、ヒントの下に完成までの割合や不足する香味が表示される。
 カードの状態・対象＝カードの「ドリンクのパスワード」　操作方法＝背面のボタンを押す　操作結果＝記録済みなら飲み物を表す文字列を表示する。書き込み可能な白紙カードでは文字列を読み込める。
@@ -1581,7 +1618,7 @@ IGP_DrinkCardAuthor はワールド作者が内容を設定する読取専用カ
 
 VR
 
-カードの状態・対象＝記録済みカードのモード切り替え　操作方法＝カードのモード切替ボタンを押す　操作結果＝作成と再現を切り替える。作者が用意した読取専用カードでも利用できる。
+カードの状態・対象＝記録済みカードのモード切り替え　操作方法＝グラスから離し、手に持ったカードを見ながら裏返す　操作結果＝作成と再現を切り替える。作者が用意した読取専用カードでも利用できる。
 カードの状態・対象＝作成モードのカードと対応する空のグラス　操作方法＝カードをグラスに当てて Use　操作結果＝記録した飲み物を作成する。容量や在庫が足りない場合は結果表示で確認できる。ふたを開け、液や縁の粉が残っていないグラスを使う。
 カードの状態・対象＝再現モードのカードとグラス　操作方法＝対象のグラスに当てて Use　操作結果＝再現の開始・終了を切り替える。材料を自分で加えると、ヒントの下に完成までの割合や不足する香味が表示される。
 
@@ -1652,7 +1689,6 @@ _Parts/Property/
 下表は中身のプレハブ自体の初期値です。ワールドにそのまま置く瓶・缶・ピッチャーの設定は、各完成品の表にまとめています。たとえば IGP_PropertyBlackTea と IGP_PropertyGreenTea はカフェインを含みますが、β1の標準の紅茶・緑茶ピッチャーに入っている香味成分はそれぞれ紅茶・緑茶です。
 
 中身のプレハブ＝アブサン　IGP_PropertyAbsinthe　初期温度・液量＝20 °C・320 mL　香味・成分＝ニガヨモギ、スパイス（アルコール65%）
-中身のプレハブ＝アマーロ　IGP_PropertyAmaro　初期温度・液量＝20 °C・320 mL　香味・成分＝ハーブ、オレンジピール（アルコール26%）
 中身のプレハブ＝シードル　IGP_PropertyAppleCider　初期温度・液量＝20 °C・320 mL　香味・成分＝りんご、炭酸（アルコール5.5%）
 中身のプレハブ＝りんごジュース　IGP_PropertyAppleJuice　初期温度・液量＝20 °C・320 mL　香味・成分＝りんご
 中身のプレハブ＝アロマチックビターズ　IGP_PropertyAromaticBitters　初期温度・液量＝20 °C・200 mL　香味・成分＝スパイス（アルコール45%）
@@ -1673,7 +1709,6 @@ _Parts/Property/
 中身のプレハブ＝クランベリージュース　IGP_PropertyCranberryJuice　初期温度・液量＝20 °C・320 mL　香味・成分＝クランベリー
 中身のプレハブ＝クリーム　IGP_PropertyCream　初期温度・液量＝8 °C・320 mL　香味・成分＝ミルク
 中身のプレハブ＝クリームリキュール　IGP_PropertyCreamLiqueur　初期温度・液量＝8 °C・320 mL　香味・成分＝ミルク、ココア（アルコール17%）
-中身のプレハブ＝辛口の酒精強化白ワイン　IGP_PropertyDryFortifiedWhiteWine　初期温度・液量＝20 °C・320 mL　香味・成分＝ブドウ、樽（アルコール15%）
 中身のプレハブ＝ドライベルモット　IGP_PropertyDryVermouth　初期温度・液量＝5 °C・200 mL　香味・成分＝ニガヨモギ（アルコール18%）
 中身のプレハブ＝卵白　IGP_PropertyEggWhite　初期温度・液量＝8 °C・320 mL　香味・成分＝卵
 中身のプレハブ＝卵黄　IGP_PropertyEggYolk　初期温度・液量＝8 °C・320 mL　香味・成分＝卵
@@ -1682,16 +1717,14 @@ _Parts/Property/
 中身のプレハブ＝ジン　IGP_PropertyGin　初期温度・液量＝20 °C・200 mL　香味・成分＝ジュニパー（アルコール40%）
 中身のプレハブ＝ジンジャーエール　IGP_PropertyGingerAle　初期温度・液量＝8 °C・160 mL　香味・成分＝しょうが、炭酸
 中身のプレハブ＝しょうが汁　IGP_PropertyGingerJuice　初期温度・液量＝20 °C・320 mL　香味・成分＝しょうが
-中身のプレハブ＝グレープフルーツピール　IGP_PropertyGrapefruitPeelEssence　初期温度・液量＝20 °C・320 mL　香味・成分＝グレープフルーツピール
+中身のプレハブ＝シトラスピールエッセンス　IGP_PropertyCitrusPeelEssence　初期温度・液量＝20 °C・320 mL　香味・成分＝シトラスピール
 中身のプレハブ＝緑茶　IGP_PropertyGreenTea　初期温度・液量＝60 °C・320 mL　香味・成分＝緑茶、カフェイン
 中身のプレハブ＝グレナデンシロップ　IGP_PropertyGrenadine　初期温度・液量＝20 °C・200 mL　香味・成分＝ザクロ
 中身のプレハブ＝ハーブリキュール　IGP_PropertyHerbalLiqueur　初期温度・液量＝20 °C・200 mL　香味・成分＝ハーブ（アルコール40%）
 中身のプレハブ＝はちみつシロップ　IGP_PropertyHoneySyrup　初期温度・液量＝20 °C・200 mL　香味・成分＝はちみつ
 中身のプレハブ＝レモン果汁　IGP_PropertyLemon　初期温度・液量＝25 °C・200 mL　香味・成分＝レモン
-中身のプレハブ＝レモンピール　IGP_PropertyLemonPeelEssence　初期温度・液量＝20 °C・320 mL　香味・成分＝レモンピール
 中身のプレハブ＝果肉入りレモン果汁　IGP_PropertyLemonPulpJuice　初期温度・液量＝20 °C・200 mL　香味・成分＝レモン、果肉
 中身のプレハブ＝ライム果汁　IGP_PropertyLimeJuice　初期温度・液量＝5 °C・200 mL　香味・成分＝ライム
-中身のプレハブ＝ライムピール　IGP_PropertyLimePeelEssence　初期温度・液量＝20 °C・320 mL　香味・成分＝ライムピール
 中身のプレハブ＝ラブポーション　IGP_PropertyLovePotion　初期温度・液量＝20 °C・320 mL　香味・成分＝ラブ
 中身のプレハブ＝ライチリキュール　IGP_PropertyLycheeLiqueur　初期温度・液量＝20 °C・320 mL　香味・成分＝ライチ（アルコール18%）
 中身のプレハブ＝マラスキーノリキュール　IGP_PropertyMaraschinoLiqueur　初期温度・液量＝20 °C・320 mL　香味・成分＝さくらんぼ、アーモンド（アルコール30%）
@@ -1699,10 +1732,9 @@ _Parts/Property/
 中身のプレハブ＝牛乳　IGP_PropertyMilk　初期温度・液量＝10 °C・170 mL　香味・成分＝ミルク
 中身のプレハブ＝ミント液　IGP_PropertyMintJuice　初期温度・液量＝20 °C・200 mL　香味・成分＝ミント
 中身のプレハブ＝オレンジビターズ　IGP_PropertyOrangeBitters　初期温度・液量＝20 °C・200 mL　香味・成分＝オレンジピール（アルコール45%）
-中身のプレハブ＝オレンジの花のエッセンス　IGP_PropertyOrangeBlossomEssence　初期温度・液量＝20 °C・320 mL　香味・成分＝オレンジピール
+中身のプレハブ＝フラワーエッセンス　IGP_PropertyFlowerEssence　初期温度・液量＝20 °C・320 mL　香味・成分＝花
 中身のプレハブ＝オレンジジュース　IGP_PropertyOrangeJuice　初期温度・液量＝10 °C・160 mL　香味・成分＝オレンジ
 中身のプレハブ＝オレンジリキュール　IGP_PropertyOrangeLiqueur　初期温度・液量＝20 °C・200 mL　香味・成分＝オレンジ（アルコール40%）
-中身のプレハブ＝オレンジピール　IGP_PropertyOrangePeelEssence　初期温度・液量＝20 °C・320 mL　香味・成分＝オレンジピール
 中身のプレハブ＝果肉入りオレンジ果汁　IGP_PropertyOrangePulpJuice　初期温度・液量＝20 °C・200 mL　香味・成分＝オレンジ、果肉
 中身のプレハブ＝オルジャーシロップ　IGP_PropertyOrgeat　初期温度・液量＝20 °C・320 mL　香味・成分＝アーモンド
 中身のプレハブ＝パッションフルーツシロップ　IGP_PropertyPassionFruitSyrup　初期温度・液量＝20 °C・320 mL　香味・成分＝パッションフルーツ
@@ -1714,12 +1746,10 @@ _Parts/Property/
 中身のプレハブ＝赤ワイン　IGP_PropertyRedWine　初期温度・液量＝17 °C・320 mL　香味・成分＝ブドウ、ミックスベリー、樽（アルコール12.5%）
 中身のプレハブ＝バラのエッセンス　IGP_PropertyRoseEssence　初期温度・液量＝20 °C・320 mL　香味・成分＝バラ
 中身のプレハブ＝シュガーシロップ　IGP_PropertySimpleSyrup　初期温度・液量＝20 °C・200 mL　香味・成分＝砂糖の甘味
-中身のプレハブ＝スローリキュール　IGP_PropertySloeLiqueur　初期温度・液量＝20 °C・320 mL　香味・成分＝スローベリー（アルコール25%）
 中身のプレハブ＝炭酸水　IGP_PropertySparklingWater　初期温度・液量＝10 °C・160 mL　香味・成分＝炭酸
 中身のプレハブ＝スパークリングワイン　IGP_PropertySparklingWine　初期温度・液量＝5 °C・200 mL　香味・成分＝ブドウ、炭酸（アルコール12%）
 中身のプレハブ＝スパイスのエッセンス　IGP_PropertySpiceEssence　初期温度・液量＝20 °C・320 mL　香味・成分＝スパイス
 中身のプレハブ＝いちご果汁　IGP_PropertyStrawberryJuice　初期温度・液量＝20 °C・200 mL　香味・成分＝いちご、果肉
-中身のプレハブ＝甘口の酒精強化赤ワイン　IGP_PropertySweetFortifiedRedWine　初期温度・液量＝20 °C・320 mL　香味・成分＝ブドウ、樽（アルコール20%）
 中身のプレハブ＝スイートベルモット　IGP_PropertySweetVermouth　初期温度・液量＝5 °C・200 mL　香味・成分＝ニガヨモギ（アルコール16%）
 中身のプレハブ＝テキーラ　IGP_PropertyTequila　初期温度・液量＝20 °C・200 mL　香味・成分＝アガベ（アルコール40%）
 中身のプレハブ＝ウォッカ　IGP_PropertyVodka　初期温度・液量＝20 °C・200 mL　香味・成分＝アルコール（アルコール40%）
@@ -1739,7 +1769,7 @@ _Parts/Flavor/
 分類＝柑橘　プレハブと、配布時に設定されている成分＝IGP_DrinkFlavorLemon（レモン）　IGP_DrinkFlavorLime（ライム）　IGP_DrinkFlavorOrange（オレンジ）　IGP_DrinkFlavorGrapefruit（グレープフルーツ）　IGP_DrinkFlavorBitterOrange（ビターオレンジ）
 分類＝皮・花　プレハブと、配布時に設定されている成分＝IGP_DrinkFlavorCitrusPeel（シトラスピール）　IGP_DrinkFlavorLemonPeel（レモンピール）　IGP_DrinkFlavorLimePeel（ライムピール）　IGP_DrinkFlavorOrangePeel（オレンジピール）　IGP_DrinkFlavorGrapefruitPeel（グレープフルーツ皮）　IGP_DrinkFlavorOrangeBlossom（オレンジピール）　IGP_DrinkFlavorSakura（桜）　IGP_DrinkFlavorRose（バラ）
 分類＝果物　プレハブと、配布時に設定されている成分＝IGP_DrinkFlavorApple（りんご）　IGP_DrinkFlavorCider（りんご）　IGP_DrinkFlavorGrape（ブドウ）　IGP_DrinkFlavorWine（ワイン）　IGP_DrinkFlavorPeach（桃）　IGP_DrinkFlavorCherry（さくらんぼ）　IGP_DrinkFlavorMelon（メロン）
-分類＝ベリー類　プレハブと、配布時に設定されている成分＝IGP_DrinkFlavorBerry（ミックスベリー）　IGP_DrinkFlavorCranberry（クランベリー）　IGP_DrinkFlavorRaspberry（ミックスベリー）　IGP_DrinkFlavorSloe（スローベリー）　IGP_DrinkFlavorStrawberry（いちご）
+分類＝ベリー類　プレハブと、配布時に設定されている成分＝IGP_DrinkFlavorBerry（ミックスベリー）　IGP_DrinkFlavorCranberry（クランベリー）　IGP_DrinkFlavorRaspberry（ミックスベリー）　IGP_DrinkFlavorStrawberry（いちご）
 分類＝熱帯果実など　プレハブと、配布時に設定されている成分＝IGP_DrinkFlavorLychee（ライチ）　IGP_DrinkFlavorPassionFruit（パッションフルーツ）　IGP_DrinkFlavorPineapple（パイナップル）　IGP_DrinkFlavorPomegranate（ザクロ）　IGP_DrinkFlavorCoconut（ココナッツ）
 分類＝茶・乳製品など　プレハブと、配布時に設定されている成分＝IGP_DrinkFlavorBlackTea（紅茶）　IGP_DrinkFlavorGreenTea（緑茶）　IGP_DrinkFlavorCoffee（コーヒー）　IGP_DrinkFlavorCocoa（ココア）　IGP_DrinkFlavorMilk（ミルク）　IGP_DrinkFlavorCream（ミルク）　IGP_DrinkFlavorEgg（卵）
 分類＝香草・スパイス　プレハブと、配布時に設定されている成分＝IGP_DrinkFlavorHerb（ハーブ）　IGP_DrinkFlavorMint（ミント）　IGP_DrinkFlavorJuniper（ジュニパー）　IGP_DrinkFlavorWormwood（ニガヨモギ）　IGP_DrinkFlavorGinger（しょうが）　IGP_DrinkFlavorCinnamon（シナモン）　IGP_DrinkFlavorSpice（スパイス）　IGP_DrinkFlavorNutmeg（ナツメグ）　IGP_DrinkFlavorCoriander（コリアンダー）　IGP_DrinkFlavorCarawaySeed（キャラウェイシード）
@@ -1824,10 +1854,6 @@ IGP_DesktopPourGuide は注ぐ器の開口部や操作内容を表示します�
 _Parts/BasicPrefab/　IGP_EmitDirectionPlacer · IGP_LiquidVolumePlacer
 
 IGP_EmitDirectionPlacer は Unity の編集時に注ぎ口の位置と向きを合わせます。固定式では噴出の強さと太さも設定できます。IGP_LiquidVolumePlacer は旧プレハブとの互換用です。現在の器の寸法はコンテナ作成ツールで指定します。
-
-_Parts/BasicPrefab/　IGP_OralTasteEffecter
-
-飲み物や食用の飾りを口へ運んだとき、その人に味・香りを表示する部品です。対応する器内で使われ、個人の口に残った味は味センサーでも確認できます。
 
 _Parts/BasicPrefab/　IGP_RespawnButton · IGP_RespawnFeature · IGP_RespawnIndicator · IGP_RespawnTrashBox
 
@@ -1969,7 +1995,7 @@ Assets/IriseGourmetPrefabs/Model/　IGP_IceTongsTemp
 
 【06】 Unity の設定ツール
 
-メニューは Unity 上部の Irise にあります。ツール上部の Language で日英を切り替え、再コンパイルを待つとメニュー名も切り替わります。通常の設置に使うのは次の2か所です。
+メニューは Unity 上部の Irise にあります。Irise > Language／言語 で日本語か English を選び、再コンパイルを待つとメニュー名も切り替わります。通常の設置に使うのは次の2か所です。
 
 ■ テーブルコライダー
 
@@ -2007,7 +2033,7 @@ Hierarchy の 右クリック > Irise > 瓶の口 はポアラーまたは開い
 メニュー＝カクテル名の優先度　用途＝似た処方にどの名前を優先するか設定。
 メニュー＝JSON からプレハブを作る　用途＝飲料の定義ファイルからプレハブを作成。
 
-作成ツールのユーザー用アセットは Assets/IriseGourmetUser/ で確認できます。「シーン配置物の管理 > 選択した配置物から古い液体部品を削除」は旧部品の整理用です。
+新規の自作カードやバット、バットの設定は Assets/IriseGourmetUser/ で確認できます。既存のカードやバットを更新した場合は元の保存先に残ります。「シーン配置物の管理 > 選択した配置物から古い液体部品を削除」は旧部品の整理用です。
 
 【07】 困ったとき・利用と配布
 
@@ -2023,7 +2049,7 @@ Hierarchy の 右クリック > Irise > 瓶の口 はポアラーまたは開い
 
 ■ α v1〜v7からβ1に更新できますか？
 上書きでは更新できません。β1はα v1〜v7と互換性がありません。
-Assets/IriseGourmetPrefabsフォルダを削除してからβ1をインポートしてください。詳しくは始め方をご覧ください。
+元のプロジェクトを保管し、新しい Worlds プロジェクトで設置と Variant を作り直してください。
 
 ■ 改変していいですか？
 OK
@@ -2139,7 +2165,9 @@ https://uv-license.com/ja/license?utf8=%E2%9C%93&pcu=true&ccu=true&ddw=true&dmd=
 IGP_ALLInOne を置いたシーンで、Play を押してから動けるようになるまでの待ち時間を約3分の1に短くしました。
 
 β2から更新する方へ
-- Assets/IriseGourmetPrefabs フォルダーを削除してから、β3 を読み込んでください。上書きで読み込むと、β3 で使わなくなったスクリプトが残ってコンパイルエラーになります。自分で作った物が入っている Assets/IriseGourmetUser は削除しないでください。
+- β2の自作カード・バット・設定は製品フォルダー内にもあります。削除や上書きの前に01「β2からの更新」を確認し、プロジェクトのコピーで作業してください。
+- レモン・ライム・オレンジ・グレープフルーツのピールエッセンスはシトラスピールエッセンス、オレンジ花エッセンスはフラワーエッセンスで代用できます。
+- アップルサイダーの瓶と缶はシードル、スローリキュールはベリーリキュール、アマーロはハーブリキュールとシトラスピールエッセンス 1 mL、酒精強化ワインは対応する赤・白ワインが代わりになります。
 - 柑橘のピールエッセンスなど、一部の瓶を削除したり 1 本にまとめたりしました。削除した瓶がシーンに残っていると、シーンを開いたときに案内が出て、代わりに使える瓶が表示されます。
 
 既知の不具合

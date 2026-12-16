@@ -4,7 +4,7 @@ template: howto-en.html
 
 # How to use the drinks and tools
 
-[日本語](howtoplay.md) · [Photo index (Japanese)](gallery.md) · [Prefab reference (Japanese)](contents.md)
+[Installation and updates](gettingstart.md#setup-en) · [日本語](howtoplay.md) · [Photo index (Japanese)](gallery.md) · [Prefab reference (Japanese)](contents.md)
 
 Choose a topic and use its VR or desktop table. In VR, **Grab** picks up a tool, **Use** operates it and **Interact** activates a world control such as a lever.
 
@@ -414,7 +414,7 @@ Prefab reference　[Recipe book](contents.md#book) · [Bar mat](contents.md#mat)
 | A filled serving glass that supports a nameplate | Stand the glass upright and release | Shows the cocktail name and stars at its base when the proportions and garnish match a recipe. Otherwise the display stays blank. |
 | A blank card and a filled vessel | Touch the card to the vessel and press Use | Records the drink on the card. |
 | A blank card and the recipe book | Touch the card to the open book and press Use | Copies the displayed recipe to the card. |
-| A recorded card’s mode switch | Press the card’s mode button | Switches between Make and Reproduce. Authored read-only cards also support these modes. |
+| A recorded card’s mode switch | Hold the card away from the glass, look at it and flip it over | Switches between Make and Reproduce. Authored read-only cards also support these modes. |
 | A card in Make mode and an eligible empty glass | Touch the card to the glass and press Use | Makes the saved drink. The result reports limitations such as capacity or stock. Use an open glass free of liquid and rim coating. |
 | A card in Reproduce mode and a glass | Touch the target glass and press Use | Starts or ends reproduction. As you add ingredients yourself, the display below the hints shows how far you are from the target and which flavours are missing. |
 | The card’s drink password | Press the button on the back | Shows a recorded drink as text. A writable blank card can import this text. |
