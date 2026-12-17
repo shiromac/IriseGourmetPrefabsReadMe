@@ -2,7 +2,7 @@
 
 まずグラスを置く机を決め、天板にコライダーを設定します。手放したグラスが天板に立つことを確かめてから、レシピ本で材料を呼び出して片付ける操作と、使った缶をゴミ箱から元の棚に戻す操作を順に試します。
 
-## β3以前からの更新 { #update }
+## β4以前からの更新 { #update }
 
 **元のプロジェクトを残し、コピーで作業してください。** 自作カードやバットは製品フォルダーの中にもあります。フォルダーを削除すると作品が失われ、上書きすると旧スクリプトが残ってコンパイルに失敗します。
 
@@ -101,7 +101,7 @@ Unity に **Irise** メニューがまだない方は、[初めての導入・�
 
 ## Installation and updates (English) { #setup-en }
 
-### Updating from β3 or earlier
+### Updating from β4 or earlier
 
 **Keep the original project intact. Work in a copy.** The product folder can contain your own cards and trays. Deleting it can destroy your work. Importing over it can leave obsolete scripts that prevent compilation.
 
