@@ -16,6 +16,7 @@
 - ソフトクリームの形を新しくしました。
 - 竹札付きの緑茶の急須（IGP_KyusuGreenTea）と湯呑（IGP_GlassYunomi）を、カフェ・居酒屋・自宅のセットに入れました。
 - 蓋付きの保温ピッチャーのホットコーヒー（IGP_PitcherHotCoffee）とホットミルク（IGP_PitcherHotMilk）を、バー・カフェ・自宅のセットに入れました。
+- 自宅のセット（IGP_SetHome）の果物のバットを、フルーツ盛り合わせの皿（IGP_FruitPlate）に替えました。
 
 ### 不具合の修正
 
