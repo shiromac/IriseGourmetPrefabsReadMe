@@ -1,4 +1,4 @@
-Irise Gourmet Prefabs β5
+Irise Gourmet Prefabs β6
 
 VRChat ワールド用の飲み物とバーの道具
 
@@ -395,6 +395,7 @@ Play 開始時またはビルド時に、シーンの材料で作れるレシピ
 道具・条件＝飲み物の入った対応グラス　操作方法＝グラスを立てて手放す　操作結果＝材料の比率と飾りが処方に合うと、足元にカクテル名と星が出る。合う候補がなければ表示は空欄。
 道具・条件＝白紙のカードと飲み物入りの器　操作方法＝カードを器に当てて Use　操作結果＝器の飲み物をドリンクカードに記録する。
 道具・条件＝白紙のカードとレシピ本　操作方法＝表示中の本にカードを当てて Use　操作結果＝表示中の処方をカードに写す。
+道具・条件＝カードを持っていないときのレシピ本　操作方法＝本の「カードに写す」を押す　操作結果＝棚の白紙のカードが目の前に来て、表示中の処方が写る。空いている白紙のカードがなければ、カードの当て方を表示する。
 道具・条件＝記録済みカードのモード切り替え　操作方法＝グラスから離し、手に持ったカードを見ながら裏返す　操作結果＝作成と再現を切り替える。作者が用意した読取専用カードでも利用できる。
 道具・条件＝作成モードのカードと対応する空のグラス　操作方法＝カードをグラスに当てて Use　操作結果＝記録した飲み物を作成する。容量や在庫が足りない場合は結果表示で確認できる。ふたを開け、液や縁の粉が残っていないグラスを使う。
 道具・条件＝再現モードのカードとグラス　操作方法＝対象のグラスに当てて Use　操作結果＝再現の開始・終了を切り替える。材料を自分で加えると、ヒントの下に完成までの割合や不足する香味が表示される。
@@ -408,6 +409,7 @@ Play 開始時またはビルド時に、シーンの材料で作れるレシピ
 道具・条件＝飲み物の入った対応グラス　操作方法＝グラスを立て、右クリックで置く　操作結果＝材料の比率と飾りが処方に合うと、足元にカクテル名と星が出る。合う候補がなければ表示は空欄。
 道具・条件＝白紙のカードと飲み物入りの器　操作方法＝カードを持ち、器を狙って左クリック　操作結果＝器の飲み物をドリンクカードに記録する。
 道具・条件＝白紙のカードとレシピ本　操作方法＝カードで本を狙って左クリック　操作結果＝表示中の処方をカードに写す。
+道具・条件＝カードを持っていないときのレシピ本　操作方法＝本の「カードに写す」を押す　操作結果＝棚の白紙のカードが目の前に来て、表示中の処方が写る。空いている白紙のカードがなければ、カードの当て方を表示する。
 道具・条件＝記録済みカードのモード切り替え　操作方法＝カードを持って Q　操作結果＝作成と再現を切り替える。作者が用意した読取専用カードでも利用できる。
 道具・条件＝作成モードのカードと対応する空のグラス　操作方法＝空のグラスを狙い左クリック　操作結果＝記録した飲み物を作成する。容量や在庫が足りない場合は結果表示で確認できる。ふたを開け、液や縁の粉が残っていないグラスを使う。
 道具・条件＝再現モードのカードとグラス　操作方法＝グラスを狙って左クリック　操作結果＝再現の開始・終了を切り替える。材料を自分で加えると、ヒントの下に完成までの割合や不足する香味が表示される。
@@ -1593,6 +1595,7 @@ VR
 
 カードの状態・対象＝白紙のカードと飲み物入りの器　操作方法＝カードを器に当てて Use　操作結果＝器の飲み物をドリンクカードに記録する。
 カードの状態・対象＝白紙のカードとレシピ本　操作方法＝表示中の本にカードを当てて Use　操作結果＝表示中の処方をカードに写す。
+カードの状態・対象＝カードを持っていないときのレシピ本　操作方法＝本の「カードに写す」を押す　操作結果＝棚の白紙のカードが目の前に来て、表示中の処方が写る。空いている白紙のカードがなければ、カードの当て方を表示する。
 カードの状態・対象＝記録済みカードのモード切り替え　操作方法＝グラスから離し、手に持ったカードを見ながら裏返す　操作結果＝作成と再現を切り替える。作者が用意した読取専用カードでも利用できる。
 カードの状態・対象＝作成モードのカードと対応する空のグラス　操作方法＝カードをグラスに当てて Use　操作結果＝記録した飲み物を作成する。容量や在庫が足りない場合は結果表示で確認できる。ふたを開け、液や縁の粉が残っていないグラスを使う。
 カードの状態・対象＝再現モードのカードとグラス　操作方法＝対象のグラスに当てて Use　操作結果＝再現の開始・終了を切り替える。材料を自分で加えると、ヒントの下に完成までの割合や不足する香味が表示される。
@@ -1605,6 +1608,7 @@ VR
 
 カードの状態・対象＝白紙のカードと飲み物入りの器　操作方法＝カードを持ち、器を狙って左クリック　操作結果＝器の飲み物をドリンクカードに記録する。
 カードの状態・対象＝白紙のカードとレシピ本　操作方法＝カードで本を狙って左クリック　操作結果＝表示中の処方をカードに写す。
+カードの状態・対象＝カードを持っていないときのレシピ本　操作方法＝本の「カードに写す」を押す　操作結果＝棚の白紙のカードが目の前に来て、表示中の処方が写る。空いている白紙のカードがなければ、カードの当て方を表示する。
 カードの状態・対象＝記録済みカードのモード切り替え　操作方法＝カードを持って Q　操作結果＝作成と再現を切り替える。作者が用意した読取専用カードでも利用できる。
 カードの状態・対象＝作成モードのカードと対応する空のグラス　操作方法＝空のグラスを狙い左クリック　操作結果＝記録した飲み物を作成する。容量や在庫が足りない場合は結果表示で確認できる。ふたを開け、液や縁の粉が残っていないグラスを使う。
 カードの状態・対象＝再現モードのカードとグラス　操作方法＝グラスを狙って左クリック　操作結果＝再現の開始・終了を切り替える。材料を自分で加えると、ヒントの下に完成までの割合や不足する香味が表示される。
@@ -1925,7 +1929,7 @@ Assets/IriseGourmetPrefabs/Model/　IGP_IceTongsTemp
 セット＝IGP_SetHome　用途＝自宅　自動返却＝60秒　本＝1　マット＝—　ゴミ箱＝木製
 セット＝IGP_SetGathering　用途＝集会　自動返却＝60秒　本＝—　マット＝—　ゴミ箱＝金属
 
-以下はβ5の各セットに組み込まれたプレハブです。個数はセット1つ分です。
+以下はβ6の各セットに組み込まれたプレハブです。個数はセット1つ分です。
 
 ■ IGP_SetBar — バー
 
@@ -1943,7 +1947,7 @@ Assets/IriseGourmetPrefabs/Model/　IGP_IceTongsTemp
 コーヒーなどのピッチャー、果物、アイス、温冷台、ラテアートなどの模様のスプレーを使うデザート向け。
 
 - CocktailTools　IGP_Chopsticks · IGP_CoupleStraw · IGP_DessertFork · IGP_IceBucketCube · IGP_IceTongs · IGP_PowderShakerCinnamon · IGP_PowderShakerCocoa · IGP_PowderShakerMatcha · IGP_PowderShakerNutmeg · IGP_PowderShakerSalt · IGP_PowderShakerSugar · IGP_StrawCharcoal · IGP_StrawCoralSpiral · IGP_StrawGrapeSpiral · IGP_StrawIvory · IGP_StrawJade · IGP_StrawLightBlue · IGP_StrawMintPinstripe · IGP_StrawPink · IGP_StrawRaspberrySpiral · IGP_StrawSodaSpiral · IGP_StrawWhite · IGP_StrawYellow
-- DrinkSupply　IGP_BottleAppleJuice · IGP_BottleCoffeeLiqueur · IGP_BottleCranberryJuice · IGP_BottleCreamLiqueur · IGP_BottleHoneySyrup · IGP_BottlePassionFruitSyrup · IGP_BottlePeachLiqueur · IGP_BottlePineappleJuice · IGP_BottleRaspberrySyrup · IGP_BottleRedWine · IGP_BottleSake · IGP_BottleSimpleSyrup · IGP_BottleUmeshu · IGP_BottleWhiskey · IGP_BottleWhiteWine · IGP_KyusuGreenTea · IGP_PitcherBarleyTea · IGP_PitcherBlackTea · IGP_PitcherCoffee · IGP_PitcherCream · IGP_PitcherGreenTea · IGP_PitcherHotCoffee · IGP_PitcherHotMilk · IGP_PitcherMilk · IGP_PitcherOolongTea · IGP_PitcherOrangeJuice · IGP_PitcherSparklingWater
+- DrinkSupply　IGP_BlackTeaPot · IGP_BottleAppleJuice · IGP_BottleCoffeeLiqueur · IGP_BottleCranberryJuice · IGP_BottleCreamLiqueur · IGP_BottleHoneySyrup · IGP_BottlePassionFruitSyrup · IGP_BottlePeachLiqueur · IGP_BottlePineappleJuice · IGP_BottleRaspberrySyrup · IGP_BottleRedWine · IGP_BottleSake · IGP_BottleSimpleSyrup · IGP_BottleUmeshu · IGP_BottleWhiskey · IGP_BottleWhiteWine · IGP_KyusuGreenTea · IGP_OolongPot · IGP_PitcherBarleyTea · IGP_PitcherBlackTea · IGP_PitcherCoffee · IGP_PitcherCream · IGP_PitcherGreenTea · IGP_PitcherHotCoffee · IGP_PitcherHotMilk · IGP_PitcherMilk · IGP_PitcherOolongTea · IGP_PitcherOrangeJuice · IGP_PitcherSparklingWater
 - Extras　IGP_DrinkCard × 3 · IGP_PlateCool · IGP_PlateHeat · IGP_StabilizedTray
 - Garnish　IGP_FruitTrayLemonHalfSlice · IGP_FruitTrayMintSprig · IGP_FruitTrayOrangeSlice · IGP_FruitTraySoftServe · IGP_FruitTrayStrawberry · IGP_FruitTrayStrawberryHalf · IGP_FruitTrayVanillaIceCream
 - Glasses　IGP_GlassCup × 3 · IGP_GlassMug × 3 · IGP_GlassParfait × 3 · IGP_GlassTumbler × 3 · IGP_GlassWine × 2 · IGP_GlassYunomi × 2
@@ -1967,7 +1971,7 @@ Assets/IriseGourmetPrefabs/Model/　IGP_IceTongsTemp
 - Cans　IGP_CanCola × 2 · IGP_CanGingerAle × 2 · IGP_CanSparklingWater × 2 · IGP_TrashBoxPlastic
 - CocktailTools　IGP_IceBucketCube · IGP_IceTongs
 - Dispensers　IGP_BeerTap
-- DrinkSupply　IGP_BottleBeerDry · IGP_BottleBeerIPA · IGP_BottleBeerKuro · IGP_BottleBeerNama · IGP_BottleSake · IGP_BottleUmeshu · IGP_BottleWhiskey · IGP_KyusuGreenTea · IGP_PitcherBarleyTea · IGP_PitcherGreenTea · IGP_PitcherOolongTea · IGP_PitcherOrangeJuice · IGP_PitcherWater
+- DrinkSupply　IGP_BlackTeaPot · IGP_BottleBeerDry · IGP_BottleBeerIPA · IGP_BottleBeerKuro · IGP_BottleBeerNama · IGP_BottleSake · IGP_BottleUmeshu · IGP_BottleWhiskey · IGP_KyusuGreenTea · IGP_OolongPot · IGP_PitcherBarleyTea · IGP_PitcherGreenTea · IGP_PitcherOolongTea · IGP_PitcherOrangeJuice · IGP_PitcherWater
 - Extras　IGP_DrinkCard × 3 · IGP_StabilizedTray
 - Garnish　IGP_FruitTrayLemonSlice · IGP_LemonPeel
 - Glasses　IGP_GlassBeerMug × 4 · IGP_GlassTumbler × 4 · IGP_GlassYunomi × 2
@@ -2174,6 +2178,27 @@ https://uv-license.com/ja/license?utf8=%E2%9C%93&pcu=true&ccu=true&ddw=true&dmd=
 - 本モデルの購入者が特別許諾事項に違反した場合、あらゆる利用許諾は自動的に終了し、本著作権者はいつでも当該本モデル等及び二次創作物の利用を停止・削除させることができるものとする。
 
 【10】 更新履歴
+
+■ β6 (2026/12)
+
+レシピ本から白紙のカードを呼べるようにし、フルーツ盛り合わせの皿の果物が取れない不具合などを直しました。
+
+β5以前から更新する方へ
+- 自作カード・バット・設定は製品フォルダー内にもあります。削除や上書きの前に更新手順を確認し、プロジェクトのコピーで作業してください。
+
+■ 追加・変更
+
+- レシピ本の「カードに写す」を、白紙のカードを持たずに押すと、棚の白紙のカードが目の前に来て、表示中の処方が写るようにしました。
+- 紅茶のポット（IGP_BlackTeaPot）と烏龍茶のポット（IGP_OolongPot）を竹札付きで追加し、カフェ・居酒屋のセットに入れました。
+- 温かい飲み物の湯気が、四方に広がらず上へ立ちのぼるようにしました。
+- 炭酸の缶4種のラベルの品名を大きくしました。
+
+■ 不具合の修正
+
+- フルーツ盛り合わせの皿に盛った果物を手に取れない不具合を直しました。
+- 再現モードで材料を多めに注ぐと完成しない不具合を直しました。カードの量を超えた分はグラスに入りません。
+- 再現モードで、完成した直後も注ぎ続けると、カードの飲み物の名前が消える不具合を直しました。
+- このほかにも、いくつかの不具合を直しました。
 
 ■ β5 (2026/12)
 
