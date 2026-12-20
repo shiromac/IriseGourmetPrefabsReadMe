@@ -36,3 +36,8 @@
   .md-typeset:has(#book) table:not([class]) :is(td,th),
   .md-typeset:has(#recipe-station) table:not([class]) :is(td,th) {padding:.45rem .33rem}
 }
+
+/* Operation guides: the table of contents lists the sections only, not the VR / desktop pair under each */
+.md-main__inner:has(#basic-vr) .md-nav--secondary .md-nav__item > .md-nav {display:none}
+.md-typeset:has(#basic-vr) > ul:first-of-type {column-count:2;column-gap:2rem}
+@media (max-width:40em) {.md-typeset:has(#basic-vr) > ul:first-of-type {column-count:1}}

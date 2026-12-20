@@ -8,7 +8,21 @@ template: howto-en.html
 
 In-world text follows your VRChat language setting. It uses Japanese when Japanese is selected and English for other languages.
 
-[Pick up, use and put down a tool](#basic) · [Pour, spill and sip](#pour) ・ [Use a tap, dispenser or champagne tower](#dispense) ・ [Measure a pour](#measure) ・ [Stir layers or shake](#mix) ・ [Strain pulp and retain ice or fruit](#strain) ・ [Add, shave and melt ice](#ice) ・ [Garnish, muddle and eat](#fruit) ・ [Sprinkle powder or coat a rim](#powder) ・ [Taste a sample or inspect a flavour](#taste) ・ [Warm, cool or ignite a drink](#temp) ・ [Look up recipes and bring ingredients](#recipes) ・ [Identify, record or reproduce a drink](#cards) ・ [Toss and catch](#flair) ・ [Clear the mat, use a bin or return an item](#return)
+- [Pick up, use and put down a tool](#basic)
+- [Pour, spill and sip](#pour)
+- [Use a tap, dispenser or champagne tower](#dispense)
+- [Measure a pour](#measure)
+- [Stir layers or shake](#mix)
+- [Strain pulp and retain ice or fruit](#strain)
+- [Add, shave and melt ice](#ice)
+- [Garnish, muddle and eat](#fruit)
+- [Sprinkle powder or coat a rim](#powder)
+- [Taste a sample or inspect a flavour](#taste)
+- [Warm, cool or ignite a drink](#temp)
+- [Look up recipes and bring ingredients](#recipes)
+- [Identify, record or reproduce a drink](#cards)
+- [Toss and catch](#flair)
+- [Clear the mat, use a bin or return an item](#return)
 
 ## Pick up, use and put down a tool { #basic }
 

@@ -18,7 +18,7 @@ MENUS = [("テーブルコライダー", "editor.md#table"), ("Set Up Table Coll
          ("器と小物 >", "editor.md#vessels"), ("飲み物とカクテル >", "editor.md#original-cocktail"),
          ("アバター >", "editor.md#avatar-sender"), ("Language", "gettingstart.md#install")]
 NAME = r"(?<![A-Za-z])(IGP_[A-Za-z0-9_]+|HotPitcher|Kyusu|Yunomi)"
-TOKEN = re.compile(r"(\*\*|`)?((?:[A-Za-z]+/)*" + NAME + r"(?:\.prefab)?)(\*\*|`)?")
+TOKEN = re.compile(r"(\*\*|`)?((?:[A-Za-z_]+/)*" + NAME + r"(?:\.prefab)?)(\*\*|`)?")  # folders like _Parts/ too
 LINK = re.compile(r"!?\[(?:[^\[\]]|\[[^\]]*\])*\]\([^)]*\)|<[^>]+>")
 MENU = re.compile(r"(?<!\[)\*\*(Irise >[^*\]]*)\*\*")
 

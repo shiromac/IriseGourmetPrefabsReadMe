@@ -1,6 +1,6 @@
 # プレハブ仕様
 
-以下のプレハブ名は、Unity の Project ウィンドウにある Assets/IriseGourmetPrefabs/Prefab/ からの相対パスです。拡張子は .prefab です。[IGP_ALLInOne](#allinone) とセット(IGP_Set…)だけは一つ上の Assets/IriseGourmetPrefabs/ にあります。
+以下のプレハブ名は Unity の Project ウィンドウにある Assets/IriseGourmetPrefabs/Prefab/ からの相対パスです。拡張子は .prefab です。[IGP_ALLInOne](#allinone) とセット(IGP_Set…)だけは一つ上の Assets/IriseGourmetPrefabs/ にあります。
 
 [机](#surfaces) ・ [レシピ本](#book) ・ [バーマット](#mat) ・ [缶](#cans) ・ [ゴミ箱](#bins) ・ [リスポーン](#respawn) ・ [器の容量](#glasses) ・ [ディスペンサー](#dispenser) ・ [粉皿](#dishes) ・ [模様スプレー](#surface-patterns) ・ [風味成分](#flavour-components)
 
@@ -8,15 +8,15 @@
 
 ### 天板の接地面 { #surfaces }
 
-机の見た目を作るメッシュとは別に、缶やグラスの底を支える当たり判定が必要です。まず Hierarchy で机を選び、**[Irise > ワールド配置 > テーブルコライダー自動設定](editor.md#table)**を開きます。配膳面の高さを選んで設定し、シーンを保存します。
+机の見た目を作るメッシュとは別に、缶やグラスの底を支える当たり判定が必要です。まず Hierarchy で机を選び、**[Irise > ワールド配置 > テーブルコライダー自動設定](editor.md#table)** を開きます。配膳面の高さを選んで設定し、シーンを保存します。
 
-手動で置くときは、天板と一緒に動く子にし、上面の高さと外周を合わせます。四角い机なら **Box Collider** の **Is Trigger** をオフにした接地面も使えます。レイヤーは PickupNoEnvironment（14）にします。
+当たり判定を手動で置くときは、天板と一緒に動く子にし、上面の高さと外周を合わせます。四角い机なら **Box Collider** の **Is Trigger** をオフにした接地面も使えます。レイヤーは PickupNoEnvironment（14）にします。
 
 ### レシピ本 { #book }
 
 **Extras/**　`IGP_RecipeBook`
 
-レシピ本は、開いたページを読める高さに置きます。材料を呼び出すには、瓶・ピッチャー・飾り・道具を棚に置き、手の届く天板にバーマットを敷きます。本と材料とマットは自動で関連付けられます。
+レシピ本は開いたページを読める高さに置きます。材料を呼び出すには、瓶・ピッチャー・飾り・道具を棚に置き、手の届く天板にバーマットを敷きます。本と材料とマットは自動で関連付けられます。
 
 Play 開始時またはビルド時に、シーンの材料で作れるレシピが本に載ります。飾りを使う処方は必要な個数の飾りがあるとき、シェイクする処方はシェーカーもあるときに載ります。果物とペストルがあれば、その果汁を使う処方と搾り方も載ります。
 
@@ -30,7 +30,7 @@ Play 開始時またはビルド時に、シーンの材料で作れるレシピ
 
 **CocktailTools/**　`IGP_BarMat`
 
-標準サイズは幅60 cm、奥行き30 cmです。コライダーを設定した机に水平に置き、マット上を空けます。レシピ本は、使う人に最も近いマットへ材料と道具を運びます。マットが複数あっても、本と関連付ける作業は要りません。近くにマットがないと、材料は目の前の机に並びます。
+標準サイズは幅60 cm、奥行き30 cmです。コライダーを設定した机に水平に置き、マット上を空けます。レシピ本は使う人に最も近いマットへ材料と道具を運びます。マットが複数あっても、本と関連付ける作業は要りません。近くにマットがないと、材料は目の前の机に並びます。
 
 **片付け**ボタンは誰が呼んだ品でも、マット上の品を元の場所・初期状態へ戻します。シェーカーの中身も戻るので、調製中の飲み物を残したいときはシェーカーをマットから移します。
 
@@ -327,9 +327,9 @@ Play 開始時またはビルド時に、シーンの材料で作れるレシピ
 
 単品の壁付けディスペンサーには炭酸水が入っています。グラスを手に持って受けるとグラスの8割まで注ぎます。グラスを注ぎ口の下に置き、手ぶらでレバーを操作すると30 mLで止まります。
 
-**[Irise > ワールド配置 > ディスペンサー](editor.md#placement)**で中身・定量を選べます。**8割まで**に設定すると、手持ちの対応グラスの8割まで注ぎます。定量を選ぶと、器の空き容量にかかわらず指定量を吐出します。器を手に持たずレバーを押したときは、「8割まで」の装置も登録された定量を出します。設置時は壁または天井に固定し、使うグラスを注ぎ口の下へ差し込める高さにします。
+**[Irise > ワールド配置 > ディスペンサー](editor.md#placement)** で中身・定量を選べます。**8割まで**に設定すると、手持ちの対応グラスの8割まで注ぎます。定量を選ぶと、器の空き容量にかかわらず指定量を吐出します。器を手に持たずレバーを押したときは、「8割まで」の装置も登録された定量を出します。設置時は壁または天井に固定し、使うグラスを注ぎ口の下へ差し込める高さにします。
 
-配置ツールでは壁付けと天井吊りを選び、各台の中身、吐出量、列の順を設定できます。シーンビューで単独の装置は設置面をクリックし、複数の装置は列の両端をドラッグします。天井吊りでは床から注ぎ口までの高さも指定できます。配置済みの装置を選ぶと、中身・吐出量の変更、左右の入れ替え、列への追加ができます。
+配置ツールでは壁付けと天井吊りを選び、各台の中身、吐出量、列の順を設定できます。シーンビューでは1台なら設置面をクリックし、複数台なら列の両端をドラッグします。天井吊りでは床から注ぎ口までの高さも指定できます。配置済みの装置を選ぶと、中身・吐出量の変更、左右の入れ替え、列への追加ができます。
 
 ![注ぎ口の真下でグラスに受けます。単品の初期設定では、手に持ったグラスの8割まで炭酸水を注ぎます。](photos/dispenser-glass.webp)
 
@@ -349,7 +349,7 @@ Play 開始時またはビルド時に、シーンの材料で作れるレシピ
 
 **CocktailTools/Ice/**　`IGP_IceBucketCube` · `IGP_IceBucketCrushed` · `IGP_IceBucketEmpty`
 
-角氷のバケツには氷が13個、クラッシュアイスのバケツにはトングで取れる氷が16すくい分入っています。クラッシュアイスは口の狭いグラスにも入れられます。空のバケツは、別のバケツから移した氷をまとめるのに使えます。
+角氷のバケツには氷が13個、クラッシュアイスのバケツにはトングで取れる氷が16すくい分入っています。クラッシュアイスは口の狭いグラスにも入れられます。空のバケツは別のバケツから移した氷をまとめるのに使えます。
 
 [ワールドでの操作](howtoplay.md#ice)
 
@@ -373,7 +373,7 @@ Play 開始時またはビルド時に、シーンの材料で作れるレシピ
 
 **Garnish/Trays/**　`IGP_FruitTrayCherry` · `IGP_FruitTrayLemonHalfSlice` · `IGP_FruitTrayLemonSlice` · `IGP_FruitTrayLimeHalfSlice` · `IGP_FruitTrayLimeSlice` · `IGP_FruitTrayMintSprig` · `IGP_FruitTrayOrangeHalfSlice` · `IGP_FruitTrayOrangeSlice` · `IGP_FruitTrayPineappleSlice` · `IGP_FruitTrayPinkGrapefruitHalfSlice` · `IGP_FruitTrayPinkGrapefruitSlice` · `IGP_FruitTrayStrawberry` · `IGP_FruitTrayStrawberryHalf` · `IGP_FruitTrayCucumberSlice` · `IGP_FruitTrayGrapefruitPeel` · `IGP_FruitTrayLemonPeel` · `IGP_FruitTrayLimePeel` · `IGP_FruitTrayOlive` · `IGP_FruitTrayOrangePeel` · `IGP_FruitTraySoftServe` · `IGP_FruitTrayVanillaIceCream`
 
-単体で置くと空のトレーです。作成ツールでトレーに並べる果物の初期個数は10個で、1〜200個の範囲で選べます。最初から果物を並べておくには **[Irise > ワールド配置 > 果物のバット](editor.md#placement)** で果物の種類・個数・大きさ・並べ方を選び、**バットを作って配置**を押します。並べ方は果物の山、リング、らせんなどから選べます。
+単体で置いたトレーは空です。作成ツールでトレーに並べる果物の初期個数は10個で、1〜200個の範囲で選べます。最初から果物を並べておくには **[Irise > ワールド配置 > 果物のバット](editor.md#placement)** で果物の種類・個数・大きさ・並べ方を選び、**バットを作って配置**を押します。並べ方は果物の山、リング、らせんなどから選べます。
 
 [ワールドでの操作](howtoplay.md#fruit)
 
@@ -381,7 +381,7 @@ Play 開始時またはビルド時に、シーンの材料で作れるレシピ
 
 **Garnish/**　`IGP_Cherry` · `IGP_LemonHalfSlice` · `IGP_LemonSlice` · `IGP_LimeHalfSlice` · `IGP_LimeSlice` · `IGP_MintSprig` · `IGP_OrangeHalfSlice` · `IGP_OrangeSlice` · `IGP_PineappleSlice` · `IGP_PinkGrapefruitHalfSlice` · `IGP_PinkGrapefruitSlice` · `IGP_Strawberry` · `IGP_StrawberryHalf` · `IGP_CucumberSlice` · `IGP_GrapefruitPeel` · `IGP_LemonPeel` · `IGP_LimePeel` · `IGP_OrangePeel` · `IGP_Olive`
 
-Slice は輪切り、HalfSlice は半月形、StrawberryHalf は半分のいちご、Peel は果皮です。CucumberSlice はきゅうりの輪切り、Olive はピックに刺したオリーブです。食べた素材は、標準で5秒後に元の位置に戻ります。
+Slice は輪切り、HalfSlice は半月形、StrawberryHalf は半分のいちご、Peel は果皮です。CucumberSlice はきゅうりの輪切り、Olive はピックに刺したオリーブです。食べた素材は標準で5秒後に元の位置に戻ります。
 
 **標準サイズの素材をペストルでつぶしたときに加わる液量**
 
@@ -497,7 +497,7 @@ ShakerTin は容量728 mLの本体、ShakerLid は容量424 mLの小さい器で
 
 **CocktailTools/**　`IGP_CocktailPestle`
 
-適した果物やミントを先に開いた器の中に入れます。ペストルの平らな先端で器の底や内壁に押し付けると、押された素材が果汁またはミント液に変わり、器に加わります。
+先に、開いた器の中に適した果物やミントを入れます。ペストルの平らな先端で器の底や内壁に押し付けると、押された素材が果汁またはミント液に変わり、器に加わります。
 
 [ワールドでの操作](howtoplay.md#fruit)
 
@@ -579,7 +579,7 @@ ShakerTin は容量728 mLの本体、ShakerLid は容量424 mLの小さい器で
 
 DrinkCardAuthor はワールド作者が内容を設定する読取専用カードの元です。Authored のモヒート、シャンディ、ウォッカコリンズには飲み物があらかじめ記録されています。口の開いた空のグラスと一緒に置くと、すぐに作成または再現できます。
 
-自作の飲み物を記入済みカードとして配布するには、Unity の **[Irise > 器と小物 > 作者のドリンクカード](editor.md#vessels)**を開きます。ドリンクのパスワードを貼り付けるか、中身のあるグラスを Hierarchy で選んで「グラスから読み込む」を押します。日本語名または英語名を入力し、「カードを作成」から「シーンに置く」を選びます。同じ名前のカードを選んだ場合は「カードを上書き…」で内容を確認してから置き換えます。
+自作の飲み物を記入済みカードとして配布するには、Unity の **[Irise > 器と小物 > 作者のドリンクカード](editor.md#vessels)** を開きます。ドリンクのパスワードを貼り付けるか、中身のあるグラスを Hierarchy で選んで「グラスから読み込む」を押します。日本語名または英語名を入力し、「カードを作成」から「シーンに置く」を選びます。同じ名前のカードを選んだ場合は「カードを上書き…」で内容を確認してから置き換えます。
 
 [ワールドでの操作](howtoplay.md#cards)
 
@@ -615,7 +615,7 @@ IGP_ALLInOne は製品の見本を広い場所に並べた配置です。机の�
 
 用途別に器や材料を並べたセットです。内容、回収時間、本・マット・箱の有無は[セット別の一覧](sets.md)で確認できます。
 
-`IGP_ALLInOne` には、シャンパンタワーの対応品をまとめて戻す `RespawnButtonTower` と、見本全体の対応品を戻す `RespawnButtonAll` が入っています。
+`IGP_ALLInOne` にはシャンパンタワーの対応品をまとめて戻す `RespawnButtonTower` と、見本全体の対応品を戻す `RespawnButtonAll` が入っています。
 
 ## 組み込み部品と制作見本 { #components }
 
@@ -776,7 +776,7 @@ Unity の **[Irise > 器と小物 > 模様のスプレー](editor.md#vessels)** 
 
 **_Parts/**　`IGP_PowderShakerBase`
 
-粉穴の向きと振る動きを判定する共通の容器です。ワールドに塩・砂糖・香辛料を置くときは、同じフォルダーにある素材名の付いた完成品を選びます。
+粉穴の向きと振る動きを判定する共通の容器です。ワールドに塩・砂糖・香辛料を置くときは、[粉の振り出し容器](#powders)の完成品を選びます。
 
 **_Parts/**　`IGP_FloatingIce` · `IGP_FloatingIceCubes` · `IGP_FloatingCrushedIce`
 
@@ -831,25 +831,25 @@ RespawnButton は対象の返却予告の開始、RespawnFeature は返却の待
 | `BarTools/PowderShakers/SugarDispenser` | [`CocktailTools/PowderShakers/IGP_PowderShakerSugar`](#powders) |
 | `BarTools/SaltDish` | [`CocktailTools/IGP_DishSalt`](#dishes) |
 | `BarTools/SugarDish` | [`CocktailTools/IGP_DishSalt`](#dishes) |
-| [`BarTools/ThreePieceShaker/IGP_Body`](#cobbler-body) | `_[Parts/ShakerCobbler/IGP_Body](#cobbler-body)` |
+| [`BarTools/ThreePieceShaker/IGP_Body`](#cobbler-body) | [`_Parts/ShakerCobbler/IGP_Body`](#cobbler-body) |
 | `BarTools/ThreePieceShaker/ThreePieceShaker` | [`CocktailTools/IGP_ShakerCobbler`](#cobbler) |
 | `Extras/DrinkCard/Authored/DrinkCard_Mojito` | [`Extras/DrinkCard/Authored/IGP_DrinkCardMojito`](#author-cards) |
 | `Extras/DrinkCard/Authored/DrinkCard_Shandy` | [`Extras/DrinkCard/Authored/IGP_DrinkCardShandy`](#author-cards) |
 | `Extras/DrinkCard/Authored/DrinkCard_Vodka_Collins` | [`Extras/DrinkCard/Authored/IGP_DrinkCardVodkaCollins`](#author-cards) |
 | `Extras/TemperaturePlate/CoolPlate` | [`Extras/TemperaturePlate/IGP_PlateCool`](#plates) |
 | `Extras/TemperaturePlate/HeatPlate` | [`Extras/TemperaturePlate/IGP_PlateHeat`](#plates) |
-| [`Fruits/Garnish/IGP_Cherry_Visual`](#fruit-models) | `_[Parts/Garnish/IGP_Cherry_Visual](#fruit-models)` |
-| [`Fruits/Garnish/IGP_LemonHalfSlice_Visual`](#fruit-models) | `_[Parts/Garnish/IGP_LemonHalfSlice_Visual](#fruit-models)` |
-| [`Fruits/Garnish/IGP_LemonSlice_Visual`](#fruit-models) | `_[Parts/Garnish/IGP_LemonSlice_Visual](#fruit-models)` |
-| [`Fruits/Garnish/IGP_MintSprig_Visual`](#fruit-models) | `_[Parts/Garnish/IGP_MintSprig_Visual](#fruit-models)` |
-| [`Fruits/Garnish/IGP_OrangeHalfSlice_Visual`](#fruit-models) | `_[Parts/Garnish/IGP_OrangeHalfSlice_Visual](#fruit-models)` |
-| [`Fruits/Garnish/IGP_OrangeSlice_Visual`](#fruit-models) | `_[Parts/Garnish/IGP_OrangeSlice_Visual](#fruit-models)` |
-| [`Fruits/Garnish/IGP_PineappleSlice_Visual`](#fruit-models) | `_[Parts/Garnish/IGP_PineappleSlice_Visual](#fruit-models)` |
-| [`Fruits/Garnish/IGP_PinkGrapefruitHalfSlice_Visual`](#fruit-models) | `_[Parts/Garnish/IGP_PinkGrapefruitHalfSlice_Visual](#fruit-models)` |
-| [`Fruits/Garnish/IGP_PinkGrapefruitSlice_Visual`](#fruit-models) | `_[Parts/Garnish/IGP_PinkGrapefruitSlice_Visual](#fruit-models)` |
-| [`Fruits/Garnish/IGP_SoftServe_Visual`](#fruit-models) | `_[Parts/Garnish/IGP_SoftServe_Visual](#fruit-models)` |
-| [`Fruits/Garnish/IGP_StrawberryHalf_Visual`](#fruit-models) | `_[Parts/Garnish/IGP_StrawberryHalf_Visual](#fruit-models)` |
-| [`Fruits/Garnish/IGP_Strawberry_Visual`](#fruit-models) | `_[Parts/Garnish/IGP_Strawberry_Visual](#fruit-models)` |
-| [`Fruits/Garnish/IGP_VanillaIceCream_Visual`](#fruit-models) | `_[Parts/Garnish/IGP_VanillaIceCream_Visual](#fruit-models)` |
+| [`Fruits/Garnish/IGP_Cherry_Visual`](#fruit-models) | [`_Parts/Garnish/IGP_Cherry_Visual`](#fruit-models) |
+| [`Fruits/Garnish/IGP_LemonHalfSlice_Visual`](#fruit-models) | [`_Parts/Garnish/IGP_LemonHalfSlice_Visual`](#fruit-models) |
+| [`Fruits/Garnish/IGP_LemonSlice_Visual`](#fruit-models) | [`_Parts/Garnish/IGP_LemonSlice_Visual`](#fruit-models) |
+| [`Fruits/Garnish/IGP_MintSprig_Visual`](#fruit-models) | [`_Parts/Garnish/IGP_MintSprig_Visual`](#fruit-models) |
+| [`Fruits/Garnish/IGP_OrangeHalfSlice_Visual`](#fruit-models) | [`_Parts/Garnish/IGP_OrangeHalfSlice_Visual`](#fruit-models) |
+| [`Fruits/Garnish/IGP_OrangeSlice_Visual`](#fruit-models) | [`_Parts/Garnish/IGP_OrangeSlice_Visual`](#fruit-models) |
+| [`Fruits/Garnish/IGP_PineappleSlice_Visual`](#fruit-models) | [`_Parts/Garnish/IGP_PineappleSlice_Visual`](#fruit-models) |
+| [`Fruits/Garnish/IGP_PinkGrapefruitHalfSlice_Visual`](#fruit-models) | [`_Parts/Garnish/IGP_PinkGrapefruitHalfSlice_Visual`](#fruit-models) |
+| [`Fruits/Garnish/IGP_PinkGrapefruitSlice_Visual`](#fruit-models) | [`_Parts/Garnish/IGP_PinkGrapefruitSlice_Visual`](#fruit-models) |
+| [`Fruits/Garnish/IGP_SoftServe_Visual`](#fruit-models) | [`_Parts/Garnish/IGP_SoftServe_Visual`](#fruit-models) |
+| [`Fruits/Garnish/IGP_StrawberryHalf_Visual`](#fruit-models) | [`_Parts/Garnish/IGP_StrawberryHalf_Visual`](#fruit-models) |
+| [`Fruits/Garnish/IGP_Strawberry_Visual`](#fruit-models) | [`_Parts/Garnish/IGP_Strawberry_Visual`](#fruit-models) |
+| [`Fruits/Garnish/IGP_VanillaIceCream_Visual`](#fruit-models) | [`_Parts/Garnish/IGP_VanillaIceCream_Visual`](#fruit-models) |
 | `Ice/CrushedIceBucket` | [`CocktailTools/Ice/IGP_IceBucketCrushed`](#ice-buckets) |
 | `Ice/IceCubeBucket` | [`CocktailTools/Ice/IGP_IceBucketCube`](#ice-buckets) |

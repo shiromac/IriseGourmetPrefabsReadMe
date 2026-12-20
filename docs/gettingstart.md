@@ -18,7 +18,7 @@ Unity の Irise > Language／言語 で日本語と英語を切り替えられ�
 2. コピーの Assets/IriseGourmetPrefabs と、その隣の IriseGourmetPrefabs.meta を一緒にプロジェクトの外へ退避します。下記の自作ファイルや編集した設定があるか確認します。
 3. コピーを開き、**Assets > Import Package > Custom Package…** で同梱の IriseGourmetPrefabs.unitypackage を全項目読み込みます。元のワールドを開いたり保存したりせず、Unity を閉じます。
 4. **同名のファイルがある場合、.meta がない場合、変更した設定がある場合は、上書きせずに止めてください。** 特にバットの設定 Editor/IGP_FruitTraySpecs.asset は配布ファイルと同じ場所です。旧版の内容を保管し、変更箇所を照合してから新しいツールで設定を引き継ぎます。
-5. 退避したフォルダーから、自作ファイルとそれぞれの .meta を元と同じ相対位置へコピーします。カードは Prefab/Extras/DrinkCard/Authored の .prefab、バットは Prefab/Garnish/Trays の .prefab と対応する _Mesh.asset が一組です。自作の素材や参照先も確認します。旧フォルダー全体や旧スクリプトは戻しません。
+5. 退避したフォルダーから、自作ファイルとそれぞれの .meta を元と同じ相対位置へコピーします。カードは Prefab/Extras/DrinkCard/Authored の .prefab です。バットは Prefab/Garnish/Trays の .prefab と、対応する _Mesh.asset の一組です。自作の素材や参照先も確認します。旧フォルダー全体や旧スクリプトは戻しません。
 6. コピーを開き、Console のエラー、Missing Prefab、Missing Script がないか確認します。カードの記録とバットの形・果物・個数を元の状態と比べます。欠落や違いがあれば、シーンを保存せずに閉じて元のプロジェクトに戻ります。
 
 [更新履歴](changelog.md)で、変更・統合された瓶も確認してください。
@@ -41,7 +41,7 @@ Unity の Irise > Language／言語 で日本語と英語を切り替えられ�
 
 ## プレハブを置く { #place }
 
-[セット](sets.md)か、Assets/IriseGourmetPrefabs/Prefab/ の単品をシーンに置きます。置いた位置が、それぞれの戻り先です。
+[セット](sets.md)か、Assets/IriseGourmetPrefabs/Prefab/ の単品をシーンに置きます。置いた位置がそれぞれの戻り先です。
 
 ## レシピ本で材料を呼ぶ { #recipe-station }
 
