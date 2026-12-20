@@ -1,8 +1,8 @@
 # カクテルDBの出典
 
-処方名または `CocktailRecipes.json` の公開IDで検索すると、採用した資料を確認できます。ゲーム用の分量は資料の配合を換算し、一部に推定値を含みます。
+レシピ名または `CocktailRecipes.json` の公開IDで検索すると、採用した資料を確認できます。ゲーム用の分量は資料の配合を換算し、一部に推定値を含みます。
 
-**処方数** 1,124
+**レシピ数** 1,124
 
 **CocktailRecipes.json SHA-256** `88f8df76c91efeb074e003f44e1a2660ccda471ba2d40498273ad4919e31257c`
 
@@ -10,9 +10,9 @@
 
 ## レシピの典拠と所蔵機関
 
-資料IDは下の処方一覧に対応します。権利情報へのリンクは各資料の案内です。
+資料IDは下のレシピ一覧に対応します。権利情報へのリンクは各資料の案内です。
 
-| 資料ID | 提供機関 | 処方数 | 資料・権利情報 |
+| 資料ID | 提供機関 | レシピ数 | 資料・権利情報 |
 | --- | --- | ---: | --- |
 | `0077PRAC` | U.S. Patent and Trademark Office Scientific and Technical Information Center | 1 | [権利情報](<https://www.copyright.gov/circs/circ15a.pdf>) |
 | `2010pennell65384` | Library of Congress, Rare Book and Special Collections Division | 1 | [書誌](<https://www.loc.gov/item/73165384/>) · [権利情報](<https://www.loc.gov/resource/rbc0001.2010pennell65384/#rights-and-access>) |
@@ -51,9 +51,9 @@
 | `stillroom00roun` | Boston Public Library scan via Internet Archive | 1 | [権利情報](<https://commons.wikimedia.org/wiki/File:The_still-room_%28IA_stillroom00roun%29.pdf>) |
 | `vinetumbritanni00worl` | Wikimedia Commons | 1 | [権利情報](<https://commons.wikimedia.org/wiki/File:Books_from_the_Biodiversity_Heritage_Library_%28IA_vinetumbritanni00worl%29.pdf>) |
 
-## 処方ごとの出典
+## レシピごとの出典
 
-| 原典の処方名 | 日本語名 | 公開ID | 採用資料 |
+| 原典のレシピ名 | 日本語名 | 公開ID | 採用資料 |
 | --- | --- | --- | --- |
 | A Doctor | ドクター | `recipe:89693bbba1e5b6508e92a8d6` | `b21529346` [p. 168](<https://gutenberg.pglaf.org/5/7/1/7/57179/57179-h/57179-h.htm#p168>), [p. 169](<https://gutenberg.pglaf.org/5/7/1/7/57179/57179-h/57179-h.htm#p169>) |
 | A Maiden’s Kiss | 乙女のキス | `recipe:d435debc0bccfee5516903ed` | `flowingbowlwhena00schmrich` [画像 161](<https://images.iiif.slub-dresden.de/iiif/2/data%2Fkitodo%2Fflowbo_31250974X%2Fflowbo_31250974X_tif%2Fjpegs%2F00000161.tif.medium.jpg/full/full/0/default.jpg>) |

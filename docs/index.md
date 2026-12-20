@@ -19,7 +19,7 @@ Irise Gourmet Prefabs は PC と Quest 単体の VRChat ワールドで使える
 
 [![注ぐ側に載せたストレーナーと受ける側に載せた茶こし](photos/strainers.webp)](gallery.md)
 
-レシピ本には1,124件の処方があります。
+レシピ本には1,124件のレシピがあります。
 
 [設定ツール](editor.md) · [困ったとき](faq.md) · [テキスト形式の説明書](ReadMe.txt) · [利用条件](license.md)
 
