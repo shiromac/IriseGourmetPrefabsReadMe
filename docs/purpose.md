@@ -19,8 +19,9 @@
 
 ## オリジナルを作る
 
-- [オリジナルカクテルをアバターに設定する](editor.md#avatar-sender)
-- [オリジナルカクテルをレシピ本に入れる](editor.md#original-cocktail)
+- [アバターにオリジナルレシピを設定する](editor.md#avatar-sender)
+- [アバターから、設定したオリジナルレシピを呼び出す](howtoplay.md#cards)
+- [オリジナルレシピをレシピ本に入れる](editor.md#original-cocktail)
 - [オリジナルの飲み物（材料）を作る](editor.md#original-cocktail)
 - [似たカクテルの名前の優先度を決める](editor.md#original-cocktail)
 - [JSON から飲み物のプレハブを作る](editor.md#original-cocktail)

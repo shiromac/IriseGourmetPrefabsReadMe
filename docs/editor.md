@@ -34,7 +34,7 @@ Hierarchy で机を選び、**Irise > ワールド配置 > テーブルコライ
 
 瓶の口をポアラーにするか開いた口にするかは、Hierarchy で瓶を右クリックし、**Irise > 瓶の口** で選びます。
 
-## アバターにオリジナルカクテルを設定する { #avatar-sender }
+## アバターにオリジナルレシピを設定する { #avatar-sender }
 
 同梱の **IriseDrinkCardSender.unitypackage** は、ワールドではなく自分のアバターのプロジェクトに読み込みます。Modular Avatar 1.12 以上が必要です。
 
