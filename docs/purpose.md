@@ -33,9 +33,9 @@
 
 ## アバターで使う
 
-- [アバター用パッケージを導入する](avatar.md#install)
-- [アバターにオリジナルレシピを設定する](avatar.md#set)
-- [アバターから、設定したオリジナルレシピを呼び出す](avatar.md#call)
+- [アバター用パッケージを導入する](howtoplay.md#avatar-install)
+- [アバターにオリジナルレシピを設定する](howtoplay.md#avatar-set)
+- [アバターから、設定したオリジナルレシピを呼び出す](howtoplay.md#avatar-call)
 
 ## ワールドで遊ぶ
 
