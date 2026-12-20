@@ -2,18 +2,13 @@
 
 Irise Gourmet Prefabs は、PC と Quest 単体の VRChat ワールドで使える飲み物とバーの道具のプレハブ集です。グラスを立てて瓶から注ぐと液面が上がり、別の飲み物を注ぎ重ねると層ができます。混ぜると色と味が変わり、氷を入れると飲み物が冷えていきます。
 
-[β4以前からの更新](gettingstart.md#update) · [Installation and updates (English)](gettingstart.md#setup-en)
+**[目的から探す](purpose.md)** · [前の版からの更新](gettingstart.md#update) · [Installation and updates (English)](gettingstart.md#setup-en)
 
 ## ワールドに設置する
 
-**最初に机の天板にコライダーを設定します。** 手放したグラスが天板に立ったら、レシピ本とマットを置いて材料を呼び出します。缶とゴミ箱を置いたら、開けた缶をゴミ箱へ入れ、元の棚に未開封で戻ることを確かめます。
+[導入](gettingstart.md#install)し、[机にコライダーを設定](gettingstart.md#table)して、[セット](sets.md)か単品のプレハブを置きます。
 
-1. [机にコライダーを設定する](gettingstart.md#table)
-2. [レシピ本とマットを置く](gettingstart.md#recipe-station)
-3. [缶とゴミ箱を置く](gettingstart.md#cans)
-4. [リスポーンの時間と戻り先を確認する](gettingstart.md#returns)
-
-[新規導入・α v1〜v7からの移行](gettingstart.md) · [6セットの内容](sets.md)
+使うときに: [レシピ本とバーマット](gettingstart.md#recipe-station) · [缶とゴミ箱](gettingstart.md#cans) · [戻るまでの時間](gettingstart.md#returns)
 
 ## ワールドでできること
 
@@ -24,7 +19,7 @@ Irise Gourmet Prefabs は、PC と Quest 単体の VRChat ワールドで使え�
 
 [![注ぐ側に載せたストレーナーと受ける側に載せた茶こし](photos/strainers.webp)](gallery.md)
 
-レシピ本には1,124件の処方があります。呼び出せる材料や道具はワールドの在庫で決まります。
+レシピ本には1,124件の処方があります。
 
 [設定ツール](editor.md) · [困ったとき](faq.md) · [テキスト形式の説明書](ReadMe.txt) · [利用条件](license.md)
 

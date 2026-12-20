@@ -1,38 +1,76 @@
 # 写真から道具を探す
 
-写真か道具名を選ぶと、その道具の設置方法と使い方を確認できます。
+写真の下の名前から、[プレハブ仕様](contents.md)の説明に移ります。セットごとの中身は[セットを選ぶ](sets.md)にあります。
 
-[全プレハブ名・容量・部品](contents.md) · [動作から探す](howtoplay.md)
+## 作業台と片付け
 
 <div class="photo-index"></div>
 
-- [![レシピ本](photos/recipe.webp) **レシピ本**](contents.md#book)<br>
-    左ページでレシピを探し、右ページで材料と分量を確認します。
-- [![バーマット](photos/mat.webp) **バーマット**](contents.md#mat)<br>
-    呼び出した材料はマットの上に並びます。端に見えるのが取っ手です。
-- [![缶のタブ](photos/can-tabs.webp) **缶のタブ**](contents.md#cans)<br>
-    左が未開封、右が開封後。
-- [![ゴミ箱](photos/bin.webp) **ゴミ箱**](contents.md#bins)<br>
-    缶を手放す位置は箱の開口部。
-- [![ジガー](photos/jigger.webp) **ジガー**](contents.md#jigger)<br>
-    ジガーの目盛りと液面を見比べると、注いだ量が分かります。
-- [![大小2個のカップ](photos/shakers.webp) **左の2ピースシェーカー**](contents.md#shaker){ .tool-half .left } [![上にキャップが付いた本体](photos/shakers.webp) **右の3ピースシェーカー**](contents.md#cobbler){ .tool-half .right }
-- [![注ぐ側に載せた穴あき板](photos/strainers.webp) **左のカクテルストレーナー**](contents.md#strainer){ .tool-half .left } [![受ける側に載せた網](photos/strainers.webp) **右の茶こし**](contents.md#sieve){ .tool-half .right }
-- [![氷とトング](photos/ice.webp) **氷とトング**](contents.md#tongs)<br>
-    トングの先で氷を1個ずつつかみます。
-- [![果物用トレー](photos/garnish.webp) **果物用トレー**](contents.md#trays)<br>
-    単体を置いた状態。果物の数は配置ツールで選べる。
-- [![粉の容器](photos/powders.webp) **粉の容器**](contents.md#powders)<br>
-    ラベルで塩・砂糖・スパイスを区別できる。
-- [![傾けたグラスの縁を塩に当てる](photos/rim-contact.webp) **粉皿に縁を当てる**](howtoplay.md#powder)<br>
-    空のグラスを逆さにし、粉を付けたい側だけ皿に当てます。
-- [![粉の付いたグラスの縁](photos/rim-result.webp) **縁に付いた塩**](contents.md#dishes)<br>
-    白い粒が付いた側を口に当てると、塩味が残ります。
-- [![味センサー](photos/sensor.webp) **味センサー**](contents.md#sensor)<br>
-    測定対象とその味を表示する。
-- [![ドリンクカード](photos/cards.webp) **ドリンクカード**](contents.md#card)<br>
-    飲み物を記録したカードと白紙のカード。
-- [![ディスペンサー](photos/dispenser-glass.webp) **ディスペンサー**](contents.md#dispenser)<br>
-    注ぎ口の真下でグラスに受けます。標準設定では30 mLで自動的に止まります。
-- [![ストロー](photos/straws.webp) **ストロー**](contents.md#straws)<br>
-    色と模様で選べる。
+- [![レシピ本](photos/recipe.webp)](contents.md#book)<br>**[レシピ本](contents.md#book)**
+- [![バーマット](photos/mat.webp)](contents.md#mat)<br>**[バーマット](contents.md#mat)**
+- [![ゴミ箱](photos/bin.webp)](contents.md#bins)<br>**[ゴミ箱](contents.md#bins)**
+- [![缶](photos/can-tabs.webp)](contents.md#cans)<br>**[缶](contents.md#cans)**
+
+## グラスと器
+
+<div class="photo-index"></div>
+
+- [![グラスと器](photos/item-glasses.webp)](contents.md#glasses)<br>**[グラスと器](contents.md#glasses)**
+- [![シャンパンタワー](photos/item-tower.webp)](contents.md#tower)<br>**[シャンパンタワー](contents.md#tower)**
+
+## 瓶とピッチャー
+
+<div class="photo-index"></div>
+
+- [![ビール・ワイン・日本酒の瓶](photos/item-beer-wine.webp)](contents.md#beer)<br>**[ビール・ワイン・日本酒の瓶](contents.md#beer)**
+- [![蒸留酒・リキュール・ベルモットの瓶](photos/item-spirits.webp)](contents.md#spirits)<br>**[蒸留酒・リキュール・ベルモットの瓶](contents.md#spirits)**
+- [![割り材・果汁・ビターズ・シロップの瓶](photos/item-juices.webp)](contents.md#juices)<br>**[割り材・果汁・ビターズ・シロップの瓶](contents.md#juices)**
+- [![風味を加える瓶](photos/item-essences.webp)](contents.md#essences)<br>**[風味を加える瓶](contents.md#essences)**
+- [![ピッチャー](photos/item-pitchers.webp)](contents.md#pitchers)<br>**[ピッチャー](contents.md#pitchers)**
+- [![急須とティーポット](photos/item-teaset.webp)](contents.md#teapots)<br>**[急須とティーポット](contents.md#teapots)**
+
+## ディスペンサー
+
+<div class="photo-index"></div>
+
+- [![ビアタップ](photos/item-taps.webp)](contents.md#taps)<br>**[ビアタップ](contents.md#taps)**
+- [![壁付けディスペンサー](photos/dispenser-glass.webp)](contents.md#dispenser)<br>**[壁付けディスペンサー](contents.md#dispenser)**
+
+## 氷とガーニッシュ
+
+<div class="photo-index"></div>
+
+- [![氷のバケツ](photos/item-ice-buckets.webp)](contents.md#round-ice)<br>**[氷のバケツ](contents.md#round-ice)**
+- [![アイストング](photos/ice.webp)](contents.md#tongs)<br>**[アイストング](contents.md#tongs)**
+- [![アイスピック](photos/item-ice-pick.webp)](contents.md#pick)<br>**[アイスピック](contents.md#pick)**
+- [![果物とミント](photos/item-garnishes.webp)](contents.md#garnishes)<br>**[果物とミント](contents.md#garnishes)**
+- [![果物のトレー](photos/garnish.webp)](contents.md#trays)<br>**[果物のトレー](contents.md#trays)**
+- [![フルーツ盛り合わせの皿](photos/item-fruit-plate.webp)](contents.md#fruit-plate)<br>**[フルーツ盛り合わせの皿](contents.md#fruit-plate)**
+- [![ソフトクリームとアイス](photos/item-ice-cream.webp)](contents.md#ice-cream)<br>**[ソフトクリームとアイス](contents.md#ice-cream)**
+
+## 調製・仕上げの道具
+
+<div class="photo-index"></div>
+
+- [![ジガー](photos/jigger.webp)](contents.md#jigger)<br>**[ジガー](contents.md#jigger)**
+- [![計量カップ](photos/item-measuring-cup.webp)](contents.md#measuring-cup)<br>**[計量カップ](contents.md#measuring-cup)**
+- [![シェーカー](photos/shakers.webp)](contents.md#shaker)<br>**[シェーカー](contents.md#shaker)**
+- [![バースプーン](photos/item-bar-spoon.webp)](contents.md#spoon)<br>**[バースプーン](contents.md#spoon)**
+- [![カクテルストレーナー](photos/item-strainer.webp)](contents.md#strainer)<br>**[カクテルストレーナー](contents.md#strainer)**
+- [![茶こし](photos/item-tea-strainer.webp)](contents.md#sieve)<br>**[茶こし](contents.md#sieve)**
+- [![ペストル](photos/item-pestle.webp)](contents.md#pestle)<br>**[ペストル](contents.md#pestle)**
+- [![ピンセット・箸・フォーク](photos/item-pickers.webp)](contents.md#tweezers)<br>**[ピンセット・箸・フォーク](contents.md#tweezers)**
+- [![ストロー](photos/item-straws.webp)](contents.md#straws)<br>**[ストロー](contents.md#straws)**
+- [![バーナー](photos/item-burner.webp)](contents.md#burner)<br>**[バーナー](contents.md#burner)**
+- [![粉の振り出し容器](photos/powders.webp)](contents.md#powders)<br>**[粉の振り出し容器](contents.md#powders)**
+- [![粉を入れたシャーレ](photos/item-dish.webp)](contents.md#dishes)<br>**[粉を入れたシャーレ](contents.md#dishes)**
+- [![模様のスプレー](photos/item-spray.webp)](contents.md#surface-patterns)<br>**[模様のスプレー](contents.md#surface-patterns)**
+
+## 提供・記録・計測
+
+<div class="photo-index"></div>
+
+- [![ドリンクカード](photos/cards.webp)](contents.md#card)<br>**[ドリンクカード](contents.md#card)**
+- [![配膳トレー](photos/item-tray.webp)](contents.md#serving-tray)<br>**[配膳トレー](contents.md#serving-tray)**
+- [![温冷プレート](photos/item-plates.webp)](contents.md#plates)<br>**[温冷プレート](contents.md#plates)**
+- [![味センサー](photos/sensor.webp)](contents.md#sensor)<br>**[味センサー](contents.md#sensor)**

@@ -3,6 +3,7 @@
 .md-typeset .photo-index + ul img {width:100%;height:8rem;object-fit:contain;background:#edeae4;border-radius:.25rem;display:block;margin-bottom:.4rem}
 .md-typeset img[src*="photos/"] {max-width:100%;height:auto}
 .md-typeset .photo-index + ul li img {height:8rem}
+.md-typeset .photo-index + ul img[src*="item-"] {background:#33302e}
 .md-typeset code {overflow-wrap:anywhere}
 
 .md-typeset .photo-index + ul li:has(.tool-half) {

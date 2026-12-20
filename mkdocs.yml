@@ -9,7 +9,8 @@ copyright: 'Copyright (c) 2026 Irise, Kagerou'
 
 nav:
   - ホーム: index.md
-  - 標準の設置手順: gettingstart.md
+  - 目的から探す: purpose.md
+  - 設置のしかた: gettingstart.md
   - セットプレハブ: sets.md
   - 写真で探す: gallery.md
   - 操作ガイド: howtoplay.md
