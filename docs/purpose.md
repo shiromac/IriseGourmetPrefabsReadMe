@@ -2,7 +2,7 @@
 
 [English](play-en.md)
 
-## ワールドに置く
+## Unity でワールドに置く { #world }
 
 - [初めて導入する](gettingstart.md#install)
 - [前のバージョンから更新する・α から移る](gettingstart.md#update)
@@ -17,7 +17,25 @@
 - [ワールドの外に落ちた物を戻す](gettingstart.md#returns)
 - [シャンパンタワー・果物のトレー・壁付けディスペンサーを置く](editor.md#placement)
 
-## オリジナルを作る
+## ワールドで遊ぶ { #play }
+
+- [道具を持つ・置く](howtoplay.md#basic)
+- [注ぐ・飲む](howtoplay.md#pour)
+- [ビアタップ・ディスペンサー・シャンパンタワーで注ぐ](howtoplay.md#dispense)
+- [分量を量る](howtoplay.md#measure)
+- [混ぜる・シェイクする](howtoplay.md#mix)
+- [濾す・氷や果物を残す](howtoplay.md#strain)
+- [氷を入れる・削る](howtoplay.md#ice)
+- [果物を飾る・つぶす・食べる](howtoplay.md#fruit)
+- [粉を振る・グラスの縁に粉を付ける](howtoplay.md#powder)
+- [味を見る](howtoplay.md#taste)
+- [温める・冷やす・火を付ける](howtoplay.md#temp)
+- [レシピを調べて材料を呼ぶ](howtoplay.md#recipes)
+- [カクテル名を表示する・飲み物をカードに記録して、あとで同じものを作る](howtoplay.md#cards)
+- [瓶やシェーカーを投げてキャッチする](howtoplay.md#flair)
+- [片付ける](howtoplay.md#return)
+
+## Unity でオリジナルを作る { #original }
 
 - [オリジナルレシピをレシピ本に入れる](editor.md#original-cocktail)
 - [オリジナルの飲み物（材料）を作る](editor.md#original-cocktail)
@@ -31,31 +49,13 @@
 - [氷や果物の大きさを変える・果物を飾りにする](editor.md#vessels)
 - [瓶の口をポアラーにする](editor.md#vessels)
 
-## アバターで使う
+## アバターで使う { #avatar }
 
 - [アバター用パッケージを導入する](howtoplay.md#avatar-install)
 - [アバターにオリジナルレシピを設定する](howtoplay.md#avatar-set)
 - [アバターから、設定したオリジナルレシピを呼び出す](howtoplay.md#avatar-call)
 
-## ワールドで遊ぶ
-
-- [道具を持つ・置く](howtoplay.md#basic)
-- [注ぐ・飲む](howtoplay.md#pour)
-- [ビアタップ・ディスペンサー・シャンパンタワーで注ぐ](howtoplay.md#dispense)
-- [分量を量る](howtoplay.md#measure)
-- [混ぜる・シェイクする](howtoplay.md#mix)
-- [濾す](howtoplay.md#strain)
-- [氷を入れる・削る](howtoplay.md#ice)
-- [果物を飾る・つぶす・食べる](howtoplay.md#fruit)
-- [粉を振る・グラスの縁に粉を付ける](howtoplay.md#powder)
-- [味を見る](howtoplay.md#taste)
-- [温める・冷やす・火を付ける](howtoplay.md#temp)
-- [レシピを調べて材料を呼ぶ](howtoplay.md#recipes)
-- [カクテル名を表示する・飲み物をカードに記録する・再現する](howtoplay.md#cards)
-- [瓶やシェーカーを投げてキャッチする](howtoplay.md#flair)
-- [片付ける](howtoplay.md#return)
-
-## 調べる
+## 調べる { #lookup }
 
 - [写真から道具の名前を知る](gallery.md)
 - [プレハブの仕様を知る](contents.md)

@@ -44,34 +44,15 @@ Play 開始時またはビルド時に、シーンの材料で作れるレシピ
 
 **Cans/**　`IGP_TrashBoxPlastic` · `IGP_TrashBoxSteel` · `IGP_TrashBoxWood`
 
-樹脂、金属、木の箱は外観違いです。投入口を手の届く高さに置き、上を空けます。缶やカードとは自動で関連付けられます。
+樹脂、金属、木の箱は外観違いです。投入口を手の届く高さに置き、上を空けます。缶やカードと結び付ける作業は要りません。
 
-缶を投入口で放すか投げ入れると回収され、最初に配置した棚へ未開封の状態で戻ります。書き込み用カードは白紙、作者が用意したカードは設定済みの内容に戻ります。
+缶を投入口で放すか投げ入れると回収され、最初に配置した棚へ未開封の状態で戻ります。
 
 自動返却で箱を経由する設定の品は最寄りの箱へ向かい、箱がない場合は直接戻ります。待ち時間は[リスポーンの設定](#respawn)で変えられます。
 
 ![開いた投入口で缶を手放します。](photos/bin.webp)
 
 [ワールドでの操作](howtoplay.md#return)
-
-### 缶の開封・残量・回収 { #cans }
-
-フォルダーは `Cans/` です。
-
-ビール缶4種は容量350 mL、初期量320 mLです。
-
-| 中身とプレハブ名 | 初期温度 | アルコール度数 | 風味・成分の特徴 |
-|---|---:|---:|---|
-| ドライビール<br>`IGP_CanBeerDry` | 0 °C | 5.5% | 炭酸、ホップ、麦芽。ビール4種で炭酸が最も強く、苦味は最も弱い |
-| IPA<br>`IGP_CanBeerIPA` | 0 °C | 6.5% | 炭酸、ホップ、麦芽。ビール4種でホップの風味と苦味が最も強い |
-| 黒ビール<br>`IGP_CanBeerKuro` | 0 °C | 8% | 炭酸、ホップ、麦芽。ビール4種で麦芽の風味が最も強く、炭酸は最も弱い |
-| 生ビール<br>`IGP_CanBeerNama` | 0 °C | 5% | 炭酸、ホップ、麦芽。ホップと麦芽の風味が同じ強さ |
-| コーラ<br>`IGP_CanCola` | 8 °C | 0% | スパイス、カフェイン、炭酸 |
-| エナジードリンク<br>`IGP_CanEnergyDrink` | 8 °C | 0% | パイナップル、さくらんぼ、カフェイン、炭酸 |
-| ジンジャーエール<br>`IGP_CanGingerAle` | 8 °C | 0% | しょうが、炭酸 |
-| 炭酸水<br>`IGP_CanSparklingWater` | 10 °C | 0% | 炭酸 |
-
-[ワールドでの操作](howtoplay.md#pour)
 
 ### リスポーンの設定と予告 { #respawn }
 
@@ -122,9 +103,28 @@ Play 開始時またはビルド時に、シーンの材料で作れるレシピ
 
 [ワールドでの操作](howtoplay.md#dispense)
 
-## 瓶とピッチャー
+## 缶 { #cans }
 
-瓶・ピッチャーは棚の定位置から何度でも使える材料です。下の表の温度・度数・風味は初期値です。
+フォルダーは `Cans/` です。
+
+どの缶も容量350 mL、初期量320 mLです。
+
+| 中身とプレハブ名 | 初期温度 | アルコール度数 | 風味・成分の特徴 |
+|---|---:|---:|---|
+| ドライビール<br>`IGP_CanBeerDry` | 0 °C | 5.5% | 炭酸、ホップ、麦芽。ビール4種で炭酸が最も強く、苦味は最も弱い |
+| IPA<br>`IGP_CanBeerIPA` | 0 °C | 6.5% | 炭酸、ホップ、麦芽。ビール4種でホップの風味と苦味が最も強い |
+| 黒ビール<br>`IGP_CanBeerKuro` | 0 °C | 8% | 炭酸、ホップ、麦芽。ビール4種で麦芽の風味が最も強く、炭酸は最も弱い |
+| 生ビール<br>`IGP_CanBeerNama` | 0 °C | 5% | 炭酸、ホップ、麦芽。ホップと麦芽の風味が同じ強さ |
+| コーラ<br>`IGP_CanCola` | 8 °C | 0% | スパイス、カフェイン、炭酸 |
+| エナジードリンク<br>`IGP_CanEnergyDrink` | 8 °C | 0% | パイナップル、さくらんぼ、カフェイン、炭酸 |
+| ジンジャーエール<br>`IGP_CanGingerAle` | 8 °C | 0% | しょうが、炭酸 |
+| 炭酸水<br>`IGP_CanSparklingWater` | 10 °C | 0% | 炭酸 |
+
+[ワールドでの操作](howtoplay.md#pour)
+
+## 瓶・ピッチャー・ポット
+
+瓶・ピッチャー・ポットは棚の定位置から何度でも使える材料です。下の表の温度・度数・風味は初期値です。
 
 ### ビール・ワイン { #beer }
 
@@ -335,7 +335,7 @@ Play 開始時またはビルド時に、シーンの材料で作れるレシピ
 
 [ワールドでの操作](howtoplay.md#dispense)
 
-## 氷とガーニッシュ
+## 氷・果物・飾り
 
 ### 丸氷のバケツ { #round-ice }
 
@@ -525,6 +525,14 @@ ShakerTin は容量728 mLの本体、ShakerLid は容量424 mLの小さい器で
 
 [ワールドでの操作](howtoplay.md#temp)
 
+### 温冷プレート { #plates }
+
+**Extras/TemperaturePlate/**　`IGP_PlateHeat` · `IGP_PlateCool`
+
+PlateHeat は60 °C、PlateCool は4 °Cに向けて、プレートに置いた器の飲み物の温度を徐々に変えます。
+
+[ワールドでの操作](howtoplay.md#temp)
+
 ### 粉の振り出し容器 { #powders }
 
 **CocktailTools/PowderShakers/**　`IGP_PowderShakerCinnamon` · `IGP_PowderShakerCocoa` · `IGP_PowderShakerNutmeg` · `IGP_PowderShakerSalt` · `IGP_PowderShakerSugar` · `IGP_PowderShakerMatcha`
@@ -589,14 +597,6 @@ DrinkCardAuthor はワールド作者が内容を設定する読取専用カー�
 
 器や飾りを載せて運ぶ丸いお盆です。面の上で放した器は面に立って留まり、運んでも中身はこぼれません。
 
-### 温冷プレート { #plates }
-
-**Extras/TemperaturePlate/**　`IGP_PlateHeat` · `IGP_PlateCool`
-
-PlateHeat は60 °C、PlateCool は4 °Cに向けて、プレートに置いた器の飲み物の温度を徐々に変えます。
-
-[ワールドでの操作](howtoplay.md#temp)
-
 ### 味センサー { #sensor }
 
 **Extras/TasteSensor/**　`IGP_TasteSensor`
@@ -605,7 +605,7 @@ PlateHeat は60 °C、PlateCool は4 °Cに向けて、プレートに置いた�
 
 [ワールドでの操作](howtoplay.md#taste)
 
-## まとめて置く { #allinone }
+## 全部入りとセット { #allinone }
 
 `IGP_ALLInOne`
 

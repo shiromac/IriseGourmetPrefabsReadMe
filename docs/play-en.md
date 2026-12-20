@@ -189,6 +189,7 @@ Prefab reference　[Two-piece shaker](contents.md#shaker) · [Three-piece shaker
 | Target or condition | Button or motion | Result |
 |---|---|---|
 | Cocktail strainer and **pouring vessel** | Seat the perforated plate in the opening and release | When you pour, ice and fruit stay behind and pulp is filtered out. |
+| A three-piece shaker with its strainer fitted | Remove only the cap and pour | Ice and fruit stay in the body. |
 | Tea strainer and **receiving glass** | Release the basket at the rim or hold it above the opening while pouring | Liquid passing through the mesh loses pulp and some of its thickness. |
 | A tea or cocktail strainer seated on a vessel | Pick up the handle and lift it away. | The strainer detaches and can be moved to another vessel. |
 
@@ -197,6 +198,7 @@ Prefab reference　[Two-piece shaker](contents.md#shaker) · [Three-piece shaker
 | Target or condition | Button or motion | Result |
 |---|---|---|
 | Cocktail strainer and **pouring vessel** | Aim the strainer at the opening and left-click at the attachment prompt | When you pour, ice and fruit stay behind and pulp is filtered out. |
+| A three-piece shaker with its strainer fitted | Remove only the cap, aim at the receiving vessel and hold Q at the pour prompt | Ice and fruit stay in the body. |
 | Tea strainer and **receiving glass** | Aim the tea strainer at the open glass and left-click to attach | Liquid passing through the mesh loses pulp and some of its thickness. |
 | A tea or cocktail strainer seated on a vessel | Aim at the handle and left-click to pick it up. | The strainer detaches and can be moved to another vessel. |
 

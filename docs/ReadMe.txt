@@ -50,8 +50,8 @@ Unity の Irise > Language／言語 で日本語と英語を切り替えられ�
 
 グラスや瓶は机の既存の当たり判定をすり抜けるため、グラスを置く机の天板に専用のコライダーを設定します。
 
-1. Play と Prefab モードを止め、Hierarchy で机を選びます。複数のカウンターはまとめて選べます。
-2. 「Irise > ワールド配置 > テーブルコライダー自動設定」で「選択した天板にコライダーを設置」を押します。面の候補が複数出たときは、一覧から高さと面積で天板を選び、「この面に設置」を押します。
+1. Play と Prefab モードを止め、Hierarchy で机を選びます。
+2. 「Irise > ワールド配置 > テーブルコライダー自動設定」で「選択した天板にコライダーを設置」を押します。候補が複数出たときは、高さと面積で天板を選び、「この面に設置」を押します。
 3. シーンを保存します。「すでにグラスを置ける天板です。」と出た机は、そのままで使えます。
 
 「手動で四角い天板を設定する場合」　固定の机の子に Box Collider を付け、Is Trigger をオフにして、上面と外周を天板に合わせます。レイヤーは PickupNoEnvironment（14）にします。レイヤーが見つからないときは SDK の Builder でレイヤーと Collision Matrix を設定します。VRChat のレイヤー（https://creators.vrchat.com/worlds/layers/）
@@ -73,7 +73,7 @@ Unity の Irise > Language／言語 で日本語と英語を切り替えられ�
 
 ■ 開けた缶をゴミ箱から棚に戻す
 
-ゴミ箱（「Cans/IGP_TrashBoxPlastic」、「IGP_TrashBoxSteel」、「IGP_TrashBoxWood」）を置くと、開けた缶を捨てたときに、缶が元の棚に未開封で戻ります。缶とゴミ箱を結び付ける設定はありません。缶の操作は操作ガイドにあります。
+ゴミ箱（「Cans/IGP_TrashBoxPlastic」、「IGP_TrashBoxSteel」、「IGP_TrashBoxWood」）を置くと、開けた缶を捨てたときに、缶が元の棚に未開封で戻ります。缶とゴミ箱を結び付ける作業は要りません。ワールドでの操作
 
 ■ 戻るまでの時間を変える
 
@@ -201,7 +201,7 @@ VRの「Grab」はつかむ操作、「Use」は持った道具を使う操作�
 - 分量を量る
 - 層を混ぜる・シェイクする
 - 果肉を濾す・氷や果物を残す
-- 氷を入れる・削る・冷やす
+- 氷を入れる・削る
 - 飾る・つぶす・食べる
 - 粉を振る・グラスの縁に粉を付ける
 - 味見する・味を測る
@@ -324,16 +324,18 @@ VRChat 公式のキーボード・マウス操作（https://docs.vrchat.com/docs
 ■ VR
 
 道具の位置＝カクテルストレーナーと「注ぐ側」の器　操作方法＝穴あき板を器の口に載せて放す　操作結果＝注いでも氷や果物は元の器に残り、果肉が濾される。
+道具の位置＝ストレーナーを付けた3ピースシェーカー　操作方法＝キャップだけ外して注ぐ　操作結果＝氷や果物は本体に残る。
 道具の位置＝茶こしと「受ける側」のグラス　操作方法＝網を縁で放すか、注ぐ間は開口部の上に保持する　操作結果＝網を通った液の果肉が減る。
 道具の位置＝グラスに載せた茶こし・カクテルストレーナー　操作方法＝道具の柄をつかんで持ち上げる　操作結果＝道具がグラスから外れ、別の器へ移せる。
 
 ■ デスクトップ
 
 道具の位置＝カクテルストレーナーと「注ぐ側」の器　操作方法＝ストレーナーで器の口を狙い、取り付け表示で左クリック　操作結果＝注いでも氷や果物は元の器に残り、果肉が濾される。
+道具の位置＝ストレーナーを付けた3ピースシェーカー　操作方法＝キャップだけ外し、受ける器を狙って「Q 長押しで注ぐ」で Q を長押し　操作結果＝氷や果物は本体に残る。
 道具の位置＝茶こしと「受ける側」のグラス　操作方法＝茶こしで開いたグラスの口を狙い、取り付け表示で左クリック　操作結果＝網を通った液の果肉が減る。
 道具の位置＝グラスに載せた茶こし・カクテルストレーナー　操作方法＝道具の柄を狙い、左クリックで持つ　操作結果＝道具がグラスから外れ、別の器へ移せる。
 
-■ 氷を入れる・削る・冷やす
+■ 氷を入れる・削る
 
 ■ VR
 
@@ -674,12 +676,14 @@ Prefab reference　Two-piece shaker · Three-piece shaker · Bar spoon
 ■ VR
 
 Target or condition＝Cocktail strainer and 「pouring vessel」　Button or motion＝Seat the perforated plate in the opening and release　Result＝When you pour, ice and fruit stay behind and pulp is filtered out.
+Target or condition＝A three-piece shaker with its strainer fitted　Button or motion＝Remove only the cap and pour　Result＝Ice and fruit stay in the body.
 Target or condition＝Tea strainer and 「receiving glass」　Button or motion＝Release the basket at the rim or hold it above the opening while pouring　Result＝Liquid passing through the mesh loses pulp and some of its thickness.
 Target or condition＝A tea or cocktail strainer seated on a vessel　Button or motion＝Pick up the handle and lift it away.　Result＝The strainer detaches and can be moved to another vessel.
 
 ■ Desktop
 
 Target or condition＝Cocktail strainer and 「pouring vessel」　Button or motion＝Aim the strainer at the opening and left-click at the attachment prompt　Result＝When you pour, ice and fruit stay behind and pulp is filtered out.
+Target or condition＝A three-piece shaker with its strainer fitted　Button or motion＝Remove only the cap, aim at the receiving vessel and hold Q at the pour prompt　Result＝Ice and fruit stay in the body.
 Target or condition＝Tea strainer and 「receiving glass」　Button or motion＝Aim the tea strainer at the open glass and left-click to attach　Result＝Liquid passing through the mesh loses pulp and some of its thickness.
 Target or condition＝A tea or cocktail strainer seated on a vessel　Button or motion＝Aim at the handle and left-click to pick it up.　Result＝The strainer detaches and can be moved to another vessel.
 
@@ -920,26 +924,11 @@ Play 開始時またはビルド時に、シーンの材料で作れるレシピ
 
 「Cans/」　IGP_TrashBoxPlastic · IGP_TrashBoxSteel · IGP_TrashBoxWood
 
-樹脂、金属、木の箱は外観違いです。投入口を手の届く高さに置き、上を空けます。缶やカードとは自動で関連付けられます。
+樹脂、金属、木の箱は外観違いです。投入口を手の届く高さに置き、上を空けます。缶やカードと結び付ける作業は要りません。
 
-缶を投入口で放すか投げ入れると回収され、最初に配置した棚へ未開封の状態で戻ります。書き込み用カードは白紙、作者が用意したカードは設定済みの内容に戻ります。
+缶を投入口で放すか投げ入れると回収され、最初に配置した棚へ未開封の状態で戻ります。
 
 自動返却で箱を経由する設定の品は最寄りの箱へ向かい、箱がない場合は直接戻ります。待ち時間はリスポーンの設定で変えられます。
-
-■ 缶の開封・残量・回収
-
-フォルダーは Cans/ です。
-
-ビール缶4種は容量350 mL、初期量320 mLです。
-
-中身とプレハブ名＝ドライビール IGP_CanBeerDry　初期温度＝0 °C　アルコール度数＝5.5%　風味・成分の特徴＝炭酸、ホップ、麦芽。ビール4種で炭酸が最も強く、苦味は最も弱い
-中身とプレハブ名＝IPA IGP_CanBeerIPA　初期温度＝0 °C　アルコール度数＝6.5%　風味・成分の特徴＝炭酸、ホップ、麦芽。ビール4種でホップの風味と苦味が最も強い
-中身とプレハブ名＝黒ビール IGP_CanBeerKuro　初期温度＝0 °C　アルコール度数＝8%　風味・成分の特徴＝炭酸、ホップ、麦芽。ビール4種で麦芽の風味が最も強く、炭酸は最も弱い
-中身とプレハブ名＝生ビール IGP_CanBeerNama　初期温度＝0 °C　アルコール度数＝5%　風味・成分の特徴＝炭酸、ホップ、麦芽。ホップと麦芽の風味が同じ強さ
-中身とプレハブ名＝コーラ IGP_CanCola　初期温度＝8 °C　アルコール度数＝0%　風味・成分の特徴＝スパイス、カフェイン、炭酸
-中身とプレハブ名＝エナジードリンク IGP_CanEnergyDrink　初期温度＝8 °C　アルコール度数＝0%　風味・成分の特徴＝パイナップル、さくらんぼ、カフェイン、炭酸
-中身とプレハブ名＝ジンジャーエール IGP_CanGingerAle　初期温度＝8 °C　アルコール度数＝0%　風味・成分の特徴＝しょうが、炭酸
-中身とプレハブ名＝炭酸水 IGP_CanSparklingWater　初期温度＝10 °C　アルコール度数＝0%　風味・成分の特徴＝炭酸
 
 ■ リスポーンの設定と予告
 
@@ -982,9 +971,24 @@ DrinkSupply/TeaSet/Yunomi は湯呑の元の型です。湯呑を置くときは
 
 別の大きさで組むときは「Irise > ワールド配置 > シャンパンタワー」で元のグラスを選び、段数を1〜10段から選びます。横幅と段の高さはグラスから自動測定でき、それぞれ個別に手入力もできます。シーン上のグラスをコピー元にすると、そのグラスが頂上に残ります。
 
-■ 瓶とピッチャー
+■ 缶
 
-瓶・ピッチャーは棚の定位置から何度でも使える材料です。下の表の温度・度数・風味は初期値です。
+フォルダーは Cans/ です。
+
+どの缶も容量350 mL、初期量320 mLです。
+
+中身とプレハブ名＝ドライビール IGP_CanBeerDry　初期温度＝0 °C　アルコール度数＝5.5%　風味・成分の特徴＝炭酸、ホップ、麦芽。ビール4種で炭酸が最も強く、苦味は最も弱い
+中身とプレハブ名＝IPA IGP_CanBeerIPA　初期温度＝0 °C　アルコール度数＝6.5%　風味・成分の特徴＝炭酸、ホップ、麦芽。ビール4種でホップの風味と苦味が最も強い
+中身とプレハブ名＝黒ビール IGP_CanBeerKuro　初期温度＝0 °C　アルコール度数＝8%　風味・成分の特徴＝炭酸、ホップ、麦芽。ビール4種で麦芽の風味が最も強く、炭酸は最も弱い
+中身とプレハブ名＝生ビール IGP_CanBeerNama　初期温度＝0 °C　アルコール度数＝5%　風味・成分の特徴＝炭酸、ホップ、麦芽。ホップと麦芽の風味が同じ強さ
+中身とプレハブ名＝コーラ IGP_CanCola　初期温度＝8 °C　アルコール度数＝0%　風味・成分の特徴＝スパイス、カフェイン、炭酸
+中身とプレハブ名＝エナジードリンク IGP_CanEnergyDrink　初期温度＝8 °C　アルコール度数＝0%　風味・成分の特徴＝パイナップル、さくらんぼ、カフェイン、炭酸
+中身とプレハブ名＝ジンジャーエール IGP_CanGingerAle　初期温度＝8 °C　アルコール度数＝0%　風味・成分の特徴＝しょうが、炭酸
+中身とプレハブ名＝炭酸水 IGP_CanSparklingWater　初期温度＝10 °C　アルコール度数＝0%　風味・成分の特徴＝炭酸
+
+■ 瓶・ピッチャー・ポット
+
+瓶・ピッチャー・ポットは棚の定位置から何度でも使える材料です。下の表の温度・度数・風味は初期値です。
 
 ■ ビール・ワイン
 
@@ -1147,7 +1151,7 @@ DrinkSupply/TeaSet/Kyusu は急須の元の型で、中身は入っていませ�
 
 配置ツールでは壁付けと天井吊りを選び、各台の中身、吐出量、列の順を設定できます。シーンビューでは1台なら設置面をクリックし、複数台なら列の両端をドラッグします。天井吊りでは床から注ぎ口までの高さも指定できます。配置済みの装置を選ぶと、中身・吐出量の変更、左右の入れ替え、列への追加ができます。
 
-■ 氷とガーニッシュ
+■ 氷・果物・飾り
 
 ■ 丸氷のバケツ
 
@@ -1295,6 +1299,12 @@ CocktailTools/IGP_Straw · CocktailTools/Straws/IGP_StrawCharcoal · CocktailToo
 
 手に持って Use を押している間だけ先端に炎が出ます。開いた器の表面に近づけると、上層のアルコール度数が20%以上の飲み物に着火できます。炎を容器の側面や閉じた缶に当てると、中身を温められます。
 
+■ 温冷プレート
+
+「Extras/TemperaturePlate/」　IGP_PlateHeat · IGP_PlateCool
+
+PlateHeat は60 °C、PlateCool は4 °Cに向けて、プレートに置いた器の飲み物の温度を徐々に変えます。
+
 ■ 粉の振り出し容器
 
 「CocktailTools/PowderShakers/」　IGP_PowderShakerCinnamon · IGP_PowderShakerCocoa · IGP_PowderShakerNutmeg · IGP_PowderShakerSalt · IGP_PowderShakerSugar · IGP_PowderShakerMatcha
@@ -1343,19 +1353,13 @@ DrinkCardAuthor はワールド作者が内容を設定する読取専用カー�
 
 器や飾りを載せて運ぶ丸いお盆です。面の上で放した器は面に立って留まり、運んでも中身はこぼれません。
 
-■ 温冷プレート
-
-「Extras/TemperaturePlate/」　IGP_PlateHeat · IGP_PlateCool
-
-PlateHeat は60 °C、PlateCool は4 °Cに向けて、プレートに置いた器の飲み物の温度を徐々に変えます。
-
 ■ 味センサー
 
 「Extras/TasteSensor/」　IGP_TasteSensor
 
 持ったセンサーの上端を、測りたい「液の層・グラスの縁・自分の口元」へ近づけます。液では先端位置の味や風味のほか、器内の量、温度、粘度などを表示します。縁ではその位置に付いた粉、口元では直前に飲食して口に残った味・風味を読めます。
 
-■ まとめて置く
+■ 全部入りとセット
 
 IGP_ALLInOne
 

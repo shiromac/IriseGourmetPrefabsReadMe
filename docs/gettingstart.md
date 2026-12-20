@@ -27,8 +27,8 @@ Unity の Irise > Language／言語 で日本語と英語を切り替えられ�
 
 グラスや瓶は机の既存の当たり判定をすり抜けるため、グラスを置く机の天板に専用のコライダーを設定します。
 
-1. Play と Prefab モードを止め、Hierarchy で机を選びます。複数のカウンターはまとめて選べます。
-2. **[Irise > ワールド配置 > テーブルコライダー自動設定](editor.md#table)** で **選択した天板にコライダーを設置** を押します。面の候補が複数出たときは、一覧から高さと面積で天板を選び、**この面に設置** を押します。
+1. Play と Prefab モードを止め、Hierarchy で机を選びます。
+2. **[Irise > ワールド配置 > テーブルコライダー自動設定](editor.md#table)** で **選択した天板にコライダーを設置** を押します。候補が複数出たときは、高さと面積で天板を選び、**この面に設置** を押します。
 3. シーンを保存します。「すでにグラスを置ける天板です。」と出た机は、そのままで使えます。
 
 ![Hierarchy で机を1台選んだ状態](photos/table-tool.webp)
@@ -56,7 +56,7 @@ Unity の Irise > Language／言語 で日本語と英語を切り替えられ�
 
 ## 開けた缶をゴミ箱から棚に戻す { #cans }
 
-ゴミ箱（**[Cans/IGP_TrashBoxPlastic](contents.md#bins)**、**[IGP_TrashBoxSteel](contents.md#bins)**、**[IGP_TrashBoxWood](contents.md#bins)**）を置くと、開けた缶を捨てたときに、缶が元の棚に未開封で戻ります。缶とゴミ箱を結び付ける設定はありません。缶の操作は[操作ガイド](howtoplay.md)にあります。
+ゴミ箱（**[Cans/IGP_TrashBoxPlastic](contents.md#bins)**、**[IGP_TrashBoxSteel](contents.md#bins)**、**[IGP_TrashBoxWood](contents.md#bins)**）を置くと、開けた缶を捨てたときに、缶が元の棚に未開封で戻ります。缶とゴミ箱を結び付ける作業は要りません。[ワールドでの操作](howtoplay.md#return)
 
 ![缶をゴミ箱の投入口で放す](photos/bin.webp)
 

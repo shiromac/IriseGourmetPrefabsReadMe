@@ -9,14 +9,14 @@ G = [
         ("レシピ本", "item-book.webp", ["book"]),
         ("バーマット", "item-mat.webp", ["mat"]),
         ("ゴミ箱", "item-bins.webp", ["bins"]),
-        ("缶", "item-cans.webp", ["cans"]),
     ]),
     ("グラスと器", [
         ("グラスと器", "item-glasses.webp", ["glasses"]),
         ("シャンパンタワー", "item-tower.webp", ["tower"]),
     ]),
-    ("瓶とピッチャー", [
+    ("瓶・缶・ピッチャー・ポット", [
         ("ビール・ワイン・日本酒の瓶", "item-beer-wine.webp", ["beer", "generated-wine"]),
+        ("缶", "item-cans.webp", ["cans"]),
         ("蒸留酒・リキュール・ベルモットの瓶", "item-spirits.webp", ["spirits", "liqueurs", "fortified"]),
         ("割り材・果汁・ビターズ・シロップの瓶", "item-juices.webp", ["juices", "syrups", "generated-juice"]),
         ("風味を加える瓶", "item-essences.webp", ["essences"]),
@@ -27,7 +27,7 @@ G = [
         ("ビアタップ", "item-taps.webp", ["taps"]),
         ("壁付けディスペンサー", "item-dispenser.webp", ["dispenser"]),
     ]),
-    ("氷とガーニッシュ", [
+    ("氷・果物・飾り", [
         ("氷のバケツ", "item-ice-buckets.webp", ["round-ice", "ice-buckets"]),
         ("アイストング", "item-tongs.webp", ["tongs"]),
         ("アイスピック", "item-ice-pick.webp", ["pick"]),
@@ -47,6 +47,7 @@ G = [
         ("ピンセット・箸・フォーク", "item-pickers.webp", ["tweezers"]),
         ("ストロー", "item-straws.webp", ["straws"]),
         ("バーナー", "item-burner.webp", ["burner"]),
+        ("温冷プレート", "item-plates.webp", ["plates"]),
         ("粉の振り出し容器", "item-powders.webp", ["powders"]),
         ("粉を入れたシャーレ", "item-dish.webp", ["dishes"]),
         ("模様のスプレー", "item-spray.webp", ["surface-patterns"]),
@@ -54,7 +55,6 @@ G = [
     ("提供・記録・計測", [
         ("ドリンクカード", "item-cards.webp", ["card", "author-cards"]),
         ("配膳トレー", "item-tray.webp", ["serving-tray"]),
-        ("温冷プレート", "item-plates.webp", ["plates"]),
         ("味センサー", "item-sensor.webp", ["sensor"]),
     ]),
 ]
@@ -75,7 +75,7 @@ for head, items in G:
     out += ["## " + head, "", '<div class="photo-index"></div>', ""]
     for name, photo, ids in items:
         names = " · ".join("**[%s](contents.md#%s)**" % (titles[i], i) for i in ids)  # every section of the entry is reachable
-        out.append("- [![%s](photos/%s)](contents.md#%s)<br>%s" % (name, photo, ids[0], names))
+        out.append("- [![%s](photos/%s)](contents.md#%s)%s" % (name, photo, ids[0], names))
     out.append("")
 (D / "gallery.md").write_text("\n".join(out), encoding="utf-8", newline="\n")
 print(len(used), "spec sections in", sum(len(i) for _, i in G), "entries; not photographed:", sorted(NOT_PHOTO & set(spec)))
