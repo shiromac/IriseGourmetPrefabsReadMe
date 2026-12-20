@@ -1,6 +1,6 @@
 # プレハブ仕様
 
-以下のプレハブ名は、Unity の Project ウィンドウにある Assets/IriseGourmetPrefabs/Prefab/ からの相対パスです。拡張子は .prefab です。[IGP_ALLInOne](#allinone) とセット(IGP_Set…)だけは一つ上の Assets/IriseGourmetPrefabs/ にあります。初めて設置する方は[標準の設置手順](gettingstart.md)を参照してください。
+以下のプレハブ名は、Unity の Project ウィンドウにある Assets/IriseGourmetPrefabs/Prefab/ からの相対パスです。拡張子は .prefab です。[IGP_ALLInOne](#allinone) とセット(IGP_Set…)だけは一つ上の Assets/IriseGourmetPrefabs/ にあります。
 
 [机](#surfaces) ・ [レシピ本](#book) ・ [バーマット](#mat) ・ [缶](#cans) ・ [ゴミ箱](#bins) ・ [リスポーン](#respawn) ・ [器の容量](#glasses) ・ [ディスペンサー](#dispenser) ・ [粉皿](#dishes) ・ [模様スプレー](#surface-patterns) ・ [風味成分](#flavour-components)
 
@@ -10,7 +10,7 @@
 
 机の見た目を作るメッシュとは別に、缶やグラスの底を支える当たり判定が必要です。まず Hierarchy で机を選び、**[Irise > ワールド配置 > テーブルコライダー自動設定](editor.md#table)**を開きます。配膳面の高さを選んで設定し、シーンを保存します。
 
-手動で置くときは、天板と一緒に動く子にし、上面の高さと外周を合わせます。四角い机なら **Box Collider** の **Is Trigger** をオフにした接地面も使えます。器の接地判定は Default または PickupNoEnvironment レイヤーが対象です。
+手動で置くときは、天板と一緒に動く子にし、上面の高さと外周を合わせます。四角い机なら **Box Collider** の **Is Trigger** をオフにした接地面も使えます。レイヤーは PickupNoEnvironment（14）にします。
 
 ### レシピ本 { #book }
 

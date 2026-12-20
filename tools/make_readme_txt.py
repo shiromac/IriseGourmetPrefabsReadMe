@@ -5,8 +5,10 @@ from pathlib import Path
 
 DOCS = Path(__file__).resolve().parent.parent / "docs"
 SITE = "https://shiromac.github.io/IriseGourmetPrefabsReadMe/"
-PAGES = ["gettingstart.md", "howtoplay.md", "play-en.md", "contents.md", "sets.md", "editor.md", "faq.md",
-         "limitations.md", "glossary.md", "credit.md", "license.md", "changelog.md"]
+# every page of the nav, in its order, except those that only make sense with links or photos
+SKIP = {"index.md", "purpose.md", "gallery.md", "CocktailRecipeSources.md"}
+NAV = (DOCS.parent / "mkdocs.yml").read_text(encoding="utf-8")
+PAGES = [p for p in re.findall(r":\s*([\w.-]+\.md)\s*$", NAV, re.M) if p not in SKIP]
 
 
 def inline(s):
@@ -25,9 +27,9 @@ def inline(s):
 def page(text):
     out, header, title = [], None, None
     for line in text.replace("\r\n", "\n").split("\n"):
-        if line.startswith("# "):
+        if line.startswith("# ") and title is None:
             title = inline(line[2:]); continue
-        if re.match(r"^#{2,} ", line):
+        if re.match(r"^#+ ", line):
             out += ["", "■ " + inline(line.lstrip("#")), ""]; header = None; continue
         if line.startswith("|"):
             cells = [inline(c) for c in line.strip().strip("|").split("|")]
@@ -43,6 +45,9 @@ def page(text):
         if line.startswith("    ") and out and (out[-1].startswith("◆") or out[-1].startswith("  ")):
             out.append("  " + inline(line.strip())); continue
         if re.fullmatch(r"\s*\*[^*].*\*\s*", line):                                  # italic photo captions
+            continue
+        bare = re.sub(r"\[(?:[^\[\]]|\[[^\]]*\])*\]\((?!https?:)[^)]*\)", "", line)
+        if "](" in line and not re.sub(r"[\s·・|,、]", "", re.sub(r"^\S*?　", "", bare)):  # a row of links to other pages
             continue
         s = inline(line)
         if s or (out and out[-1]):

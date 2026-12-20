@@ -8,16 +8,16 @@ https://shiromac.github.io/IriseGourmetPrefabsReadMe/
 目次
 章番号を隅付き括弧で囲んで検索すると本文に移動できます。
 01　設置のしかた
-02　ワールドでの操作ガイド
-03　How to use the drinks and tools
-04　プレハブ仕様
-05　セットを選ぶ
+02　セットを選ぶ
+03　ワールドでの操作ガイド
+04　How to use the drinks and tools
+05　プレハブ仕様
 06　Unity の設定ツール
-07　利用・配布
-08　配置数・互換性・未確認の範囲
-09　用語
+07　配置数・互換性・未確認の範囲
+08　ライセンス
+09　困ったとき
 10　クレジット
-11　ライセンス
+11　用語
 12　更新履歴
 
 
@@ -31,11 +31,11 @@ Unity の Irise > Language／言語 で日本語と英語を切り替えられ�
 
 導入や更新のあと、初めてワールドをビルドするときに、プレハブの取り込みが数分かかることがあります。2 回目からは起きません。
 
-α v1〜v7・旧β1から移るときは、元のプロジェクトを残し、新しい Worlds プロジェクトで設置と Variant を作り直してください。
-
 ■ 前の版からの更新
 
-元のプロジェクトを残し、コピーで作業してください。 自作カードやバットは製品フォルダーの中にもあるため、フォルダーを削除すると作品が失われます。
+α v1〜v7・旧β1からは更新できません。元のプロジェクトを残し、新しい Worlds プロジェクトで設置と Variant を作り直してください。
+
+元のプロジェクトを残し、コピーで作業してください。 自作カードやバットは製品フォルダーの中にもあるため、フォルダーを削除すると作品が失われます。上書きすると古いスクリプトが残り、コンパイルに失敗します。
 
 1. 作業を保存して空のシーンに切り替え、Unity を閉じます。プロジェクト全体を複製し、以後はコピーだけを使います。Assets/IriseGourmetUser はそのまま残します。
 2. コピーの Assets/IriseGourmetPrefabs と、その隣の IriseGourmetPrefabs.meta を一緒にプロジェクトの外へ退避します。下記の自作ファイルや編集した設定があるか確認します。
@@ -51,18 +51,18 @@ Unity の Irise > Language／言語 で日本語と英語を切り替えられ�
 グラスや瓶は机の既存の当たり判定をすり抜けるため、グラスを置く机の天板に専用のコライダーを設定します。
 
 1. Play と Prefab モードを止め、Hierarchy で机を選びます。複数のカウンターはまとめて選べます。
-2. 「Irise > ワールド配置 > テーブルコライダー自動設定」で「選択した天板にコライダーを設置」を押します。面の候補が複数出たときは、高さと面積で天板の行を選び、「この面に設置」を押します。
+2. 「Irise > ワールド配置 > テーブルコライダー自動設定」で「選択した天板にコライダーを設置」を押します。面の候補が複数出たときは、一覧から高さと面積で天板を選び、「この面に設置」を押します。
 3. シーンを保存します。「すでにグラスを置ける天板です。」と出た机は、そのままで使えます。
 
 「手動で四角い天板を設定する場合」　固定の机の子に Box Collider を付け、Is Trigger をオフにして、上面と外周を天板に合わせます。レイヤーは PickupNoEnvironment（14）にします。レイヤーが見つからないときは SDK の Builder でレイヤーと Collision Matrix を設定します。VRChat のレイヤー（https://creators.vrchat.com/worlds/layers/）
 
-「天板が見つからない場合」　表示中の水平な天板メッシュを選びます。机を固定するか Rigidbody の Is Kinematic を有効にします。親を含めスケールが0の軸を直します。IGP_Table が見つからない場合はパッケージの物理マテリアルを再インポートします。
+「天板が見つからない場合」　表示中の水平な天板メッシュを選びます。机を固定するか Rigidbody の Is Kinematic を有効にします。親を含めて、スケールが 0 になっている軸を直します。IGP_Table が見つからない場合はパッケージの物理マテリアルを再インポートします。
 
 ■ プレハブを置く
 
 セットか、Assets/IriseGourmetPrefabs/Prefab/ の単品をシーンに置きます。置いた位置が、それぞれの戻り先です。
 
-■ レシピ本とバーマット
+■ レシピ本で材料を呼ぶ
 
 レシピ本（「Extras/IGP_RecipeBook」）を使うと、選んだレシピの材料と道具が棚からバーマット（「CocktailTools/IGP_BarMat」、60 × 30 cm）に並びます。セットの「IGP_SetBar」には本とマットが、「IGP_SetHome」には本が入っています。
 
@@ -71,11 +71,11 @@ Unity の Irise > Language／言語 で日本語と英語を切り替えられ�
 - マットの片付けボタンは、誰が呼んだかにかかわらず、マットの上の品を元に戻します。シェーカーの中身も空になります。
 - マットを運べるようにするには、BarMatGrip の「プレイヤーが移動できる」をオンにします。
 
-■ 缶とゴミ箱
+■ 開けた缶をゴミ箱から棚に戻す
 
 ゴミ箱（「Cans/IGP_TrashBoxPlastic」、「IGP_TrashBoxSteel」、「IGP_TrashBoxWood」）を置くと、開けた缶を捨てたときに、缶が元の棚に未開封で戻ります。缶とゴミ箱を結び付ける設定はありません。缶の操作は操作ガイドにあります。
 
-■ 戻るまでの時間
+■ 戻るまでの時間を変える
 
 手放した物は、待ち時間が過ぎると、約 12 秒の予告のあと元の場所に戻ります。初期値は、単品の缶とセルフサービス用のセットが 60 秒、スタッフ用のセットが 1800 秒です。変えるときは「Irise > シーン配置物の管理 > リスポーン設定」で、物ごとに「リスポーン」、「持ち主が近い間は延長」、「待ち時間（秒）」を決め、シーンを保存します。
 
@@ -94,8 +94,6 @@ Keep the original project intact. Work in a copy. The product folder can contain
 5. Copy your custom assets and their matching .meta files back to the same relative paths. Check Prefab/Extras/DrinkCard/Authored for card prefabs and Prefab/Garnish/Trays for each tray prefab and its matching _Mesh.asset. Include your custom dependencies. Do not restore the whole old folder or old scripts.
 6. Open the copy. Check the Console, Missing Prefab and Missing Script warnings, recorded card data, tray shapes, fruit and counts. If anything is missing or different, close without saving the scene and return to the original project.
 
-The four citrus peel essences now use Citrus Peel Essence. Use Flower Essence for orange blossom, Hard Cider for apple cider, Berry Liqueur for sloe, Herbal Liqueur plus 1 mL of Citrus Peel Essence for amaro, and red or white wine for the corresponding fortified wine.
-
 ■ First installation
 
 1. Open a Worlds project in VRChat Creator Companion (VCC) using the Unity version it recommends. The Worlds SDK includes UdonSharp. Open a scene with a VRC Scene Descriptor and spawn point.
@@ -111,22 +109,93 @@ Glasses and bottles pass through the table's existing colliders, so the tabletop
 
 Then place a set or single prefabs. Where you place each item is where it returns.
 
-How to use the drinks and tools
+
+【02】 セットを選ぶ
+
+セットの底を机の天板に合わせ、壁掛けディスペンサーは背面を壁に合わせます。配置した位置がそれぞれの品の戻り先です。 設置のしかた
+
+セットの Hierarchy で果物のトレー（IGP_FruitTray…）の隣にある「… Items」は、そのトレーに盛った果物です。トレーと一緒に動かしてください。トレーを単品で置いたときの盛り方は果物のトレーにあります。
+
+セット＝IGP_SetBar　用途＝バー　自動返却＝1800秒　本＝1　マット＝2（固定・持ち運び用）　ゴミ箱＝—
+セット＝IGP_SetCafe　用途＝カフェ　自動返却＝1800秒　本＝—　マット＝—　ゴミ箱＝—
+セット＝IGP_SetParty　用途＝パーティー　自動返却＝1800秒　本＝—　マット＝—　ゴミ箱＝—
+セット＝IGP_SetIzakaya　用途＝居酒屋　自動返却＝60秒　本＝—　マット＝—　ゴミ箱＝樹脂
+セット＝IGP_SetHome　用途＝自宅　自動返却＝60秒　本＝1　マット＝—　ゴミ箱＝木製
+セット＝IGP_SetGathering　用途＝集会　自動返却＝60秒　本＝—　マット＝—　ゴミ箱＝金属
+
+■ IGP_SetBar — バー
+
+- 「CocktailTools」　IGP_BarMat × 2 · IGP_BarSpoon · IGP_Chopsticks · IGP_CocktailPestle · IGP_CocktailStrainer · IGP_CocktailTweezers · IGP_DessertFork · IGP_FireBurner · IGP_IceBucketCrushed · IGP_IceBucketCube · IGP_IceBucketRound · IGP_IcePick · IGP_IceTongs · IGP_Jigger30_45 · IGP_Jigger30_60 · IGP_MeasuringCup · IGP_PowderShakerMatcha · IGP_PowderShakerSalt · IGP_PowderShakerSugar · IGP_Shaker · IGP_ShakerCobbler · IGP_StrawCharcoal · IGP_StrawJade · IGP_StrawPink · IGP_StrawWhite · IGP_TeaStrainer
+- 「Dispensers」　IGP_TapSparklingWater
+- 「DrinkSupply」　IGP_BottleAbsinthe · IGP_BottleAppleJuice · IGP_BottleApricotLiqueur · IGP_BottleAromaticBitters · IGP_BottleBerryLiqueur · IGP_BottleBitterAperitif · IGP_BottleBrandy · IGP_BottleCidre · IGP_BottleCitrusPeelEssence · IGP_BottleCoffeeLiqueur · IGP_BottleCranberryJuice · IGP_BottleCreamLiqueur · IGP_BottleDryVermouth · IGP_BottleFalernum · IGP_BottleFlowerEssence · IGP_BottleGin · IGP_BottleGingerAle · IGP_BottleGrenadine · IGP_BottleHerbalLiqueur · IGP_BottleHoneySyrup · IGP_BottleLimeJuice · IGP_BottleLovePotion · IGP_BottleLycheeLiqueur · IGP_BottleMaraschinoLiqueur · IGP_BottleOrangeBitters · IGP_BottleOrangeLiqueur · IGP_BottleOrgeat · IGP_BottlePassionFruitSyrup · IGP_BottlePeachLiqueur · IGP_BottlePineappleJuice · IGP_BottleRaspberrySyrup · IGP_BottleRedWine · IGP_BottleRoseEssence · IGP_BottleSake · IGP_BottleSimpleSyrup · IGP_BottleSparklingWine · IGP_BottleSpiceEssence · IGP_BottleSweetVermouth · IGP_BottleTequila · IGP_BottleTomatoJuice · IGP_BottleUmeshu · IGP_BottleVodka · IGP_BottleWhiskey · IGP_BottleWhiteRum · IGP_PitcherBarleyTea · IGP_PitcherBlackTea · IGP_PitcherCoconutMilk · IGP_PitcherCoffee · IGP_PitcherCream · IGP_PitcherEggWhite · IGP_PitcherEggYolk · IGP_PitcherGingerJuice · IGP_PitcherGreenTea · IGP_PitcherHotCoffee · IGP_PitcherHotMilk · IGP_PitcherMilk · IGP_PitcherOolongTea · IGP_PitcherWater · IGP_PitcherWholeEgg
+- 「Extras」　IGP_CocktailNamePlate · IGP_DrinkCard × 3 · IGP_RecipeBook · IGP_StabilizedTray
+- 「Garnish」　IGP_FruitTrayCherry · IGP_FruitTrayCucumberSlice · IGP_FruitTrayGrapefruitPeel · IGP_FruitTrayLemonHalfSlice · IGP_FruitTrayLemonPeel · IGP_FruitTrayLemonSlice · IGP_FruitTrayLimeHalfSlice · IGP_FruitTrayLimePeel · IGP_FruitTrayLimeSlice · IGP_FruitTrayMintSprig · IGP_FruitTrayOlive · IGP_FruitTrayOrangeHalfSlice · IGP_FruitTrayOrangePeel · IGP_FruitTrayOrangeSlice · IGP_FruitTrayPinkGrapefruitHalfSlice · IGP_FruitTrayPinkGrapefruitSlice · IGP_FruitTrayStrawberryHalf
+- 「Glasses」　IGP_GlassCocktail · IGP_GlassCoupe · IGP_GlassFlute · IGP_GlassRocks × 3 · IGP_GlassShot × 2 · IGP_GlassTumbler · IGP_GlassWine
+
+■ IGP_SetCafe — カフェ
+
+- 「CocktailTools」　IGP_Chopsticks · IGP_CoupleStraw · IGP_DessertFork · IGP_IceBucketCube · IGP_IceTongs · IGP_PowderShakerCinnamon · IGP_PowderShakerCocoa · IGP_PowderShakerMatcha · IGP_PowderShakerNutmeg · IGP_PowderShakerSalt · IGP_PowderShakerSugar · IGP_StrawCharcoal · IGP_StrawCoralSpiral · IGP_StrawGrapeSpiral · IGP_StrawIvory · IGP_StrawJade · IGP_StrawLightBlue · IGP_StrawMintPinstripe · IGP_StrawPink · IGP_StrawRaspberrySpiral · IGP_StrawSodaSpiral · IGP_StrawWhite · IGP_StrawYellow
+- 「DrinkSupply」　IGP_BlackTeaPot · IGP_BottleAppleJuice · IGP_BottleCoffeeLiqueur · IGP_BottleCranberryJuice · IGP_BottleCreamLiqueur · IGP_BottleHoneySyrup · IGP_BottlePassionFruitSyrup · IGP_BottlePeachLiqueur · IGP_BottlePineappleJuice · IGP_BottleRaspberrySyrup · IGP_BottleRedWine · IGP_BottleSake · IGP_BottleSimpleSyrup · IGP_BottleUmeshu · IGP_BottleWhiskey · IGP_BottleWhiteWine · IGP_KyusuGreenTea · IGP_OolongPot · IGP_PitcherBarleyTea · IGP_PitcherBlackTea · IGP_PitcherCoffee · IGP_PitcherCream · IGP_PitcherGreenTea · IGP_PitcherHotCoffee · IGP_PitcherHotMilk · IGP_PitcherMilk · IGP_PitcherOolongTea · IGP_PitcherOrangeJuice · IGP_PitcherSparklingWater
+- 「Extras」　IGP_DrinkCard × 3 · IGP_PlateCool · IGP_PlateHeat · IGP_StabilizedTray
+- 「Garnish」　IGP_FruitTrayLemonHalfSlice · IGP_FruitTrayMintSprig · IGP_FruitTrayOrangeSlice · IGP_FruitTraySoftServe · IGP_FruitTrayStrawberry · IGP_FruitTrayStrawberryHalf · IGP_FruitTrayVanillaIceCream
+- 「Glasses」　IGP_GlassCup × 3 · IGP_GlassMug × 3 · IGP_GlassParfait × 3 · IGP_GlassTumbler × 3 · IGP_GlassWine × 2 · IGP_GlassYunomi × 2
+- 「_Parts/SurfacePatterns」　IGP_PatternSpray0 · IGP_PatternSpray2 · IGP_PatternSpray4 · IGP_PatternSpray8 · IGP_PatternSpray9
+
+■ IGP_SetParty — パーティー
+
+- 「CocktailTools」　IGP_IceBucketCube · IGP_IceTongs
+- 「Dispensers」　IGP_BeerBarrelTap
+- 「DrinkSupply」　IGP_BottleAppleJuice · IGP_BottleGingerAle · IGP_BottleRedWine × 2 · IGP_BottleSake · IGP_BottleSparklingWine × 2 · IGP_BottleUmeshu · IGP_BottleWhiteWine × 2 · IGP_PitcherBarleyTea · IGP_PitcherOolongTea · IGP_PitcherOrangeJuice · IGP_PitcherSparklingWater
+- 「Extras」　IGP_DrinkCard × 3 · IGP_StabilizedTray
+- 「Garnish」　IGP_FruitTrayCherry · IGP_FruitTrayOrangeSlice · IGP_FruitTrayPineappleSlice · IGP_FruitTrayPinkGrapefruitSlice · IGP_FruitTrayStrawberry · IGP_FruitTrayStrawberryHalf
+- 「Glasses」　IGP_ChampagneTower · IGP_GlassBeerMug × 6 · IGP_GlassTumbler × 6 · IGP_GlassWine × 6
+
+■ IGP_SetIzakaya — 居酒屋
+
+1卓4人分です。
+
+- 「Cans」　IGP_CanCola × 2 · IGP_CanGingerAle × 2 · IGP_CanSparklingWater × 2 · IGP_TrashBoxPlastic
+- 「CocktailTools」　IGP_IceBucketCube · IGP_IceTongs
+- 「Dispensers」　IGP_BeerTap
+- 「DrinkSupply」　IGP_BlackTeaPot · IGP_BottleBeerDry · IGP_BottleBeerIPA · IGP_BottleBeerKuro · IGP_BottleBeerNama · IGP_BottleSake · IGP_BottleUmeshu · IGP_BottleWhiskey · IGP_KyusuGreenTea · IGP_OolongPot · IGP_PitcherBarleyTea · IGP_PitcherGreenTea · IGP_PitcherOolongTea · IGP_PitcherOrangeJuice · IGP_PitcherWater
+- 「Extras」　IGP_DrinkCard × 3 · IGP_StabilizedTray
+- 「Garnish」　IGP_FruitTrayLemonSlice · IGP_LemonPeel
+- 「Glasses」　IGP_GlassBeerMug × 4 · IGP_GlassTumbler × 4 · IGP_GlassYunomi × 2
+
+■ IGP_SetHome — 自宅
+
+マットは入っていません。使うときは単品で追加します。
+
+- 「Cans」　IGP_CanBeerDry · IGP_CanBeerIPA · IGP_CanBeerKuro · IGP_CanBeerNama × 2 · IGP_CanCola × 2 · IGP_CanEnergyDrink · IGP_CanGingerAle · IGP_CanSparklingWater · IGP_TrashBoxWood
+- 「CocktailTools」　IGP_BarSpoon · IGP_Chopsticks · IGP_CoupleStraw · IGP_DessertFork · IGP_IceBucketCube · IGP_IceTongs · IGP_Jigger30_60 · IGP_MeasuringCup · IGP_PowderShakerMatcha · IGP_PowderShakerSalt · IGP_PowderShakerSugar · IGP_Shaker · IGP_StrawCharcoal · IGP_StrawJade · IGP_StrawPink · IGP_StrawWhite
+- 「DrinkSupply」　IGP_BottleAppleJuice · IGP_BottleBeerDry · IGP_BottleBeerIPA · IGP_BottleBeerKuro · IGP_BottleBeerNama · IGP_BottleCidre · IGP_BottleCranberryJuice · IGP_BottleGin · IGP_BottleLemonJuice · IGP_BottleLiqueurBlue · IGP_BottleLiqueurGreen · IGP_BottleLiqueurRed · IGP_BottlePineappleJuice · IGP_BottleRedWine · IGP_BottleSake · IGP_BottleSimpleSyrup · IGP_BottleSparklingWine · IGP_BottleTequila · IGP_BottleUmeshu · IGP_BottleVodka · IGP_BottleWhiskey · IGP_BottleWhiteRum · IGP_BottleWhiteWine · IGP_KyusuGreenTea · IGP_PitcherBarleyTea · IGP_PitcherBlackTea · IGP_PitcherCoffee · IGP_PitcherGreenTea · IGP_PitcherHotCoffee · IGP_PitcherHotMilk · IGP_PitcherMilk · IGP_PitcherOolongTea · IGP_PitcherOrangeJuice · IGP_PitcherSparklingWater · IGP_PitcherWater
+- 「Extras」　IGP_DrinkCard × 3 · IGP_PlateCool · IGP_PlateHeat · IGP_RecipeBook · IGP_StabilizedTray
+- 「Garnish」　IGP_FruitPlate · IGP_LemonPeel
+- 「Glasses」　IGP_GlassBeerMug × 4 · IGP_GlassCup × 4 · IGP_GlassMug × 4 · IGP_GlassRocks × 2 · IGP_GlassTumbler × 4 · IGP_GlassWine × 4 · IGP_GlassYunomi × 2
+
+■ IGP_SetGathering — 集会
+
+壁付けディスペンサー8台の中身と注ぐ量です。
+
+中身＝緑茶・炭酸水・ジンジャーエール・オレンジジュース・コーラ　手に持ったグラスで受ける量＝それぞれグラスの8割まで　グラスを置き、手ぶらでレバーを操作したときの吐出量＝各30 mL
+中身＝ウイスキー　手に持ったグラスで受ける量＝45 mL　グラスを置き、手ぶらでレバーを操作したときの吐出量＝45 mL
+中身＝赤ワイン・白ワイン　手に持ったグラスで受ける量＝各120 mL　グラスを置き、手ぶらでレバーを操作したときの吐出量＝各120 mL
+
+- 「Cans」　IGP_TrashBoxSteel
+- 「CocktailTools」　IGP_IceBucketCube · IGP_IceTongs · IGP_StrawCharcoal · IGP_StrawJade · IGP_StrawPink · IGP_StrawWhite
+- 「Dispensers」　IGP_BeerTap · IGP_LiquorDispenser × 8
+- 「DrinkSupply」　IGP_BottleSake · IGP_BottleUmeshu · IGP_PitcherBarleyTea · IGP_PitcherOolongTea
+- 「Extras」　IGP_DrinkCard × 3 · IGP_StabilizedTray
+- 「Glasses」　IGP_GlassBeerMug × 4 · IGP_GlassTumbler × 10 · IGP_GlassWine × 4
 
 
-【02】 ワールドでの操作ガイド
-
-English ・ 写真から道具を探す ・ プレハブ名から探す
+【03】 ワールドでの操作ガイド
 
 VRの「Grab」はつかむ操作、「Use」は持った道具を使う操作、「Interact」はレバーなどを動かす操作です。
 
 手元の操作表示やレシピ本、カードは、各プレイヤーの VRChat の言語設定に合わせて表示されます。日本語を選ぶと日本語、それ以外では英語です。
 
-道具を持つ・使う・置く ・ 注ぐ・こぼす・飲む ・ サーバーから注ぐ・タワーに注ぐ ・ 分量を量る ・ 層を混ぜる・シェイクする ・ 果肉を濾す・氷や果物を残す ・ 氷を入れる・削る・冷やす ・ 飾る・つぶす・食べる ・ 粉を振る・グラスの縁に粉を付ける ・ 味見する・味を測る ・ 温める・冷やす・火を付ける ・ レシピを調べる・材料を呼ぶ ・ カクテル名を表示する・飲み物をカードに記録する・再現する ・ 投げてキャッチする ・ 片付ける・元の位置に戻す
-
 ■ 道具を持つ・使う・置く
-
-VR · デスクトップ
 
 ■ VR
 
@@ -147,8 +216,6 @@ VR · デスクトップ
 VRChat 公式のキーボード・マウス操作（https://docs.vrchat.com/docs/keyboard-and-mouse）
 
 ■ 注ぐ・こぼす・飲む
-
-VR · デスクトップ
 
 ■ VR
 
@@ -180,11 +247,7 @@ VR · デスクトップ
 
 ビール瓶・ピッチャーは繰り返し注げます。缶はどの種類も、飲んだ分・注いだ分だけ残量が減ります。
 
-道具の仕様　グラス · ビール・ワイン · 缶の仕様 · ストロー
-
-■ サーバーから注ぐ・タワーに注ぐ
-
-VR · デスクトップ
+■ ビアタップ・ディスペンサー・シャンパンタワーで注ぐ
 
 ■ VR
 
@@ -202,11 +265,7 @@ VR · デスクトップ
 グラスの位置＝ビアタップと手に持ったグラス　操作方法＝グラスを持って注ぎ口を狙い、左クリック　注がれる量・液の流れ＝標準設定では器の8割まで注ぐ。
 グラスの位置＝シャンパンタワー最上段の杯　操作方法＝瓶で杯の口を狙い、左クリック長押し　注がれる量・液の流れ＝頂上の杯が満ちると、あふれた液が下の段へ流れる。
 
-道具の仕様　ビアタップ・炭酸水タップ · 壁付けディスペンサー · シャンパンタワー
-
 ■ 分量を量る
-
-VR · デスクトップ
 
 ■ VR
 
@@ -220,11 +279,7 @@ VR · デスクトップ
 ジガーの状態＝机に立てたジガーと瓶　操作方法＝ジガーの口を狙い、左クリック長押し。目盛りで離す　計量・注ぎ分けの結果＝必要な量がジガーに残る。透明な液は内壁の濡れた境目で読む。
 ジガーの状態＝量り終えたジガーとグラス・シェーカー　操作方法＝ジガーを持ち、受ける器の口を狙って「注ぐ」で左クリック長押し　計量・注ぎ分けの結果＝量った液が受ける器へ移る。
 
-道具の仕様　ジガー
-
 ■ 層を混ぜる・シェイクする
-
-VR · デスクトップ
 
 ■ VR
 
@@ -247,11 +302,7 @@ VR · デスクトップ
 道具・条件＝本体を手動で回す　操作方法＝マウス中央ボタンを押しながら動かす　器と中身の変化＝手動回転中は自動の注ぎ・シェイクが止まる。
 道具・条件＝密閉した3ピースシェーカーに材料を足す　操作方法＝本体を持って E でキャップを開け、本体を置く。ストレーナーを左クリックで持ち、ボタンを離してからもう一度左クリックして離す　器と中身の変化＝本体の広い口が開き、液や氷を追加できる。
 
-道具の仕様　2ピースシェーカー · 3ピースシェーカー · バースプーン
-
 ■ 果肉を濾す・氷や果物を残す
-
-VR · デスクトップ
 
 ■ VR
 
@@ -265,11 +316,7 @@ VR · デスクトップ
 道具の位置＝茶こしと「受ける側」のグラス　操作方法＝茶こしで開いたグラスの口を狙い、取り付け表示で左クリック　操作結果＝網を通った液の果肉が減る。
 道具の位置＝グラスに載せた茶こし・カクテルストレーナー　操作方法＝道具の柄を狙い、左クリックで持つ　操作結果＝道具がグラスから外れ、別の器へ移せる。
 
-道具の仕様　カクテルストレーナー · 茶こし
-
 ■ 氷を入れる・削る・冷やす
-
-VR · デスクトップ
 
 ■ VR
 
@@ -277,7 +324,7 @@ VR · デスクトップ
 氷と道具＝氷をつかんだトングとグラス　操作方法＝先端を器の中に入れ、もう一度 Use　氷と飲み物の変化＝氷が器に入る。
 氷と道具＝手に持った氷　操作方法＝器の中で手放す　氷と飲み物の変化＝トングを使わずに氷を入れられる。
 氷と道具＝アイスピックと氷　操作方法＝爪で突く、または先端を当てて Use　氷と飲み物の変化＝突くたびに氷が少しずつ小さくなる。
-氷と道具＝氷や果物の浮いたグラスと空いた器　操作方法＝こし器を外し、受ける器の口に向けてグラスを傾ける　氷と飲み物の変化＝両方の口を通る氷や果物が液と一緒に移る。
+氷と道具＝氷や果物の浮いたグラスと空いた器　操作方法＝茶こしやストレーナーを外し、受ける器の口に向けてグラスを傾ける　氷と飲み物の変化＝両方の口を通る氷や果物が液と一緒に移る。
 
 ■ デスクトップ
 
@@ -285,13 +332,9 @@ VR · デスクトップ
 氷と道具＝氷をつかんだトングとグラス　操作方法＝グラスの口を狙い「氷を入れる」で左クリック　氷と飲み物の変化＝氷が器に入る。
 氷と道具＝手に持った氷　操作方法＝置き先の目印を器内に合わせ、左クリック　氷と飲み物の変化＝トングを使わずに氷を入れられる。
 氷と道具＝アイスピックと氷　操作方法＝氷にひし形を合わせて左クリック　氷と飲み物の変化＝突くたびに氷が少しずつ小さくなる。
-氷と道具＝氷や果物の浮いたグラスと空いた器　操作方法＝こし器を外し、受ける器を狙って「Q 長押しで注ぐ」で Q を長押し　氷と飲み物の変化＝両方の口を通る氷や果物が液と一緒に移る。
-
-道具の仕様　丸氷のバケツ · 角氷・クラッシュアイス・空のバケツ · アイストング · アイスピック
+氷と道具＝氷や果物の浮いたグラスと空いた器　操作方法＝茶こしやストレーナーを外し、受ける器を狙って「Q 長押しで注ぐ」で Q を長押し　氷と飲み物の変化＝両方の口を通る氷や果物が液と一緒に移る。
 
 ■ 飾る・つぶす・食べる
-
-VR · デスクトップ
 
 ■ VR
 
@@ -311,11 +354,7 @@ VR · デスクトップ
 素材・条件＝手で持った食用の果物　操作方法＝置き先の目印がない所で左クリック長押し　素材の位置・味の変化＝食べた素材の味が口に残る。素材は設定時間後に戻る。
 素材・条件＝ほかの人が手に持つ果物、またはその人が持つグラスの縁の果物　操作方法＝アバターの口を果物に近づける　素材の位置・味の変化＝果物を受け取る操作をせずに食べられ、口に味が残る。
 
-道具の仕様　果物とミント · ピンセット · ペストル · 果物のトレー
-
 ■ 粉を振る・グラスの縁に粉を付ける
-
-VR · デスクトップ
 
 ■ VR
 
@@ -331,11 +370,7 @@ VR · デスクトップ
 道具・条件＝粉が付いたグラスの縁　操作方法＝グラスを持ち「飲む」で左クリック　見た目と味の変化＝口に触れた位置の粉が減り、塩なら塩味、砂糖なら甘味が口に残る。
 道具・条件＝模様スプレーがあるワールド　操作方法＝対応する器の表面から40 cm以内でノズルを向け、左クリック　見た目と味の変化＝霧と音が出て、器の表面に設定された模様が付く。
 
-道具の仕様　粉の振り出し容器 · 粉を入れたシャーレ · スプレーごとの柄と味
-
 ■ 味見する・味を測る
-
-VR · デスクトップ
 
 ■ VR
 
@@ -353,11 +388,7 @@ VR · デスクトップ
 測る場所・条件＝センサーが LIVE のとき　操作方法＝左クリック　味見・測定の結果＝HOLD で表示を固定する。もう一度押すと LIVE に戻る。
 測る場所・条件＝容器に入った粉　操作方法＝持ったセンサーの先を粉に向ける　味見・測定の結果＝表示が「粉」に切り替わり、風味を確認できる。
 
-道具の仕様　バースプーン · 味センサー
-
 ■ 温める・冷やす・火を付ける
-
-VR · デスクトップ
 
 ■ VR
 
@@ -376,11 +407,7 @@ VR · デスクトップ
 器と道具＝燃えている飲み物と閉められるふた　操作方法＝開閉表示で E　温度と炎の変化＝飲み物の火が消える。
 器と道具＝中身を温めたいグラス・閉じたビール缶　操作方法＝バーナーを持って左クリックを長押しし、炎を容器の側面に当てる　温度と炎の変化＝中身の温度が上がる。
 
-道具の仕様　温冷プレート · バーナー
-
 ■ レシピを調べる・材料を呼ぶ
-
-VR · デスクトップ
 
 ■ VR
 
@@ -397,11 +424,7 @@ VR · デスクトップ
 道具・条件＝選んだレシピの「材料を呼ぶ」　操作方法＝置いた本のボタンを左クリック　操作結果＝空いている実物の材料と道具が近くのマットに届く。
 道具・条件＝移動が許可されたマットの端の取っ手　操作方法＝取っ手を左クリックして運ぶ　操作結果＝対応する器や小物がマットに載ったまま移動する。標準のマットは固定。
 
-道具の仕様　レシピ本 · バーマット
-
 ■ カクテル名を表示する・飲み物をカードに記録する・再現する
-
-VR · デスクトップ
 
 ■ VR
 
@@ -429,11 +452,7 @@ VR · デスクトップ
 道具・条件＝パスワード画面の入力欄　操作方法＝Ctrl+C でコピー、Ctrl+V で貼り付け。読み込み時は「カードに入れる」を左クリック　操作結果＝有効な文字列を白紙カードに読み込むと、その飲み物を作成・再現できる。
 道具・条件＝専用の送信機能を持つ自分のアバターと白紙カード　操作方法＝アバターメニューでドリンクを選び、手に持ったカードと送信部を接触させる　操作結果＝受信表示の後、選んだ飲み物が書き込まれる。読取専用カードと記録済みカードには上書きできない。
 
-道具の仕様　ドリンクカード · 記入済みカード · カクテルの名前札
-
 ■ 投げてキャッチする
-
-VR · デスクトップ
 
 ■ VR
 
@@ -446,11 +465,7 @@ VR · デスクトップ
 対象・条件＝持っている Pickup を投げる　操作方法＝VRChat 標準の右クリック＋F長押し　道具の動き＝持っている道具を投げられる。
 対象・条件＝手の届く範囲に来た道具　操作方法＝道具を狙って左クリック　道具の動き＝道具を手に取る。
 
-道具の仕様　蒸留酒 · 2ピースシェーカー
-
 ■ 片付ける・元の位置に戻す
-
-VR · デスクトップ
 
 ■ VR
 
@@ -461,7 +476,7 @@ VR · デスクトップ
 対象・条件＝返却予告中の道具　操作方法＝Grab　回収・返却時の動作＝予告が中断し、道具を使い続けられる。
 対象・条件＝逆さ返却に対応する器　操作方法＝初期位置から移し、逆さにして手放す　回収・返却時の動作＝返却予告が始まる。
 対象・条件＝IGP_ALLInOne のタワー用・全体用返却ボタン　操作方法＝ボタンを Interact　回収・返却時の動作＝ボタンの対象範囲で返却予告が始まる。
-対象・条件＝配布タワーの頂上のグラス　操作方法＝持ち上げてから、机やほかの面に載せず、逆さにして空中で手放す　回収・返却時の動作＝タワーの返却可能なグラスに予告が出て、元の段に戻る。
+対象・条件＝シャンパンタワーの頂上のグラス　操作方法＝持ち上げてから、机やほかの面に載せず、逆さにして空中で手放す　回収・返却時の動作＝タワーの返却可能なグラスに予告が出て、元の段に戻る。
 対象・条件＝ゴミ箱へ飛んでいる缶　操作方法＝投入口に着く前に、軌道上で Grab　回収・返却時の動作＝回収を中断し、開封状態と残量を保った缶を受け取る。
 
 ■ デスクトップ
@@ -475,24 +490,16 @@ VR · デスクトップ
 対象・条件＝IGP_ALLInOne のタワー用・全体用返却ボタン　操作方法＝ボタンを左クリック　回収・返却時の動作＝ボタンの対象範囲で返却予告が始まる。
 対象・条件＝ゴミ箱へ飛んでいる缶　操作方法＝手の届く位置に来た缶を狙い、投入口に着く前に左クリック　回収・返却時の動作＝回収を中断して受け取る。
 
-道具の仕様　ゴミ箱 · バーマット · 注ぐと減る缶
 
-
-【03】 How to use the drinks and tools
+【04】 How to use the drinks and tools
 
 ---
 template: howto-en.html
 ---
 
-Installation and updates · 日本語 · Photo index (Japanese) · Prefab reference (Japanese)
-
 In-world text follows your VRChat language setting. It uses Japanese when Japanese is selected and English for other languages.
 
-Pick up, use and put down a tool · Pour, spill and sip ・ Use a tap, dispenser or champagne tower ・ Measure a pour ・ Stir layers or shake ・ Strain pulp and retain ice or fruit ・ Add, shave and melt ice ・ Garnish, muddle and eat ・ Sprinkle powder or coat a rim ・ Taste a sample or inspect a flavour ・ Warm, cool or ignite a drink ・ Look up recipes and bring ingredients ・ Identify, record or reproduce a drink ・ Toss and catch ・ Clear the mat, use a bin or return an item
-
 ■ Pick up, use and put down a tool
-
-VR · Desktop
 
 ■ VR
 
@@ -513,8 +520,6 @@ Target or condition＝A shaker body, powder or essence shaker, spoon, tongs, ice
 VRChat keyboard and mouse controls（https://docs.vrchat.com/docs/keyboard-and-mouse）
 
 ■ Pour, spill and sip
-
-VR · Desktop
 
 ■ VR
 
@@ -549,8 +554,6 @@ Prefab reference　Glasses · Beer and wine · Cans · Straws
 
 ■ Use a tap, dispenser or champagne tower
 
-VR · Desktop
-
 ■ VR
 
 Target or condition＝A wall dispenser and a held glass　Button or motion＝Move the opening directly below the spout　Result＝Depending on its mode, the dispenser pours a fixed measure or fills the glass, then stops automatically.
@@ -573,8 +576,6 @@ Prefab reference　Beer and soda taps · Wall-mounted dispenser · Champagne tow
 
 For a recipe calling for whole egg, use five parts egg white to three parts yolk by volume.
 
-VR · Desktop
-
 ■ VR
 
 Target or condition＝The two ends of a jigger　Button or motion＝Turn the desired end upwards and set it down　Result＝The upper cup is ready to measure.
@@ -592,8 +593,6 @@ The two models pair 30 mL with 45 or 60 mL. Intermediate marks are 10 and 20 on 
 Prefab reference　Measuring jiggers
 
 ■ Stir layers or shake
-
-VR · Desktop
 
 ■ VR
 
@@ -620,8 +619,6 @@ Prefab reference　Two-piece shaker · Three-piece shaker · Bar spoon
 
 ■ Strain pulp and retain ice or fruit
 
-VR · Desktop
-
 ■ VR
 
 Target or condition＝Cocktail strainer and 「pouring vessel」　Button or motion＝Seat the perforated plate in the opening and release　Result＝When you pour, ice and fruit stay behind and pulp is filtered out.
@@ -637,8 +634,6 @@ Target or condition＝A tea or cocktail strainer seated on a vessel　Button or 
 Prefab reference　Cocktail strainer · Tea strainer
 
 ■ Add, shave and melt ice
-
-VR · Desktop
 
 ■ VR
 
@@ -662,8 +657,6 @@ Prefab reference　Round ice · Ice buckets · Ice tongs · Ice pick
 
 ■ Garnish, muddle and eat
 
-VR · Desktop
-
 ■ VR
 
 Target or condition＝Fruit or mint and garnish tweezers　Button or motion＝Touch the garnish with the tips and press Use　Result＝Grips the garnish.
@@ -686,10 +679,6 @@ Prefab reference　Fruit and mint · Garnish tweezers · Muddler · Garnish tray
 
 ■ Sprinkle powder or coat a rim
 
-VR · Desktop
-
-Spray patterns and flavours (Japanese reference)
-
 ■ VR
 
 Target or condition＝A salt, sugar, cocoa, cinnamon or nutmeg shaker　Button or motion＝Point the holes down and shake over the receiving vessel　Result＝Adds powder to the vessel.
@@ -709,8 +698,6 @@ Prefab reference　Powder shakers · Rimming dishes
 ■ Taste a sample or inspect a flavour
 
 In LIVE mode, a gold dot shows you where the probe hits the drink or rim.
-
-VR · Desktop
 
 ■ VR
 
@@ -732,8 +719,6 @@ Prefab reference　Bar spoon · Taste sensor
 
 ■ Warm, cool or ignite a drink
 
-VR · Desktop
-
 ■ VR
 
 Target or condition＝A compatible filled vessel and a temperature plate　Button or motion＝Release the vessel on the plate　Result＝The drink warms or cools.
@@ -754,8 +739,6 @@ Target or condition＝A filled glass or a closed beer can　Button or motion＝H
 Prefab reference　Heating and cooling plates · Burner
 
 ■ Look up recipes and bring ingredients
-
-VR · Desktop
 
 ■ VR
 
@@ -779,8 +762,6 @@ If the mat is out of reach, the ingredients are placed on the tabletop in front 
 Prefab reference　Recipe book · Bar mat
 
 ■ Identify, record or reproduce a drink
-
-VR · Desktop
 
 ■ VR
 
@@ -810,8 +791,6 @@ Prefab reference　Drink card · Authored cards · Cocktail nameplate
 
 ■ Toss and catch
 
-VR · Desktop
-
 ■ VR
 
 Target or condition＝A flair-enabled vessel, such as a glass, bottle, can or shaker　Button or motion＝Release with a quick wrist spin for a low flip, or toss upwards more strongly for a cross throw　Result＝A low spin stays near the releasing hand. A high toss arcs to the other side of your body so you can catch it with the other hand.
@@ -826,8 +805,6 @@ Target or condition＝A pickup within reach　Button or motion＝Aim at the pick
 Prefab reference　Spirits · Two-piece shaker
 
 ■ Clear the mat, use a bin or return an item
-
-VR · Desktop
 
 ■ VR
 
@@ -855,11 +832,9 @@ Target or condition＝A can in flight towards a bin　Button or motion＝Aim at 
 Prefab reference　Return bins · Bar mat · Finite cans
 
 
-【04】 プレハブ仕様
+【05】 プレハブ仕様
 
-以下のプレハブ名は、Unity の Project ウィンドウにある Assets/IriseGourmetPrefabs/Prefab/ からの相対パスです。拡張子は .prefab です。IGP_ALLInOne とセット(IGP_Set…)だけは一つ上の Assets/IriseGourmetPrefabs/ にあります。初めて設置する方は標準の設置手順を参照してください。
-
-机 ・ レシピ本 ・ バーマット ・ 缶 ・ ゴミ箱 ・ リスポーン ・ 器の容量 ・ ディスペンサー ・ 粉皿 ・ 模様スプレー ・ 風味成分
+以下のプレハブ名は、Unity の Project ウィンドウにある Assets/IriseGourmetPrefabs/Prefab/ からの相対パスです。拡張子は .prefab です。IGP_ALLInOne とセット(IGP_Set…)だけは一つ上の Assets/IriseGourmetPrefabs/ にあります。
 
 ■ 作業台と片付け
 
@@ -867,7 +842,7 @@ Prefab reference　Return bins · Bar mat · Finite cans
 
 机の見た目を作るメッシュとは別に、缶やグラスの底を支える当たり判定が必要です。まず Hierarchy で机を選び、「Irise > ワールド配置 > テーブルコライダー自動設定」を開きます。配膳面の高さを選んで設定し、シーンを保存します。
 
-手動で置くときは、天板と一緒に動く子にし、上面の高さと外周を合わせます。四角い机なら「Box Collider」の「Is Trigger」をオフにした接地面も使えます。器の接地判定は Default または PickupNoEnvironment レイヤーが対象です。
+手動で置くときは、天板と一緒に動く子にし、上面の高さと外周を合わせます。四角い机なら「Box Collider」の「Is Trigger」をオフにした接地面も使えます。レイヤーは PickupNoEnvironment（14）にします。
 
 ■ レシピ本
 
@@ -879,8 +854,6 @@ Play 開始時またはビルド時に、シーンの材料で作れるレシピ
 
 「材料を呼ぶ」を押すと、棚の材料がマットに並びます。シェイクするレシピではシェーカーとジガー、ステアや層を重ねるレシピではバースプーンも呼び出せます。
 
-ワールドでの操作
-
 ■ バーマット
 
 「CocktailTools/」　IGP_BarMat
@@ -891,8 +864,6 @@ Play 開始時またはビルド時に、シーンの材料で作れるレシピ
 
 マットは標準で固定です。IGP_SetBar と IGP_ALLInOne には、固定のマットと持って運べるマットが1枚ずつ入っています。「BarMatGrip > プレイヤーが移動できる」をオンにすると、端の取っ手が有効になります。取っ手で持ち上げると、載っていた対応の器・飾りも一緒に運べます。
 
-ワールドでの操作
-
 ■ ゴミ箱
 
 「Cans/」　IGP_TrashBoxPlastic · IGP_TrashBoxSteel · IGP_TrashBoxWood
@@ -902,8 +873,6 @@ Play 開始時またはビルド時に、シーンの材料で作れるレシピ
 缶を投入口で放すか投げ入れると回収され、最初に配置した棚へ未開封の状態で戻ります。書き込み用カードは白紙、作者が用意したカードは設定済みの内容に戻ります。
 
 自動返却で箱を経由する設定の品は最寄りの箱へ向かい、箱がない場合は直接戻ります。待ち時間はリスポーンの設定で変えられます。
-
-ワールドでの操作
 
 ■ 缶の開封・残量・回収
 
@@ -919,8 +888,6 @@ Play 開始時またはビルド時に、シーンの材料で作れるレシピ
 中身とプレハブ名＝エナジードリンク IGP_CanEnergyDrink　初期温度＝8 °C　アルコール度数＝0%　風味・成分の特徴＝パイナップル、さくらんぼ、カフェイン、炭酸
 中身とプレハブ名＝ジンジャーエール IGP_CanGingerAle　初期温度＝8 °C　アルコール度数＝0%　風味・成分の特徴＝しょうが、炭酸
 中身とプレハブ名＝炭酸水 IGP_CanSparklingWater　初期温度＝10 °C　アルコール度数＝0%　風味・成分の特徴＝炭酸
-
-ワールドでの操作
 
 ■ リスポーンの設定と予告
 
@@ -955,8 +922,6 @@ DrinkSupply/TeaSet/Yunomi は湯呑の元の型です。湯呑を置くときは
 
 表のどの器にも、縁に粉を付けたり、液面に模様を付けたり、カードに記録した飲み物を再現したりできます。
 
-注ぐ・飲む操作 ・ 粉を付ける操作 ・ フレアの操作
-
 ■ シャンパンタワー
 
 「Glasses/」　IGP_ChampagneTower
@@ -964,8 +929,6 @@ DrinkSupply/TeaSet/Yunomi は湯呑の元の型です。湯呑を置くときは
 五段のタワーです。水平な台に底を合わせ、最上段より上に瓶の口を運べる高さを確保します。
 
 別の大きさで組むときは「Irise > ワールド配置 > シャンパンタワー」で元のグラスを選び、段数を1〜10段から選びます。横幅と段の高さはグラスから自動測定でき、それぞれ個別に手入力もできます。シーン上のグラスをコピー元にすると、そのグラスが頂上に残ります。
-
-ワールドでの操作
 
 ■ 瓶とピッチャー
 
@@ -986,8 +949,6 @@ DrinkSupply/TeaSet/Yunomi は湯呑の元の型です。湯呑を置くときは
 中身とプレハブ名＝梅酒 IGP_BottleUmeshu　初期温度＝20 °C　アルコール度数＝14%　風味・成分の特徴＝アーモンド
 中身とプレハブ名＝日本酒 IGP_BottleSake　初期温度＝15 °C　アルコール度数＝15%　風味・成分の特徴＝米
 
-ワールドでの操作
-
 ■ 蒸留酒
 
 フォルダーは DrinkSupply/SpiritBottle/ です。
@@ -1002,8 +963,6 @@ DrinkSupply/TeaSet/Yunomi は湯呑の元の型です。湯呑を置くときは
 中身とプレハブ名＝ウォッカ IGP_BottleVodka　初期温度＝20 °C　アルコール度数＝40%　風味・成分の特徴＝アルコール。基本味には苦味と甘味を含む
 中身とプレハブ名＝ウイスキー IGP_BottleWhiskey　初期温度＝20 °C　アルコール度数＝40%　風味・成分の特徴＝樽
 中身とプレハブ名＝ホワイトラム IGP_BottleWhiteRum　初期温度＝20 °C　アルコール度数＝40%　風味・成分の特徴＝サトウキビ
-
-ワールドでの操作
 
 ■ リキュール
 
@@ -1024,16 +983,12 @@ DrinkSupply/TeaSet/Yunomi は湯呑の元の型です。湯呑を置くときは
 中身とプレハブ名＝オレンジリキュール IGP_BottleOrangeLiqueur　初期温度＝20 °C　アルコール度数＝40%　風味・成分の特徴＝オレンジ
 中身とプレハブ名＝ピーチリキュール IGP_BottlePeachLiqueur　初期温度＝20 °C　アルコール度数＝18%　風味・成分の特徴＝桃
 
-ワールドでの操作
-
 ■ ベルモット
 
 フォルダーは DrinkSupply/LiqueurBottle/ です。
 
 中身とプレハブ名＝ドライベルモット IGP_BottleDryVermouth　初期温度＝5 °C　アルコール度数＝18%　風味・成分の特徴＝ニガヨモギ
 中身とプレハブ名＝スイートベルモット IGP_BottleSweetVermouth　初期温度＝5 °C　アルコール度数＝16%　風味・成分の特徴＝ニガヨモギ
-
-ワールドでの操作
 
 ■ 割り材・果汁
 
@@ -1046,8 +1001,6 @@ DrinkSupply/TeaSet/Yunomi は湯呑の元の型です。湯呑を置くときは
 中身とプレハブ名＝ライム果汁 IGP_BottleLimeJuice　初期温度＝5 °C　アルコール度数＝0%　風味・成分の特徴＝ライム
 中身とプレハブ名＝パイナップルジュース IGP_BottlePineappleJuice　初期温度＝5 °C　アルコール度数＝0%　風味・成分の特徴＝パイナップル
 中身とプレハブ名＝トマトジュース IGP_BottleTomatoJuice　初期温度＝10 °C　アルコール度数＝0%　風味・成分の特徴＝トマト
-
-ワールドでの操作
 
 ■ ビターズ・シロップ
 
@@ -1062,8 +1015,6 @@ DrinkSupply/TeaSet/Yunomi は湯呑の元の型です。湯呑を置くときは
 中身とプレハブ名＝ラズベリーシロップ IGP_BottleRaspberrySyrup　初期温度＝20 °C　アルコール度数＝0%　風味・成分の特徴＝ミックスベリー
 中身とプレハブ名＝シュガーシロップ IGP_BottleSimpleSyrup　初期温度＝20 °C　アルコール度数＝0%　風味・成分の特徴＝砂糖の甘味
 
-ワールドでの操作
-
 ■ 風味を加える瓶
 
 フォルダーは DrinkSupply/EssenceBottle/ です。
@@ -1076,8 +1027,6 @@ DrinkSupply/TeaSet/Yunomi は湯呑の元の型です。湯呑を置くときは
 中身とプレハブ名＝スパイスのエッセンス IGP_BottleSpiceEssence　初期温度＝20 °C　アルコール度数＝0%　風味・成分の特徴＝スパイス
 中身とプレハブ名＝ラブポーション IGP_BottleLovePotion　初期温度＝20 °C　アルコール度数＝0%　風味・成分の特徴＝ラブ
 
-ワールドでの操作
-
 ■ ワインの瓶モデル
 
 フォルダーは _Parts/GeneratedBottles/ です。
@@ -1087,15 +1036,11 @@ DrinkSupply/TeaSet/Yunomi は湯呑の元の型です。湯呑を置くときは
 中身とプレハブ名＝白ワイン IGP_WhiteWineBottle　初期温度＝10 °C　アルコール度数＝12.5%　風味・成分の特徴＝ブドウ、りんご
 中身とプレハブ名＝赤ワイン IGP_WineBottle　初期温度＝17 °C　アルコール度数＝12.5%　風味・成分の特徴＝ブドウ、ミックスベリー、樽
 
-ワールドでの操作
-
 ■ エッセンス・果汁の瓶モデル
 
 「_Parts/GeneratedBottles/」　IGP_EssenceBottle · IGP_FruitsJuiceBottle
 
 外観を作るためのモデルです。成分や操作を含む供給瓶をシーンに置くには、材料名の付いた完成品（例：BottleLemonJuice、BottleRoseEssence）を選びます。
-
-ワールドでの操作
 
 ■ ピッチャー
 
@@ -1122,8 +1067,6 @@ DrinkSupply/TeaSet/Yunomi は湯呑の元の型です。湯呑を置くときは
 中身とプレハブ名＝水 IGP_PitcherWater　初期温度＝0 °C　アルコール度数＝0%　風味・成分の特徴＝風味なし
 中身とプレハブ名＝全卵 IGP_PitcherWholeEgg　初期温度＝8 °C　アルコール度数＝0%　風味・成分の特徴＝卵
 
-ワールドでの操作
-
 ■ 急須とティーポット
 
 フォルダーは DrinkSupply/TeaSet/ と DrinkSupply/TeaSet/TeaPots/ です。
@@ -1134,8 +1077,6 @@ DrinkSupply/TeaSet/Yunomi は湯呑の元の型です。湯呑を置くときは
 
 DrinkSupply/TeaSet/Kyusu は急須の元の型で、中身は入っていません。
 
-ワールドでの操作
-
 ■ ディスペンサー
 
 ■ ビアタップ
@@ -1143,8 +1084,6 @@ DrinkSupply/TeaSet/Kyusu は急須の元の型で、中身は入っていませ�
 「Dispensers/」　IGP_BeerTap · IGP_BeerBarrelTap · IGP_TapSparklingWater
 
 卓上のサーバーと樽型のサーバーはどちらも、単品の初期設定では生ビールを出します。IGP_TapSparklingWater は炭酸水を出す卓上のサーバーです。注ぎ口の下にグラスが入る高さで固定します。IGP_SetBar の卓上タップは炭酸水、IGP_SetParty の樽付きタップと IGP_SetIzakaya・IGP_SetGathering の卓上タップは生ビールです。
-
-ワールドでの操作
 
 ■ 壁付けディスペンサー
 
@@ -1156,8 +1095,6 @@ DrinkSupply/TeaSet/Kyusu は急須の元の型で、中身は入っていませ�
 
 配置ツールでは壁付けと天井吊りを選び、各台の中身、吐出量、列の順を設定できます。シーンビューで単独の装置は設置面をクリックし、複数の装置は列の両端をドラッグします。天井吊りでは床から注ぎ口までの高さも指定できます。配置済みの装置を選ぶと、中身・吐出量の変更、左右の入れ替え、列への追加ができます。
 
-ワールドでの操作
-
 ■ 氷とガーニッシュ
 
 ■ 丸氷のバケツ
@@ -1166,15 +1103,11 @@ DrinkSupply/TeaSet/Kyusu は急須の元の型で、中身は入っていませ�
 
 丸氷の直径は5.8 cmで、バケツには丸氷が13個入っています。氷がグラスの口を通らないときは口の広い器を選ぶか、アイスピックで削って小さくできます。
 
-ワールドでの操作
-
 ■ 角氷・クラッシュアイス・空のバケツ
 
 「CocktailTools/Ice/」　IGP_IceBucketCube · IGP_IceBucketCrushed · IGP_IceBucketEmpty
 
 角氷のバケツには氷が13個、クラッシュアイスのバケツにはトングで取れる氷が16すくい分入っています。クラッシュアイスは口の狭いグラスにも入れられます。空のバケツは、別のバケツから移した氷をまとめるのに使えます。
-
-ワールドでの操作
 
 ■ アイストング
 
@@ -1182,23 +1115,17 @@ DrinkSupply/TeaSet/Kyusu は急須の元の型で、中身は入っていませ�
 
 丸氷、角氷、クラッシュアイスをバケツからグラスへ移せます。
 
-ワールドでの操作
-
 ■ アイスピック
 
 「CocktailTools/Ice/」　IGP_IcePick
 
 氷の直径を少しずつ削る道具です。削れる下限は元の体積の10%です。氷がリスポーンすると、配置時の大きさに戻ります。
 
-ワールドでの操作
-
 ■ 果物のトレー
 
 「Garnish/Trays/」　IGP_FruitTrayCherry · IGP_FruitTrayLemonHalfSlice · IGP_FruitTrayLemonSlice · IGP_FruitTrayLimeHalfSlice · IGP_FruitTrayLimeSlice · IGP_FruitTrayMintSprig · IGP_FruitTrayOrangeHalfSlice · IGP_FruitTrayOrangeSlice · IGP_FruitTrayPineappleSlice · IGP_FruitTrayPinkGrapefruitHalfSlice · IGP_FruitTrayPinkGrapefruitSlice · IGP_FruitTrayStrawberry · IGP_FruitTrayStrawberryHalf · IGP_FruitTrayCucumberSlice · IGP_FruitTrayGrapefruitPeel · IGP_FruitTrayLemonPeel · IGP_FruitTrayLimePeel · IGP_FruitTrayOlive · IGP_FruitTrayOrangePeel · IGP_FruitTraySoftServe · IGP_FruitTrayVanillaIceCream
 
 単体で置くと空のトレーです。作成ツールでトレーに並べる果物の初期個数は10個で、1〜200個の範囲で選べます。最初から果物を並べておくには「Irise > ワールド配置 > 果物のバット」で果物の種類・個数・大きさ・並べ方を選び、「バットを作って配置」を押します。並べ方は果物の山、リング、らせんなどから選べます。
-
-ワールドでの操作
 
 ■ 果物とミント
 
@@ -1216,15 +1143,11 @@ Slice は輪切り、HalfSlice は半月形、StrawberryHalf は半分のいち�
 
 配置ツールで素材のサイズを変えると、体積に合わせて得られる量も変わります。
 
-ワールドでの操作
-
 ■ ソフトクリームとアイス
 
 「Garnish/」　IGP_SoftServe · IGP_VanillaIceCream
 
 ソフトクリームとバニラアイスは手に取れる食用の飾りです。グラスに載せると液面に浮き、皿にも飾れます。
-
-ワールドでの操作
 
 ■ フルーツ盛り合わせの皿
 
@@ -1246,15 +1169,11 @@ IGP_FruitPlate は、いちご・オレンジ・パイナップルを盛った�
 
 上下が独立した計量カップです。標準の Jigger30_60 は30 mL側と60 mL側、Jigger30_45 は30 mL側と45 mL側を備えます。内側の目盛りは、30 mL側が10・20 mL、45 mL側が15・30 mL、60 mL側が15・30・45 mLです。
 
-ワールドでの操作
-
 ■ 計量カップ
 
 「CocktailTools/」　IGP_MeasuringCup
 
 50・100・150・200 mL の数字を付けた目盛りがあるカップです。レシピ本の「材料を呼ぶ」でも呼び出されます。
-
-ワールドでの操作
 
 ■ 2ピースシェーカー
 
@@ -1262,15 +1181,11 @@ IGP_FruitPlate は、いちご・オレンジ・パイナップルを盛った�
 
 本体と小さいふたを対にしたプレハブです。
 
-ワールドでの操作
-
 ■ 2ピースの本体とふた
 
 「CocktailTools/」　IGP_ShakerTin · IGP_ShakerLid
 
 ShakerTin は容量728 mLの本体、ShakerLid は容量424 mLの小さい器です。両方とも初期状態は空で、開いた器として液を受けられます。本体とふたを接合して振る動作を使う標準配置には、部品の組み合わせが設定された「CocktailTools/IGP_Shaker」を選びます。
-
-ワールドでの操作
 
 ■ 3ピースシェーカー
 
@@ -1278,23 +1193,17 @@ ShakerTin は容量728 mLの本体、ShakerLid は容量424 mLの小さい器で
 
 本体、穴あきのストレーナー、キャップの組です。初めは組み上がっており、飲み物は容量500 mLの本体に入ります。
 
-ワールドでの操作
-
 ■ 3ピースの本体
 
 「_Parts/ShakerCobbler/」　IGP_Body
 
 容量500 mL、初期状態は空の本体です。組としてのふたの接合・ストレーナー越しの注ぎ・密閉中のシェイクは、3部品とその接合が設定された「ShakerCobbler」で使えます。
 
-ワールドでの操作
-
 ■ バースプーン
 
 「CocktailTools/」　IGP_BarSpoon
 
 液に入れてグラスの内壁に沿って回すと、層が混ざります。液面をすくって味見もでき、味見では器の液量は減りません。
-
-ワールドでの操作
 
 ■ カクテルストレーナー
 
@@ -1304,15 +1213,11 @@ ShakerTin は容量728 mLの本体、ShakerLid は容量424 mLの小さい器で
 
 穴あき板は受ける側のグラスにも載せられます。
 
-ワールドでの操作
-
 ■ 茶こし
 
 「CocktailTools/」　IGP_TeaStrainer
 
 「受ける側」のグラスの開口部に網を載せるか、その少し上に持って注ぎます。果肉の入った果汁が網を通ると、受けた液の果肉とそれに由来するとろみが減ります。茶こしを注ぐ側の口に載せても濾せます。
-
-ワールドでの操作
 
 ■ ペストル
 
@@ -1320,15 +1225,11 @@ ShakerTin は容量728 mLの本体、ShakerLid は容量424 mLの小さい器で
 
 適した果物やミントを先に開いた器の中に入れます。ペストルの平らな先端で器の底や内壁に押し付けると、押された素材が果汁またはミント液に変わり、器に加わります。
 
-ワールドでの操作
-
 ■ ピンセット
 
 「CocktailTools/」　IGP_CocktailTweezers · IGP_Chopsticks · IGP_DessertFork
 
 手の代わりに先端で果物やミントをつかみ、飾りの向きと位置を決められます。箸の IGP_Chopsticks とデザートフォークの IGP_DessertFork も、ピンセットと同じように使えます。
-
-ワールドでの操作
 
 ■ ストロー
 
@@ -1336,15 +1237,11 @@ CocktailTools/IGP_Straw · CocktailTools/Straws/IGP_StrawCharcoal · CocktailToo
 
 どのストローでも飲んだり混ぜたりできます。IGP_CoupleStraw はハート形の2人用ストローで、2人同時にも飲めます。
 
-ワールドでの操作
-
 ■ バーナー
 
 「CocktailTools/」　IGP_FireBurner
 
 手に持って Use を押している間だけ先端に炎が出ます。開いた器の表面に近づけると、上層のアルコール度数が20%以上の飲み物に着火できます。炎を容器の側面や閉じた缶に当てると、中身を温められます。
-
-ワールドでの操作
 
 ■ 粉の振り出し容器
 
@@ -1352,15 +1249,11 @@ CocktailTools/IGP_Straw · CocktailTools/Straws/IGP_StrawCharcoal · CocktailToo
 
 穴から塩・砂糖・ココア・シナモン・ナツメグ・抹茶を少しずつ振り出す道具です。飲み物へ加えると中身の味・風味が変わります。塩や砂糖でグラスの縁を飾るときは、粉の入った皿を使います。粉皿の中身が減ったときは、振り出し容器から補充できます。
 
-ワールドでの操作
-
 ■ 粉を入れたシャーレ
 
 「CocktailTools/」　IGP_DishSalt
 
 シャーレには最初に約14.7 mLの塩が入っています。砂糖を使うときは皿を空にし、砂糖の振り出し容器（IGP_PowderShakerSugar）から補充します。机に水平に置き、上を空けます。
-
-ワールドでの操作
 
 ■ 提供・記録・計測
 
@@ -1371,8 +1264,6 @@ CocktailTools/IGP_Straw · CocktailTools/Straws/IGP_StrawCharcoal · CocktailToo
 対応するグラスには名前札が組み込まれています。飲み物を入れ、グラスを立てて手放すと、材料の比率や飾りに合うカクテル名と星が底の周囲に現れます。標準ではグラスから4 m以内で読めます。
 
 別の器に組み込むときは、中身と液量が変わる対応グラスの子に名前札を置きます。単体で机に並べても、隣のグラスは判定の対象になりません。
-
-ワールドでの操作
 
 ■ ドリンクカード
 
@@ -1386,8 +1277,6 @@ CocktailTools/IGP_Straw · CocktailTools/Straws/IGP_StrawCharcoal · CocktailToo
 
 四角いカードは「作成」用です。色帯が液の層を、mL表示が総液量を表します。◇は氷、●は果物などの個数、◎は縁の粉、✿は模様、≋は泡です。「再現」に切り替えると丸くなり、色帯の代わりに材料と分量の目安が出ます。
 
-ワールドでの操作
-
 ■ 記入済みカード
 
 Extras/DrinkCard/IGP_DrinkCardAuthor · Extras/DrinkCard/Authored/IGP_DrinkCardMojito · Extras/DrinkCard/Authored/IGP_DrinkCardShandy · Extras/DrinkCard/Authored/IGP_DrinkCardVodkaCollins
@@ -1395,8 +1284,6 @@ Extras/DrinkCard/IGP_DrinkCardAuthor · Extras/DrinkCard/Authored/IGP_DrinkCardM
 DrinkCardAuthor はワールド作者が内容を設定する読取専用カードの元です。Authored のモヒート、シャンディ、ウォッカコリンズには飲み物があらかじめ記録されています。口の開いた空のグラスと一緒に置くと、すぐに作成または再現できます。
 
 自作の飲み物を記入済みカードとして配布するには、Unity の「Irise > 器と小物 > 作者のドリンクカード」を開きます。ドリンクのパスワードを貼り付けるか、中身のあるグラスを Hierarchy で選んで「グラスから読み込む」を押します。日本語名または英語名を入力し、「カードを作成」から「シーンに置く」を選びます。同じ名前のカードを選んだ場合は「カードを上書き…」で内容を確認してから置き換えます。
-
-ワールドでの操作
 
 ■ 配膳トレー
 
@@ -1410,23 +1297,17 @@ DrinkCardAuthor はワールド作者が内容を設定する読取専用カー�
 
 PlateHeat は60 °C、PlateCool は4 °Cに向けて、プレートに置いた器の飲み物の温度を徐々に変えます。
 
-ワールドでの操作
-
 ■ 味センサー
 
 「Extras/TasteSensor/」　IGP_TasteSensor
 
 持ったセンサーの上端を、測りたい「液の層・グラスの縁・自分の口元」へ近づけます。液では先端位置の味や風味のほか、器内の量、温度、粘度などを表示します。縁ではその位置に付いた粉、口元では直前に飲食して口に残った味・風味を読めます。
 
-ワールドでの操作
-
 ■ まとめて置く
 
 IGP_ALLInOne
 
 IGP_ALLInOne は製品の見本を広い場所に並べた配置です。机の高さに底を合わせて置きます。
-
-「Assets/IriseGourmetPrefabs/」　IGP_SetBar · IGP_SetCafe · IGP_SetGathering · IGP_SetHome · IGP_SetIzakaya · IGP_SetParty
 
 用途別に器や材料を並べたセットです。内容、回収時間、本・マット・箱の有無はセット別の一覧で確認できます。
 
@@ -1658,92 +1539,13 @@ RespawnButton は対象の返却予告の開始、RespawnFeature は返却の待
 β1＝Ice/IceCubeBucket　整理後＝CocktailTools/Ice/IGP_IceBucketCube
 
 
-【05】 セットを選ぶ
-
-セットの底を机の天板に合わせ、壁掛けディスペンサーは背面を壁に合わせます。配置した位置がそれぞれの品の戻り先です。 標準の設置手順
-
-内訳の IGP_FruitTray… の隣にある「… Items」は、そのトレーに盛った果物です。トレーと一緒に動かしてください。トレーを単品で置いたときの盛り方は果物のトレーにあります。
-
-セット＝IGP_SetBar　用途＝バー　自動返却＝1800秒　本＝1　マット＝2（固定・持ち運び用）　ゴミ箱＝—
-セット＝IGP_SetCafe　用途＝カフェ　自動返却＝1800秒　本＝—　マット＝—　ゴミ箱＝—
-セット＝IGP_SetParty　用途＝パーティー　自動返却＝1800秒　本＝—　マット＝—　ゴミ箱＝—
-セット＝IGP_SetIzakaya　用途＝居酒屋　自動返却＝60秒　本＝—　マット＝—　ゴミ箱＝樹脂
-セット＝IGP_SetHome　用途＝自宅　自動返却＝60秒　本＝1　マット＝—　ゴミ箱＝木製
-セット＝IGP_SetGathering　用途＝集会　自動返却＝60秒　本＝—　マット＝—　ゴミ箱＝金属
-
-■ IGP_SetBar — バー
-
-- 「CocktailTools」　IGP_BarMat × 2 · IGP_BarSpoon · IGP_Chopsticks · IGP_CocktailPestle · IGP_CocktailStrainer · IGP_CocktailTweezers · IGP_DessertFork · IGP_FireBurner · IGP_IceBucketCrushed · IGP_IceBucketCube · IGP_IceBucketRound · IGP_IcePick · IGP_IceTongs · IGP_Jigger30_45 · IGP_Jigger30_60 · IGP_MeasuringCup · IGP_PowderShakerMatcha · IGP_PowderShakerSalt · IGP_PowderShakerSugar · IGP_Shaker · IGP_ShakerCobbler · IGP_StrawCharcoal · IGP_StrawJade · IGP_StrawPink · IGP_StrawWhite · IGP_TeaStrainer
-- 「Dispensers」　IGP_TapSparklingWater
-- 「DrinkSupply」　IGP_BottleAbsinthe · IGP_BottleAppleJuice · IGP_BottleApricotLiqueur · IGP_BottleAromaticBitters · IGP_BottleBerryLiqueur · IGP_BottleBitterAperitif · IGP_BottleBrandy · IGP_BottleCidre · IGP_BottleCitrusPeelEssence · IGP_BottleCoffeeLiqueur · IGP_BottleCranberryJuice · IGP_BottleCreamLiqueur · IGP_BottleDryVermouth · IGP_BottleFalernum · IGP_BottleFlowerEssence · IGP_BottleGin · IGP_BottleGingerAle · IGP_BottleGrenadine · IGP_BottleHerbalLiqueur · IGP_BottleHoneySyrup · IGP_BottleLimeJuice · IGP_BottleLovePotion · IGP_BottleLycheeLiqueur · IGP_BottleMaraschinoLiqueur · IGP_BottleOrangeBitters · IGP_BottleOrangeLiqueur · IGP_BottleOrgeat · IGP_BottlePassionFruitSyrup · IGP_BottlePeachLiqueur · IGP_BottlePineappleJuice · IGP_BottleRaspberrySyrup · IGP_BottleRedWine · IGP_BottleRoseEssence · IGP_BottleSake · IGP_BottleSimpleSyrup · IGP_BottleSparklingWine · IGP_BottleSpiceEssence · IGP_BottleSweetVermouth · IGP_BottleTequila · IGP_BottleTomatoJuice · IGP_BottleUmeshu · IGP_BottleVodka · IGP_BottleWhiskey · IGP_BottleWhiteRum · IGP_PitcherBarleyTea · IGP_PitcherBlackTea · IGP_PitcherCoconutMilk · IGP_PitcherCoffee · IGP_PitcherCream · IGP_PitcherEggWhite · IGP_PitcherEggYolk · IGP_PitcherGingerJuice · IGP_PitcherGreenTea · IGP_PitcherHotCoffee · IGP_PitcherHotMilk · IGP_PitcherMilk · IGP_PitcherOolongTea · IGP_PitcherWater · IGP_PitcherWholeEgg
-- 「Extras」　IGP_CocktailNamePlate · IGP_DrinkCard × 3 · IGP_RecipeBook · IGP_StabilizedTray
-- 「Garnish」　IGP_FruitTrayCherry · IGP_FruitTrayCucumberSlice · IGP_FruitTrayGrapefruitPeel · IGP_FruitTrayLemonHalfSlice · IGP_FruitTrayLemonPeel · IGP_FruitTrayLemonSlice · IGP_FruitTrayLimeHalfSlice · IGP_FruitTrayLimePeel · IGP_FruitTrayLimeSlice · IGP_FruitTrayMintSprig · IGP_FruitTrayOlive · IGP_FruitTrayOrangeHalfSlice · IGP_FruitTrayOrangePeel · IGP_FruitTrayOrangeSlice · IGP_FruitTrayPinkGrapefruitHalfSlice · IGP_FruitTrayPinkGrapefruitSlice · IGP_FruitTrayStrawberryHalf
-- 「Glasses」　IGP_GlassCocktail · IGP_GlassCoupe · IGP_GlassFlute · IGP_GlassRocks × 3 · IGP_GlassShot × 2 · IGP_GlassTumbler · IGP_GlassWine
-
-■ IGP_SetCafe — カフェ
-
-- 「CocktailTools」　IGP_Chopsticks · IGP_CoupleStraw · IGP_DessertFork · IGP_IceBucketCube · IGP_IceTongs · IGP_PowderShakerCinnamon · IGP_PowderShakerCocoa · IGP_PowderShakerMatcha · IGP_PowderShakerNutmeg · IGP_PowderShakerSalt · IGP_PowderShakerSugar · IGP_StrawCharcoal · IGP_StrawCoralSpiral · IGP_StrawGrapeSpiral · IGP_StrawIvory · IGP_StrawJade · IGP_StrawLightBlue · IGP_StrawMintPinstripe · IGP_StrawPink · IGP_StrawRaspberrySpiral · IGP_StrawSodaSpiral · IGP_StrawWhite · IGP_StrawYellow
-- 「DrinkSupply」　IGP_BlackTeaPot · IGP_BottleAppleJuice · IGP_BottleCoffeeLiqueur · IGP_BottleCranberryJuice · IGP_BottleCreamLiqueur · IGP_BottleHoneySyrup · IGP_BottlePassionFruitSyrup · IGP_BottlePeachLiqueur · IGP_BottlePineappleJuice · IGP_BottleRaspberrySyrup · IGP_BottleRedWine · IGP_BottleSake · IGP_BottleSimpleSyrup · IGP_BottleUmeshu · IGP_BottleWhiskey · IGP_BottleWhiteWine · IGP_KyusuGreenTea · IGP_OolongPot · IGP_PitcherBarleyTea · IGP_PitcherBlackTea · IGP_PitcherCoffee · IGP_PitcherCream · IGP_PitcherGreenTea · IGP_PitcherHotCoffee · IGP_PitcherHotMilk · IGP_PitcherMilk · IGP_PitcherOolongTea · IGP_PitcherOrangeJuice · IGP_PitcherSparklingWater
-- 「Extras」　IGP_DrinkCard × 3 · IGP_PlateCool · IGP_PlateHeat · IGP_StabilizedTray
-- 「Garnish」　IGP_FruitTrayLemonHalfSlice · IGP_FruitTrayMintSprig · IGP_FruitTrayOrangeSlice · IGP_FruitTraySoftServe · IGP_FruitTrayStrawberry · IGP_FruitTrayStrawberryHalf · IGP_FruitTrayVanillaIceCream
-- 「Glasses」　IGP_GlassCup × 3 · IGP_GlassMug × 3 · IGP_GlassParfait × 3 · IGP_GlassTumbler × 3 · IGP_GlassWine × 2 · IGP_GlassYunomi × 2
-- 「_Parts/SurfacePatterns」　IGP_PatternSpray0 · IGP_PatternSpray2 · IGP_PatternSpray4 · IGP_PatternSpray8 · IGP_PatternSpray9
-
-■ IGP_SetParty — パーティー
-
-- 「CocktailTools」　IGP_IceBucketCube · IGP_IceTongs
-- 「Dispensers」　IGP_BeerBarrelTap
-- 「DrinkSupply」　IGP_BottleAppleJuice · IGP_BottleGingerAle · IGP_BottleRedWine × 2 · IGP_BottleSake · IGP_BottleSparklingWine × 2 · IGP_BottleUmeshu · IGP_BottleWhiteWine × 2 · IGP_PitcherBarleyTea · IGP_PitcherOolongTea · IGP_PitcherOrangeJuice · IGP_PitcherSparklingWater
-- 「Extras」　IGP_DrinkCard × 3 · IGP_StabilizedTray
-- 「Garnish」　IGP_FruitTrayCherry · IGP_FruitTrayOrangeSlice · IGP_FruitTrayPineappleSlice · IGP_FruitTrayPinkGrapefruitSlice · IGP_FruitTrayStrawberry · IGP_FruitTrayStrawberryHalf
-- 「Glasses」　IGP_ChampagneTower · IGP_GlassBeerMug × 6 · IGP_GlassTumbler × 6 · IGP_GlassWine × 6
-
-■ IGP_SetIzakaya — 居酒屋
-
-1卓4人分です。
-
-- 「Cans」　IGP_CanCola × 2 · IGP_CanGingerAle × 2 · IGP_CanSparklingWater × 2 · IGP_TrashBoxPlastic
-- 「CocktailTools」　IGP_IceBucketCube · IGP_IceTongs
-- 「Dispensers」　IGP_BeerTap
-- 「DrinkSupply」　IGP_BlackTeaPot · IGP_BottleBeerDry · IGP_BottleBeerIPA · IGP_BottleBeerKuro · IGP_BottleBeerNama · IGP_BottleSake · IGP_BottleUmeshu · IGP_BottleWhiskey · IGP_KyusuGreenTea · IGP_OolongPot · IGP_PitcherBarleyTea · IGP_PitcherGreenTea · IGP_PitcherOolongTea · IGP_PitcherOrangeJuice · IGP_PitcherWater
-- 「Extras」　IGP_DrinkCard × 3 · IGP_StabilizedTray
-- 「Garnish」　IGP_FruitTrayLemonSlice · IGP_LemonPeel
-- 「Glasses」　IGP_GlassBeerMug × 4 · IGP_GlassTumbler × 4 · IGP_GlassYunomi × 2
-
-■ IGP_SetHome — 自宅
-
-マットは入っていません。使うときは単品で追加します。
-
-- 「Cans」　IGP_CanBeerDry · IGP_CanBeerIPA · IGP_CanBeerKuro · IGP_CanBeerNama × 2 · IGP_CanCola × 2 · IGP_CanEnergyDrink · IGP_CanGingerAle · IGP_CanSparklingWater · IGP_TrashBoxWood
-- 「CocktailTools」　IGP_BarSpoon · IGP_Chopsticks · IGP_CoupleStraw · IGP_DessertFork · IGP_IceBucketCube · IGP_IceTongs · IGP_Jigger30_60 · IGP_MeasuringCup · IGP_PowderShakerMatcha · IGP_PowderShakerSalt · IGP_PowderShakerSugar · IGP_Shaker · IGP_StrawCharcoal · IGP_StrawJade · IGP_StrawPink · IGP_StrawWhite
-- 「DrinkSupply」　IGP_BottleAppleJuice · IGP_BottleBeerDry · IGP_BottleBeerIPA · IGP_BottleBeerKuro · IGP_BottleBeerNama · IGP_BottleCidre · IGP_BottleCranberryJuice · IGP_BottleGin · IGP_BottleLemonJuice · IGP_BottleLiqueurBlue · IGP_BottleLiqueurGreen · IGP_BottleLiqueurRed · IGP_BottlePineappleJuice · IGP_BottleRedWine · IGP_BottleSake · IGP_BottleSimpleSyrup · IGP_BottleSparklingWine · IGP_BottleTequila · IGP_BottleUmeshu · IGP_BottleVodka · IGP_BottleWhiskey · IGP_BottleWhiteRum · IGP_BottleWhiteWine · IGP_KyusuGreenTea · IGP_PitcherBarleyTea · IGP_PitcherBlackTea · IGP_PitcherCoffee · IGP_PitcherGreenTea · IGP_PitcherHotCoffee · IGP_PitcherHotMilk · IGP_PitcherMilk · IGP_PitcherOolongTea · IGP_PitcherOrangeJuice · IGP_PitcherSparklingWater · IGP_PitcherWater
-- 「Extras」　IGP_DrinkCard × 3 · IGP_PlateCool · IGP_PlateHeat · IGP_RecipeBook · IGP_StabilizedTray
-- 「Garnish」　IGP_FruitPlate · IGP_LemonPeel
-- 「Glasses」　IGP_GlassBeerMug × 4 · IGP_GlassCup × 4 · IGP_GlassMug × 4 · IGP_GlassRocks × 2 · IGP_GlassTumbler × 4 · IGP_GlassWine × 4 · IGP_GlassYunomi × 2
-
-■ IGP_SetGathering — 集会
-
-壁付けディスペンサー8台の中身と注ぐ量です。
-
-中身＝緑茶・炭酸水・ジンジャーエール・オレンジジュース・コーラ　手に持ったグラスで受ける量＝それぞれグラスの8割まで　グラスを置き、手ぶらでレバーを操作したときの吐出量＝各30 mL
-中身＝ウイスキー　手に持ったグラスで受ける量＝45 mL　グラスを置き、手ぶらでレバーを操作したときの吐出量＝45 mL
-中身＝赤ワイン・白ワイン　手に持ったグラスで受ける量＝各120 mL　グラスを置き、手ぶらでレバーを操作したときの吐出量＝各120 mL
-
-- 「Cans」　IGP_TrashBoxSteel
-- 「CocktailTools」　IGP_IceBucketCube · IGP_IceTongs · IGP_StrawCharcoal · IGP_StrawJade · IGP_StrawPink · IGP_StrawWhite
-- 「Dispensers」　IGP_BeerTap · IGP_LiquorDispenser × 8
-- 「DrinkSupply」　IGP_BottleSake · IGP_BottleUmeshu · IGP_PitcherBarleyTea · IGP_PitcherOolongTea
-- 「Extras」　IGP_DrinkCard × 3 · IGP_StabilizedTray
-- 「Glasses」　IGP_GlassBeerMug × 4 · IGP_GlassTumbler × 10 · IGP_GlassWine × 4
-
-
 【06】 Unity の設定ツール
 
 メニューは Unity 上部の「Irise」にあります。Irise > Language／言語 で日本語か English を選び、再コンパイルを待つとメニュー名も切り替わります。
 
 ■ テーブルコライダー
 
-Hierarchy で机を選び、「Irise > ワールド配置 > テーブルコライダー自動設定」を開きます。棚板が複数あるときの選び方や手動での設定は机にグラスを置けるようにするにあります。
+Hierarchy で机を選び、「Irise > ワールド配置 > テーブルコライダー自動設定」を開きます。面の候補が複数あるときの選び方や手動での設定は机にコライダーを設定するにあります。
 
 ■ リスポーン設定
 
@@ -1767,20 +1569,20 @@ Hierarchy で机を選び、「Irise > ワールド配置 > テーブルコラ�
 メニュー＝選んだ果物を飾りにする　用途＝選んだ果物モデルを器に載せられる飾りにする。
 メニュー＝フルーツ盛り合わせの皿　用途＝皿の形と大きさ、果物と個数を選んで盛り合わせを作る。「盛り直す」で盛り付けが変わる。
 
-Hierarchy の「右クリック > Irise > 瓶の口」はポアラーまたは開いた口を選ぶ操作です。
+瓶の口をポアラーにするか開いた口にするかは、Hierarchy で瓶を右クリックし、「Irise > 瓶の口」で選びます。
 
-■ アバターにドリンクカードを付ける
+■ アバターにオリジナルカクテルを設定する
 
 同梱の IriseDrinkCardSender.unitypackage は、ワールドではなく自分のアバターのプロジェクトに読み込みます。Modular Avatar 1.12 以上が必要です。
 
-1. ワールドでドリンクカードの背面から「ドリンクのパスワード」を開き、文字列をコピーします。
+1. ワールドで飲み物をドリンクカードに記録し、カードの背面から「ドリンクのパスワード」を開いて、文字列をコピーします。
 2. アバターのプロジェクトで「Irise > アバター > ドリンクカードをアバターに付ける」を開き、アバターを選びます。
 3. 名前（日本語・英語）を入れ、パスワードを貼り付けて「サークルメニューに追加」を押します。
 4. アバターをアップロードします。ワールドで白紙のカードを右手に持ち、メニューで飲み物を選ぶと、カードに書き込まれます。
 
 ■ 飲み物とカクテル
 
-オリジナルレシピは「カクテルを作る」を開き、名前、使用する器、材料と注ぐ順を設定して「レシピ帳に登録」を押します。追加した処方が名前判定の候補になります。
+オリジナルレシピは「Irise > 飲み物とカクテル > カクテルを作る」を開き、名前、使用する器、材料と注ぐ順を設定して「レシピ帳に登録」を押します。追加した処方が名前判定の候補になります。
 
 メニュー＝飲み物を作る　用途＝色、味、風味、炭酸、アルコールなどを設定して材料を作る。
 メニュー＝飲み物・フレーバー管理　用途＝作成済みの材料と風味を一覧で確認。
@@ -1792,7 +1594,65 @@ Hierarchy の「右クリック > Irise > 瓶の口」はポアラーまたは�
 新規の自作カードやバット、バットの設定は「Assets/IriseGourmetUser/」に保存されます。既存のカードやバットを更新した場合は元の保存先に残ります。「シーン配置物の管理 > 選択した配置物から古い液体部品を削除」は旧部品の整理用です。
 
 
-【07】 利用・配布
+【07】 配置数・互換性・未確認の範囲
+
+「器や道具の配置数」　グラスや道具、トレーに並べた果物は 1 つずつ動くため、数が多いほど重くなります。セットの用途と人数に合わせて、グラス・果物・氷の数を決めてください。セットから品を外すときはプレハブごと外します。外した材料は、レシピ本で呼び出せなくなります。
+
+「未確認の範囲」　すべての道具を同時に操作したときの動作と、実機での負荷は確かめていません。
+
+「α v1〜v7との互換性」　β1では構成と名前が変わりました。α v1〜v7の配置や Variant を使っている場合は、プロジェクトのコピーで移行してください。 移行手順
+
+
+【08】 ライセンス
+
+本モデルはUVLライセンスおよび特別許諾事項の2つのライセンスで公開されています。
+このモデルを使用する際には利用者がライセンスを選択して使用できます。
+
+Read Me およびそのリソースファイル（動画、画像）は素材ではありません。改変、配布などしないでください。
+
+■ カクテルデータ
+
+カクテルのレシピデータ（CocktailRecipes.json）と、それを使って作成した名前札などのデータにも、本体と同じライセンスが適用されます。
+
+■ UVLライセンス
+
+【利用規約】
+
+本モデルはUVライセンスで公開されています。
+本モデルでは基礎条項に加え、個別条項をもとに以下の行為を許可します。
+
+・個人の商用利用の許可
+・法人の利用の許可
+・二次的著作物の配布の許可
+・配布、販売時のデータ流用の許可
+・成人向け表現（性的表現）の許可
+・成人向け表現（暴力表現）の許可
+
+規約全文は下記URLを参照してください。
+
+https://uv-license.com/ja/license?utf8=%E2%9C%93&pcu=true&ccu=true&ddw=true&dmd=true&seu=true&veu=true（https://uv-license.com/ja/license?utf8=%E2%9C%93&pcu=true&ccu=true&ddw=true&dmd=true&seu=true&veu=true）
+
+■ 特別許諾事項
+
+■ 用語の定義
+
+- 本モデル：本規約の対象となる3Dモデル及び当該3Dモデルに関するアセットを指す。
+- 本著作権者：本モデル等に関する著作権を有する者を指す。
+- アセット：コンピュータ上で利用可能な3Dモデル、テクスチャ、アニメーション等のデジタルデータを指す。
+- 本モデルの購入者：著作権者および著作権者が委託したサービスからアセットを購入した者を指す。または著作権者および著作権者が委託したサービスからアセットを贈与された者を指す。
+
+■ 特別許諾
+
+- 本モデルの購入者は購入やダウンロードによって得た本モデル等の利用の方法が、本著作権者が現在又は将来得ることができたとみなされる利益を阻害する行為又は本著作権者による本モデル等の配布、更新、公開停止等を阻害する行為である場合、当該行為を禁止するものとする。また、利用者は、利用者を介して本モデル等やその二次創作物を得た第三者にも当該行為を行わせないこととする。
+- 本モデルの購入者は他の本モデルの購入者に対してのみ本モデルのアセットを含むデジタルデータを送信してもよい。その際は有償、無償にかかわらず送信してよい。
+- 本モデルの購入者は後述(1)の条件の下でのみ本モデルの頂点データ、線データ、面データ、ボーンデータを素材として作成したデジタルデータを販売、配布してもよい。
+- (1) 販売、配布サイトにおいて本モデル用の拡張機能であるということを明記して、本モデルの販売が行われているサイトへのリンクを目につくところに掲載する。
+- 本モデルの購入者は後述(2)の条件の下でのみ本モデルのアセットを含むデジタルデータを販売、配布してもよい。
+- (2) 本モデルの購入者でないものが編集可能な状態でアセットの一部を入手できる手段を用意しないこと、規約によって編集可能な状態で出力することを禁止すること。
+- 本モデルの購入者が特別許諾事項に違反した場合、あらゆる利用許諾は自動的に終了し、本著作権者はいつでも当該本モデル等及び二次創作物の利用を停止・削除させることができるものとする。
+
+
+【09】 困ったとき
 
 症状＝グラスが沈む、浮く、天板の端でだけ落ちる　確認方法・対処方法＝シーンの机を選んで自動設定をやり直し、選んだ面の高さが天板と合っているか確かめます。手動で設定した場合は Collider が有効か、Is Trigger がオフか、コライダーの上面が天板と合っているかを確認します。
 症状＝マットの代わりに机を使うと「近くに置く所がありません」　確認方法・対処方法＝手の届く位置にマットを置くか、天板の前に立って呼び直します。天板のコライダーは Is Trigger をオフにし、レイヤーを Default、Environment、PickupNoEnvironment のどれかにします。
@@ -1804,14 +1664,12 @@ Hierarchy の「右クリック > Irise > 瓶の口」はポアラーまたは�
 症状＝ストローで飲めない　確認方法・対処方法＝下端が液面より下にあるか確認します。
 症状＝SDK や Irise メニューがない　確認方法・対処方法＝VCC の Manage Project で Worlds SDK を確認し、Unity Console の最初の赤い C# または UdonSharp エラーを開きます。
 
-設置のしかた ・ プレハブ仕様
-
-利用条件
+■ 利用・配布
 
 ■ α v1〜v7からβ1に更新できますか？
 
 上書きでは更新できません。β1はα v1〜v7と互換性がありません。
-元のプロジェクトを保管し、新しい Worlds プロジェクトで設置と Variant を作り直してください。 導入手順
+元のプロジェクトを保管し、新しい Worlds プロジェクトで設置と Variant を作り直してください。 移行手順
 
 ■ 以前に配布したβ1から更新できますか？
 
@@ -1851,30 +1709,6 @@ OKです。詳しくはカクテルデータの利用条件をご覧ください
 「グルメビール、グルメプレハブ」等と呼んでください。
 
 
-【08】 配置数・互換性・未確認の範囲
-
-「器や道具の配置数」　グラスや道具、トレーに並べた果物は、1つずつ Udon で動作します。実際のワールドではセットの用途と人数に合わせてグラス・果物・氷の数を決めてください。セットから品を外すときは、完成品ごとに外します。材料を外した分だけ、レシピ本で呼び出せる在庫も減ります。
-
-「未確認の範囲」　すべての道具を同時に操作したときの動作と、実機での負荷は確かめていません。
-
-「α v1〜v7との互換性」　β1では構成と名前が変わりました。α v1〜v7の配置や Variant を使っている場合は、プロジェクトのコピーで移行してください。 移行手順
-
-
-【09】 用語
-
-用語＝コライダー　この製品での意味＝当たり判定の形。天板の上面でグラスの底を支える。
-用語＝トリガー　この製品での意味＝接触を検出する範囲。天板の支持面では Is Trigger をオフにする。
-用語＝Pickup・Use・Interact　この製品での意味＝Pickup は持つ物、Use は手に持った物を使う操作、Interact はタップなどに働きかける操作。
-用語＝持ち主　この製品での意味＝VRChat でその物の同期を担当するプレイヤー。手放した後も所有権が残る場合がある。
-用語＝リスポーン　この製品での意味＝道具が最初に置かれた位置に戻り、状態も元に戻ること。
-用語＝セットプレハブ　この製品での意味＝スタッフ用やセルフサービス用に、器や道具などをまとめて配置したもの。
-用語＝器・ポアラー　この製品での意味＝器は液を受けるもの、ポアラーは瓶口の注ぎ具。
-用語＝バット・マット　この製品での意味＝バットは果物を並べる皿。バーマットは作業台で材料を受け取り片付ける場所。
-用語＝タップ・ディスペンサー　この製品での意味＝タップはレバーで液を流す供給装置。壁付けディスペンサーは、設定した分量を自動で量って注ぐ装置。
-用語＝ジガー・フレア　この製品での意味＝ジガーは両口の計量カップ。フレアは道具を投げてキャッチする技。
-用語＝風味・ドリンクカード　この製品での意味＝風味は液体の味や香り。カードは飲み物の情報を記録し、記録した飲み物を作成したり、材料を自分で加えて再現したりする道具。
-
-
 【10】 クレジット
 
 ■ アセット作成者
@@ -1910,55 +1744,19 @@ SIL Open Font License 1.1で配布されています。ライセンスの全文�
 - 説明書の作成
 
 
-【11】 ライセンス
+【11】 用語
 
-本モデルはUVLライセンスおよび特別許諾事項の2つのライセンスで公開されています。
-このモデルを使用する際には利用者がライセンスを選択して使用できます。
-
-Read Me およびそのリソースファイル（動画、画像）は素材ではありません。改変、配布などしないでください。
-
-■ カクテルデータ
-
-カクテルのレシピデータ（CocktailRecipes.json）と、それを使って作成した名前札などのデータにも、本体と同じライセンスが適用されます。
-
-レシピの出典
-
-■ UVLライセンス
-
-【利用規約】
-
-本モデルはUVライセンスで公開されています。
-本モデルでは基礎条項に加え、個別条項をもとに以下の行為を許可します。
-
-・個人の商用利用の許可
-・法人の利用の許可
-・二次的著作物の配布の許可
-・配布、販売時のデータ流用の許可
-・成人向け表現（性的表現）の許可
-・成人向け表現（暴力表現）の許可
-
-規約全文は下記URLを参照してください。
-
-https://uv-license.com/ja/license?utf8=%E2%9C%93&pcu=true&ccu=true&ddw=true&dmd=true&seu=true&veu=true（https://uv-license.com/ja/license?utf8=%E2%9C%93&pcu=true&ccu=true&ddw=true&dmd=true&seu=true&veu=true）
-
-■ 特別許諾事項
-
-■ 用語の定義
-
-- 本モデル：本規約の対象となる3Dモデル及び当該3Dモデルに関するアセットを指す。
-- 本著作権者：本モデル等に関する著作権を有する者を指す。
-- アセット：コンピュータ上で利用可能な3Dモデル、テクスチャ、アニメーション等のデジタルデータを指す。
-- 本モデルの購入者：著作権者および著作権者が委託したサービスからアセットを購入した者を指す。または著作権者および著作権者が委託したサービスからアセットを贈与された者を指す。
-
-■ 特別許諾
-
-- 本モデルの購入者は購入やダウンロードによって得た本モデル等の利用の方法が、本著作権者が現在又は将来得ることができたとみなされる利益を阻害する行為又は本著作権者による本モデル等の配布、更新、公開停止等を阻害する行為である場合、当該行為を禁止するものとする。また、利用者は、利用者を介して本モデル等やその二次創作物を得た第三者にも当該行為を行わせないこととする。
-- 本モデルの購入者は他の本モデルの購入者に対してのみ本モデルのアセットを含むデジタルデータを送信してもよい。その際は有償、無償にかかわらず送信してよい。
-- 本モデルの購入者は後述(1)の条件の下でのみ本モデルの頂点データ、線データ、面データ、ボーンデータを素材として作成したデジタルデータを販売、配布してもよい。
-- (1) 販売、配布サイトにおいて本モデル用の拡張機能であるということを明記して、本モデルの販売が行われているサイトへのリンクを目につくところに掲載する。
-- 本モデルの購入者は後述(2)の条件の下でのみ本モデルのアセットを含むデジタルデータを販売、配布してもよい。
-- (2) 本モデルの購入者でないものが編集可能な状態でアセットの一部を入手できる手段を用意しないこと、規約によって編集可能な状態で出力することを禁止すること。
-- 本モデルの購入者が特別許諾事項に違反した場合、あらゆる利用許諾は自動的に終了し、本著作権者はいつでも当該本モデル等及び二次創作物の利用を停止・削除させることができるものとする。
+用語＝コライダー　この製品での意味＝当たり判定の形。天板の上面でグラスの底を支える。
+用語＝トリガー　この製品での意味＝接触を検出する範囲。天板の支持面では Is Trigger をオフにする。
+用語＝Pickup・Use・Interact　この製品での意味＝Pickup は持つ物、Use は手に持った物を使う操作、Interact はレバーやボタンなどを動かす操作。
+用語＝持ち主　この製品での意味＝VRChat でその物の同期を担当するプレイヤー。手放した後も所有権が残る場合がある。
+用語＝リスポーン　この製品での意味＝道具が最初に置かれた位置に戻り、状態も元に戻ること。
+用語＝セットプレハブ　この製品での意味＝スタッフ用やセルフサービス用に、器や道具などをまとめて配置したもの。
+用語＝器・ポアラー　この製品での意味＝器は液を受けるもの、ポアラーは瓶口の注ぎ具。
+用語＝バット・マット　この製品での意味＝バットは果物を並べる皿。バーマットは作業台で材料を受け取り片付ける場所。
+用語＝タップ・ディスペンサー　この製品での意味＝タップはレバーで液を流す供給装置。壁付けディスペンサーは、設定した分量を自動で量って注ぐ装置。
+用語＝ジガー・フレア　この製品での意味＝ジガーは両口の計量カップ。フレアは道具を投げてキャッチする技。
+用語＝風味・ドリンクカード　この製品での意味＝風味は液体の味や香り。カードは飲み物の情報を記録し、記録した飲み物を作成したり、材料を自分で加えて再現したりする道具。
 
 
 【12】 更新履歴

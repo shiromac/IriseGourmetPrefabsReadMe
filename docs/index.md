@@ -8,13 +8,13 @@ Irise Gourmet Prefabs は、PC と Quest 単体の VRChat ワールドで使え�
 
 [導入](gettingstart.md#install)し、[机にコライダーを設定](gettingstart.md#table)して、[セット](sets.md)か単品のプレハブを置きます。
 
-使うときに: [レシピ本とバーマット](gettingstart.md#recipe-station) · [缶とゴミ箱](gettingstart.md#cans) · [戻るまでの時間](gettingstart.md#returns)
+使うときに: [レシピ本で材料を呼ぶ](gettingstart.md#recipe-station) · [開けた缶をゴミ箱から棚に戻す](gettingstart.md#cans) · [戻るまでの時間を変える](gettingstart.md#returns)
 
 ## ワールドでできること
 
-- [VR・デスクトップの操作方法](howtoplay.md) · [How to (English)](play-en.md)
+- [ワールドでの操作ガイド](howtoplay.md) · [How to (English)](play-en.md)
 - [写真から道具を探す](gallery.md)
-- [プレハブ名で仕様を引く](contents.md)
+- [プレハブ仕様](contents.md)
 - [ビール瓶とグラスで注ぐ・飲む](howtoplay.md#pour)
 
 [![注ぐ側に載せたストレーナーと受ける側に載せた茶こし](photos/strainers.webp)](gallery.md)

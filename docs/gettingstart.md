@@ -8,11 +8,11 @@ Unity の Irise > Language／言語 で日本語と英語を切り替えられ�
 
 導入や更新のあと、初めてワールドをビルドするときに、プレハブの取り込みが数分かかることがあります。2 回目からは起きません。
 
-α v1〜v7・旧β1から移るときは、元のプロジェクトを残し、新しい Worlds プロジェクトで設置と Variant を作り直してください。
-
 ## 前の版からの更新 { #update }
 
-**元のプロジェクトを残し、コピーで作業してください。** 自作カードやバットは製品フォルダーの中にもあるため、フォルダーを削除すると作品が失われます。
+α v1〜v7・旧β1からは更新できません。元のプロジェクトを残し、新しい Worlds プロジェクトで設置と Variant を作り直してください。
+
+**元のプロジェクトを残し、コピーで作業してください。** 自作カードやバットは製品フォルダーの中にもあるため、フォルダーを削除すると作品が失われます。上書きすると古いスクリプトが残り、コンパイルに失敗します。
 
 1. 作業を保存して空のシーンに切り替え、Unity を閉じます。プロジェクト全体を複製し、以後はコピーだけを使います。Assets/IriseGourmetUser はそのまま残します。
 2. コピーの Assets/IriseGourmetPrefabs と、その隣の IriseGourmetPrefabs.meta を一緒にプロジェクトの外へ退避します。下記の自作ファイルや編集した設定があるか確認します。
@@ -28,7 +28,7 @@ Unity の Irise > Language／言語 で日本語と英語を切り替えられ�
 グラスや瓶は机の既存の当たり判定をすり抜けるため、グラスを置く机の天板に専用のコライダーを設定します。
 
 1. Play と Prefab モードを止め、Hierarchy で机を選びます。複数のカウンターはまとめて選べます。
-2. **[Irise > ワールド配置 > テーブルコライダー自動設定](editor.md#table)** で **選択した天板にコライダーを設置** を押します。面の候補が複数出たときは、高さと面積で天板の行を選び、**この面に設置** を押します。
+2. **[Irise > ワールド配置 > テーブルコライダー自動設定](editor.md#table)** で **選択した天板にコライダーを設置** を押します。面の候補が複数出たときは、一覧から高さと面積で天板を選び、**この面に設置** を押します。
 3. シーンを保存します。「すでにグラスを置ける天板です。」と出た机は、そのままで使えます。
 
 ![Hierarchy で机を1台選んだ状態](photos/table-tool.webp)
@@ -37,13 +37,13 @@ Unity の Irise > Language／言語 で日本語と英語を切り替えられ�
 
 **手動で四角い天板を設定する場合**　固定の机の子に Box Collider を付け、Is Trigger をオフにして、上面と外周を天板に合わせます。レイヤーは PickupNoEnvironment（14）にします。レイヤーが見つからないときは SDK の Builder でレイヤーと Collision Matrix を設定します。[VRChat のレイヤー](https://creators.vrchat.com/worlds/layers/)
 
-**天板が見つからない場合**　表示中の水平な天板メッシュを選びます。机を固定するか Rigidbody の Is Kinematic を有効にします。親を含めスケールが0の軸を直します。IGP_Table が見つからない場合はパッケージの物理マテリアルを再インポートします。
+**天板が見つからない場合**　表示中の水平な天板メッシュを選びます。机を固定するか Rigidbody の Is Kinematic を有効にします。親を含めて、スケールが 0 になっている軸を直します。IGP_Table が見つからない場合はパッケージの物理マテリアルを再インポートします。
 
 ## プレハブを置く { #place }
 
 [セット](sets.md)か、Assets/IriseGourmetPrefabs/Prefab/ の単品をシーンに置きます。置いた位置が、それぞれの戻り先です。
 
-## レシピ本とバーマット { #recipe-station }
+## レシピ本で材料を呼ぶ { #recipe-station }
 
 レシピ本（**[Extras/IGP_RecipeBook](contents.md#book)**）を使うと、選んだレシピの材料と道具が棚からバーマット（**[CocktailTools/IGP_BarMat](contents.md#mat)**、60 × 30 cm）に並びます。セットの **[IGP_SetBar](sets.md#set-bar)** には本とマットが、**[IGP_SetHome](sets.md#set-home)** には本が入っています。
 
@@ -54,13 +54,13 @@ Unity の Irise > Language／言語 で日本語と英語を切り替えられ�
 
 ![マットの平らな面に材料が並びます](photos/mat.webp)
 
-## 缶とゴミ箱 { #cans }
+## 開けた缶をゴミ箱から棚に戻す { #cans }
 
 ゴミ箱（**[Cans/IGP_TrashBoxPlastic](contents.md#bins)**、**[IGP_TrashBoxSteel](contents.md#bins)**、**[IGP_TrashBoxWood](contents.md#bins)**）を置くと、開けた缶を捨てたときに、缶が元の棚に未開封で戻ります。缶とゴミ箱を結び付ける設定はありません。缶の操作は[操作ガイド](howtoplay.md)にあります。
 
 ![缶をゴミ箱の投入口で放す](photos/bin.webp)
 
-## 戻るまでの時間 { #returns }
+## 戻るまでの時間を変える { #returns }
 
 手放した物は、待ち時間が過ぎると、約 12 秒の予告のあと元の場所に戻ります。初期値は、単品の缶とセルフサービス用のセットが 60 秒、スタッフ用のセットが 1800 秒です。変えるときは **[Irise > シーン配置物の管理 > リスポーン設定](editor.md#respawn)** で、物ごとに **リスポーン**、**持ち主が近い間は延長**、**待ち時間（秒）** を決め、シーンを保存します。
 
@@ -78,8 +78,6 @@ Unity の Irise > Language／言語 で日本語と英語を切り替えられ�
 4. **Stop if a file would be overwritten, a .meta file is missing or you edited shared settings.** In particular, Editor/IGP_FruitTraySpecs.asset also ships with the package. Keep your original settings, compare the changes and reapply them in the new tool.
 5. Copy your custom assets and their matching .meta files back to the same relative paths. Check Prefab/Extras/DrinkCard/Authored for card prefabs and Prefab/Garnish/Trays for each tray prefab and its matching _Mesh.asset. Include your custom dependencies. Do not restore the whole old folder or old scripts.
 6. Open the copy. Check the Console, Missing Prefab and Missing Script warnings, recorded card data, tray shapes, fruit and counts. If anything is missing or different, close without saving the scene and return to the original project.
-
-The four citrus peel essences now use Citrus Peel Essence. Use Flower Essence for orange blossom, Hard Cider for apple cider, Berry Liqueur for sloe, Herbal Liqueur plus 1 mL of Citrus Peel Essence for amaro, and red or white wine for the corresponding fortified wine.
 
 ### First installation
 
