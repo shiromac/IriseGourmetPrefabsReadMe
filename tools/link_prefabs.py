@@ -8,7 +8,7 @@ import sys
 from pathlib import Path
 
 DOCS = Path(__file__).resolve().parent.parent / "docs"
-PAGES = ["index.md", "purpose.md", "gettingstart.md", "sets.md", "howtoplay.md", "play-en.md", "contents.md",
+PAGES = ["index.md", "purpose.md", "avatar.md", "gettingstart.md", "sets.md", "howtoplay.md", "play-en.md", "contents.md",
          "editor.md", "faq.md", "limitations.md", "glossary.md", "changelog.md"]
 SETS = {"IGP_SetBar": "set-bar", "IGP_SetCafe": "set-cafe", "IGP_SetParty": "set-party",
         "IGP_SetIzakaya": "set-izakaya", "IGP_SetHome": "set-home", "IGP_SetGathering": "set-gathering"}
@@ -16,7 +16,7 @@ MENUS = [("テーブルコライダー", "editor.md#table"), ("Set Up Table Coll
          ("リスポーン設定", "editor.md#respawn"), ("Respawn", "editor.md#respawn"),
          ("ワールド配置 >", "editor.md#placement"), ("World Placement >", "editor.md#placement"),
          ("器と小物 >", "editor.md#vessels"), ("飲み物とカクテル >", "editor.md#original-cocktail"),
-         ("アバター >", "editor.md#avatar-sender"), ("Language", "gettingstart.md#install")]
+         ("アバター >", "avatar.md#set"), ("Language", "gettingstart.md#install")]
 NAME = r"(?<![A-Za-z])(IGP_[A-Za-z0-9_]+|HotPitcher|Kyusu|Yunomi)"
 TOKEN = re.compile(r"(\*\*|`)?((?:[A-Za-z_]+/)*" + NAME + r"(?:\.prefab)?)(\*\*|`)?")  # folders like _Parts/ too
 LINK = re.compile(r"!?\[(?:[^\[\]]|\[[^\]]*\])*\]\([^)]*\)|<[^>]+>")

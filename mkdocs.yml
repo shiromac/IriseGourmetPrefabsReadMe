@@ -17,6 +17,7 @@ nav:
   - How to (English): play-en.md
   - プレハブ仕様: contents.md
   - Unity の設定ツール: editor.md
+  - アバター用パッケージ: avatar.md
   - 配置数・互換性・未確認の範囲: limitations.md
   - ライセンス: license.md
   - 困ったとき: faq.md

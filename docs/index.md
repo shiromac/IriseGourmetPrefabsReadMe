@@ -10,6 +10,10 @@ Irise Gourmet Prefabs は PC と Quest 単体の VRChat ワールドで使える
 
 使うときに: [レシピ本で材料を呼ぶ](gettingstart.md#recipe-station) · [開けた缶をゴミ箱から棚に戻す](gettingstart.md#cans) · [戻るまでの時間を変える](gettingstart.md#returns)
 
+## アバターで使う
+
+[アバター用パッケージ](avatar.md)を自分のアバターに入れると、アバターのメニューから白紙のドリンクカードにオリジナルレシピを書き込めます。
+
 ## ワールドでできること
 
 - [ワールドでの操作ガイド](howtoplay.md) · [How to (English)](play-en.md)

@@ -19,8 +19,6 @@
 
 ## オリジナルを作る
 
-- [アバターにオリジナルレシピを設定する](editor.md#avatar-sender)
-- [アバターから、設定したオリジナルレシピを呼び出す](howtoplay.md#cards)
 - [オリジナルレシピをレシピ本に入れる](editor.md#original-cocktail)
 - [オリジナルの飲み物（材料）を作る](editor.md#original-cocktail)
 - [似たカクテルの名前の優先度を決める](editor.md#original-cocktail)
@@ -32,6 +30,12 @@
 - [フルーツ盛り合わせの皿を作る](editor.md#vessels)
 - [氷や果物の大きさを変える・果物を飾りにする](editor.md#vessels)
 - [瓶の口をポアラーにする](editor.md#vessels)
+
+## アバターで使う
+
+- [アバター用パッケージを導入する](avatar.md#install)
+- [アバターにオリジナルレシピを設定する](avatar.md#set)
+- [アバターから、設定したオリジナルレシピを呼び出す](avatar.md#call)
 
 ## ワールドで遊ぶ
 
