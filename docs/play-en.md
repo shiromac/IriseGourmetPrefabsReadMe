@@ -79,7 +79,7 @@ In-world text follows your VRChat language setting. It uses Japanese when Japane
 | Finish pouring or correct a spill | Release the left button or Q | Stops the flow so you can aim again. |
 | Hold a filled glass or an open can | Left-click at “drink” | You take a sip. |
 | A pour-first pickup showing “Press Q to drink” | Press Q | Takes a sip from that pickup. |
-| A straw and a filled glass | Aim at the opening and press Q at the placement prompt | The straw stays in the vessel. Lower it if the tip sits above the liquid. |
+| A straw and a filled glass | Aim at the opening and left-click | The straw stays in the vessel. Lower it if the tip sits above the liquid. |
 | A straw with its lower tip submerged | Move your avatar’s head near the upper end | You sip gradually with the glass upright. |
 | An essence bottle or Love Potion over an open vessel | Aim at the opening and left-click | Adds a small dose of flavoured liquid. Click again for another dose. |
 | Vessels with a clink sound | Move the held vessel into contact with another | The vessels clink. |
@@ -167,7 +167,7 @@ Prefab reference　[Measuring jiggers](contents.md#jigger)
 
 | Target or condition | Button or motion | Result |
 |---|---|---|
-| A bar spoon or straw and an open glass | Aim the tool at the opening and hold left-click | The boundaries between layers fade as colour and flavour mix. |
+| A bar spoon and an open glass | Aim the tool at the opening and hold left-click | The boundaries between layers fade as colour and flavour mix. |
 | Leave the bar spoon in the vessel | Press Q at the placement prompt | The spoon stays in the vessel. |
 | The body and lid of a two-piece shaker | Hold the body near its matching lid and press E at the lid prompt | Joins the two pieces for shaking. |
 | A sealed shaker | Hold Q at the shake prompt. Release to stop | Mixes the ingredients. |

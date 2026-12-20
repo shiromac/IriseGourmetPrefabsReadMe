@@ -256,7 +256,7 @@ VRChat 公式のキーボード・マウス操作（https://docs.vrchat.com/docs
 道具・条件＝注ぎ終えるとき、または「こぼす」が出たとき　操作方法＝押している左ボタンまたは Q を離す　操作結果＝注ぐ動作が止まり、別の開口部を狙い直せる。
 道具・条件＝飲み物の入ったグラス・開封した缶を持つ　操作方法＝「飲む」の表示で左クリック　操作結果＝飲んだ分だけ残量が減る。
 道具・条件＝「Q で飲む」が表示された注ぐ道具　操作方法＝Q を押す　操作結果＝道具の中の飲み物を飲む。
-道具・条件＝ストローを飲み物入りのグラスへ入れる　操作方法＝器の口を狙い、「Q で置く」の表示で Q を押す　操作結果＝ストローが器に残る。下端が液面より上なら深く入れ直す。
+道具・条件＝ストローを飲み物入りのグラスへ入れる　操作方法＝器の口を狙って左クリック　操作結果＝ストローが器に残る。下端が液面より上なら深く入れ直す。
 道具・条件＝液に浸かったストロー　操作方法＝上端までアバターの頭を近づける　操作結果＝グラスを立てたまま少しずつ飲める。
 道具・条件＝エッセンス瓶・ラブポーションと開いた器　操作方法＝器の口を狙って左クリックする　操作結果＝風味液が少量入る。クリックするたびに追加できる。
 道具・条件＝乾杯の音が設定された器　操作方法＝持った器を別の器に近づけて触れ合わせる　操作結果＝器が触れた音が鳴る。
@@ -310,7 +310,7 @@ VRChat 公式のキーボード・マウス操作（https://docs.vrchat.com/docs
 
 ■ デスクトップ
 
-道具・条件＝バースプーンまたはストローと、開いたグラス　操作方法＝道具で器の口を狙い、左クリック長押し　器と中身の変化＝液の層の境目が薄れ、色と味が混ざる。
+道具・条件＝バースプーンと、開いたグラス　操作方法＝道具で器の口を狙い、左クリック長押し　器と中身の変化＝液の層の境目が薄れ、色と味が混ざる。
 道具・条件＝バースプーンを器内に残す　操作方法＝「Q で置く」で Q　器と中身の変化＝スプーンが器内に残る。
 道具・条件＝2ピース式の本体とふた　操作方法＝本体を持ち、ふたを近くに置き、開閉表示で E　器と中身の変化＝部品がつながり、密閉して振れる。
 道具・条件＝密閉したシェーカー　操作方法＝「Q 長押しで振る」で Q 長押し。離すと停止　器と中身の変化＝中の材料が混ざる。
@@ -596,7 +596,7 @@ Target or condition＝Aim a glass or can at another opening until the Q pour pro
 Target or condition＝Finish pouring or correct a spill　Button or motion＝Release the left button or Q　Result＝Stops the flow so you can aim again.
 Target or condition＝Hold a filled glass or an open can　Button or motion＝Left-click at “drink”　Result＝You take a sip.
 Target or condition＝A pour-first pickup showing “Press Q to drink”　Button or motion＝Press Q　Result＝Takes a sip from that pickup.
-Target or condition＝A straw and a filled glass　Button or motion＝Aim at the opening and press Q at the placement prompt　Result＝The straw stays in the vessel. Lower it if the tip sits above the liquid.
+Target or condition＝A straw and a filled glass　Button or motion＝Aim at the opening and left-click　Result＝The straw stays in the vessel. Lower it if the tip sits above the liquid.
 Target or condition＝A straw with its lower tip submerged　Button or motion＝Move your avatar’s head near the upper end　Result＝You sip gradually with the glass upright.
 Target or condition＝An essence bottle or Love Potion over an open vessel　Button or motion＝Aim at the opening and left-click　Result＝Adds a small dose of flavoured liquid. Click again for another dose.
 Target or condition＝Vessels with a clink sound　Button or motion＝Move the held vessel into contact with another　Result＝The vessels clink.
@@ -660,7 +660,7 @@ Target or condition＝The cap or strainer of a three-piece shaker　Button or mo
 
 ■ Desktop
 
-Target or condition＝A bar spoon or straw and an open glass　Button or motion＝Aim the tool at the opening and hold left-click　Result＝The boundaries between layers fade as colour and flavour mix.
+Target or condition＝A bar spoon and an open glass　Button or motion＝Aim the tool at the opening and hold left-click　Result＝The boundaries between layers fade as colour and flavour mix.
 Target or condition＝Leave the bar spoon in the vessel　Button or motion＝Press Q at the placement prompt　Result＝The spoon stays in the vessel.
 Target or condition＝The body and lid of a two-piece shaker　Button or motion＝Hold the body near its matching lid and press E at the lid prompt　Result＝Joins the two pieces for shaking.
 Target or condition＝A sealed shaker　Button or motion＝Hold Q at the shake prompt. Release to stop　Result＝Mixes the ingredients.
