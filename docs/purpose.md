@@ -5,7 +5,7 @@
 ## ワールドに置く
 
 - [初めて導入する](gettingstart.md#install)
-- [前の版から更新する・α から移る](gettingstart.md#update)
+- [前のバージョンから更新する・α から移る](gettingstart.md#update)
 - [Unity のメニューを英語にする](gettingstart.md#install)
 - [机にコライダーを設定して、グラスを置けるようにする](gettingstart.md#table)
 - [バー・カフェなどのセットを選んで置く](sets.md)
@@ -59,4 +59,4 @@
 - [置ける数と、確かめていない範囲を知る](limitations.md)
 - [言葉の意味を知る](glossary.md)
 - [使ってよい範囲を知る](license.md)
-- [前の版から変わったことを知る](changelog.md)
+- [前のバージョンから変わったことを知る](changelog.md)
