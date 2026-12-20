@@ -591,9 +591,9 @@ DrinkCardAuthor はワールド作者が内容を設定する読取専用カー�
 
 ### 配膳トレー { #serving-tray }
 
-**Extras/**　`IGP_StabilizedTray`
+**Extras/**　`IGP_StabilizedTray` · `IGP_StabilizedTrayWood`
 
-器や飾りを載せて運ぶ丸いお盆です。面の上で放した器は面に立って留まり、運んでも中身はこぼれません。
+器や飾りを載せて運ぶ丸いお盆です。金属と木の 2 種類があります。面の上で放した器は面に立って留まり、運んでも中身はこぼれません。
 
 ### 味センサー { #sensor }
 
