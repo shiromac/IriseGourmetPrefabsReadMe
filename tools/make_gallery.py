@@ -6,10 +6,10 @@ from pathlib import Path
 
 G = [
     ("作業台と片付け", [
-        ("レシピ本", "recipe.webp", ["book"]),
-        ("バーマット", "mat.webp", ["mat"]),
-        ("ゴミ箱", "bin.webp", ["bins"]),
-        ("缶", "can-tabs.webp", ["cans"]),
+        ("レシピ本", "item-book.webp", ["book"]),
+        ("バーマット", "item-mat.webp", ["mat"]),
+        ("ゴミ箱", "item-bins.webp", ["bins"]),
+        ("缶", "item-cans.webp", ["cans"]),
     ]),
     ("グラスと器", [
         ("グラスと器", "item-glasses.webp", ["glasses"]),
@@ -25,21 +25,21 @@ G = [
     ]),
     ("ディスペンサー", [
         ("ビアタップ", "item-taps.webp", ["taps"]),
-        ("壁付けディスペンサー", "dispenser-glass.webp", ["dispenser"]),
+        ("壁付けディスペンサー", "item-dispenser.webp", ["dispenser"]),
     ]),
     ("氷とガーニッシュ", [
         ("氷のバケツ", "item-ice-buckets.webp", ["round-ice", "ice-buckets"]),
-        ("アイストング", "ice.webp", ["tongs"]),
+        ("アイストング", "item-tongs.webp", ["tongs"]),
         ("アイスピック", "item-ice-pick.webp", ["pick"]),
         ("果物とミント", "item-garnishes.webp", ["garnishes", "fruit-models"]),
-        ("果物のトレー", "garnish.webp", ["trays"]),
+        ("果物のトレー", "item-trays.webp", ["trays"]),
         ("フルーツ盛り合わせの皿", "item-fruit-plate.webp", ["fruit-plate"]),
         ("ソフトクリームとアイス", "item-ice-cream.webp", ["ice-cream"]),
     ]),
     ("調製・仕上げの道具", [
-        ("ジガー", "jigger.webp", ["jigger"]),
+        ("ジガー", "item-jigger.webp", ["jigger"]),
         ("計量カップ", "item-measuring-cup.webp", ["measuring-cup"]),
-        ("シェーカー", "shakers.webp", ["shaker", "shaker-parts", "cobbler", "cobbler-body"]),
+        ("シェーカー", "item-shakers.webp", ["shaker", "shaker-parts", "cobbler", "cobbler-body"]),
         ("バースプーン", "item-bar-spoon.webp", ["spoon"]),
         ("カクテルストレーナー", "item-strainer.webp", ["strainer"]),
         ("茶こし", "item-tea-strainer.webp", ["sieve"]),
@@ -47,15 +47,15 @@ G = [
         ("ピンセット・箸・フォーク", "item-pickers.webp", ["tweezers"]),
         ("ストロー", "item-straws.webp", ["straws"]),
         ("バーナー", "item-burner.webp", ["burner"]),
-        ("粉の振り出し容器", "powders.webp", ["powders"]),
+        ("粉の振り出し容器", "item-powders.webp", ["powders"]),
         ("粉を入れたシャーレ", "item-dish.webp", ["dishes"]),
         ("模様のスプレー", "item-spray.webp", ["surface-patterns"]),
     ]),
     ("提供・記録・計測", [
-        ("ドリンクカード", "cards.webp", ["card", "author-cards"]),
+        ("ドリンクカード", "item-cards.webp", ["card", "author-cards"]),
         ("配膳トレー", "item-tray.webp", ["serving-tray"]),
         ("温冷プレート", "item-plates.webp", ["plates"]),
-        ("味センサー", "sensor.webp", ["sensor"]),
+        ("味センサー", "item-sensor.webp", ["sensor"]),
     ]),
 ]
 # spec sections that are not a thing to find by its look
