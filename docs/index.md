@@ -1,4 +1,4 @@
-# Irise Gourmet Prefabs β6
+# Irise Gourmet Prefabs β7
 
 Irise Gourmet Prefabs は PC と Quest 単体の VRChat ワールドで使える飲み物とバーの道具のプレハブ集です。βテスト期間中はアップデートにより内容・仕様・価格が変わることがあります。
 

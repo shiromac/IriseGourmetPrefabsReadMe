@@ -1,4 +1,4 @@
-Irise Gourmet Prefabs β6
+Irise Gourmet Prefabs β7
 
 Irise Gourmet Prefabs は PC と Quest 単体の VRChat ワールドで使える飲み物とバーの道具のプレハブ集です。βテスト期間中はアップデートにより内容・仕様・価格が変わることがあります。
 
@@ -51,7 +51,7 @@ Unity の Irise > Language／言語 で日本語と英語を切り替えられ�
 グラスや瓶は机の既存の当たり判定をすり抜けるため、グラスを置く机の天板に専用のコライダーを設定します。
 
 1. Play と Prefab モードを止め、Hierarchy で机を選びます。
-2. 「Irise > ワールド配置 > テーブルコライダー自動設定」で「選択した天板にコライダーを設置」を押します。候補が複数出たときは、高さと面積で天板を選び、「この面に設置」を押します。
+2. 「Irise > テーブルコライダー自動設定」で「選択した天板にコライダーを設置」を押します。候補が複数出たときは、高さと面積で天板を選び、「この面に設置」を押します。
 3. シーンを保存します。「すでにグラスを置ける天板です。」と出た机は、そのままで使えます。
 
 「手動で四角い天板を設定する場合」　固定の机の子に Box Collider を付け、Is Trigger をオフにして、上面と外周を天板に合わせます。レイヤーは PickupNoEnvironment（14）にします。レイヤーが見つからないときは SDK の Builder でレイヤーと Collision Matrix を設定します。VRChat のレイヤー（https://creators.vrchat.com/worlds/layers/）
@@ -104,7 +104,7 @@ Keep the original project intact. Work in a copy. The product folder can contain
 
 Glasses and bottles pass through the table's existing colliders, so the tabletop needs its own collider.
 
-1. Exit Play and Prefab mode. Select the table in the Hierarchy. Open Irise > World Placement > Set Up Table Colliders「 and click 」Add collider to selected tabletop. If several surfaces appear, choose the tabletop by its height and area and click 「Add collider here」.
+1. Exit Play and Prefab mode. Select the table in the Hierarchy. Open 「Irise > Set Up Table Colliders」 and click 「Add collider to selected tabletop」. If several surfaces appear, choose the tabletop by its height and area and click 「Add collider here」.
 2. Save the scene. A tabletop the tool reports as already supporting glasses needs nothing more.
 
 Then place a set or single prefabs. Where you place each item is where it returns.
@@ -134,7 +134,7 @@ Then place a set or single prefabs. Where you place each item is where it return
 
 ■ IGP_SetCafe — カフェ
 
-- 「CocktailTools」　IGP_Chopsticks · IGP_CoupleStraw · IGP_DessertFork · IGP_IceBucketCube · IGP_IceTongs · IGP_PowderShakerCinnamon · IGP_PowderShakerCocoa · IGP_PowderShakerMatcha · IGP_PowderShakerNutmeg · IGP_PowderShakerSalt · IGP_PowderShakerSugar · IGP_StrawCharcoal · IGP_StrawCoralSpiral · IGP_StrawGrapeSpiral · IGP_StrawIvory · IGP_StrawJade · IGP_StrawLightBlue · IGP_StrawMintPinstripe · IGP_StrawPink · IGP_StrawRaspberrySpiral · IGP_StrawSodaSpiral · IGP_StrawWhite · IGP_StrawYellow
+- 「CocktailTools」　IGP_Chopsticks · IGP_CoupleStraw · IGP_DessertFork · IGP_IceBucketCube · IGP_IceTongs · IGP_MiniWhisk · IGP_PowderShakerCinnamon · IGP_PowderShakerCocoa · IGP_PowderShakerMatcha · IGP_PowderShakerNutmeg · IGP_PowderShakerSalt · IGP_PowderShakerSugar · IGP_StrawCharcoal · IGP_StrawCoralSpiral · IGP_StrawGrapeSpiral · IGP_StrawIvory · IGP_StrawJade · IGP_StrawLightBlue · IGP_StrawMintPinstripe · IGP_StrawPink · IGP_StrawRaspberrySpiral · IGP_StrawSodaSpiral · IGP_StrawWhite · IGP_StrawYellow
 - 「DrinkSupply」　IGP_BlackTeaPot · IGP_BottleAppleJuice · IGP_BottleCoffeeLiqueur · IGP_BottleCranberryJuice · IGP_BottleCreamLiqueur · IGP_BottleHoneySyrup · IGP_BottlePassionFruitSyrup · IGP_BottlePeachLiqueur · IGP_BottlePineappleJuice · IGP_BottleRaspberrySyrup · IGP_BottleRedWine · IGP_BottleSake · IGP_BottleSimpleSyrup · IGP_BottleUmeshu · IGP_BottleWhiskey · IGP_BottleWhiteWine · IGP_KyusuGreenTea · IGP_OolongPot · IGP_PitcherBarleyTea · IGP_PitcherBlackTea · IGP_PitcherCoffee · IGP_PitcherCream · IGP_PitcherGreenTea · IGP_PitcherHotCoffee · IGP_PitcherHotMilk · IGP_PitcherMilk · IGP_PitcherOolongTea · IGP_PitcherOrangeJuice · IGP_PitcherSparklingWater
 - 「Extras」　IGP_DrinkCard × 3 · IGP_PlateCool · IGP_PlateHeat · IGP_StabilizedTray · IGP_StabilizedTrayWood
 - 「Garnish」　IGP_FruitTrayLemonHalfSlice · IGP_FruitTrayMintSprig · IGP_FruitTrayOrangeSlice · IGP_FruitTraySoftServe · IGP_FruitTrayStrawberry · IGP_FruitTrayStrawberryHalf · IGP_FruitTrayVanillaIceCream
@@ -167,8 +167,8 @@ Then place a set or single prefabs. Where you place each item is where it return
 マットは入っていません。使うときは単品で追加します。
 
 - 「Cans」　IGP_CanBeerDry · IGP_CanBeerIPA · IGP_CanBeerKuro · IGP_CanBeerNama × 2 · IGP_CanCola × 2 · IGP_CanEnergyDrink · IGP_CanGingerAle · IGP_CanSparklingWater · IGP_TrashBoxWood
-- 「CocktailTools」　IGP_BarSpoon · IGP_Chopsticks · IGP_CoupleStraw · IGP_DessertFork · IGP_IceBucketCube · IGP_IceTongs · IGP_Jigger30_60 · IGP_MeasuringCup · IGP_PowderShakerMatcha · IGP_PowderShakerSalt · IGP_PowderShakerSugar · IGP_Shaker · IGP_StrawCharcoal · IGP_StrawJade · IGP_StrawPink · IGP_StrawWhite
-- 「DrinkSupply」　IGP_BottleAppleJuice · IGP_BottleBeerDry · IGP_BottleBeerIPA · IGP_BottleBeerKuro · IGP_BottleBeerNama · IGP_BottleCidre · IGP_BottleCranberryJuice · IGP_BottleGin · IGP_BottleLemonJuice · IGP_BottleLiqueurBlue · IGP_BottleLiqueurGreen · IGP_BottleLiqueurRed · IGP_BottlePineappleJuice · IGP_BottleRedWine · IGP_BottleSake · IGP_BottleSimpleSyrup · IGP_BottleSparklingWine · IGP_BottleTequila · IGP_BottleUmeshu · IGP_BottleVodka · IGP_BottleWhiskey · IGP_BottleWhiteRum · IGP_BottleWhiteWine · IGP_KyusuGreenTea · IGP_PitcherBarleyTea · IGP_PitcherBlackTea · IGP_PitcherCoffee · IGP_PitcherGreenTea · IGP_PitcherHotCoffee · IGP_PitcherHotMilk · IGP_PitcherMilk · IGP_PitcherOolongTea · IGP_PitcherOrangeJuice · IGP_PitcherSparklingWater · IGP_PitcherWater
+- 「CocktailTools」　IGP_BarSpoon · IGP_Chopsticks · IGP_CoupleStraw · IGP_DessertFork · IGP_IceBucketCube · IGP_IceTongs · IGP_Jigger30_60 · IGP_MeasuringCup · IGP_MiniWhisk · IGP_PowderShakerMatcha · IGP_PowderShakerSalt · IGP_PowderShakerSugar · IGP_Shaker · IGP_StrawCharcoal · IGP_StrawJade · IGP_StrawPink · IGP_StrawWhite
+- 「DrinkSupply」　IGP_BlackTeaPot · IGP_BottleAppleJuice · IGP_BottleBeerDry · IGP_BottleBeerIPA · IGP_BottleBeerKuro · IGP_BottleBeerNama · IGP_BottleCidre · IGP_BottleCranberryJuice · IGP_BottleGin · IGP_BottleLemonJuice · IGP_BottleLiqueurBlue · IGP_BottleLiqueurGreen · IGP_BottleLiqueurRed · IGP_BottlePineappleJuice · IGP_BottleRedWine · IGP_BottleSake · IGP_BottleSimpleSyrup · IGP_BottleSparklingWine · IGP_BottleTequila · IGP_BottleUmeshu · IGP_BottleVodka · IGP_BottleWhiskey · IGP_BottleWhiteRum · IGP_BottleWhiteWine · IGP_KyusuGreenTea · IGP_OolongPot · IGP_PitcherBarleyTea · IGP_PitcherBlackTea · IGP_PitcherCoffee · IGP_PitcherGreenTea · IGP_PitcherHotCoffee · IGP_PitcherHotMilk · IGP_PitcherMilk · IGP_PitcherOolongTea · IGP_PitcherOrangeJuice · IGP_PitcherSparklingWater · IGP_PitcherWater
 - 「Extras」　IGP_DrinkCard × 3 · IGP_PlateCool · IGP_PlateHeat · IGP_RecipeBook · IGP_StabilizedTray · IGP_StabilizedTrayWood
 - 「Garnish」　IGP_FruitPlate · IGP_LemonPeel
 - 「Glasses」　IGP_GlassBeerMug × 4 · IGP_GlassCup × 4 · IGP_GlassMug × 4 · IGP_GlassRocks × 2 · IGP_GlassTumbler × 4 · IGP_GlassWine × 4 · IGP_GlassYunomi × 2
@@ -245,6 +245,7 @@ VRChat 公式のキーボード・マウス操作（https://docs.vrchat.com/docs
 道具・条件＝液に浸かったストロー　操作方法＝上端に口を近づけて保つ　操作結果＝グラスを立てたまま少しずつ飲める。
 道具・条件＝エッセンス瓶・ラブポーションと開いた器　操作方法＝瓶の穴を下に向け、器の上でひと振りする　操作結果＝風味液が少量入る。振るたびに追加できる。
 道具・条件＝飲み物の入ったグラスと相手の口元　操作方法＝開いた飲み口を相手の口元に運び、飲む向きに傾ける　操作結果＝相手が口元で飲み物を受けられる。
+道具・条件＝スプーン・お玉と開いた器　操作方法＝中身に入れてすくい、水平のまま持ち上げる　操作結果＝液体・粉・氷や果物をすくえる。口元へ運ぶと食べられ、傾けると別の器に移る。
 道具・条件＝乾杯の音が設定された器　操作方法＝持った器を別の器に軽く当てる　操作結果＝器が触れた音が鳴る。
 道具・条件＝グラスの中に立てたバースプーンやストロー　操作方法＝棒に沿う位置で瓶を傾ける　操作結果＝液が棒に沿って流れると、注いだときの混ざり方や泡立ちが穏やかになる。
 
@@ -259,6 +260,7 @@ VRChat 公式のキーボード・マウス操作（https://docs.vrchat.com/docs
 道具・条件＝ストローを飲み物入りのグラスへ入れる　操作方法＝器の口を狙って左クリック　操作結果＝ストローが器に残る。下端が液面より上なら深く入れ直す。
 道具・条件＝液に浸かったストロー　操作方法＝上端までアバターの頭を近づける　操作結果＝グラスを立てたまま少しずつ飲める。
 道具・条件＝エッセンス瓶・ラブポーションと開いた器　操作方法＝器の口を狙って左クリックする　操作結果＝風味液が少量入る。クリックするたびに追加できる。
+道具・条件＝スプーン・お玉と開いた器　操作方法＝器の口を狙って左クリック。深くすくうときは G 長押し　操作結果＝液体・粉・氷や果物をすくえる。器から外して左クリックで食べ、Q で別の器に注ぐ。
 道具・条件＝乾杯の音が設定された器　操作方法＝持った器を別の器に近づけて触れ合わせる　操作結果＝器が触れた音が鳴る。
 道具・条件＝グラスの中に立てたバースプーンやストロー　操作方法＝棒に沿って液が入るように配置し、瓶で開口部を狙って左クリック長押し　操作結果＝液が棒に沿って流れると、注いだときの混ざり方や泡立ちが穏やかになる。
 
@@ -301,6 +303,7 @@ VRChat 公式のキーボード・マウス操作（https://docs.vrchat.com/docs
 ■ VR
 
 道具・条件＝バースプーンまたはストローと、開いたグラス　操作方法＝道具の先を液に入れ、内壁に沿って円を描く　器と中身の変化＝液の層の境目が薄れ、色と味が混ざる。
+道具・条件＝泡立て器と、開いたグラス　操作方法＝先を液に入れ、素早く往復させる　器と中身の変化＝泡が立つ。ゆっくり回すと泡を立てずに混ざる。
 道具・条件＝バースプーンを器内に残す　操作方法＝器の中で手放す　器と中身の変化＝スプーンが器内に残る。
 道具・条件＝2ピース式の本体とふた　操作方法＝逆さにしたふたの口を本体の口に合わせて放す　器と中身の変化＝部品がつながり、密閉して振れる。
 道具・条件＝密閉したシェーカー　操作方法＝手に持って振る　器と中身の変化＝中の材料が混ざる。
@@ -311,6 +314,8 @@ VRChat 公式のキーボード・マウス操作（https://docs.vrchat.com/docs
 ■ デスクトップ
 
 道具・条件＝バースプーンと、開いたグラス　操作方法＝道具で器の口を狙い、左クリック長押し　器と中身の変化＝液の層の境目が薄れ、色と味が混ざる。
+道具・条件＝ストローと、開いたグラス　操作方法＝器の口を狙い、Q 長押し　器と中身の変化＝液の層の境目が薄れ、色と味が混ざる。
+道具・条件＝泡立て器と、開いたグラス　操作方法＝飲み物を狙い、左クリック長押し　器と中身の変化＝泡が立つ。短いクリックでは軽く混ざる。
 道具・条件＝バースプーンを器内に残す　操作方法＝「Q で置く」で Q　器と中身の変化＝スプーンが器内に残る。
 道具・条件＝2ピース式の本体とふた　操作方法＝本体を持ち、ふたを近くに置き、開閉表示で E　器と中身の変化＝部品がつながり、密閉して振れる。
 道具・条件＝密閉したシェーカー　操作方法＝「Q 長押しで振る」で Q 長押し。離すと停止　器と中身の変化＝中の材料が混ざる。
@@ -403,15 +408,15 @@ VRChat 公式のキーボード・マウス操作（https://docs.vrchat.com/docs
 ■ デスクトップ
 
 測る場所・条件＝バースプーンで、ふたや茶こしが液面を覆っていない器を狙う　操作方法＝「E で味見」で E　味見・測定の結果＝液面付近の味と風味が表示される。
-測る場所・条件＝味センサーの先端　操作方法＝持ったセンサーの先を測りたい位置に合わせる　味見・測定の結果＝液では味・風味・温度など、縁では粉、口元では飲食後に残った味を読める。「—」は測れない項目を示す。
+測る場所・条件＝味センサー　操作方法＝測りたい位置を画面のまん中に合わせる　味見・測定の結果＝液では味・風味・温度など、縁では粉を読める。「—」は測れない項目を示す。
 測る場所・条件＝センサーが LIVE のとき　操作方法＝左クリック　味見・測定の結果＝HOLD で表示を固定する。もう一度押すと LIVE に戻る。
-測る場所・条件＝容器に入った粉　操作方法＝持ったセンサーの先を粉に向ける　味見・測定の結果＝表示が「粉」に切り替わり、風味を確認できる。
+測る場所・条件＝容器に入った粉　操作方法＝粉を画面のまん中に合わせる　味見・測定の結果＝表示が「粉」に切り替わり、風味を確認できる。
 
 ■ 温める・冷やす・火を付ける
 
 ■ VR
 
-器と道具＝飲み物の入った対応容器と温冷プレート　操作方法＝プレートの上で手放す　温度と炎の変化＝温める台では温まり、冷やす台では冷える。
+器と道具＝飲み物の入った対応容器と、冷却・加熱エリア　操作方法＝エリアの中で手放す　温度と炎の変化＝加熱エリアでは温まり、冷却エリアでは冷える。
 器と道具＝バーナーと開いた器の液面　操作方法＝Use 長押しで先端を液面へ近づける　温度と炎の変化＝先端に炎が出る。表面層のアルコール度数が20%以上なら飲み物に火が付く。
 器と道具＝点火中のバーナー　操作方法＝Use を離す　温度と炎の変化＝バーナーの火が消える。
 器と道具＝燃えている飲み物と閉められるふた　操作方法＝ふたを閉じる　温度と炎の変化＝飲み物の火が消える。
@@ -420,7 +425,7 @@ VRChat 公式のキーボード・マウス操作（https://docs.vrchat.com/docs
 
 ■ デスクトップ
 
-器と道具＝飲み物の入った対応容器と温冷プレート　操作方法＝プレートの上で右クリックして置く　温度と炎の変化＝温める台では温まり、冷やす台では冷える。
+器と道具＝飲み物の入った対応容器と、冷却・加熱エリア　操作方法＝エリアの中で右クリックして置く　温度と炎の変化＝加熱エリアでは温まり、冷却エリアでは冷える。
 器と道具＝バーナーと開いた器の液面　操作方法＝左クリック長押しで先端を液面へ近づける　温度と炎の変化＝先端に炎が出る。表面層のアルコール度数が20%以上なら飲み物に火が付く。
 器と道具＝点火中のバーナー　操作方法＝左ボタンを離す　温度と炎の変化＝バーナーの火が消える。
 器と道具＝燃えている飲み物と閉められるふた　操作方法＝開閉表示で E　温度と炎の変化＝飲み物の火が消える。
@@ -585,6 +590,7 @@ Target or condition＝A straw and a filled glass　Button or motion＝Lower the 
 Target or condition＝A straw with its lower tip submerged　Button or motion＝Keep your mouth near its upper end　Result＝You sip gradually with the glass upright.
 Target or condition＝An essence bottle or Love Potion over an open vessel　Button or motion＝Point the holes down over the vessel and shake once　Result＝Adds a small dose of flavoured liquid. Shake again for another dose.
 Target or condition＝A filled glass and another player's mouth　Button or motion＝Bring the open rim to their mouth and tilt the glass towards them　Result＝The other player can sip from the glass.
+Target or condition＝A spoon or ladle and an open vessel　Button or motion＝Dip it in and lift it level　Result＝Scoops up liquid, powder, ice or fruit. Bring it to your mouth to eat, or tilt it over another vessel.
 Target or condition＝Vessels with a clink sound　Button or motion＝Tap the held vessel against another　Result＝The vessels clink.
 Target or condition＝A spoon or straw standing in the receiving glass　Button or motion＝Tilt the bottle so the stream runs along the stick　Result＝A stream that runs along the stick mixes more gently and produces less foam.
 
@@ -599,12 +605,13 @@ Target or condition＝A pour-first pickup showing “Press Q to drink”　Butto
 Target or condition＝A straw and a filled glass　Button or motion＝Aim at the opening and left-click　Result＝The straw stays in the vessel. Lower it if the tip sits above the liquid.
 Target or condition＝A straw with its lower tip submerged　Button or motion＝Move your avatar’s head near the upper end　Result＝You sip gradually with the glass upright.
 Target or condition＝An essence bottle or Love Potion over an open vessel　Button or motion＝Aim at the opening and left-click　Result＝Adds a small dose of flavoured liquid. Click again for another dose.
+Target or condition＝A spoon or ladle and an open vessel　Button or motion＝Aim at the opening and left-click. Hold G to scoop deeper　Result＝Scoops up liquid, powder, ice or fruit. Aim away and left-click to eat, or press Q to pour into another vessel.
 Target or condition＝Vessels with a clink sound　Button or motion＝Move the held vessel into contact with another　Result＝The vessels clink.
 Target or condition＝A spoon or straw standing in the receiving glass　Button or motion＝Position the stick in the stream, aim the bottle at the opening and hold left-click　Result＝A stream that runs along the stick mixes more gently and produces less foam.
 
 Beer bottles and pitchers can supply repeated pours, but a can runs out.
 
-Prefab reference　Glasses · Beer and wine · Cans · Straws
+Prefab reference　Glasses · Beer and wine · Cans · Straws · Spoons and ladles
 
 ■ Use a tap, dispenser or champagne tower
 
@@ -651,6 +658,7 @@ Prefab reference　Measuring jiggers
 ■ VR
 
 Target or condition＝A bar spoon or straw and an open glass　Button or motion＝Immerse the tip and trace circles along the inside wall　Result＝The boundaries between layers fade as colour and flavour mix.
+Target or condition＝A mini whisk and an open glass　Button or motion＝Immerse the tip and move it back and forth quickly　Result＝Whips up foam. Slow circles mix without foam.
 Target or condition＝Leave the bar spoon in the vessel　Button or motion＝Release it inside the vessel　Result＝The spoon stays in the vessel.
 Target or condition＝The body and lid of a two-piece shaker　Button or motion＝Invert the lid, align the two openings and release　Result＝Joins the two pieces for shaking.
 Target or condition＝A sealed shaker　Button or motion＝Shake by hand　Result＝Mixes the ingredients.
@@ -661,6 +669,8 @@ Target or condition＝The cap or strainer of a three-piece shaker　Button or mo
 ■ Desktop
 
 Target or condition＝A bar spoon and an open glass　Button or motion＝Aim the tool at the opening and hold left-click　Result＝The boundaries between layers fade as colour and flavour mix.
+Target or condition＝A straw and an open glass　Button or motion＝Aim at the opening and hold Q　Result＝The boundaries between layers fade as colour and flavour mix.
+Target or condition＝A mini whisk and an open glass　Button or motion＝Aim at the drink and hold left-click　Result＝Whips up foam. A short click mixes gently.
 Target or condition＝Leave the bar spoon in the vessel　Button or motion＝Press Q at the placement prompt　Result＝The spoon stays in the vessel.
 Target or condition＝The body and lid of a two-piece shaker　Button or motion＝Hold the body near its matching lid and press E at the lid prompt　Result＝Joins the two pieces for shaking.
 Target or condition＝A sealed shaker　Button or motion＝Hold Q at the shake prompt. Release to stop　Result＝Mixes the ingredients.
@@ -669,7 +679,7 @@ Target or condition＝A three-piece body with its strainer fitted　Button or mo
 Target or condition＝Rotate the shaker body manually　Button or motion＝Hold the middle mouse button and move the mouse　Result＝Manual rotation suspends assisted pouring and shaking.
 Target or condition＝A closed three-piece shaker that needs more ingredients　Button or motion＝Hold the body, press E to open the cap, then put the body down. Left-click to pick up the strainer, release the button, then click again and move the strainer away.　Result＝The wide opening is exposed so you can add liquid and ice.
 
-Prefab reference　Two-piece shaker · Three-piece shaker · Bar spoon
+Prefab reference　Two-piece shaker · Three-piece shaker · Bar spoon · Mini whisk
 
 ■ Strain pulp and retain ice or fruit
 
@@ -767,9 +777,9 @@ Target or condition＝An open vessel containing a drink　Button or motion＝Bri
 ■ Desktop
 
 Target or condition＝Aim a bar spoon at a drink with its lid or strainer removed　Button or motion＝Press E at the taste prompt　Result＝Displays surface taste and aroma without reducing the drink volume.
-Target or condition＝The probe on the taste sensor　Button or motion＝Position the held probe at the sample point　Result＝Reads the layer’s flavour, aroma and temperature, the coating on the rim, or the taste left in your mouth. A dash means no reading.
+Target or condition＝The taste sensor　Button or motion＝Put the sample point at the centre of the screen　Result＝Reads the layer’s flavour, aroma and temperature, or the coating on the rim. A dash means no reading.
 Target or condition＝A live sensor reading　Button or motion＝Left-click　Result＝Switches to HOLD to freeze the reading. Repeat to return to LIVE.
-Target or condition＝Powder in a container　Button or motion＝Hold the sensor and aim its tip at the powder.　Result＝The display reads POWDER and shows its taste and aroma.
+Target or condition＝Powder in a container　Button or motion＝Put the powder at the centre of the screen　Result＝The display reads POWDER and shows its taste and aroma.
 
 Prefab reference　Bar spoon · Taste sensor
 
@@ -777,7 +787,7 @@ Prefab reference　Bar spoon · Taste sensor
 
 ■ VR
 
-Target or condition＝A compatible filled vessel and a temperature plate　Button or motion＝Release the vessel on the plate　Result＝The drink warms or cools.
+Target or condition＝A compatible filled vessel and a heating or cooling area　Button or motion＝Release the vessel inside the area　Result＝The drink warms or cools.
 Target or condition＝A burner and an exposed drink surface　Button or motion＝Hold Use and bring the tip to the surface　Result＝Produces a flame at the tip. A surface layer of at least 20% alcohol can ignite.
 Target or condition＝A lit burner　Button or motion＝Release Use　Result＝Extinguishes the burner.
 Target or condition＝A lit drink with a closable lid　Button or motion＝Close the lid　Result＝Extinguishes the drink.
@@ -786,13 +796,13 @@ Target or condition＝A virtual flame on a drink　Button or motion＝Touch the 
 
 ■ Desktop
 
-Target or condition＝A compatible filled vessel and a temperature plate　Button or motion＝Right-click to set the vessel on the plate　Result＝The drink warms or cools.
+Target or condition＝A compatible filled vessel and a heating or cooling area　Button or motion＝Right-click to set the vessel inside the area　Result＝The drink warms or cools.
 Target or condition＝A burner and an exposed drink surface　Button or motion＝Hold left-click and bring the tip to the surface　Result＝Produces a flame at the tip. A surface layer of at least 20% alcohol can ignite.
 Target or condition＝A lit burner　Button or motion＝Release the left button　Result＝Extinguishes the burner.
 Target or condition＝A lit drink with a closable lid　Button or motion＝Press E at the open/close prompt to close the lid　Result＝Extinguishes the drink.
 Target or condition＝A filled glass or a closed beer can　Button or motion＝Hold the left mouse button with the burner aimed at the side of the container.　Result＝The drink warms up.
 
-Prefab reference　Heating and cooling plates · Burner
+Prefab reference　Heating and cooling areas · Burner
 
 ■ Look up recipes and bring ingredients
 
@@ -896,7 +906,7 @@ Prefab reference　Return bins · Bar mat · Finite cans
 
 ■ 天板の接地面
 
-机の見た目を作るメッシュとは別に、缶やグラスの底を支える当たり判定が必要です。まず Hierarchy で机を選び、「Irise > ワールド配置 > テーブルコライダー自動設定」を開きます。配膳面の高さを選んで設定し、シーンを保存します。
+机の見た目を作るメッシュとは別に、缶やグラスの底を支える当たり判定が必要です。まず Hierarchy で机を選び、「Irise > テーブルコライダー自動設定」を開きます。配膳面の高さを選んで設定し、シーンを保存します。
 
 当たり判定を手動で置くときは、天板と一緒に動く子にし、上面の高さと外周を合わせます。四角い机なら「Box Collider」の「Is Trigger」をオフにした接地面も使えます。レイヤーは PickupNoEnvironment（14）にします。
 
@@ -1259,6 +1269,23 @@ ShakerTin は容量728 mLの本体、ShakerLid は容量424 mLの小さい器で
 
 液に入れてグラスの内壁に沿って回すと、層が混ざります。液面をすくって味見もでき、味見では器の液量は減りません。
 
+■ スプーンとお玉
+
+「CocktailTools/」　IGP_Teaspoon · IGP_DessertSpoon · IGP_Ladle · IGP_SlottedLadle
+
+道具＝ティースプーン　一度にすくえる液体・粉＝5 mL
+道具＝デザートスプーン　一度にすくえる液体・粉＝10 mL
+道具＝お玉　一度にすくえる液体・粉＝90 mL
+道具＝穴あきお玉　一度にすくえる液体・粉＝すくわない（氷や果物だけが残る）
+
+液体や粉と一緒に、氷や果物もすくえます。すくった物は、そのまま口へ運ぶか、傾けて別の器に移せます。
+
+■ ミニ泡立て器
+
+「CocktailTools/」　IGP_MiniWhisk
+
+器の中の果物をつぶし、そのまま飲み物と混ぜて泡立てられます。牛乳の入った飲み物は、泡が多く立ちます。
+
 ■ カクテルストレーナー
 
 「CocktailTools/」　IGP_CocktailStrainer
@@ -1297,11 +1324,13 @@ CocktailTools/IGP_Straw · CocktailTools/Straws/IGP_StrawCharcoal · CocktailToo
 
 手に持って Use を押している間だけ先端に炎が出ます。開いた器の表面に近づけると、上層のアルコール度数が20%以上の飲み物に着火できます。炎を容器の側面や閉じた缶に当てると、中身を温められます。
 
-■ 温冷プレート
+■ 冷却エリアと加熱エリア
 
 「Extras/TemperaturePlate/」　IGP_PlateHeat · IGP_PlateCool
 
-PlateHeat は60 °C、PlateCool は4 °Cに向けて、プレートに置いた器の飲み物の温度を徐々に変えます。
+PlateHeat は60 °C、PlateCool は4 °Cに向けて、中に置いた器の飲み物の温度を徐々に変えます。形はなく、熱と冷気の演出だけが見えます。棚やコンロの置く面に合わせて重ねてください。範囲は 24 × 24 cm、高さ 15 cm で、拡大縮小すると演出も一緒に変わります。
+
+演出を隠すときは、DrinkControllersStayEvent の「Effect Mode」を変えます（0 いつも出す、1 器がある間だけ、2 出さない）。
 
 ■ 粉の振り出し容器
 
@@ -1355,7 +1384,7 @@ DrinkCardAuthor はワールド作者が内容を設定する読取専用カー�
 
 「Extras/TasteSensor/」　IGP_TasteSensor
 
-持ったセンサーの上端を、測りたい「液の層・グラスの縁・自分の口元」へ近づけます。液では先端位置の味や風味のほか、器内の量、温度、粘度などを表示します。縁ではその位置に付いた粉、口元では直前に飲食して口に残った味・風味を読めます。
+持ったセンサーの上端を、測りたい「液の層・グラスの縁・自分の口元」へ近づけます。液では先端位置の味や風味のほか、器内の量、温度、粘度などを表示します。縁ではその位置に付いた粉、口元では直前に飲食して口に残った味・風味を読めます。デスクトップでは画面のまん中の物を測り、自分の口元は測れません。
 
 ■ 全部入りとセット
 
@@ -1599,7 +1628,7 @@ RespawnButton は対象の返却予告の開始、RespawnFeature は返却の待
 
 ■ テーブルコライダー
 
-Hierarchy で机を選び、「Irise > ワールド配置 > テーブルコライダー自動設定」を開きます。面の候補が複数あるときの選び方や手動での設定は机にコライダーを設定するにあります。
+Hierarchy で机を選び、「Irise > テーブルコライダー自動設定」を開きます。面の候補が複数あるときの選び方や手動での設定は机にコライダーを設定するにあります。
 
 ■ リスポーン設定
 
@@ -1621,6 +1650,8 @@ Hierarchy で机を選び、「Irise > ワールド配置 > テーブルコラ�
 メニュー＝作者のドリンクカード　用途＝飲み物の保存データを入れ、客に配る読取専用カードを作成する。
 メニュー＝氷や果物の大きさ　用途＝選択した氷・果物を調整する。
 メニュー＝選んだ果物を飾りにする　用途＝選んだ果物モデルを器に載せられる飾りにする。
+メニュー＝任意の物を食べられる化　用途＝選んだ食べ物のモデルを、持って食べられるようにする。味を選べ、食べて減っていく見た目を段階で記録できる。Hierarchy の対象の右クリックからも開ける。
+メニュー＝スプーン・お玉を作る　用途＝スプーンやお玉のモデルを、すくえる道具にする。
 メニュー＝フルーツ盛り合わせの皿　用途＝皿の形と大きさ、果物と個数を選んで盛り合わせを作る。「盛り直す」で盛り付けが変わる。
 
 瓶の口をポアラーにするか開いた口にするかは、Hierarchy で瓶を右クリックし、「Irise > 瓶の口」で選びます。
@@ -1805,6 +1836,55 @@ SIL Open Font License 1.1で配布されています。ライセンスの全文�
 
 
 【12】 更新履歴
+
+■ β7 (2026/12)
+
+◆ β6以前から更新する方へ
+  - 自作カード・バット・設定は製品フォルダー内にもあります。削除や上書きの前に更新手順を確認し、プロジェクトのコピーで作業してください。
+  - エディターが軽くなるように、器や道具の中の Udon の部品をまとめました。置いたプレハブはそのまま使えます。まとめた部品（風味・縁・炎・フレアなど）の値をシーンで変えていた場合は、その変更が外れます。
+  - 展開（Unpack）した器や、ご自分で作ったプレハブの中に残った部品は「Missing Script」になり、動きません。器のプレハブを置き直してください。シーンに残っていると、シーンを開いたときと、Play・アップロードの前に案内が出て、「選択」で選べます。案内は保存したシーンだけを調べ、ご自分で作ったプレハブの中は調べません。
+  - 窓（果物のバット・器・瓶など）で作った物の中の古い部品は、エディターを開いたときに自動で外します（元は Library/IriseGourmetBackup に残します）。縁・粉・風味の粒を使う物は、窓で作り直してください。
+  - ディスペンサーに写した液体が古い部品のまま残ったときは、案内の「ディスペンサーの中身を作り直す」を押してください。
+  - 温冷プレートから板の形をなくしました。置いてある所には、熱と冷気の演出だけが残ります。
+  - ご自分のスクリプトから次の型を使っていた場合は、コンパイルが止まります。DrinkFlavorParticle・DrinkFlavorSound・DrinkFlavorVaporLoss・DrinkFlavorShakeBubble（→ DrinkFlavorAdapter）、RimCoatingState・PowderBulkAppearance（→ DrinkController）、DrinkFireStream・DrinkFireSplashes（→ DrinkFireState）、FlairThrow（→ DrinkPickup）、EmitDirectionPlacer の Udon と AttachTarget（なし）。
+
+◆ Updating from β6 or earlier
+  - Work on a copy of your project and read the update steps first. The product folder can hold your own cards, trays and settings.
+  - To make the editor lighter, the Udon parts inside vessels and tools were merged. Placed prefabs keep working. Values you changed in a scene on the merged parts (flavour, rim, fire, flair and so on) no longer apply.
+  - Parts left on unpacked vessels or inside prefabs you made become "Missing Script" and do nothing: place the vessel's prefab again. A notice opens with the scene and before Play and upload, and "Select" picks them. It looks only at saved scenes, not inside prefabs you made.
+  - Old parts inside items the windows made (fruit trays, vessels, bottles and so on) are taken out when the editor opens. The originals stay in Library/IriseGourmetBackup. Items using a rim, powder or flavour particles should be made again with the window.
+  - If a dispenser still holds a copied liquid with old parts, press "Remake the dispensers' contents" in the notice.
+  - The heating and cooling plates no longer have a plate. Only the heat and cold effects remain where they were placed.
+  - Scripts of your own using these types no longer compile: DrinkFlavorParticle, DrinkFlavorSound, DrinkFlavorVaporLoss, DrinkFlavorShakeBubble (→ DrinkFlavorAdapter), RimCoatingState, PowderBulkAppearance (→ DrinkController), DrinkFireStream, DrinkFireSplashes (→ DrinkFireState), FlairThrow (→ DrinkPickup), EmitDirectionPlacer's Udon and AttachTarget (none).
+
+■ 追加・変更
+
+- 液体も具もすくえるスプーンとお玉4種と、果物をつぶして泡立てるミニ泡立て器を追加しました。
+- 木の配膳トレー（IGP_StabilizedTrayWood）を追加し、全部のセットに入れました。
+- 食べ物のモデルを、持って食べられるようにする窓（Irise > 器と小物 > 任意の物を食べられる化）を追加しました。
+- 冷却・加熱の効果を、棚やコンロなどの上に重ねて使えるようにしました。
+- 器を複製したり、操作を取り消したりするときの待ち時間を、半分以下にしました。
+- レシピ本の五十音の列に ▲▼ を付け、1ページに並ぶ名前を7行にしました。熱い飲み物のレシピでは、お湯のピッチャーを呼びます。
+- 急須から注ぐ量を2倍にし、デスクトップでは高さで注ぐ量を変えられるようにしました。
+- 飲み物が室温に近づく速さを半分にしました。熱い飲み物に氷を入れたときは、3倍速く冷めます。
+- デスクトップの操作の案内を小さくし、3秒で消えるようにしました。手の届く距離は、身長に合わせて伸びます。
+- デスクトップのストローは、クリックで器に入れ、Q 長押しで混ぜるようにしました。
+- 香りの粒を半分に減らし、紅茶と緑茶のアイコンを新しくしました。
+
+■ 不具合の修正
+
+- 布団つきのコタツで、天板でなく布団に当たり判定が付く不具合を直しました。
+- 急須の上に、輪のような形が見えることがある不具合を直しました。
+- バースプーンに入れた粉が見えない不具合を直しました。
+- 60 °C を超える飲み物を飲んでも、すする音が鳴らない不具合を直しました。
+- ロイヤルミルクティーを作ると、香港式ミルクティーと出る不具合を直しました。
+- ソフトクリームとバニラアイスが、いっぱいに注いだ器で沈む不具合を直しました。
+- デスクトップで飲む・食べる人の器が、ほかの人から口の横に見えることがある不具合を直しました。
+- デスクトップで、フォークに果物が刺さって見えない不具合を直しました。
+- デスクトップで持った味センサーとバーマットの向きを直しました。味センサーは画面のまん中の物を測ります。自分の口元を測れるのは VR だけです。
+- VR で急須を離れた所からつかむと、手が急須にめり込む不具合を直しました。
+- 初めて開いたときの案内の一覧に、急須などが出ない不具合を直しました。
+- このほかにも、いくつかの不具合を直しました。
 
 ■ β6 (2026/12)
 

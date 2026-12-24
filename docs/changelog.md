@@ -1,5 +1,54 @@
 # 更新履歴
 
+## β7 (2026/12)
+
+!!! warning "β6以前から更新する方へ"
+    - 自作カード・バット・設定は製品フォルダー内にもあります。削除や上書きの前に[更新手順](gettingstart.md#update)を確認し、プロジェクトのコピーで作業してください。
+    - エディターが軽くなるように、器や道具の中の Udon の部品をまとめました。置いたプレハブはそのまま使えます。まとめた部品（風味・縁・炎・フレアなど）の値をシーンで変えていた場合は、その変更が外れます。
+    - 展開（Unpack）した器や、ご自分で作ったプレハブの中に残った部品は「Missing Script」になり、動きません。器のプレハブを置き直してください。シーンに残っていると、シーンを開いたときと、Play・アップロードの前に案内が出て、「選択」で選べます。案内は保存したシーンだけを調べ、ご自分で作ったプレハブの中は調べません。
+    - 窓（果物のバット・器・瓶など）で作った物の中の古い部品は、エディターを開いたときに自動で外します（元は Library/IriseGourmetBackup に残します）。縁・粉・風味の粒を使う物は、窓で作り直してください。
+    - ディスペンサーに写した液体が古い部品のまま残ったときは、案内の「ディスペンサーの中身を作り直す」を押してください。
+    - 温冷プレートから板の形をなくしました。置いてある所には、熱と冷気の演出だけが残ります。
+    - ご自分のスクリプトから次の型を使っていた場合は、コンパイルが止まります。DrinkFlavorParticle・DrinkFlavorSound・DrinkFlavorVaporLoss・DrinkFlavorShakeBubble（→ DrinkFlavorAdapter）、RimCoatingState・PowderBulkAppearance（→ DrinkController）、DrinkFireStream・DrinkFireSplashes（→ DrinkFireState）、FlairThrow（→ DrinkPickup）、EmitDirectionPlacer の Udon と AttachTarget（なし）。
+
+!!! warning "Updating from β6 or earlier"
+    - Work on a copy of your project and read the [update steps](gettingstart.md#setup-en) first. The product folder can hold your own cards, trays and settings.
+    - To make the editor lighter, the Udon parts inside vessels and tools were merged. Placed prefabs keep working. Values you changed in a scene on the merged parts (flavour, rim, fire, flair and so on) no longer apply.
+    - Parts left on unpacked vessels or inside prefabs you made become "Missing Script" and do nothing: place the vessel's prefab again. A notice opens with the scene and before Play and upload, and "Select" picks them. It looks only at saved scenes, not inside prefabs you made.
+    - Old parts inside items the windows made (fruit trays, vessels, bottles and so on) are taken out when the editor opens. The originals stay in Library/IriseGourmetBackup. Items using a rim, powder or flavour particles should be made again with the window.
+    - If a dispenser still holds a copied liquid with old parts, press "Remake the dispensers' contents" in the notice.
+    - The heating and cooling plates no longer have a plate. Only the heat and cold effects remain where they were placed.
+    - Scripts of your own using these types no longer compile: DrinkFlavorParticle, DrinkFlavorSound, DrinkFlavorVaporLoss, DrinkFlavorShakeBubble (→ DrinkFlavorAdapter), RimCoatingState, PowderBulkAppearance (→ DrinkController), DrinkFireStream, DrinkFireSplashes (→ DrinkFireState), FlairThrow (→ DrinkPickup), EmitDirectionPlacer's Udon and AttachTarget (none).
+
+### 追加・変更
+
+- 液体も具もすくえる[スプーンとお玉](contents.md#scoops)4種と、果物をつぶして泡立てる[ミニ泡立て器](contents.md#whisk)を追加しました。
+- 木の配膳トレー（[IGP_StabilizedTrayWood](contents.md#serving-tray)）を追加し、全部のセットに入れました。
+- 食べ物のモデルを、持って食べられるようにする窓（Irise > 器と小物 > 任意の物を食べられる化）を追加しました。
+- 冷却・加熱の効果を、棚やコンロなどの上に重ねて使えるようにしました。
+- 器を複製したり、操作を取り消したりするときの待ち時間を、半分以下にしました。
+- レシピ本の五十音の列に ▲▼ を付け、1ページに並ぶ名前を7行にしました。熱い飲み物のレシピでは、お湯のピッチャーを呼びます。
+- 急須から注ぐ量を2倍にし、デスクトップでは高さで注ぐ量を変えられるようにしました。
+- 飲み物が室温に近づく速さを半分にしました。熱い飲み物に氷を入れたときは、3倍速く冷めます。
+- デスクトップの操作の案内を小さくし、3秒で消えるようにしました。手の届く距離は、身長に合わせて伸びます。
+- デスクトップのストローは、クリックで器に入れ、Q 長押しで混ぜるようにしました。
+- 香りの粒を半分に減らし、紅茶と緑茶のアイコンを新しくしました。
+
+### 不具合の修正
+
+- 布団つきのコタツで、天板でなく布団に当たり判定が付く不具合を直しました。
+- 急須の上に、輪のような形が見えることがある不具合を直しました。
+- バースプーンに入れた粉が見えない不具合を直しました。
+- 60 °C を超える飲み物を飲んでも、すする音が鳴らない不具合を直しました。
+- ロイヤルミルクティーを作ると、香港式ミルクティーと出る不具合を直しました。
+- ソフトクリームとバニラアイスが、いっぱいに注いだ器で沈む不具合を直しました。
+- デスクトップで飲む・食べる人の器が、ほかの人から口の横に見えることがある不具合を直しました。
+- デスクトップで、フォークに果物が刺さって見えない不具合を直しました。
+- デスクトップで持った味センサーとバーマットの向きを直しました。味センサーは画面のまん中の物を測ります。自分の口元を測れるのは VR だけです。
+- VR で急須を離れた所からつかむと、手が急須にめり込む不具合を直しました。
+- 初めて開いたときの案内の一覧に、急須などが出ない不具合を直しました。
+- このほかにも、いくつかの不具合を直しました。
+
 ## β6 (2026/12)
 
 !!! warning "β5以前から更新する方へ"

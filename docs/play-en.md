@@ -66,6 +66,7 @@ In-world text follows your VRChat language setting. It uses Japanese when Japane
 | A straw with its lower tip submerged | Keep your mouth near its upper end | You sip gradually with the glass upright. |
 | An essence bottle or Love Potion over an open vessel | Point the holes down over the vessel and shake once | Adds a small dose of flavoured liquid. Shake again for another dose. |
 | A filled glass and another player's mouth | Bring the open rim to their mouth and tilt the glass towards them | The other player can sip from the glass. |
+| A spoon or ladle and an open vessel | Dip it in and lift it level | Scoops up liquid, powder, ice or fruit. Bring it to your mouth to eat, or tilt it over another vessel. |
 | Vessels with a clink sound | Tap the held vessel against another | The vessels clink. |
 | A spoon or straw standing in the receiving glass | Tilt the bottle so the stream runs along the stick | A stream that runs along the stick mixes more gently and produces less foam. |
 
@@ -82,6 +83,7 @@ In-world text follows your VRChat language setting. It uses Japanese when Japane
 | A straw and a filled glass | Aim at the opening and left-click | The straw stays in the vessel. Lower it if the tip sits above the liquid. |
 | A straw with its lower tip submerged | Move your avatar’s head near the upper end | You sip gradually with the glass upright. |
 | An essence bottle or Love Potion over an open vessel | Aim at the opening and left-click | Adds a small dose of flavoured liquid. Click again for another dose. |
+| A spoon or ladle and an open vessel | Aim at the opening and left-click. Hold G to scoop deeper | Scoops up liquid, powder, ice or fruit. Aim away and left-click to eat, or press Q to pour into another vessel. |
 | Vessels with a clink sound | Move the held vessel into contact with another | The vessels clink. |
 | A spoon or straw standing in the receiving glass | Position the stick in the stream, aim the bottle at the opening and hold left-click | A stream that runs along the stick mixes more gently and produces less foam. |
 
@@ -89,7 +91,7 @@ Beer bottles and pitchers can supply repeated pours, but a can runs out.
 
 ![Beer can viewed from above. Left, sealed. Right, tab opened.](photos/can-tabs.webp)
 
-Prefab reference　[Glasses](contents.md#glasses) · [Beer and wine](contents.md#beer) · [Cans](contents.md#cans) · [Straws](contents.md#straws)
+Prefab reference　[Glasses](contents.md#glasses) · [Beer and wine](contents.md#beer) · [Cans](contents.md#cans) · [Straws](contents.md#straws) · [Spoons and ladles](contents.md#scoops)
 
 ## Use a tap, dispenser or champagne tower { #dispense }
 
@@ -156,6 +158,7 @@ Prefab reference　[Measuring jiggers](contents.md#jigger)
 | Target or condition | Button or motion | Result |
 |---|---|---|
 | A bar spoon or straw and an open glass | Immerse the tip and trace circles along the inside wall | The boundaries between layers fade as colour and flavour mix. |
+| A mini whisk and an open glass | Immerse the tip and move it back and forth quickly | Whips up foam. Slow circles mix without foam. |
 | Leave the bar spoon in the vessel | Release it inside the vessel | The spoon stays in the vessel. |
 | The body and lid of a two-piece shaker | Invert the lid, align the two openings and release | Joins the two pieces for shaking. |
 | A sealed shaker | Shake by hand | Mixes the ingredients. |
@@ -168,6 +171,8 @@ Prefab reference　[Measuring jiggers](contents.md#jigger)
 | Target or condition | Button or motion | Result |
 |---|---|---|
 | A bar spoon and an open glass | Aim the tool at the opening and hold left-click | The boundaries between layers fade as colour and flavour mix. |
+| A straw and an open glass | Aim at the opening and hold Q | The boundaries between layers fade as colour and flavour mix. |
+| A mini whisk and an open glass | Aim at the drink and hold left-click | Whips up foam. A short click mixes gently. |
 | Leave the bar spoon in the vessel | Press Q at the placement prompt | The spoon stays in the vessel. |
 | The body and lid of a two-piece shaker | Hold the body near its matching lid and press E at the lid prompt | Joins the two pieces for shaking. |
 | A sealed shaker | Hold Q at the shake prompt. Release to stop | Mixes the ingredients. |
@@ -178,7 +183,7 @@ Prefab reference　[Measuring jiggers](contents.md#jigger)
 
 ![The two tins at left form the two-piece shaker. At right is the assembled three-piece shaker with its cap on.](photos/shakers.webp)
 
-Prefab reference　[Two-piece shaker](contents.md#shaker) · [Three-piece shaker](contents.md#cobbler) · [Bar spoon](contents.md#spoon)
+Prefab reference　[Two-piece shaker](contents.md#shaker) · [Three-piece shaker](contents.md#cobbler) · [Bar spoon](contents.md#spoon) · [Mini whisk](contents.md#whisk)
 
 ## Strain pulp and retain ice or fruit { #strain }
 
@@ -316,9 +321,9 @@ In LIVE mode, a gold dot shows you where the probe hits the drink or rim.
 | Target or condition | Button or motion | Result |
 |---|---|---|
 | Aim a bar spoon at a drink with its lid or strainer removed | Press E at the taste prompt | Displays surface taste and aroma without reducing the drink volume. |
-| The probe on the taste sensor | Position the held probe at the sample point | Reads the layer’s flavour, aroma and temperature, the coating on the rim, or the taste left in your mouth. A dash means no reading. |
+| The taste sensor | Put the sample point at the centre of the screen | Reads the layer’s flavour, aroma and temperature, or the coating on the rim. A dash means no reading. |
 | A live sensor reading | Left-click | Switches to HOLD to freeze the reading. Repeat to return to LIVE. |
-| Powder in a container | Hold the sensor and aim its tip at the powder. | The display reads POWDER and shows its taste and aroma. |
+| Powder in a container | Put the powder at the centre of the screen | The display reads POWDER and shows its taste and aroma. |
 
 ![Taste sensor display. It shows the sampled location and whether the reading is live or held.](photos/sensor.webp)
 
@@ -332,7 +337,7 @@ Prefab reference　[Bar spoon](contents.md#spoon) · [Taste sensor](contents.md#
 
 | Target or condition | Button or motion | Result |
 |---|---|---|
-| A compatible filled vessel and a temperature plate | Release the vessel on the plate | The drink warms or cools. |
+| A compatible filled vessel and a heating or cooling area | Release the vessel inside the area | The drink warms or cools. |
 | A burner and an exposed drink surface | Hold Use and bring the tip to the surface | Produces a flame at the tip. A surface layer of at least 20% alcohol can ignite. |
 | A lit burner | Release Use | Extinguishes the burner. |
 | A lit drink with a closable lid | Close the lid | Extinguishes the drink. |
@@ -343,13 +348,13 @@ Prefab reference　[Bar spoon](contents.md#spoon) · [Taste sensor](contents.md#
 
 | Target or condition | Button or motion | Result |
 |---|---|---|
-| A compatible filled vessel and a temperature plate | Right-click to set the vessel on the plate | The drink warms or cools. |
+| A compatible filled vessel and a heating or cooling area | Right-click to set the vessel inside the area | The drink warms or cools. |
 | A burner and an exposed drink surface | Hold left-click and bring the tip to the surface | Produces a flame at the tip. A surface layer of at least 20% alcohol can ignite. |
 | A lit burner | Release the left button | Extinguishes the burner. |
 | A lit drink with a closable lid | Press E at the open/close prompt to close the lid | Extinguishes the drink. |
 | A filled glass or a closed beer can | Hold the left mouse button with the burner aimed at the side of the container. | The drink warms up. |
 
-Prefab reference　[Heating and cooling plates](contents.md#plates) · [Burner](contents.md#burner)
+Prefab reference　[Heating and cooling areas](contents.md#plates) · [Burner](contents.md#burner)
 
 ## Look up recipes and bring ingredients { #recipes }
 

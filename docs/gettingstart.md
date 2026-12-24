@@ -28,7 +28,7 @@ Unity の Irise > Language／言語 で日本語と英語を切り替えられ�
 グラスや瓶は机の既存の当たり判定をすり抜けるため、グラスを置く机の天板に専用のコライダーを設定します。
 
 1. Play と Prefab モードを止め、Hierarchy で机を選びます。
-2. **[Irise > ワールド配置 > テーブルコライダー自動設定](editor.md#table)** で **選択した天板にコライダーを設置** を押します。候補が複数出たときは、高さと面積で天板を選び、**この面に設置** を押します。
+2. **[Irise > テーブルコライダー自動設定](editor.md#table)** で **選択した天板にコライダーを設置** を押します。候補が複数出たときは、高さと面積で天板を選び、**この面に設置** を押します。
 3. シーンを保存します。「すでにグラスを置ける天板です。」と出た机は、そのままで使えます。
 
 ![Hierarchy で机を1台選んだ状態](photos/table-tool.webp)
@@ -89,7 +89,7 @@ Unity の Irise > Language／言語 で日本語と英語を切り替えられ�
 
 Glasses and bottles pass through the table's existing colliders, so the tabletop needs its own collider.
 
-1. Exit Play and Prefab mode. Select the table in the Hierarchy. Open **[Irise > World Placement > Set Up Table Colliders](editor.md#table)** and click **Add collider to selected tabletop**. If several surfaces appear, choose the tabletop by its height and area and click **Add collider here**.
+1. Exit Play and Prefab mode. Select the table in the Hierarchy. Open **[Irise > Set Up Table Colliders](editor.md#table)** and click **Add collider to selected tabletop**. If several surfaces appear, choose the tabletop by its height and area and click **Add collider here**.
 2. Save the scene. A tabletop the tool reports as already supporting glasses needs nothing more.
 
 Then place a set or single prefabs. Where you place each item is where it returns.

@@ -56,13 +56,15 @@
 - [![計量カップ](photos/item-measuring-cup.webp)](contents.md#measuring-cup)**[計量カップ](contents.md#measuring-cup)**
 - [![シェーカー](photos/item-shakers.webp)](contents.md#shaker)**[2ピースシェーカー](contents.md#shaker)** · **[2ピースの本体とふた](contents.md#shaker-parts)** · **[3ピースシェーカー](contents.md#cobbler)** · **[3ピースの本体](contents.md#cobbler-body)**
 - [![バースプーン](photos/item-bar-spoon.webp)](contents.md#spoon)**[バースプーン](contents.md#spoon)**
+- [![スプーンとお玉](photos/item-scoops.webp)](contents.md#scoops)**[スプーンとお玉](contents.md#scoops)**
+- [![ミニ泡立て器](photos/item-whisk.webp)](contents.md#whisk)**[ミニ泡立て器](contents.md#whisk)**
 - [![カクテルストレーナー](photos/item-strainer.webp)](contents.md#strainer)**[カクテルストレーナー](contents.md#strainer)**
 - [![茶こし](photos/item-tea-strainer.webp)](contents.md#sieve)**[茶こし](contents.md#sieve)**
 - [![ペストル](photos/item-pestle.webp)](contents.md#pestle)**[ペストル](contents.md#pestle)**
 - [![ピンセット・箸・フォーク](photos/item-pickers.webp)](contents.md#tweezers)**[ピンセット](contents.md#tweezers)**
 - [![ストロー](photos/item-straws.webp)](contents.md#straws)**[ストロー](contents.md#straws)**
 - [![バーナー](photos/item-burner.webp)](contents.md#burner)**[バーナー](contents.md#burner)**
-- [![温冷プレート](photos/item-plates.webp)](contents.md#plates)**[温冷プレート](contents.md#plates)**
+- [![冷却エリアと加熱エリア](photos/item-plates.webp)](contents.md#plates)**[冷却エリアと加熱エリア](contents.md#plates)**
 - [![粉の振り出し容器](photos/item-powders.webp)](contents.md#powders)**[粉の振り出し容器](contents.md#powders)**
 - [![粉を入れたシャーレ](photos/item-dish.webp)](contents.md#dishes)**[粉を入れたシャーレ](contents.md#dishes)**
 - [![模様のスプレー](photos/item-spray.webp)](contents.md#surface-patterns)**[模様を付けるグラス・クリーム・スプレー](contents.md#surface-patterns)**
